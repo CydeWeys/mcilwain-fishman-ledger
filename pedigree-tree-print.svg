@@ -18,7 +18,7 @@
 <text class="hdr-title" x="44" y="52">The McIlwain–Fishman Ledger — Direct Pedigree</text>
 <text class="hdr-sub" x="44" y="73">McIlwain, McGlamery, Fishman &amp; Elkins Family Archive — Redacted Shareable Edition (Living Individuals Scrubbed)</text>
 <text class="hdr-meta" x="5140" y="50" text-anchor="end">Gen 0–17 · 152 unique ancestors · 152 nodes · 4 shared (merged)</text>
-<text class="hdr-meta" x="5140" y="68" text-anchor="end">Built 2026-12-27 · Redacted Shareable</text>
+<text class="hdr-meta" x="5140" y="68" text-anchor="end">Built 2026-12-28 · Redacted Shareable</text>
 <line x1="44" y1="86" x2="5140" y2="86" stroke="#c9c3b6" stroke-width="1"/>
 <text class="gen-hdr" x="161.0" y="109" text-anchor="middle">GEN 0</text>
 <text class="gen-sub" x="161.0" y="122" text-anchor="middle">Self</text>
@@ -296,12 +296,14 @@
 <text class="node-badge" x="1128.0" y="1105.2" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-harryFishman1895" data-pid="harryFishman1895">
-<title>Harry Fishman (1893-03-26–1966-01-22) — Gen 3 — Documented</title>
+<title>Harry Fishman (1892-09-02–1966-01-22) — Gen 3 — Verified</title>
 <rect x="902.0" y="1337.2" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
 <rect x="902.0" y="1338.2" width="5" height="54" rx="2" fill="#a77628" opacity="1"/>
 <text class="node-name" x="914.0" y="1358.2">Harry Fishman</text>
-<text class="node-dates" x="914.0" y="1374.2">1893–1966</text>
-<text class="node-badge" x="1128.0" y="1385.2" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
+<text class="node-dates" x="914.0" y="1374.2">1892–1966</text>
+<text class="node-badge" x="1128.0" y="1385.2" text-anchor="end" fill="#1d7a47">VERIFIED</text>
+<rect x="1112.0" y="1341.2" width="16" height="13" rx="3" fill="#fff0cc" stroke="#b56908" stroke-width="0.9"/>
+<text class="node-badge" x="1120.0" y="1350.5" text-anchor="middle" fill="#b56908">!</text>
 </g>
 <g id="ped-lutieLouiseMurdock1891" data-pid="lutieLouiseMurdock1891">
 <title>Lutie Louise Murdock (abt 1891–1981-09-02) — Gen 3 — Documented</title>
@@ -376,11 +378,11 @@
 <text class="node-badge" x="1414.0" y="1823.9" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-dianaUnknownFishman" data-pid="dianaUnknownFishman">
-<title>Diana [Unknown] Fishman (bef 1879–bef 1920-10-26) — Gen 4 — Documented</title>
+<title>Diana [Unknown] Fishman (bef 1877–bef 1920-10-26) — Gen 4 — Documented</title>
 <rect x="1188.0" y="1425.9" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
 <rect x="1188.0" y="1426.9" width="5" height="54" rx="2" fill="#a77628" opacity="1"/>
 <text class="node-name" x="1200.0" y="1446.9">Diana [Unknown] Fishman</text>
-<text class="node-dates" x="1200.0" y="1462.9">bef. 1879–bef. 1920</text>
+<text class="node-dates" x="1200.0" y="1462.9">bef. 1877–bef. 1920</text>
 <text class="node-badge" x="1414.0" y="1473.9" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-georgeMGardner1862" data-pid="georgeMGardner1862">
@@ -444,11 +446,11 @@
 <text class="node-badge" x="1414.0" y="1333.9" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-samuelFishmanSr" data-pid="samuelFishmanSr">
-<title>Samuel Fishman (bef 1877–bef 1920-10-26) — Gen 4 — Documented</title>
+<title>Samuel Fishman (bef 1875–bef 1920-10-26) — Gen 4 — Documented</title>
 <rect x="1188.0" y="1355.9" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
 <rect x="1188.0" y="1356.9" width="5" height="54" rx="2" fill="#a77628" opacity="1"/>
 <text class="node-name" x="1200.0" y="1376.9">Samuel Fishman</text>
-<text class="node-dates" x="1200.0" y="1392.9">bef. 1877–bef. 1920</text>
+<text class="node-dates" x="1200.0" y="1392.9">bef. 1875–bef. 1920</text>
 <text class="node-badge" x="1414.0" y="1403.9" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-thomasAsburyMcglamery1857" data-pid="thomasAsburyMcglamery1857">

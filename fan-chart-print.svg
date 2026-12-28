@@ -22,7 +22,7 @@
 <rect x="16" y="16" width="1920" height="1965" fill="none" stroke="#c9c3b6" stroke-width="1"/>
 <text class="hdr-title" x="976.0" y="58" text-anchor="middle">The McIlwain–Fishman Ledger — Fan Chart</text>
 <text class="hdr-sub" x="976.0" y="80" text-anchor="middle">McIlwain, McGlamery, Fishman &amp; Elkins Family Archive — Redacted Shareable Edition</text>
-<text class="hdr-meta" x="976.0" y="99" text-anchor="middle">Gen 0–17 · 152 unique ancestors · 4 shared (collapse) · Built 2026-12-27</text>
+<text class="hdr-meta" x="976.0" y="99" text-anchor="middle">Gen 0–17 · 152 unique ancestors · 4 shared (collapse) · Built 2026-12-28</text>
 <circle cx="976.0" cy="1006.0" r="862.0" fill="none" stroke="#c9c3b6" stroke-width="0.9"/>
 <text class="w-lbl" fill="#3875a9"><textPath href="#warc-s3" startOffset="50%" text-anchor="middle">MCILWAIN LINE</textPath></text>
 <text class="w-lbl" fill="#24908b"><textPath href="#warc-s70" startOffset="50%" text-anchor="middle">MCGLAMERY LINE</textPath></text>
@@ -889,18 +889,19 @@
 <circle cx="876.5" cy="845.9" r="3.4" fill="#b56908" stroke="#fff" stroke-width="0.8"/>
 </g>
 <g id="fan-s145">
-<title>Harry Fishman (1893-03-26–1966-01-22) — Gen 3 — Documented</title>
-<path d="M 830.81 797.59 A 254.00 254.00 0 0 1 864.11 777.97 L 889.66 830.04 A 196.00 196.00 0 0 0 863.97 845.18 Z" fill="#f4d7a7" stroke="#a77628" stroke-width="1.0"/>
+<title>Harry Fishman (1892-09-02–1966-01-22) — Gen 3 — Verified</title>
+<path d="M 830.81 797.59 A 254.00 254.00 0 0 1 864.11 777.97 L 889.66 830.04 A 196.00 196.00 0 0 0 863.97 845.18 Z" fill="#f3d39f" stroke="#a77628" stroke-width="1.0"/>
 <text x="861.8" y="808.5" text-anchor="middle" dominant-baseline="central" transform="rotate(419.50 861.8 812.1)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">H. Fishman</text>
-<text x="861.8" y="816.9" text-anchor="middle" dominant-baseline="central" transform="rotate(419.50 861.8 812.1)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1893–1966</text>
+<text x="861.8" y="816.9" text-anchor="middle" dominant-baseline="central" transform="rotate(419.50 861.8 812.1)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1892–1966</text>
+<circle cx="841.3" cy="799.5" r="3.4" fill="#b56908" stroke="#fff" stroke-width="0.8"/>
 </g>
 <g id="fan-s146">
-<title>Samuel Fishman (bef 1877–bef 1920-10-26) — Gen 4 — Documented</title>
+<title>Samuel Fishman (bef 1875–bef 1920-10-26) — Gen 4 — Documented</title>
 <path d="M 799.95 753.28 A 308.00 308.00 0 0 1 819.68 740.62 L 847.09 787.15 A 254.00 254.00 0 0 0 830.81 797.59 Z" fill="#f4d7a7" stroke="#a77628" stroke-width="1.0"/>
 <text x="824.3" y="769.5" text-anchor="middle" dominant-baseline="central" transform="rotate(417.32 824.3 769.5)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">S. Fishman</text>
 </g>
 <g id="fan-s147">
-<title>Diana [Unknown] Fishman (bef 1879–bef 1920-10-26) — Gen 4 — Documented</title>
+<title>Diana [Unknown] Fishman (bef 1877–bef 1920-10-26) — Gen 4 — Documented</title>
 <path d="M 819.68 740.62 A 308.00 308.00 0 0 1 840.32 729.50 L 864.11 777.97 A 254.00 254.00 0 0 0 847.09 787.15 Z" fill="#f4d7a7" stroke="#a77628" stroke-width="1.0"/>
 <text x="842.7" y="758.6" text-anchor="middle" dominant-baseline="central" transform="rotate(421.68 842.7 758.6)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">D. Fishman</text>
 </g>

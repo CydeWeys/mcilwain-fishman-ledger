@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "root": "living_01",
   "description": "Private evidence-linked family archive (The McIlwain–Fishman Ledger).",
   "people": [
@@ -196,7 +196,7 @@
       "sex": "M",
       "living": false,
       "branch": "fishman",
-      "summary": "Maternal grandfather of Benjamin McIlwain; prominently known as Samuel Fishman, Detroit/Michigan labor leader and President of the Michigan State AFL-CIO (1983-1986). Verified Ashkenazi Jewish son of Sataniv, Podolia-born carpenter Harry Fishman and Husiatyn, Galicia-born Yetta ('Ita'/'Yedy') Wasserman (parentage verified across 1930 Philadelphia Census, 1940 Manhattan Census, and mother Yetta's sworn Nov. 6, 1941 SDNY Naturalization Petition #390220). Birthplace Philadelphia, Pennsylvania is now verified by three primary original records (1930 Census, 1940 Census, and Yetta's 1941 SDNY Petition), while his exact birth day/year remains disputed across Jan. 6, 1924 (sworn by mother Yetta on #390220; consistent with age 6 in Apr. 1930 & age 16 in Apr. 1940), Jan. 24, 1924 (Reuther LP001693, MJH 2015, 1986 Memorial Program; LSJ typo 'Jan. 4, 1924'), and Jan. 1923 (family memory S001). Lived in West Philadelphia through April 1930 (5527 [Street]) before moving 1930-1935 to 255 East 7th Street on Manhattan's Lower East Side (1940 Census: age 16, 3rd yr high school), where his WPA-carpenter father instilled trade unionism. Moved to Michigan, joining Ford Highland Park in 1944, later UAW Local 99, inaugural President of Local 36 (Wixom, 1957-1962), UAW-CAP Director (1971-1983), DNC member, and Michigan State AFL-CIO President (1983-1986). Married Doris Elkins (1923-2012). Died Nov. 27, 1986 at Washington Hospital Center, Washington, DC; buried in Mount Lebanon Cemetery, Adelphi, MD.",
+      "summary": "Maternal grandfather of Benjamin McIlwain; prominently known as Samuel Fishman, Detroit/Michigan labor leader and President of the Michigan State AFL-CIO (1983-1986). Verified Ashkenazi Jewish son of Sataniv-born carpenter Harry Fishman and Husiatyn-born Yetta ('Ita'/'Yedy') Wasserman (S233/S235/S236/S253). Birthplace Philadelphia, PA is verified across five primary original records (1924 Petition S253, 1930 Census S235, 1940 Census S236, 1941 Petition S233, and his signed June 30, 1942 NYC WWII Draft Card SRC_W8B5_SAMUEL_1942_WW2_DRAFT — outweighing informant error 'New York' on the 1950 Detroit Census), while exact birth day/year remains disputed across Jan. 4, 1924 (Sam's signed 1942 WWII Draft Card 'Janry 4th 1924' — proving LSJ 'Jan. 4, 1924' S84 was NOT a typo!), Jan. 5, 1924 (Harry's 1924 Petition S253), Jan. 6, 1924 (Yetta's 1941 Petition S233), Jan. 24, 1924 (Reuther LP001693/MJH 2015 S2/S4), and Jan. 1923 (family memory S001). Raised in West Philadelphia (1930) and Manhattan's Lower East Side (255 E. 7th St., 1935-1942; worked at Metallizing Engineering Co., Long Island City in June 1942), before moving to Detroit, MI (Ford Highland Park 1944; enumerated April 10, 1950 at #2465 downstairs, Detroit ED 85-787 Sh. 74 as auto factory 'Committee Man' with wife Doris Elkins and [living daughter, age 1, b. MI], next door to twin sister-in-law Sadie & Theodore Bialock). Later UAW Local 99, inaugural President of Local 36 (Wixom, 1957-1962), UAW-CAP Director (1971-1983), DNC member, and Michigan State AFL-CIO President (1983-1986). Died Nov. 27, 1986 at Washington Hospital Center, Washington, DC; buried in Mount Lebanon Cemetery, Adelphi, MD.",
       "aliases": [],
       "sources": [
         "S001",
@@ -223,7 +223,11 @@
         "S235",
         "S236",
         "S253",
-        "S279"
+        "S279",
+        "S449",
+        "S450",
+        "S464",
+        "S465"
       ],
       "events": [
         {
@@ -231,9 +235,8 @@
           "date": "1924-01-24",
           "place": "Philadelphia, Pennsylvania, USA",
           "status": "disputed",
-          "basis": "indirect_records",
           "source": "S233",
-          "note": "Birthplace Philadelphia, Pennsylvania is now VERIFIED across three independent primary original records: 1930 Philadelphia Census (age 6, PA, SRC_FISH_1930_CENSUS_PHILA), 1940 Manhattan Census (age 16, PA, SRC_FISH_1940_CENSUS_NYC), and mother Yetta Fishman's sworn Nov. 6, 1941 SDNY Naturalization Petition #390220 ('Samuel, M, born Philadelphia, Pa., Jan. 6, 1924', SRC_FISH_YETTA_1941_SDNY) — confirming family memory S001 and resolving why 1986 Detroit obituaries assumed NYC. Exact day/year remains disputed between Jan. 6, 1924 (sworn 1941 SDNY Petition #390220; 1930 age 6 & 1940 age 16 both prove Jan. 1924 rather than 1923!), Jan. 24, 1924 (Reuther LP001693 S4, MJH 2015 S2, 1986 Memorial Program; LSJ typo 'Jan. 4, 1924'), and Jan. 1923 (family memory S001). Harry's sworn March 3, 1924 E.D. PA Naturalization Petition #64194 (filed only two months after birth, SRC_B2_HARRY_FISHMAN_1924_NAT) records 'Samuel, Jan 5, 1924, Phila. Pa.' alongside Yetta's SDNY Petition ('Jan 6, 1924', S233), UAW bio ('Jan 24, 1924'), and family memory ('Jan 1923')."
+          "note": "Birthplace Philadelphia, Pennsylvania is now VERIFIED across five independent primary original records: father Harry's March 3, 1924 E.D. PA Naturalization Petition #64194 ('Samuel, Jan 5, 1924, Phila. Pa.', filed 2 months after birth, S253), April 10, 1930 Philadelphia Census (age 6, PA, S235), April 9, 1940 Manhattan Census (age 16, PA, S236), mother Yetta Fishman's sworn Nov. 6, 1941 SDNY Naturalization Petition #390220 ('Samuel, M, born Philadelphia, Pa., Jan. 6, 1924', S233), and Samuel's own signed June 30, 1942 NYC WWII Draft Registration Card ('Philadelphia, Penn.', DOB verbatim 'Janry 4th 1924', SRC_W8B5_SAMUEL_1942_WW2_DRAFT / FS-L2-032) — confirming family memory (S001) and proving that the 'New York' birthplace recorded on the April 10, 1950 Detroit Census (SRC_W8B5_DETROIT_1950_CENSUS_ED85_787_SH74 / FS-L2-033) and in 1986 Detroit obituaries was an informant/biographical error reflecting his Lower East Side childhood. Exact birth day/year remains disputed (HYP-001/HYP-065): Sam's own signed 1942 WWII Draft Card ('Janry 4th 1924') proves the Nov. 28, 1986 Lansing State Journal print ('Jan. 4, 1924', S84) was NOT a typo and unites all three earliest primary federal records around Jan. 4-6, 1924 (Jan. 4 self, Jan. 5 father S253, Jan. 6 mother S233), whereas later Michigan labor biographies/Reuther LP001693/Memorial Program give Jan. 24, 1924 (S2/S4) and family memory recalled Jan. 1923 (S001)."
         },
         {
           "type": "residence",
@@ -321,6 +324,22 @@
           "basis": "obituary",
           "source": "S86",
           "note": "Explicitly named in The Jewish News (Detroit), December 5, 1986, p. 18: 'In accordance with the wishes of his family, he was buried in Mount Lebanon Cemetery, in Adelphi, Md., north of Washington, D.C.' Corroborated by private Washington funeral reports in Detroit News Nov 29, 1986 and UFW Jan 1987 (S5); public memorial held Dec 8, 1986 at UAW Local 600 Hall, 10550 Dix Rd., Dearborn, MI (S85)."
+        },
+        {
+          "type": "military",
+          "date": "1942-06-30",
+          "place": "255 East 7th Street, Manhattan, New York County, New York, USA",
+          "status": "documented",
+          "source": "S464",
+          "note": "Directly observed on original June 30, 1942 WWII Draft Registration Card (D.S.S. Form 1 Rev. 6-1-42, Local Board No. 8, 139 Avenue A, New York 3, N.Y. — exact same board where father Harry registered two months earlier, S338/S339; Serial N 371, Order 11468; FS-L2-032, full_read, superseding index-only S449): 'SAMUEL FISHMAN', residence '255 E 7th St, NY, NY, NY', telephone none, age 18, DOB verbatim 'Janry 4th 1924' (proving Lansing State Journal 'Jan. 4, 1924' S84 was NOT a typo!), birthplace 'Philadelphia, Penn.' (5th primary original proving Philadelphia, PA), contact 'Harry Fishman / same address' (after registrar crossed out employer mistakenly started on line 7), employer 'Metallizing Engineering Co' at '21-07 41st Ave Long Island Cit[y]', signed in cursive 'Samuel Fishman'; Registrar's Report: White, 5 ft 8 in., 140 lb, Brown eyes, Black hair, Light complexion, no other marks."
+        },
+        {
+          "type": "residence",
+          "date": "1950-04-10",
+          "place": "#2465 downstairs (ED 85-787, Sheet 74), Detroit, Wayne County, Michigan, USA",
+          "status": "documented",
+          "source": "S465",
+          "note": "Directly observed on original April 10, 1950 U.S. Federal Census (Detroit, Wayne Co., MI, ED 85-787, Sheet 74, Lines 7-9, Dwelling #2465 downstairs, Serial 171; street name blank on supplemental callback Sheet 74; FS-L2-033, full_read, resolving COV-005 and superseding index-only S450): 'Fishman, Sam', Head, W, M, age 26, Married, birthplace recorded as 'New York' (flagged as informant/enumerator error contradicted by five primary originals proving Philadelphia, PA: S253, S235, S236, S233, SRC_W8B5_SAMUEL_1942_WW2_DRAFT), working 40 hrs/wk as 'Committee Man' (proving S450 index 'Committer Man' was a transcription typo for UAW Committeeman) in 'auto factory' (Private wage worker, code 290 376 1), with wife 'Doris' (26, b. Mich, keeping house) and [living daughter, age 1, b. MI]. Resided immediately adjacent to wife Doris's twin sister Sadie & Theodore Bialock (#2457 upstairs, Serial 170, Lines 5-6). Lines 10-12 (#2477 upstairs, Serial 164) are unrelated wholesale butchers Ancel, Anna, & Phil Lax (refuting S450 FamilySearch index household-merge error)."
         }
       ]
     },
@@ -348,7 +367,9 @@
         "S240",
         "S257",
         "S259",
-        "S327"
+        "S327",
+        "S450",
+        "S465"
       ],
       "events": [
         {
@@ -410,6 +431,14 @@
           "status": "documented",
           "source": "S257",
           "note": "Named on father Feivel/Philip Elkins's Oct. 20, 1924 Petition for Naturalization #11044 as born in 'Lenox Mich' (note Lenox Twp. encompasses Richmond, MI; Petition records DOB 'Dec. 8, 1923' vs. family oral history 'November 19, 1923' — logged in hypothesis)."
+        },
+        {
+          "type": "residence",
+          "date": "1950-04-10",
+          "place": "#2465 downstairs (ED 85-787, Sheet 74), Detroit, Wayne County, Michigan, USA",
+          "status": "documented",
+          "source": "S465",
+          "note": "Directly observed on original April 10, 1950 U.S. Federal Census (Detroit, Wayne Co., MI, ED 85-787, Sheet 74, Line 8, Dwelling #2465 downstairs, Serial 171; street name blank on callback Sheet 74; FS-L2-033, full_read, superseding index-only S450): '[Fishman], Doris', wife, W, F, age 26, Married, born Mich, keeping house ('H', not working or seeking work), with husband Samuel Fishman (26, 'Committee Man', 'auto factory') and [living daughter, age 1, b. MI]. Twin sister Sadie (Elkins) & Theodore Bialock lived immediately adjacent at #2457 upstairs (Serial 170, Lines 5-6)."
         }
       ]
     },
@@ -640,7 +669,9 @@
         "S275",
         "S327",
         "S348",
-        "S427"
+        "S427",
+        "S446",
+        "S447"
       ],
       "summary": "Maternal great-grandmother of Benjamin McIlwain (mother of Doris, Sadie, and Harry Elkins; daughter of Ch. Reisel of Kryłów, Lublin, Poland — maiden surname Reisel/Rajzel awaiting confirmation vs. double Yiddish given name Chaja Reisel). Born c. 1887-1888 in Kryłów, Hrubieszów County, Lublin Governorate/Voivodeship, Congress Poland (Russian Empire) (exact shtetl 'Krylow, Lublin' proven on her original July 29, 1920 S.S. Noordam arrival manifest; husband's Oct. 20, 1924 Petition #11044 S257 gives June 15, 1887 while Find a Grave Index GRid 131163147 gives April 3, 1888, both reconciling with 1930/1940/1950 censuses ages 42/52/62). Married Phillip Elkins (Polish surname Elkis) c. 1905 in Poland; residing at Ustyluh ('Osteluck') in Dec. 1912 (S275) and Kryłów in July 1920 (S113). Departed Rotterdam on July 17, 1920 aboard S.S. Noordam as 'Sura Elkis' (height 5 ft 1 in, fair complexion, brown hair and eyes), leaving mother 'Ch. Reisel' in Kryłów; arrived Ellis Island on July 29, 1920, held briefly for Board of Special Inquiry spousal illiteracy-exemption verification ('Ill.'), and admitted August 1, 1920 at 10:20 AM to join husband Phillip Elkins in Detroit (62 Brewster St. -> 168 Elliott St.). Remained a non-naturalized alien in 1930 ('al'), 1940 ('Al'), and 1950 ('No'). Resided in Lenox Twp. / Richmond, MI by Nov. 1923 and Mount Clemens, Macomb County, MI from 1926 through at least April 4, 1950 (56 Floral, 122 South Ave., 53 Church, 102 / 102 1/2 S. Walnut). Died likely September 11, 1967 (age 79-80, corroborating Ann Fishman's family memory 'died in her 70s' S348) and buried at Beth Tephilath Moses Cemetery, Mount Clemens, MI (Find a Grave Index 1:1:QVGB-3HT2 / GRid 131163147 & Macomb Co. Cemetery Index S19; held strictly at likely/secondary_compilation awaiting visual verification of gravestone photo 131163147 for Hebrew patronymic and 1967 Michigan death certificate).",
       "events": [
@@ -907,7 +938,8 @@
         "S257",
         "S259",
         "S273",
-        "S327"
+        "S327",
+        "S465"
       ],
       "summary": "Twin sister of Doris Elkins Fishman and younger sister of Harry Elkins (daughter of Phillip and Sarah Elkins). Born November 19, 1923, in Richmond, Macomb County, Michigan (exact date via twin Doris in S001; Richmond birthplace and 1923 birth year confirmed in Macomb Daily obituary and 1930 US Census age 6 b. Michigan). Raised in Mount Clemens, MI (122 South Ave. in 1930 Census); graduated Mount Clemens High School (1941), University of Michigan (B.A. 1944), and Wayne State University (M.A.). Worked briefly as a speech therapist in Salt Lake City before returning to Michigan, marrying Theodore ('Ted') Bialock, and serving 37 years as an elementary and special-education (POHI) teacher in Mount Clemens and Chippewa Valley schools (retiring 1988), Macomb Community College board member, and civil rights activist. Died May 6, 2023, age 99, in West Bloomfield, MI; interred May 10, 2023, at Beth El Memorial Park, Livonia, MI.",
       "events": [
@@ -970,6 +1002,22 @@
           "status": "documented",
           "source": "S257",
           "note": "Named on father Feivel/Philip Elkins's Oct. 20, 1924 Petition for Naturalization #11044 as born in 'Lenox Mich' (note Lenox Twp. encompasses Richmond, MI; Petition records DOB 'December 8, 1923' vs. family oral history 'November 19, 1923' — logged in hypothesis)."
+        },
+        {
+          "type": "marriage",
+          "date": "bef 1950-04-10",
+          "place": "Michigan, USA",
+          "status": "documented",
+          "source": "S465",
+          "note": "Directly documented as married ('Mar') to Theodore Bialock (Head, 30, b. Mich) on the original April 10, 1950 U.S. Federal Census (Detroit, Wayne Co., MI, ED 85-787, Sheet 74, Lines 5-6, Dwelling #2457 upstairs, Serial 170; FS-L2-033, full_read). Sample Line 6 shows Sadie resided in Macomb County, Michigan in April 1949; exact Michigan marriage date/county pending civil marriage record."
+        },
+        {
+          "type": "residence",
+          "date": "1950-04-10",
+          "place": "#2457 upstairs (ED 85-787, Sheet 74), Detroit, Wayne County, Michigan, USA",
+          "status": "documented",
+          "source": "S465",
+          "note": "Directly observed on original April 10, 1950 U.S. Federal Census (Detroit, Wayne Co., MI, ED 85-787, Sheet 74, Line 6 & Sample Line 6, Dwelling #2457 upstairs, Serial 170; street name blank on callback Sheet 74; FS-L2-033, full_read): '[Bialock], Sadie', wife of Theodore Bialock (30, b. Mich, proprietor, plastic distributor), W, F, age 26, Married, born Mich, working 28 hrs/wk as 'grade teacher' in 'public school' (Government worker 'G', code 093 888 2). Sample Line 6 records: not in same house/county one year earlier — lived in Macomb County, Michigan in April 1949; Father born Poland, Mother born Poland (independently corroborating Phillip & Sarah Elkins); highest grade attended 'C4' (4 years college), finished 'Yes' (matching Univ. of Michigan B.A. 1944, S20); worked 50 weeks in 1949 earning $3,400 wages ($0 business/other). Resided immediately adjacent to twin sister Doris & Samuel Fishman (#2465 downstairs, Serial 171, Lines 7-9)."
         }
       ]
     },
@@ -985,9 +1033,10 @@
       "sources": [
         "S20",
         "S7",
-        "S8"
+        "S8",
+        "S465"
       ],
-      "summary": "Husband of Sadie Elkins Bialock (brother-in-law of Doris Elkins Fishman). Met Sadie in Michigan after WWII; resided in Mount Clemens, Shelby Township, and West Bloomfield, MI. Died c. April 2001; interred April 13, 2001, at Beth El Memorial Park, Livonia, MI (TBE Section 03, Lot 033, Grave 10). Birth date, parents, and marriage date to Sadie remain to be researched.",
+      "summary": "Husband of Sadie Elkins Bialock (brother-in-law of Doris Elkins Fishman). First primary birth evidence from the April 10, 1950 Detroit Census (ED 85-787, Sheet 74, Line 5, SRC_W8B5_DETROIT_1950_CENSUS_ED85_787_SH74) records Theodore Bialock, age 30 (b. abt 1920), born Michigan, married to Sadie (age 26, public school grade teacher), residing at #2457 upstairs immediately adjacent to Sadie's twin sister Doris & Samuel Fishman (#2465 downstairs), and working 60 hrs/wk as 'proprietor, plastic distributor'. Later resided in Mount Clemens, Shelby Township, and West Bloomfield, MI. Died c. April 2001; interred April 13, 2001, at Beth El Memorial Park, Livonia, MI (TBE Section 03, Lot 033, Grave 10). Exact parents and Michigan civil marriage date remain to be researched.",
       "events": [
         {
           "type": "death",
@@ -1006,6 +1055,38 @@
           "basis": "indirect_records",
           "source": "S8",
           "note": "Interred April 13, 2001, Temple Beth El Section 03, Lot 033, Grave 10 (official Beth El Memorial Park Decedent List S8)."
+        },
+        {
+          "type": "birth",
+          "date": "abt 1920",
+          "place": "Michigan, USA",
+          "status": "documented",
+          "source": "S465",
+          "note": "First primary original birth evidence: April 10, 1950 U.S. Federal Census (Detroit, Wayne Co., MI, ED 85-787, Sheet 74, Line 5; FS-L2-033, full_read) enumerates 'Bialock, Theodore', Head, W, M, age 30, Married, born Michigan (implying birth abt 1919-1920, April 1919-April 1920)."
+        },
+        {
+          "type": "marriage",
+          "date": "bef 1950-04-10",
+          "place": "Michigan, USA",
+          "status": "documented",
+          "source": "S465",
+          "note": "Directly documented as married ('Mar') with wife 'Sadie' (age 26, b. Mich; Macomb Co., MI resident in April 1949 per Sample Line 6) on the original April 10, 1950 U.S. Federal Census (Detroit, Wayne Co., MI, ED 85-787, Sheet 74, Lines 5-6; FS-L2-033, full_read). Exact Michigan marriage date/county pending civil marriage record."
+        },
+        {
+          "type": "residence",
+          "date": "1950-04-10",
+          "place": "#2457 upstairs (ED 85-787, Sheet 74), Detroit, Wayne County, Michigan, USA",
+          "status": "documented",
+          "source": "S465",
+          "note": "Directly observed on original April 10, 1950 U.S. Federal Census (Detroit, Wayne Co., MI, ED 85-787, Sheet 74, Lines 5-6, Dwelling #2457 upstairs, Serial 170; street name blank on callback Sheet 74; FS-L2-033, full_read): Head, with wife Sadie (26, public school grade teacher), residing immediately adjacent to Sadie's twin sister Doris & Samuel Fishman (#2465 downstairs, Serial 171)."
+        },
+        {
+          "type": "occupation",
+          "date": "1950-04-10",
+          "place": "Detroit, Wayne County, Michigan, USA",
+          "status": "documented",
+          "source": "S465",
+          "note": "Directly recorded as 'proprietor' in 'plastic Distrib' [plastic distributor], Own business ('O', occupation/industry code 290 626 3), working 60 hours/week on the original April 10, 1950 U.S. Federal Census (Detroit, Wayne Co., MI, ED 85-787, Sheet 74, Line 5; FS-L2-033, full_read)."
         }
       ]
     },
@@ -3163,7 +3244,7 @@
       "sex": "M",
       "living": false,
       "branch": "mcglamery",
-      "summary": "6x great-grandfather of Lois Eleanor McGlamery (proved only son of Charles Allison by Charles's 20 Feb 1697/8 - 1 Apr 1698 Charles County will, MD Calendar of Wills Vol. II p. 140, Liber 7:393). Born ~1696 in Charles County, MD (under age 18 in 1698; Saunders cites depositions age 23 in Nov 1719 [M2:66-67] and age 24 in May 1721 [M2:122]). Married Barbara Burch (named 'Daughter Barbary [or Barbare] Allison' in Oliver Burch's original 15 Feb 1726/7 - 27 May 1729 will, S350); in May 1722 sold his right in tract 'Saint Johns' (formerly John Posey dec'd) to Francis Posey (S317). Died on or before June 13, 1733 in Charles County, MD, directly documented by the complete 2-page original Charles County Inventories 1717-1735 pp. 337-338 (appraised June 13, 1733 on p. 337, SRC_W8B2_THOS_ALLISON_1733_INV_P337; approved by Posey next of kin John & Benjamin Posey and sworn Aug. 16, 1733 by William Collyer on p. 338, S314).",
+      "summary": "6x great-grandfather of Lois Eleanor McGlamery (proved only son of Charles Allison by Charles's 20 Feb 1697/8 - 1 Apr 1698 Charles County will, MD Calendar of Wills Vol. II p. 140, Liber 7:393). Born ~1696 in Charles County, MD (under age 18 in 1698; Saunders cites depositions age 23 in Nov 1719 [M2:66-67] and age 24 in May 1721 [M2:122]). Married Barbara Burch (named 'Daughter Barbary [or Barbare] Allison' in Oliver Burch's original 15 Feb 1726/7 - 27 May 1729 will, S350); on May 22, 1722 sold his right in tract 'Saint Johns' (formerly John Posey dec'd) to Francis Posey, signing by mark 'Thomas [his X mark] Allison [or Alleson] (LS)' before justices Wm Stone & Joⁿ ffendall [John Fendall] with no wife dower relinquishment recorded (complete 2-page original deed Liber L#2 pp. 21-22, S317 & SRC_W8B4_CHARLES_1722_L2_P22_THOS_ALLISON_ACK). Died on or before June 13, 1733 in Charles County, MD, directly documented by the complete 2-page original Charles County Inventories 1717-1735 pp. 337-338 (appraised June 13, 1733 on p. 337, S366; approved by Posey next of kin John & Benjamin Posey and sworn Aug. 16, 1733 by William Collyer on p. 338, S314); named 'Thos Allenson late of Chas County deceased' in son Charles Allenson's complete 2-page Oct. 26, 1741 deed for 'Alliss[ons] Secret' adjoining 'Hard Shift' (Liber O#2 pp. 413-414, SRC_W8B4_CHARLES_1741_O2_P413_CHAS_ALLISON_SECRET & S318).",
       "aliases": [],
       "sources": [
         "S44",
@@ -3180,7 +3261,9 @@
         "S326",
         "S350",
         "S355",
-        "S366"
+        "S366",
+        "S461",
+        "S462"
       ],
       "events": [
         {
@@ -3199,7 +3282,7 @@
           "status": "candidate",
           "basis": "secondary_compilation",
           "source": "S44",
-          "note": "Exact date 15 Feb 1721 from Braffitt ps02_041.html; marriage prior to 15 Feb 1726/7 proved independently by Oliver Burch's original will naming 'Daughter Barbary [or Barbare] Allison' (S350; MD Calendar of Wills Vol. VI p. 118, S76)."
+          "note": "Exact date 15 Feb 1721 from Braffitt ps02_041.html; marriage prior to 15 Feb 1726/7 proved independently by Oliver Burch's original will naming 'Daughter Barbary [or Barbare] Allison' (S350; MD Calendar of Wills Vol. VI p. 118, S76). Full_read verification of Thomas Allison's May 22, 1722 deed acknowledgment (Liber L#2 p. 22, SRC_W8B4_CHARLES_1722_L2_P22_THOS_ALLISON_ACK) records ZERO wife examination or dower relinquishment (unlike the immediately preceding May 11, 1722 Rea deed on p. 20), which could reflect either a post-May 1722 marriage, a release of an unseised/undivided right where dower did not attach, or clerical omission."
         },
         {
           "type": "death",
@@ -3215,7 +3298,7 @@
           "place": "Charles County, Maryland, USA",
           "status": "documented",
           "source": "S317",
-          "note": "Original Charles County, MD Land Records Liber L#2 p. 21 (DGS 007737890, Image 278, 3:1:3Q9M-C914-N7CP-H, full_read, crop test-05.jpg; acknowledged May 22, 1722 on p. 22 Image 279, recorded May 28, 1722): 'Thomas Allison of Charles County in the Province of Maryland Planter' conveyed to Francis Posey all his right, title, interest & estate in the 200-acre tract 'Saint Johns ... formerly in ye possession of John Posey Deceased' on Nanjemy Creek / Avon River."
+          "note": "Complete 2-page original Charles County, MD Land Records Liber L#2 pp. 21-22 (DGS 007737890, Images 278-279, 3:1:3Q9M-C914-N7CP-H & 3:1:3Q9M-C914-N7Z4-Q, full_read; recorded May 28, 1722): 'Thomas Allison of Charles County in the Province of Maryland Planter' (spelled 'Allinson' and 'Allison' interchangeably on p. 22) conveyed to Francis Posey all his right, title, interest & estate in the 200-acre tract 'Saint Johns ... formerly in ye possession of John Posey Deceased' on Nanjemy Creek / Avon River; signed by mark 'Thomas [his X mark] Allison [or Alleson] (LS)' and acknowledged alone (no wife dower relinquishment) on May 22, 1722 before witnesses & justices Wm Stone and Joⁿ ffendall [John Fendall] (SRC_W8B4_CHARLES_1722_L2_P22_THOS_ALLISON_ACK)."
         },
         {
           "type": "probate",
@@ -3223,7 +3306,7 @@
           "place": "Charles County, Maryland, USA",
           "status": "documented",
           "source": "S314",
-          "note": "Complete 2-page original Charles County, MD Inventories 1717-1735 pp. 337-338 (DGS 005087771, Images 200-201, 3:1:33SQ-GYMF-9FZ & 3:1:33SQ-GYMF-9ZM, full_read): appraised June 13, 1733 on p. 337 (SRC_W8B2_THOS_ALLISON_1733_INV_P337, crop test-14.jpg — correcting prior low-res viewer reading of June 12), total £35.11.0, appraisers William Lloyd & Moses Bell, creditors Geo Mason & Willm Benson, unlabeled next-of-kin position John [X] Posey & Benjamin Posey, sworn August 16, 1733 by Wm Collyer before S Hanson D Comry (S314)."
+          "note": "Complete 2-page original Charles County, MD Inventories 1717-1735 pp. 337-338 (DGS 005087771, Images 200-201, 3:1:33SQ-GYMF-9FZ & 3:1:33SQ-GYMF-9ZM, full_read): appraised June 13, 1733 on p. 337 (S366, crop test-14.jpg — correcting prior low-res viewer reading of June 12), total £35.11.0, appraisers William Lloyd & Moses Bell, creditors Geo Mason & Willm Benson, unlabeled next-of-kin position John [X] Posey & Benjamin Posey, sworn August 16, 1733 by Wm Collyer before S Hanson D Comry (S314)."
         }
       ]
     },
@@ -3297,7 +3380,8 @@
         "S75",
         "S77",
         "S317",
-        "S314"
+        "S314",
+        "S461"
       ],
       "events": [
         {
@@ -3337,7 +3421,8 @@
         "S75",
         "S77",
         "S317",
-        "S314"
+        "S314",
+        "S461"
       ],
       "events": [
         {
@@ -6362,7 +6447,7 @@
         "Tzvi Hirsch",
         "צבי הירש ב״ר שמואל"
       ],
-      "summary": "Maternal great-grandfather (Fishman branch); verified father of Samuel Fishman, Diane (Fishman) Lieber, and Shirley (Fishman) Hirsch; son of Samuel Fishman and Diana [Unknown] Fishman (both deceased in Russia before Oct. 26, 1920, S229). Born in Sataniv (Satanof / 'Sotoloff' / 'Sotonof' / 'Zatkonoff'), Podolia Governorate, Russian Empire — independently verified across FOUR primary original federal/civil records: June 5, 1917 WWI Draft Card (S234), March 3, 1924 E.D. PA Naturalization Petition #64194 (S253), wife Yetta's Nov. 6, 1941 SDNY Petition #390220 (S233), and his newly recovered April 26, 1942 WWII Fourth Registration Draft Card (NARA NAID 501286763 #3662/#3663, full_read). Birth date varies across primary records: March 20, 1891 (1924 petition), April 22, 1892 (1942 WWII draft, uniting the April 22 day/month of S233 with the 1892 year of 1917 WWI draft S234), March 26, 1893 (1920 marriage app S229), April 22, 1894 (Yetta's 1941 petition S233), and abt 1895 (1950 Census). Immigrated from Hamburg in March 1914 (S233/S253; exhaustive open NARA T715 sweeps of S.S. Amerika Mar. 14, S.S. Imperator Mar. 19, and S.S. Pennsylvania Mar. 28-29 were negative), worked as a carpenter in Philadelphia by June 5, 1917 (2442 Marshall St., signed by X-mark), married Yetta ('Ita'/'Yedy') Wasserman Oct. 26, 1920 in Philadelphia (#433859), and naturalized March 3, 1924 (Cert. #1953454). Owned a $4,200 home in West Philadelphia (1930) before relocating to 255 East 7th St., Manhattan (1940-1942), where his 1942 WWII Draft Card directly documents his W.P.A. employment (70 Columbus Ave.), physical description (5'3\", 165 lbs, brown eyes, black hair, dark complexion), and newly acquired cursive signature 'Harry Fishman'. Resided at 901 East 172nd St., Apt 9, Bronx from June 1948 through April 1950; Died Jan. 22, 1966, aged 74 years (Hebrew 'פ״נ ר׳ צבי הירש ב״ר שמואל', full_read, SRC_W8HM_HEADSTONE_YETTA_HARRY; buried in the LIEBER / FISHMAN plot, Cedar Park & Beth El Cemeteries, Paramus, NJ; exact section/interment card and death certificate pending lookup).",
+      "summary": "Maternal great-grandfather (Fishman branch); verified father of Samuel Fishman, Diane (Fishman) Lieber, and Shirley (Fishman) Hirsch; son of Samuel Fishman and Diana [Unknown] Fishman (both deceased in Russia before Oct. 26, 1920, S229). Born in Sataniv (Satanof / 'Sotoloff' / 'Sotonof' / 'Zatkonoff'), Podolia Governorate, Russian Empire — independently verified across FOUR primary original federal records (S234, S253, S233, S338). Canonical birth date disputed across 1891-03-20 to 1894-04-22 (1891-03-20 S253, 1892-04-22 S338, 1892-09 S234, 1892-09-02 VA Master Index SRC_W8B5_HARRY_VA_MASTER_INDEX, 1892-09-26 SSDI S452, 1893-03-26 S229, 1894-04-22 S233; FS-L2-036 proved SHA256-identical to S234). Immigrated from Hamburg in March 1914 (S233/S253), worked as a carpenter in Philadelphia at 2442 S. Marshall St. (1917-1918, S234 & VA Master Index), served in WWI as Pvt, 25 Co, 7 Tr Bn, 155 Depot Brigade (SN 2 666 872, Enl. 4/26/18, Dis. 7/13/18 [alt. 7/15/18 vs. 7/12/18 S253], Term Insurance T 2 099 317, VA Claim File XC22581030), married Yetta ('Ita'/'Yedy') Wasserman Oct. 26, 1920 in Philadelphia (#433859), and naturalized March 3, 1924 (Cert. #1953454). Owned a $4,200 home in West Philadelphia (1930) before moving to 255 East 7th St., Manhattan (1935-1942; WPA carpenter; listed as contact on son Samuel's June 30, 1942 draft card) and 901 East 172nd St., Apt 9, Bronx (1948-1950). Death date Jan. 22, 1966 verified across two independent primary originals: Paramus, NJ headstone ('AGED 74 YEARS', Hebrew 'פ״נ ר׳ צבי הירש ב״ר שמואל', S345) and VA Master Index Card ('Died 1/22/66', XC22581030).",
       "sources": [
         "S87",
         "S89",
@@ -6393,16 +6478,21 @@
         "S345",
         "S346",
         "S344",
-        "S348"
+        "S348",
+        "S452",
+        "S453",
+        "S454",
+        "S466",
+        "S464"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "1893-03-26",
+          "date": "1892-09-02",
           "place": "Sataniv, Podolia Governorate, Russian Empire",
-          "status": "documented",
-          "source": "S229",
-          "note": "Exact shtetl Sataniv (Satanof), Podolia Governorate, Russian Empire is verified by two independent primary original records: Harry's June 5, 1917 WWI Draft Card ('Sotoloff, Podolo, Russia', SRC_FISH_1917_WW1_DRAFT) and wife Yetta's Nov. 6, 1941 SDNY Naturalization Petition #390220 ('Satanof, Russia', SRC_FISH_YETTA_1941_SDNY). Exact birth date varies across primary sources: Sept. 1892 (1917 WWI Draft), March 26, 1893 (sworn Oct. 26, 1920 Phila. Marriage Application S229), April 22, 1894 (Yetta's 1941 SDNY Petition), abt 1891 (1940 Census age 49), and abt 1895 (1950 Census age 55 S87) — tracked in reconciliation hypothesis. Harry's own March 3, 1924 E.D. PA Naturalization Petition #64194 (SRC_B2_HARRY_FISHMAN_1924_NAT) gives '20 March 1891, Sotonof, Russia' (a 3rd independent primary record confirming Sataniv, Podolia)."
+          "status": "disputed",
+          "source": "S466",
+          "note": "Exact shtetl Sataniv (Satanof / 'Sotoloff' / 'Sotonof' / 'Zatkonoff'), Podolia Governorate, Russian Empire is verified across four independent primary original federal records: June 5, 1917 WWI Draft Card (S234, 'Sotoloff, Podolo, Russia'), March 3, 1924 E.D. PA Naturalization Petition #64194 (S253, 'Sotonof, Russia'), wife Yetta's Nov. 6, 1941 SDNY Naturalization Petition #390220 (S233, 'Satanof, Russia'), and April 26, 1942 WWII Fourth Registration Draft Card (S338, 'Zatkonoff'/'Zatanoff, Russia'). Exact birth date spans 1891-03-20 to 1894-04-22 across primary records (tracked in HYP-065): 1891-03-20 (S253, 1924 E.D. PA Petition), 1892-04-22 (S338, 1942 WWII Draft Card), 1892-09 (S234, June 5, 1917 WWI Draft Card '9 / X / 1892'), 1892-09-02 (SRC_W8B5_HARRY_VA_MASTER_INDEX / FS-L2-034, VA Master Index Card 'Born 9 2 92' — converging on Sept. 1892 with S234), 1892-09-26 (SSDI S452 / 1:1:JRQ3-9XM, index_only, age 74 at Jan. 1966 death), 1893-03-26 (S229, Oct. 26, 1920 Philadelphia Marriage Application), and 1894-04-22 (S233, Yetta's 1941 SDNY Petition), plus census estimates abt 1891 (1940 Census age 49, S236) and abt 1895 (1950 Census age 55, S87) and Paramus headstone 'AGED 74 YEARS' on Jan. 22, 1966 (S345). Note: FamilySearch receipt FS-L2-036 (1:1:4FXQ-2CW2 / 3:1:33S7-L1VJ-KNV, indexed 'Sept. 1918' in S454) was verified bit-for-bit SHA256 identical (ad35806cf1efa03532b97ec033ab1696185814591ff1c436f89db8cc6d309dfe) to existing S234 (June 5, 1917 Form 1), NOT a second September 1918 draft card."
         },
         {
           "type": "immigration",
@@ -6416,10 +6506,10 @@
         {
           "type": "residence",
           "date": "1917-06-05",
-          "place": "2442 Marshall Street, Philadelphia, Pennsylvania, USA",
+          "place": "2442 S. Marshall Street, Philadelphia, Pennsylvania, USA",
           "status": "documented",
           "source": "S234",
-          "note": "Directly observed on original June 5, 1917 WWI Draft Registration Card (Phila. Precinct 34/39, No. 203, SRC_FISH_1917_WW1_DRAFT): Single, Alien (Russia), Carpenter for Louis Wolff (Kensington & Hessel), signed by X-mark, Tall, Med., Brown eyes, Dark hair."
+          "note": "Directly observed on original June 5, 1917 WWI Draft Registration Card (Phila. Precinct 34/39, No. 203, S234: '2442 Marshall St.', Single, Alien Russia, Carpenter for Louis Wolff at Kensington & Hessel, signed by X-mark, Tall, Med., Brown eyes, Dark hair) and refined to exact South Marshall Street address ('2442 S Marshall St., Philadelphia, Penn.') on his Veterans Administration Master Index Card documenting 1917-1918 WWI enlistment residence (SRC_W8B5_HARRY_VA_MASTER_INDEX / FS-L2-034)."
         },
         {
           "type": "residence",
@@ -6489,9 +6579,9 @@
         {
           "type": "death",
           "date": "1966-01-22",
-          "status": "documented",
+          "status": "verified",
           "source": "S345",
-          "note": "Inscribed verbatim 'HARRY FISHMAN / DIED JAN. 22, 1966 / AGED 74 YEARS' (Hebrew 'פ״נ ר׳ צבי הירש ב״ר שמואל'; full_read, crop test-02.jpg). Age 74 aligns closely with 1924 E.D. PA Petition (1891-03-20, S253), 1940 Census (abt 1891), and 1942 WWII Draft (1892-04-22, 73 yrs 9 mos). Coney Island, Brooklyn recalled as final residence (family_memory, SRC_W8HM_ORAL_ANN_FOLLOWUP); exact place of death pending death certificate. (Supersedes prior bound: aft 1950-04-04, S87.)"
+          "note": "Upgraded from documented to verified/original_record across two independent primary original records: (1) Paramus, NJ headstone inscribed verbatim 'HARRY FISHMAN / DIED JAN. 22, 1966 / AGED 74 YEARS' (Hebrew 'פ״נ ר׳ צבי הירש ב״ר שמואל', S345, full_read, crop test-02.jpg); and (2) Veterans Administration Master Index Card (Form 7202a, VA Deceased Claim File XC22581030, SRC_W8B5_HARRY_VA_MASTER_INDEX / FS-L2-034, full_read) independently recording verbatim 'Died 1/22/66', further corroborated by SSDI 1:1:JRQ3-9XM ('Jan 1966, New York, Age 74', S452, index_only). Age 74 aligns closely with 1891-03-20 (S253), 1892-04-22 (S338), and 1892-09-02 (FS-L2-034). Coney Island, Brooklyn recalled as final residence (family_memory, S348); exact place of death pending NY/NJ death certificate or VA XC-file XC22581030. (Supersedes prior bound: aft 1950-04-04, S87.)"
         },
         {
           "type": "military",
@@ -6499,7 +6589,7 @@
           "place": "Pennsylvania, USA",
           "status": "verified",
           "source": "S253",
-          "note": "WWI U.S. military service ('Enl. 4/26/18, Disch. 7/12/18') verified across two independent primary originals: E.D. PA soldier naturalization Petition #64194 (SRC_B2_HARRY_FISHMAN_1924_NAT) and 1930 U.S. Census ('Vet: Yes WW', S235)."
+          "note": "WWI U.S. Army service verified across THREE independent primary original federal records: (1) Veterans Administration Master Index Card (Form 7202a, SRC_W8B5_HARRY_VA_MASTER_INDEX / FS-L2-034, full_read) recording unit 'Pvt 25 Co 7 Tr Bn 155 D B' [Private, 25th Company, 7th Training Battalion, 155th Depot Brigade], Army Serial Number 'Sn 2 666 872', enlistment 'Enl 4/26/18', discharge 'Dis 7/13/18' [alt. paleographic reading '7/15/18' vs. '7/12/18' on S253], WWI War Risk Term Insurance policy 'T 2 099 317', VA Deceased Claim File 'XC22581030', and enlistment address '2442 S Marshall St., Philadelphia, Penn.'; (2) March 3, 1924 E.D. PA soldier naturalization Petition #64194 ('Enl. 4/26/18, Disch. 7/12/18', S253); and (3) April 10, 1930 U.S. Federal Census ('Vet: Yes WW', S235)."
         },
         {
           "type": "residence",
@@ -6567,7 +6657,9 @@
         "S345",
         "S346",
         "S344",
-        "S348"
+        "S348",
+        "S458",
+        "S459"
       ],
       "events": [
         {
@@ -6790,7 +6882,8 @@
         "S428",
         "S429",
         "S432",
-        "S433"
+        "S433",
+        "S445"
       ],
       "events": [
         {
@@ -9977,19 +10070,19 @@
       "living": false,
       "branch": "fishman",
       "aliases": [],
-      "summary": "Generation 4 maternal great-great-grandfather of Benjamin McIlwain; biological father of Harry Fishman (b. March 26, 1893, Russia). Directly documented on Harry Fishman's sworn October 26, 1920 Philadelphia County Orphans' Court Marriage License Application ('Name and Surname of Father: Samuel', Birthplace 'Russia', Residence 'dead' — confirming he died in the Russian Empire prior to October 26, 1920). Striking Ashkenazi naming convergence: Harry & Yetta named their eldest son Samuel ('Sam') Fishman (b. Jan. 1923/24) directly in honor of Harry's deceased father Samuel. Exact birth date, Russian shtetl, and death year remain open Generation 5 research leads.",
+      "summary": "Generation 4 maternal great-great-grandfather of Benjamin McIlwain; verified biological father of Harry Fishman (b. 1891-1894, canonical 1892-09-02 disputed, Sataniv, Podolia, Russian Empire; verified via S229 & Harry's Hebrew gravestone 'ב״ר שמואל' S345). Directly documented on Harry Fishman's sworn October 26, 1920 Philadelphia County Orphans' Court Marriage License Application ('Name and Surname of Father: Samuel', Birthplace 'Russia', Residence 'dead' — confirming he died in the Russian Empire prior to October 26, 1920). Estimated birth bound tightened to bef 1875 to maintain a >=16-year biological floor against Harry's 1891-1892 primary DOBs. Striking Ashkenazi naming convergence: Harry & Yetta named their eldest son Samuel ('Sam') Fishman (b. Jan. 1924) after Harry's deceased father Samuel.",
       "sources": [
         "S229"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "bef 1877",
+          "date": "bef 1875",
           "place": "Russian Empire",
           "status": "likely",
           "basis": "estimated",
           "source": "S229",
-          "note": "Birthplace 'Russia' is directly recorded on son Harry Fishman's sworn Oct. 26, 1920 Philadelphia County Marriage License Application (SRC_FISH_PHILA_1920_APP), independently corroborated by Harry's 1950 U.S. Census Sample Line 5 ('Father born: Russia', S87). Pre-1877 birth bound estimated from Harry's sworn March 26, 1893 DOB."
+          "note": "Birthplace 'Russia' is directly recorded on son Harry Fishman's sworn Oct. 26, 1920 Philadelphia County Marriage License Application (S229), independently corroborated by Harry's 1950 U.S. Census Sample Line 5 ('Father born: Russia', S87). Estimated birth bound tightened from 'bef 1877' to 'bef 1875' to maintain a >=16-year paternal biological floor against Harry's newly recorded 1892-09-02 VA Master Index DOB (SRC_W8B5_HARRY_VA_MASTER_INDEX / FS-L2-034, converging with S234 Sept. 1892) and 1891-03-20 earliest primary DOB (S253)."
         },
         {
           "type": "death",
@@ -10010,19 +10103,19 @@
       "aliases": [
         "Diana Fishman"
       ],
-      "summary": "Generation 4 maternal great-great-grandmother of Benjamin McIlwain; biological mother of Harry Fishman (b. March 26, 1893, Russia) and wife of Samuel Fishman. Directly documented on Harry Fishman's sworn October 26, 1920 Philadelphia County Orphans' Court Marriage License Application ('of Mother: Diana', Birthplace 'Russia', status 'dead'; maiden surname not recorded). Striking Ashkenazi naming convergence: Harry & Yetta named their eldest child Diane (Fishman) Lieber (b. Feb. 26, 1922) directly in honor of Harry's deceased mother Diana. Exact maiden surname, birth date, Russian shtetl, and death year remain open leads.",
+      "summary": "Generation 4 maternal great-great-grandmother of Benjamin McIlwain; biological mother of Harry Fishman (b. 1891-1894, canonical 1892-09-02 disputed, Sataniv, Podolia, Russian Empire) and wife of Samuel Fishman. Directly documented on Harry Fishman's sworn October 26, 1920 Philadelphia County Orphans' Court Marriage License Application ('of Mother: Diana', Birthplace 'Russia', status 'dead'; maiden surname not recorded). Estimated birth bound tightened to bef 1877 to maintain a >=14-year biological floor against Harry's 1891-1892 primary DOBs. Striking Ashkenazi naming convergence: Harry & Yetta named their eldest child Diane (Fishman) Lieber (b. Feb. 26, 1922) after Harry's deceased mother Diana.",
       "sources": [
         "S229"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "bef 1879",
+          "date": "bef 1877",
           "place": "Russian Empire",
           "status": "likely",
           "basis": "estimated",
           "source": "S229",
-          "note": "Birthplace 'Russia' is directly recorded on son Harry Fishman's sworn Oct. 26, 1920 Philadelphia County Marriage License Application (SRC_FISH_PHILA_1920_APP), independently corroborated by Harry's 1950 U.S. Census Sample Line 5 ('Mother born: Russia', S87). Pre-1879 birth bound estimated from Harry's sworn March 26, 1893 DOB; maiden surname not recorded on the application."
+          "note": "Birthplace 'Russia' is directly recorded on son Harry Fishman's sworn Oct. 26, 1920 Philadelphia County Marriage License Application (S229), independently corroborated by Harry's 1950 U.S. Census Sample Line 5 ('Mother born: Russia', S87). Estimated birth bound tightened from 'bef 1879' to 'bef 1877' to maintain a >=14-year maternal biological floor against Harry's newly recorded 1892-09-02 VA Master Index DOB (SRC_W8B5_HARRY_VA_MASTER_INDEX / FS-L2-034, converging with S234 Sept. 1892) and 1891-03-20 earliest primary DOB (S253); maiden surname not recorded on S229."
         },
         {
           "type": "death",
@@ -12728,15 +12821,15 @@
       "type": "spouse",
       "person1": "samuelFishman",
       "person2": "dorisElkins",
-      "status": "strongly_supported",
-      "basis": "obituary",
+      "status": "documented",
       "sources": [
         "S001",
         "S6",
         "S7",
-        "S86"
+        "S86",
+        "S465"
       ],
-      "note": "Converging family memory (S001), Samuel Fishman's Dec 5, 1986 Detroit Jewish News obituary ('survived by his wife Doris of Lansing', SRC_FISH_DJN_1986), Doris Fishman's Mar 29, 2012 Detroit News obituary (S6), and Temple Beth El Yizkor Memorial Book 2025 (S7); exact Michigan marriage date/county (est. c. 1944-1948) pending civil marriage record."
+      "note": "Upgraded from strongly_supported/obituary to documented/original_record via primary original April 10, 1950 U.S. Federal Census (Detroit, Wayne Co., MI, ED 85-787, Sheet 74, Lines 7-8, Dwelling #2465 downstairs, Serial 171; SRC_W8B5_DETROIT_1950_CENSUS_ED85_787_SH74, full_read) directly enumerating Samuel Fishman (Head, 26, Married) and Doris (wife, 26, Married) with [living daughter, age 1, b. MI] immediately adjacent to Doris's twin sister Sadie & Theodore Bialock (#2457 upstairs), corroborated by family memory (S001), Sam's Dec. 5, 1986 Detroit Jewish News obituary (S86), Doris's Mar. 29, 2012 Detroit News obituary (S6), and Temple Beth El Yizkor Book 2025 (S7). Exact Michigan civil marriage date/county (est. c. 1944-1948, bef. April 10, 1950) pending civil marriage record."
     },
     {
       "type": "parent",
@@ -12853,14 +12946,14 @@
       "type": "spouse",
       "person1": "theodoreBialock",
       "person2": "sadieElkins",
-      "status": "strongly_supported",
-      "basis": "obituary",
+      "status": "documented",
       "sources": [
         "S20",
         "S7",
-        "S8"
+        "S8",
+        "S465"
       ],
-      "note": "Documented in Sadie Bialock's Macomb Daily obituary (May 2023) and paired together in Temple Beth El Yizkor Book 2025 (S7); both interred at Beth El Memorial Park."
+      "note": "Upgraded from strongly_supported/obituary to documented/original_record via primary original April 10, 1950 U.S. Federal Census (Detroit, Wayne Co., MI, ED 85-787, Sheet 74, Lines 5-6, Dwelling #2457 upstairs, Serial 170; SRC_W8B5_DETROIT_1950_CENSUS_ED85_787_SH74, full_read) directly enumerating Theodore Bialock (Head, 30, Married, b. Mich) and Sadie (wife, 26, Married, b. Mich; Sample Line 6: Macomb Co. MI Apr. 1949, parents Poland/Poland, C4, public school grade teacher) immediately adjacent to twin sister Doris & Samuel Fishman (#2465 downstairs), corroborated by Sadie's May 2023 Macomb Daily obituary (S20), Temple Beth El Yizkor Book 2025 (S7), and Beth El Memorial Park register (S8). Exact Michigan marriage date/county (bef. April 10, 1950) pending civil marriage record."
     },
     {
       "type": "spouse",

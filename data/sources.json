@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "sources": [
     {
       "id": "S001",
@@ -4264,6 +4264,240 @@
       "repository": "State Archives of Volyn Oblast (DAVO), Lutsk, Ukraine, via Wikimedia Commons",
       "notes": "Actual archival scans (full_read across all 38/38 pp.; pp. 9 & 25 archived). Establishes that DAVO 283/1/81 is the polling-station working duplicate of DAVO 283/1/80 (same 968 main entries + 14-entry addendum p. 37), adding polling checkmarks (confirming Froim Resels #629 voted).",
       "review": "Actual archival scans (full_read across all 38 pp.): DAVO 283/1/81 duplicates DAVO 283/1/80 (Obwod Nr 54 II, Ustyluh, 1927-1928) entry-for-entry (#1-968 plus 14-entry addendum on p. 37), with colored pencil polling checkmarks added on election day. Confirmed target entries: p. 9 #191 'Elkes Sura Mindl.', p. 25 #629-630 'Resels Froim' (marked with blue polling checkmark confirming voted) & 'Ruchla', and p. 26 #645-646 'Resels Szulim' & 'Sura'. Zero Russ entries."
+    },
+    {
+      "id": "S445",
+      "title": "FamilySearch Historical Records API Extract (index_only) — United States, Social Security Death Index (Collection 1202535): Bernard Lieber (b. 12 Sep 1919, d. 04 Dec 2006, Queens, NY; 1:1:VM63-9ZR; fs_trickle FS-L1-024)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VM63-9ZR",
+      "repository": "FamilySearch Historical Records Collection 1202535 (fs_trickle Receipt FS-L1-024)",
+      "notes": "Strictly index_only API/DOM extract (0 images; SSDI database has no scan; FS-L1-024 personas-03.json returned 1 of 1 filtered hits, HTTP 200). Entry #1 (1:1:VM63-9ZR / 1:2:1ZVJ-JM4): Bernard Lieber, Birth 12 Sep 1919, Death 04 Dec 2006, Queens, New York, Age 87. Independently corroborates headstone dates (S347) and Oct. 16, 1940 WWII Draft Card DOB (S432) and confirms Queens, NY last residence/death locality (consistent with Glen Oaks, Queens S89/S90)."
+    },
+    {
+      "id": "S446",
+      "title": "FamilySearch Historical Records API Extract (index_only) — United States, Index to Alien Case Files, 1940-2003 (Collection 2540918): Sarah Elkins (b. 3 Apr 1888, Poland; 1:1:6FYW-J1DH; fs_trickle FS-L1-025)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6FYW-J1DH",
+      "repository": "FamilySearch Historical Records Collection 2540918 (fs_trickle Receipt FS-L1-025; citing NARA RG 566 NAID 5821836)",
+      "notes": "Strictly index_only API/DOM extract (0 images; database index citing NARA Kansas City RG 566; FS-L1-025 personas-02.json returned 1 of 1 filtered hits, HTTP 200). Entry #1 (1:1:6FYW-J1DH / 1:2:HMM8-K1B9): Sarah Elkins, Birth 3 Apr 1888, POLAND, Immigration United States. Independently matches exact DOB 03 Apr 1888 on Find a Grave Index GRid 131163147 (S427) and sarahUnknownElkins's proven lifelong alien status (1930-1950 censuses S12/S240/S13); exact A-Number A1611103 recovered via live NARA Catalog v3 API (NAID 217863408)."
+    },
+    {
+      "id": "S447",
+      "title": "U.S. National Archives Catalog (RG 566, Alien Case Files, NAID 217863408; index_only metadata) — Alien Case File (A-File) for Sarah Elkins (A-Number A1611103, Box 1293, Accession LTI-0566-2019-0003; DOB 04/03/1888, Poland)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://catalog.archives.gov/id/217863408",
+      "repository": "National Archives at Kansas City (400 West Pershing Road, Kansas City, MO 64108; RG 566, Series NAID 4488912)",
+      "notes": "Strictly index_only live read-only NARA Catalog v3 API metadata extract (HTTP 200, 1 of 1 RG 566 hit for Sarah Elkins). Exact archival identifiers: NAID 217863408; Agency-Assigned Alien Registration Number A1611103; Local Identifier A1611103/19-0201/Box 1293; Accession Number LTI-0566-2019-0003; Scope & Content: 'Date of Birth: 04/03/1888 / Country of Birth: Poland'; Physical Custody: National Archives at Kansas City, 400 West Pershing Rd., Kansas City, MO 64108 (Afileskansascity@nara.gov, 816-268-8000). Underlying textual paper file not yet requested/read (Tier-3 archive request requires explicit user approval)."
+    },
+    {
+      "id": "S448",
+      "title": "FamilySearch Historical Records API Extracts (index_only) — Michigan Obituaries (Collection 2215693, 1/1; FS-L1-026) & SSDI (Collection 1202535, 3/3; FS-L1-027): Sarah Elkins, 1955-1975 Michigan (Exhausted Negatives for Target)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/en/search/record/results?count=20&f.collectionId=1202535&q.deathLikeDate.from=1955&q.deathLikeDate.to=1975&q.deathLikePlace=Michigan%2C+United+States&q.givenName=Sarah&q.surname=Elkins",
+      "repository": "FamilySearch Historical Records Collections 2215693 & 1202535 (fs_trickle Receipts FS-L1-026 & FS-L1-027)",
+      "notes": "Strictly index_only API/DOM extracts (HTTP 200; 100% of filtered hits examined). FS-L1-026 (Collection 2215693, 1/1 hit): unrelated 1984 Van Buren Co., MI obituary of Wenford E Abbs (b. 06 Apr 1912, d. 23 Jun 1984; 1:1:Q2WL-LHLR / 3:1:3QS7-L9FX-6QWV) mentioning daughter Mrs Elkins. FS-L1-027 (Collection 1202535, 3/3 hits): #1 Sara Elkin (b. 02 Jan 1906, d. Aug 1972 Southfield, Oakland Co., MI, 1:1:VSZ7-CY7 — corroborates DIS-133 Machpelah decedent Sarah Irene Elkin d. 02 Aug 1972); #2 Sallie M Elkins (b. 23 Jul 1879, d. 15 Jan 1968, 1:1:V369-GQQ); #3 S Elkins (b. 06 Apr 1908, d. Apr 1970, 1:1:J1M5-BZ3). Confirms sarahUnknownElkins (1888-1967, non-working homemaker) has no FamilySearch SSDI or Collection 2215693 obituary entry."
+    },
+    {
+      "id": "S449",
+      "title": "FamilySearch Historical Records API Extract (index_only) — New York, New York City, World War II Draft Registration Cards, 1940-1947 (Collection 3288447): Sam* Fishman, b. 1923-1924 (2/2 hits; Bullseye 1:1:WZS2-HP2M / 3:1:3Q9M-C3H7-J3DF-8; fs_trickle FS-L1-029)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:WZS2-HP2M",
+      "repository": "FamilySearch Historical Records Collection 3288447 (fs_trickle Receipt FS-L1-029)",
+      "notes": "Strictly index_only API/DOM extract (0 scans downloaded here; HTTP 200; 2 of 2 filtered hits exhausted; direct image ARK 3:1:3Q9M-C3H7-J3DF-8 recommended for immediate Lane 2 full_read). Entry #1 (1:1:WZS2-HP2M / 1:2:7PRF-YK2M / 3:1:3Q9M-C3H7-J3DF-8, Film 106225468): Samuel Fishman, White, Birth 04 Jan 1924, Philadelphia, Pennsylvania; Military Draft Registration 30 Jun 1942, New York City, New York County, NY; Relative Harry Fishman; Employer Metallizing Engineering Co — 4-detail bullseye on samuelFishman advancing HYP-001 (04 Jan 1924 aligns with LSJ Jan. 4, 1924, Harry's Mar. 1924 petition Jan. 5, 1924 S253, and Yetta's 1941 petition Jan. 6, 1924 S233). Entry #2 (1:1:WZSN-QKT2 / 3:1:3Q9M-C3H7-J38X-D): unrelated Samuel Fishman, b. 05 Aug 1923 Warsaw, Poland, Bronx reg. 30 Jun 1942, relative Clara Fishman (disambiguated)."
+    },
+    {
+      "id": "S450",
+      "title": "FamilySearch Historical Records API Extracts (index_only) — Michigan Searches for Sam* Fishman (1944-1948 Marriage FS-L1-028, 1942-1947 MI FS-L1-030, 1950 Census FS-L1-032): 1950 Detroit Census Bullseye (1:1:6FSX-7BGZ / 3:1:3QHJ-5QHW-PYNZ) & Obituaries",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6FSX-7BGZ",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipts FS-L1-028, FS-L1-030, FS-L1-032)",
+      "notes": "Strictly index_only API/DOM extracts (0 scans downloaded here; HTTP 200; Page 1 = 20 of 381 [FS-L1-028], 20 of 86 [FS-L1-030], and 20 of 338 [FS-L1-032]). Major breakthroughs: (1) 1950 U.S. Federal Census, April 10, 1950, Detroit, Wayne Co., MI (1:1:6FSX-7BGZ / 3:1:3QHJ-5QHW-PYNZ, DGS 108985684 — solves COV-005 NARA OCR gap; recommended for immediate Lane 2 full_read): Samuel Fishman, Head, 26, Married, b. 1924 NY, 'Committer Man' [UAW Committeeman], Auto Factory, with wife Doris Fishman (b. 1924 MI) and living daughter (b. 1949 MI; sensitive living PII strictly omitted); FS index also groups adjacent/co-resident Anna (b. 1904 Poland), Ancel (b. 1892 Poland), and Phil Fishman (b. 1922 MI) pending visual sheet verification. (2) Doris Fishman March 29, 2012 MI GenealogyBank Obituary (1:1:QV5J-MC7J / 3:1:3QS7-L9PH-WCJV — corroborates S6; living survivors omitted; NewsBank images typically partner-gated). (3) Samuel Fishman Nov. 28, 1986 Cleveland OH (1:1:Q53C-W3NX) & Harrisburg PA (1:1:QV5H-MMFH) GenealogyBank obituaries (already noted in S279). (4) U.S. Public Records 1970-2009 (1:1:KTT7-3KH): Samuel Fishman, Birth Jan 1924, Southfield 48034 / Lansing 48933 / Mount Clemens 48043 (legacy deceased-spouse address index). Zero 1944-1948 Michigan civil marriage index entries surfaced on Page 1. Multiple Detroit/MI namesakes disambiguated (incl. Sam/Schleime Bejin Fishman b. 1877/78 David Horodok x Dora Pinsky)."
+    },
+    {
+      "id": "S451",
+      "title": "FamilySearch Historical Records API Extracts (index_only) — Samuel Fishman SSDI (Collection 1202535, Verified Zero; FS-L1-031) & NUMIDENT (Collection 5000016, Page 1 of 23; FS-L1-033)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/en/search/record/results?count=20&f.collectionId=5000016&q.birthLikeDate.from=1923&q.birthLikeDate.to=1924&q.givenName=Sam%2A&q.motherSurname=Wasserman&q.surname=Fishman",
+      "repository": "FamilySearch Historical Records Collections 1202535 & 5000016 (fs_trickle Receipts FS-L1-031 & FS-L1-033)",
+      "notes": "Strictly index_only API/DOM extracts (HTTP 200). FS-L1-031 (SSDI 1202535, Sam* Fishman b. 1923-1924 d. 1986): positive-control verified genuine zero (count=20&f.collectionId=1202535 returned HTTP 200, results=0; count=0 facet returned 410 multi-collection hits; DOM rendered 'No Results Found'), corroborating S279 absence of Samuel Fishman from FS SSDI. FS-L1-033 (NUMIDENT 5000016, Sam* Fishman, mother Wasserman): returned Page 1 = 20 of 23 hits, ALL children of unrelated Sam/Samuel Fishman fathers (incl. #1 Hyman Fishman mother Sadie Wasserboch 6K9S-H15W & #16 Irene Wasserman/Fishman parents Samuel Fishman & Mary Abrams 6K9Q-VY15); zero match for samuelFishman on Page 1 (3 hits on Page 2 uninspected)."
+    },
+    {
+      "id": "S452",
+      "title": "FamilySearch Historical Records API Extracts (index_only) — Harry Fishman SSDI Bullseye (1:1:JRQ3-9XM, b. 26 Sep 1892, d. Jan 1966 NY; FS-L1-034), NY Deaths (FS-L1-035), & NUMIDENT (FS-L1-036)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:JRQ3-9XM",
+      "repository": "FamilySearch Historical Records Collections 1202535 & 5000016 (fs_trickle Receipts FS-L1-034, FS-L1-035, FS-L1-036)",
+      "notes": "Strictly index_only API/DOM extracts (HTTP 200). FS-L1-034 (SSDI 1202535, b. 1892-1896 d. 1965-1966; 1 of 1 hit) & FS-L1-035 #2 (global NY death 1965-1966, 20 of 1,799): bullseye 1:1:JRQ3-9XM / 1:2:3FZP-SMM — Harry Fishman, Birth 26 Sep 1892, Death Jan 1966, New York, Age 74 (matching locked headstone death Jan. 22, 1966 age 74 S345 and VA Master Index QPLJ-L13S). FS-L1-035 also disambiguates four 1965 NY Harry Fishman deaths (1:1:JBPQ-1MH, VSF5-CZG, Q29Y-T95B, QV25-96H8). FS-L1-036 (NUMIDENT 5000016, 20 of 97): zero entry for Harry himself or children of Harry & Yetta Wasserman on Page 1; confirms DIS-117 entries (#2 Shirley Fishman Utevsky 6K9Q-FRN9/FRNM, #4 Beatrice Lewis 6K97-7RZQ, #8 Samuel b. 1912 6K9S-5HJL) and adds #16 Philip Fishman / Philip Mann (1:1:6K9Q-9CG2, b. 30 Oct 1919 Brooklyn, parents Harry Fishman & Yetta Zummer — corroborating DIS-047/DIS-075)."
+    },
+    {
+      "id": "S453",
+      "title": "FamilySearch Historical Records API Extract (index_only) — Harry Fishman 1942 NY Search (Page 1 of 819; Confirms NARA Duplicates S338 & S87; fs_trickle FS-L1-037)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/en/search/record/results?count=20&q.anyDate.from=1942&q.anyDate.to=1942&q.birthLikeDate.from=1892&q.birthLikeDate.to=1896&q.givenName=Harry&q.residencePlace=New+York%2C+United+States&q.surname=Fishman",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-037)",
+      "notes": "Strictly index_only API/DOM extract (HTTP 200, Page 1 = 20 of 819). Confirms two already-archived full-resolution NARA originals: (1) Entry #2 (1:1:XT9P-KTR / 3:1:S3HT-6969-QJP, Film 2283703, Harry Fishman, b. 22 Apr 1892, New York NY, 1942 WWII Draft) is the exact FamilySearch mirror of NARA Roll 2283703 #3662/#3663 already archived full_read as S338/S339; (2) Entry #19 (1:1:6XR7-ZMZ1 / 3:1:3QHN-PQHW-M9C2-C, 4 April 1950 Bronx Census, Harry 55 b. 1895 Russia & Yetta b. 1902 Poland) is the exact FamilySearch mirror of NARA Bronx ED 3-812 Sheet 10 already archived full_read as S87. Zero Lane 2 image downloads needed for #2 or #19. Disambiguates 5 other 1942 NYC WWII Draft cards (#1 F3F5-S2D, #3 F3ZD-TZD, #4 XT9P-KYF, #5 XT9P-KTT = DIS-101 #3664, #6 F3F5-S2Z) and 13 unrelated 1900-1950 NY census households."
+    },
+    {
+      "id": "S454",
+      "title": "FamilySearch Historical Records API Extract (index_only) — Harry Fishman Pennsylvania 1918-1926 Search (Page 1 of 839): VA Master Index Bullseye (1:1:QPLJ-L13S / 3:1:3Q9M-CS1N-7964-N) & WWI Draft Card (4FXQ-2CW2 / 3:1:33S7-L1VJ-KNV; fs_trickle FS-L1-038)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QPLJ-L13S",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-038)",
+      "notes": "Strictly index_only API/DOM extract (0 scans downloaded here; HTTP 200; Page 1 = 20 of 839). Major discoveries: (1) Entries #4 & #5 (1:1:QPLJ-L13S & 1:1:QRS8-L3T2, both citing image 3:1:3Q9M-CS1N-7964-N, DGS 105178761, U.S. Veterans Administration Master Index 1917-1940): Harry Fishman, Birth 2 Sep 1892, Death 22 Jan 1966 [exact match to headstone S345!], Military Service 13 Jul 1918 Philadelphia PA [1 day after S253 WWI discharge 7/12/18!], Residence Philadelphia PA — 100% locked bullseye recommended for immediate Lane 2 full_read; (2) Entry #6 (1:1:4FXQ-2CW2 / 3:1:33S7-L1VJ-KNV, DGS 005270441, WWI Draft Cards 1917-1918): Harry Fishman, Birth Sep 1892, Sotoloff, Podolo, Russia, indexed September 1918 Philadelphia — recommended for Lane 2 to determine whether it is a clerk's duplicate/second registration card or re-indexed mirror of June 5, 1917 card S234 (1:1:K6K8-NZ4); (3) Entries #11 (ZWM5-GK2M / 3:1:S3HY-DCDW-5P5) & #12 (Q2Z4-WGHC / 3:1:S3HY-DRL3-VR3) confirm Oct. 26, 1920 Phila marriage already archived full_read in S229/S232/S291. Formally disambiguates Philadelphia namesake Harry Fishman of Lutsk, Russia (#1 QGJ5-T9SG 9 May 1921 nat, #7 WBV9-M6MM WWI b. 15 Apr 1892 Lutsk, #18 QGJ5-T9SP 10 Nov 1921 nat, #20 KXFM-RQ1 1921 index), Harry Kennard Fishman (#2/#3 b. 4 Jul 1896 d. 13 Nov 1968 Harrisburg), Harry Fishman x Anna Seitz (#8-#10 parents Max & Anna), Harry Fishman x Elizabeth Skloff (#13-#17 parents Morris & Rose), and W.D. PA #19 (629K-52D1)."
+    },
+    {
+      "id": "S455",
+      "title": "FamilySearch Historical Records API Extract (index_only) — 1920 U.S. Federal Census Philadelphia PA (Collection 1488411): H* Fishman, b. 1891-1896 (1/1 hit: Herman Fishman 1:1:M6YP-P4C = Duplicate of Archived S182 / DIS-074; fs_trickle FS-L1-039)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M6YP-P4C",
+      "repository": "FamilySearch Historical Records Collection 1488411 (fs_trickle Receipt FS-L1-039)",
+      "notes": "Strictly index_only API/DOM extract (HTTP 200; 1 of 1 filtered hit). Entry #1 (1:1:M6YP-P4C / 3:1:33S7-9RXJ-WYV, NARA Film 1821634 = T625 Roll 1634) indexes Herman Fishman (b. 1895 Russia, single brother-in-law) and Lera [visual full_read: Lena] Fishman (b. 1898 Russia, sister-in-law) in the Philadelphia household of Frank Chackler [previously read Chasper] (b. 1880 Russia) & Rebecca Chackler (b. 1882 Russia) with children Fannie (1909 PA) & Benjamin (1911 PA). Visual cross-check against already-archived full-resolution NARA T625 Roll 1634 scan S182 (Ward 32, ED 1091, Sheet 4B, Lines 56-61, 2122 N. Natrona St., DIS-074) proves this is the EXACT same household: zero Lane 2 download required, Herman Fishman remains excluded as harryFishman1895 (literate dry-goods traveling salesman vs. X-mark carpenter), and a strictly unlinked collateral kin-test hypothesis is logged for Rebecca (Fishman) Chasper/Chackler."
+    },
+    {
+      "id": "S456",
+      "title": "FamilySearch Historical Records API Extracts (index_only / unread) — Harry Fishman 1913-1915 Arrival Variant Sweeps: H* Fishman Ellis Island (FS-L1-040), G* F*shman UNVERIFIED_ZERO (FS-L1-041), Fischman Philadelphia (FS-L1-042), & H* Fish Ellis Island (FS-L1-043)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/en/search/record/results?count=20&f.collectionId=1368704&q.anyDate.from=1913&q.anyDate.to=1915&q.birthLikePlace=Russia&q.givenName=H%2A&q.surname=Fishman",
+      "repository": "FamilySearch Historical Records Collections 1368704 & 1921481 (fs_trickle Receipts FS-L1-040, FS-L1-041, FS-L1-042, FS-L1-043)",
+      "notes": "Mixed index_only & access_blocked/unread extracts (0 scans downloaded). FS-L1-040 (Ellis Island 1368704, H* Fishman, 20 of 25): zero Sataniv hits on Page 1 (#1 Henach Fishman 1:1:JJ7X-14D duplicates DIS-097/S310; #9 Hinde Fischman b. 1902 Kamenetz Podolski is unrelated child); 5 hits on Page 2 unsearched. FS-L1-041 (Ellis Island 1368704, G* F*shman): ACCESS BLOCKED / UNVERIFIED_ZERO — zero count=20 collection API calls completed before DOM capture (skeleton table, no 'No Results Found' banner), while count=0 facet probe proves 2 actual hits exist in Collection 1368704 plus 1 in Philadelphia 1921481! Never logged as negative; flagged for Lane 1 re-queue. FS-L1-042 (Phila 1921481, Fischman, 20 of 196): only 2 Page 1 hits are from 1914 (Uscher b. 1904 & Zirel b. 1888), remaining 18 span 1904-1912; 176 hits unsearched. FS-L1-043 (Ellis Island 1368704, H* Fish, 5 of 5 exhausted): all 5 hits unrelated (4 women + 1876 Petersburg Polish male)."
+    },
+    {
+      "id": "S457",
+      "title": "FamilySearch Historical Records API Extracts (index_only) — Fishman Father Sam* Russia NUMIDENT (FS-L1-044, 2/2) & Candidate Satanover Louis Fishman Sweeps (NUMIDENT FS-L1-045, 20/99; NY Search FS-L1-046, 20/979 — 1940 AD 6 Census Hit 1:1:KQT8-36P)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KQT8-36P",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipts FS-L1-044, FS-L1-045, FS-L1-046)",
+      "notes": "Strictly index_only API/DOM extracts (HTTP 200; 0 scans downloaded here). FS-L1-044 (NUMIDENT 5000016, father Sam*, Russia, 2 of 2 exhausted): #1 Vladimir Samoylovich Fishman (b. 1924 Chelyabinsk) & #2 Jean Fisherman/Rich (b. 1906 Russia, mother Pauline Pearl) — zero Sataniv siblings (note NUMIDENT often indexes birthplace as Soviet Union/Ukraine rather than Russia). FS-L1-045 (NUMIDENT 5000016, Louis Fishman b. 1882-1884 d. 1976, 20 of 99): zero match for HYP-101 Satanover Louis Fishman (b. 28 May 1883, d. 14 Feb 1976, wife Ida) on Page 1 (disambiguates Jake & Tillie/Lillie Fishman's son Louis b. Mar 1882/1883). FS-L1-046 (NY Louis Fishman b. 1882-1885, 20 of 979): Entry #7 (1:1:KQT8-36P / 3:1:3QS7-L9MY-1JX4, DGS 005458607) locates 1940 U.S. Census, Assembly District 6, Manhattan, NYC — Louis Fishman (b. 1883 Russia, Married, Same House 1935) & Ida Fishman (b. 1883 Russia), 4-detail match to HYP-101 Satanover Louis & Ida Fishman (130 Baruch Pl., AD 6, S340/S341); recommended for Lane 2 full_read; other 19 Page 1 households disambiguated."
+    },
+    {
+      "id": "S458",
+      "title": "FamilySearch Historical Records API Extracts (index_only) — Yetta Fishman SSDI Zero in 1893-1902 (FS-L1-047), NY Death SSDI Bullseye (1:1:VS6M-DZJ, b. 26 Aug 1892, d. Jul 1965 NY; FS-L1-048), & NUMIDENT (FS-L1-049 — Disambig. Yetta Barkin & Sataniv Lead Udya Milman 1:1:6K4W-CSVB)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VS6M-DZJ",
+      "repository": "FamilySearch Historical Records Collections 1202535 & 5000016 (fs_trickle Receipts FS-L1-047, FS-L1-048, FS-L1-049)",
+      "notes": "Strictly index_only API/DOM extracts (HTTP 200; 0 scans). FS-L1-047 (SSDI 1202535, b. 1893-1902, d. 1965-1966): positive-control verified genuine zero (results=0, DOM 'No Results Found', count=0 facet=1,607) because Yetta's SSDI birth year is 1892! FS-L1-048 (NY death 1965-1966, 20 of 671): Entry #1 (1:1:VS6M-DZJ / 1:2:S2T5-1T2, SSDI) — Yetta Fishman, Birth 26 Aug 1892, Death Jul 1965, New York (matching headstone death July 5, 1965 age 72 S345 [72 yrs 10 mos] AND S.S. Zeeland arrival Aug. 29, 1920 age 28 S254 [28 yrs 3 days!]); Entries #2-#20 unrelated (incl. #19 1940 Brooklyn Austrian Harry & Yetta = DIS-047/DIS-075). FS-L1-049 (NUMIDENT 5000016, 20 of 24): zero entry for Yetta Wasserman Fishman on Page 1; disambiguates #1 Yetta Fishman / Yetta Barkin (1:1:6KMT-B77R, b. 15 Mar 1893 Russia, parents Meyer Barkin & Rasha Unknown); and surfaces unexpected Sataniv lead at #16 (1:1:6K4W-CSVB / 6K4W-CSKS): Udya Milman (Female, b. 11 Jun 1913, 'Sata Nov, Soviet Union' [= Sataniv, Podolia], d. Jul 1990), parents Gersh Milman & Edith Fishman."
+    },
+    {
+      "id": "S459",
+      "title": "FamilySearch Historical Records API Extract (index_only) — New York, Passenger Arrival Lists (Ellis Island), 1892-1925 (Collection 1368704): It* Wasserman, 1920 (Page 1 of 23; Entry #1 1:1:J6X5-C53 Confirms S254 & Surfaces Uncaptured Page 2 Sponsor Jozef Mirocznik; fs_trickle FS-L1-050)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J6X5-C53",
+      "repository": "FamilySearch Historical Records Collection 1368704 (fs_trickle Receipt FS-L1-050)",
+      "notes": "Strictly index_only API/DOM extract (HTTP 200; Page 1 = 20 of 23). Entry #1 (1:1:J6X5-C53 / 3:1:3Q9M-C9PT-VSQF-J, Film 1571408, DGS 007648875) is the exact index record for already-archived Page 1 S.S. Zeeland manifest S254 (Ita Wasserman, b. 1892, age 28, Single, Poland, res. Warshaw, arr. 29 Aug 1920). Crucially surfaces two index details absent from S254's Page 1-only download: (1) Warsaw contact indexed as 'Mr Lebensbaum' (vs. earlier S254 reading 'Lerenbaum'), and (2) Page 2 U.S. sponsor/contact indexed as 'Jozef Mirocznik' (1:1:QGG8-955N) — prompting a high-priority lead to retrieve Page 2 of S.S. Zeeland List 31 Line 29 (next frame on DGS 007648875 / open NARA T715). Entries #2-#20 are unrelated 1892-1924 Wasserman/Wasser arrivals."
+    },
+    {
+      "id": "S460",
+      "title": "FamilySearch Historical Records API Extract (index_only) — Global Search: Russ, 1915, Newark, Essex, New Jersey (Page 1 of 363,560; fs_trickle FS-L1-008)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/en/search/record/results?count=20&q.anyDate.from=1915&q.anyDate.to=1915&q.residencePlace=Newark%2C+Essex%2C+New+Jersey%2C+United+States&q.surname=Russ",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-008)",
+      "notes": "Strictly index_only API/DOM extract (HTTP 200; Page 1 = 20 of 363,560 hits — broad surname-only search). All 20 Page 1 entries derive from the 1915 New Jersey State Census covering 8 Newark households: Christian Russ (b. 1866 Germany, Ward 9), John Russ (b. 1850 Ireland, Ward 4), William Russ (b. 1861 NJ / Mary Germany, Ward 8), Grace & Clifford Russ (NJ, Ward 6), Ralph & Carrie Russ (NJ, Ward 6), Helen Russ (NY, Ward 11), Sister Mary Achatia Russ (MD, Ward 14), and Joseph & Kate Russ (b. 1893/1896 Austria, Ward 12, 1:1:QV9Q-7JY1 / 3:1:3QS7-L9QP-5XSX — already visually disambiguated in S306 / DIS-096). Zero Russian-Jewish or 404 Elm St. matches for Feivel Elkis's 1912 sponsor brother-in-law Jossel Russ (LEAD-082) on Page 1; logged strictly partial_band."
+    },
+    {
+      "id": "S461",
+      "title": "Charles County, Maryland, Land Records Liber L#2 (1722-1729), p. 22 (Dated & Acknowledged May 22, 1722; Recorded May 28, 1722; FHL Film 13753 / DGS 007737890, Image 279 of 699, Catalog koha:427744, FamilySearch ARK 3:1:3Q9M-C914-N7Z4-Q) — Conclusion, Mark Signature, Witnesses, and Acknowledgment of Thomas Allison's Deed to Francis Posey for 'Saint Johns'",
+      "type": "original notarial / land record",
+      "source_grade": "primary_original",
+      "date": "1722-05-22",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C914-N7Z4-Q?lang=en&i=278",
+      "repository": "Maryland State Archives (Charles County Circuit Court, Land Records Liber L#2, p. 22; FHL Microfilm 13753 / DGS 007737890, Image 279 of 699; Catalog koha:427744) via FamilySearch (fs_trickle Direct-ARK Receipt FS-L2-029)",
+      "notes": "Actual primary original county land-book scan (full_read: 4718x3431 px, 1,409,532 bytes, sha256 1037aaa26f6401365be025bac7d86ab212abd5c71539d858f2f434c7a2eab677; completes 2-page original manuscript paired with S317 p. 21 Image 278 3:1:3Q9M-C914-N7CP-H; note fs-trickle-queue label cited stale ID 'S304', which is Muskingum OH in sources.json). Visually verified at native resolution via vips contrast crops. Continues seamlessly from S317 p. 21 incumbrances clause ('had made Committed Done or Suffered... by him the Said Thomas Allinson') through quitrent exception to the Chief Lord, warranty ('the said Tho: Allinson ... doth Covenant promise Grant & agree to and wth the Said Francis Posey ... agt him the Said Thomas Allison'), and further-assurance covenant ('the Said Thomas Allinson ... at the Reasonable Request & proper Cost & Charges in the Law of him the Said Francis Posey'), concluding 'In Witness whereof the Said Thomas Allison hath hereunto Set his hand & Seal the Day & yr above written.' Signed by mark: 'Thomas [his X mark] Allison [or Alleson] (LS)'. Witnessed ('Signed Seald & Dld in ye presence of us') by 'Wm Stone' and 'Joⁿ ffendall' [John Fendall] — definitively resolving the uncertain second-justice OCR reading noted in S317 (not Jo Harrison). Acknowledgment verbatim: 'This Day to wit the Twenty Second Day of May Anno Dni Seventeen hundred & Twenty Two Came ye wthin mencond Thomas Allison & acknowledged ye wthin mencond Deed or Conveyance according to Law — before us Wm Stone / Joⁿ ffendall.' CRITICAL NEGATIVE ON DOWER: Zero wife examination and zero dower relinquishment appear anywhere on p. 22 (contrasting sharply with the immediately preceding May 11, 1722 James & Mary Rea deed on p. 20 where Mary Rea was privately examined); a double separator rule immediately introduces the unrelated June 6, 1722 recording of Thomas Turner to John Johnson Sothoron (St. Mary's Co.). Also proves Allinson/Allison spelling interchangeability in the same 1722 deed."
+    },
+    {
+      "id": "S462",
+      "title": "Charles County, Maryland, Land Records Liber O#2 (1733-1743), p. 413 (Dated October 26, 1741; Recorded January 21, 1741/2; FHL Film 13754 / DGS 007737889, Image 239 of 685, Catalog koha:427744, FamilySearch ARK 3:1:3Q9M-C914-PNZ6) — Opening Page, Metes & Bounds, and 'Hard Shift' Adjoiner of Charles Allenson's Deed to Richard Speake for 'Alliss[ons] Secret'",
+      "type": "original notarial / land record",
+      "source_grade": "primary_original",
+      "date": "1741-10-26",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C914-PNZ6?lang=en&i=238",
+      "repository": "Maryland State Archives (Charles County Circuit Court, Land Records Liber O#2, p. 413; FHL Microfilm 13754 / DGS 007737889, Image 239 of 685; Catalog koha:427744) via FamilySearch (fs_trickle Direct-ARK Receipt FS-L2-030)",
+      "notes": "Actual primary original county land-book scan (full_read: 5811x3968 px, 1,998,656 bytes, sha256 423281fa0dbf95f0d88c349d31fcd97cb64ba307216a917939b0af540a68fa06; completes 2-page original manuscript paired with S318 p. 414 Image 240 3:1:3Q9M-C914-PNSQ; note fs-trickle-queue label cited stale ID 'S305', which is Muskingum OH in sources.json). Visually verified at native resolution via vips contrast crops. Right-hand page of pp. 412-413 spread (top-right corner tear obscures folio '413'; facing left page displays '412'; upper half concludes unrelated Nov. 11, 1741 Mary & Notley Maddock to Joseph Noble Jr. deed). Below double horizontal rule: 'At the Request of Richard Speake of Charles County the following Deed was Recorded this 21st Day of January Anno Domo 1741 [1741/2 N.S.]'. Opening verbatim: 'This Indenture made the Twenty Sixth Day of Octobr in the Year of Our Lord one Thousand Seven hundred & forty one between Chas Allinson [or Allenson] of Chas County in the Province of Maryland Planter on the One Part & Rd Speake of the County afsd on the Other Part Witnesseth that the said Chas Allisson for & in Consideration of the Sum of one Thousand Pounds of Merchantable Tobo in Hand paid or Secur'd to be paid to the said Chas Allenson ... Give Grant Bargain, Sell, Transferr Enfeoff & Confirm unto him the said Rd Speake his Heirs & assigns for ever all that Tract or Parcell of Land Called Alliss[ons] Secret Lying & being in the County afsd on the North side of a Tract of Land Call'd Hard Shift Beginning for the afsd Tract or Parcell of Land at a Locust post now bounded & standing in the North East Line of the afsd Tract of Land one Hundred Forty & Six Perches from the End of the first Course of said Land being South East Eight Perches & Running thence from said Locust Post North East one Hundred & Twelve perches thence North forty seven Perches thence West one Hundred thirty & Six Perches thence South twelve degrees West One hundred & ten Perches [catchword: Thence]'. Continues seamlessly onto S318 p. 414 ('Thence Straight to the beginning Post Containing Eight [sic; Dec. 2, 1741 alienation fine 3s 6d sterling implies ~87.5 acres] Acres more or Less and all other Lands whatsoever...'), acknowledged Oct. 26, 1741 by 'Chas Allenson (son of Thos Allenson late of Chas County deceased)' with zero wife dower relinquishment. Proves Allinson/Allisson/Allenson/Allison spelling interchangeability across 6 consecutive lines of the same 1741 deed."
+    },
+    {
+      "id": "S463",
+      "title": "FamilySearch Catalog Detail Record koha:427744 (index_only) — Charles County, Maryland, Land Records, 1658-1770 (Page 1 of 2: 10 Open Microfilm/DGS Reels 1658-1761, Campbell Index Roll 13707 Note, and Linked Catalog koha:2523377)",
+      "type": "published transcription / index",
+      "source_grade": "primary_derivative",
+      "date": "2026-12-28",
+      "url": "https://www.familysearch.org/en/search/catalog/koha:427744",
+      "repository": "FamilySearch Catalog (Maryland Circuit Court, Charles County; microfilmed 1948 at Hall of Records, Annapolis; fs_trickle Receipt FS-L2-031)",
+      "notes": "Strictly index_only FamilySearch Catalog detail JSON receipt (7,940 bytes, sha256 40fbfce0f3f1cd3490701de8a340605d877ff7eb98c02f048d577a1aa66fdeac) for koha:427744 ('Land records, 1658-1770', 13 microfilm reels 35mm, filmed 1948 at Hall of Records, Annapolis). Captures Page 1 of 2 (10 of 13 reels, all with active open viewer links and zero FHC lock notices, corroborated by DGS 007737890 & 007737889 downloading openly): Film 13746/DGS 007575955 (Libers A1-C1 1658-70); Film 13747/DGS 007575956 (E1-H1 1670-80); Film 13748/DGS 007737870 (I1-M1 1680-86); Film 13749/DGS 007737871 (N1-R1 1686-92, explicitly including Register of Vital Records 1654-1706 in P1 & Q1 — directly containing P1:199-200 & Q1:22-26 for John Posey Sr. / Susanna Austin / Elizabeth & Mary Posey, bottlenecks #10/#37); Film 13750/DGS 007737872 (S1-V1 1692-98); Film 13751/DGS 007737892 (X1-Y1 1698-1700; 1699-1702 record gap noted); Film 13752/DGS 007737891 (Z1-F2 1702-16); Film 13753/DGS 007737890 (H2-M2 1716-33, incl. S317 & FS-L2-029); Film 13754/DGS 007737889 (O2-Z2 1733-52, incl. FS-L2-030, S318, & X2:20-22 June 14, 1743 Justinian Burch burial-acre deed for Barbara Tennison Burch); Film 13755/DGS 007737888 (A3-G3 1752-61). Remaining 3 reels (1761-70) lie on Page 2 of 2. Catalog notes also cite courthouse-filmed duplicates & Campbell index on Rolls 13707-13720 and surface net-new linked catalog item koha:2523377 (https://www.familysearch.org/en/search/catalog/2523377, adjacent to '(Digital Collection) Maryland county marriages, 1658-1940', absent from fs-trickle-queue.json)."
+    },
+    {
+      "id": "S464",
+      "title": "U.S. Selective Service System — World War II Draft Registration Card (D.S.S. Form 1, Front & Back, June 30, 1942, Manhattan Local Board No. 8, 139 Avenue A, Serial N 371, Order 11468): Samuel Fishman (255 E. 7th St., b. Jan. 4, 1924, Philadelphia, PA; Metallizing Engineering Co.; Contact Harry Fishman; ARK 3:1:3Q9M-C3H7-J3DF-8)",
+      "type": "original military record",
+      "source_grade": "primary_original",
+      "date": "1942-06-30",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3H7-J3DF-8",
+      "repository": "U.S. Selective Service System (NARA RG 147, New York City WWII Draft Registration Cards 1940-1947, Film 106225468) via FamilySearch (Collection 3288447, Direct Image ARK 3:1:3Q9M-C3H7-J3DF-8 / Index 1:1:WZS2-HP2M; fs_trickle Receipt FS-L2-032)",
+      "notes": "Actual primary original full-resolution scan (full_read: 3001x1814 px, 835,808 bytes, sha256 e055b914e07405243b952c4028ff9355e105749ca6680d7ebb7db1c2e7b8630a; supersedes Batch 4 index-only S449 / 1:1:WZS2-HP2M). Visually verified at native resolution. Fifth independent primary original proving Samuel Fishman's Philadelphia, PA birthplace and proving Lansing State Journal's 'Jan. 4, 1924' (S84) was NOT a typo.",
+      "review": "Actual primary original scan (full_read) visually verified at high resolution: D.S.S. Form 1 (Revised 6-1-42), Men born Jan. 1, 1922-June 30, 1924. Front: Serial Number 'N 371', Order Number '11468' (stamped red); (1) Name 'SAMUEL FISHMAN'; (2) Residence '255 E 7th St, NY, NY, NY'; (3) Mailing Address 'Same'; (4) Telephone 'none'; (5) Age '18', Date of Birth 'Janry 4th 1924'; (6) Place of Birth 'Philadelphia / Penn.'; (7) Person who will always know address: ['Metallizing Engineering Co' crossed out] 'Harry Fishman / same address'; (8) Employer 'Metallizing Engineering Co'; (9) Place of employment '21-07 41st Ave Long Island Cit[y]'; Registrant's signature in cursive 'Samuel Fishman'. Back (Registrar's Report): Race 'White', Height '5 ft 8', Weight '140', Eyes 'Brown', Hair 'Black', Complexion 'Light', Other characteristics 'none'; Registrar for Local Board '8, NY, NY', signed '[Mark/Frank?] Lewisohn', Date of registration 'June 30/42', Stamp 'Local Board No. 8 / 139 Avenue A / New York, 3, N.Y. / 23 / 061 / 008' (identical local board to father Harry Fishman's April 26, 1942 WWII Fourth Registration card S338/S339)."
+    },
+    {
+      "id": "S465",
+      "title": "1950 U.S. Federal Census, Wayne County, Detroit, Michigan, ED 85-787, Sheet 74, Lines 5-12 & Sample Line 6 (April 10, 1950; DGS 108985684, Image 32; ARK 3:1:3QHJ-5QHW-PYNZ) — Adjacent Households of Theodore & Sadie Bialock (#2457 upstairs) and Sam & Doris Fishman (#2465 downstairs), plus Disambiguated Ancel/Anna/Phil Lax (#2477 upstairs)",
+      "type": "census",
+      "source_grade": "primary_original",
+      "date": "1950-04-10",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-PYNZ",
+      "repository": "U.S. National Archives (NARA 1950 U.S. Federal Census, Michigan, Wayne County, Detroit, ED 85-787, Sheet 74, DGS 108985684, Image 32) via FamilySearch (Collection 4464515, Direct Image ARK 3:1:3QHJ-5QHW-PYNZ / Index 1:1:6FSX-7BGZ; fs_trickle Receipt FS-L2-033)",
+      "notes": "Actual primary original full-resolution census scan (full_read: 4016x4814 px, 1,994,757 bytes, sha256 a9fbf716e04a856310cb628f280a7382ba80ae2865570a6885d9c147a270392a; supersedes Batch 4 index-only S450 / 1:1:6FSX-7BGZ and resolves COV-005 NARA OCR gap). Living-person privacy strictly observed on Line 9 ([living daughter, age 1, b. MI]). Street name column (Col. 1) is blank on supplemental callback Sheet 74.",
+      "review": "Actual primary original scan (full_read) visually verified at high resolution: 1950 U.S. Census Form P1, Michigan, Wayne County, Detroit, ED 85-787, Sheet 74, Enumerator Lavada E. Gray [alt. Lavola E. Gray], Date Sheet Started 4-10-50 (Col. 1 street name left blank on callback sheet). Three consecutive households on Lines 5-12: (1) Lines 5-6, Dwelling #2457 upstairs, Serial 170: 'Bialock, Theodore' (Head, W, M, 30, Mar, b. Mich, wk, 60 hrs, 'proprietor', 'plastic Distrib' [plastic distributor], O, code 290 626 3) and wife 'Sadie' (Line 6 & Sample Line 6: W, F, 26, Mar, b. Mich, wk, 28 hrs, 'grade teacher', 'public school', G, code 093 888 2; Sample Line 6: not same house/county Apr. 1949 -> Macomb County, Michigan; parents Father Poland / Mother Poland; highest grade 'C4' finished 'Yes'; 50 wks worked in 1949; $3,400 wages, $0 business/other). (2) Lines 7-9, Dwelling #2465 downstairs, Serial 171: 'Fishman, Sam' (Head, W, M, 26, Mar, b. 'New York' [informant error vs. 5 primary originals proving Philadelphia, PA], wk, 40 hrs, 'Committee Man' [refuting S450 index 'Committer Man'], 'auto factory', P, code 290 376 1), wife 'Doris' (W, F, 26, Mar, b. Mich, keeping house 'H'), and [living daughter, age 1, b. MI]. (3) Lines 10-12, Dwelling #2477 upstairs, Serial 164 (DISAMBIGUATED UNRELATED HOUSEHOLD): 'Lax, Ancel' (Head, W, M, 58, Mar, b. Poland, cit. yes, wk, 60 hrs, proprietor, Wholesale Butcher Bus., O), wife 'Anna' (W, F, 46, Mar, b. Poland, cit. yes, wk, 30 hrs, proprietor, Wholesale Butcher Bus., O; Sample Line 11: same house, Poland/Poland, S10), and son 'Phil' (W, M, 28, Divorced, b. Mich, wk, 60 hrs, proprietor, Wholesale Butcher Bus., O) — definitively refuting S450 FamilySearch index grouping them into Samuel Fishman's household."
+    },
+    {
+      "id": "S466",
+      "title": "U.S. Veterans Administration — Master Index Card (Form 7202a, Rev. May 1944; VA Deceased Claim File XC22581030; DGS 105178761, Image 4354; ARK 3:1:3Q9M-CS1N-7964-N): Harry Fishman (Pvt, 25 Co, 7 Tr Bn, 155 Depot Brigade; SN 2 666 872; 2442 S. Marshall St., Philadelphia, PA; Born 9/2/1892; Died 1/22/1966; Term Ins. T 2 099 317)",
+      "type": "original military record",
+      "source_grade": "primary_original",
+      "date": "1966-01-22",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS1N-7964-N",
+      "repository": "U.S. Veterans Administration (NARA St. Louis, VA Master Index 1917-1940, DGS 105178761, Image 4354) via FamilySearch (Collection 2968245, Direct Image ARK 3:1:3Q9M-CS1N-7964-N / Indexes 1:1:QPLJ-L13S & 1:1:QRS8-L3T2; fs_trickle Receipt FS-L2-034)",
+      "notes": "Actual primary original full-resolution microfilm scan (full_read: 3871x1109 px, 539,779 bytes, sha256 e958c53f88c498c3f5cb17508ab33176fee94e76ac2a55c26ff7a8640423deac; supersedes Batch 4 index-only S454 #4/#5). Second independent primary original proving Harry Fishman's exact Jan. 22, 1966 death date (matching Paramus headstone S345), unlocking WWI unit, Army serial number, Term Insurance number, and VA Deceased Claim File XC22581030.",
+      "review": "Actual primary original scan (full_read) visually verified at high resolution: Veterans Administration Form 7202a—(Rev. May 1944) Master Index Card (front typed/stamped with handwritten service dates; reverse completely blank). Verbatim front: 'FISHMAN, HARRY'; top-right stamped claim number 'XC22581030' (XC = VA Deceased Claim File); unit 'Pvt 25 Co 7 Tr Bn 155 D B' [Private, 25th Company, 7th Training Battalion, 155th Depot Brigade]; address '2442 S Marshall St., / Philadelphia, Penn.' (refining June 5, 1917 WWI Draft Card S234 '2442 Marshall St.' to South Marshall Street); service number 'Sn 2 666 872'; 'Died 1/22/66' (exact match to headstone S345 'DIED JAN. 22, 1966'); 'Born 9 2 92' (literally typed '9 2 92' — not a dropped digit from SSDI 26 Sep 1892 S452 — converging on Sept. 1892 with S234 '9 / X / 1892'); handwritten 'Enl 4/26/18' (exact match to S253) and 'Dis 7/13/18' [alt. paleographic reading '7/15/18', vs. '7/12/18' on S253]; vertical claim codes C/K/N/V/A blank, 'T 2 099 317' (WWI War Risk Term Insurance policy); typist mark 'tb'."
+    },
+    {
+      "id": "S467",
+      "title": "1940 U.S. Federal Census, New York County (Manhattan Borough), New York, AD 6, ED 31-525, Sheet 1A, Lines 12-13 (April 2, 1940; DGS 005458607, Image 1; ARK 3:1:3QS7-L9MY-1JX4) — Candidate Satanover Couple Louis & Ida Fishman (142 Goerck St. [Baruch Pl.], Naturalized 'Na', Lace Cutter — Strictly Unlinked Under HYP-101/HYP-136)",
+      "type": "census",
+      "source_grade": "primary_original",
+      "date": "1940-04-02",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MY-1JX4",
+      "repository": "U.S. National Archives (NARA T627, 1940 U.S. Federal Census, New York, New York County, Manhattan Borough, AD 6, ED 31-525, Sheet 1A, DGS 005458607, Image 1) via FamilySearch (Collection 2000219, Direct Image ARK 3:1:3QS7-L9MY-1JX4 / Index 1:1:KQT8-36P; fs_trickle Receipt FS-L2-035)",
+      "notes": "Actual primary original full-resolution census scan (full_read: 5749x4354 px, 2,027,239 bytes, sha256 e9485c1703e478135b8a6db3b599d450966571d100ee14fbfd542593215caca1; supersedes Batch 4 index-only S457 FS-L1-046 #7). Kept STRICTLY UNLINKED to harryFishman1895 / samuelFishmanSr under HYP-101 & HYP-136 pending primary proof of Louis Fishman's parents (pre-1940 NY naturalization query FS-L1-222 already queued).",
+      "review": "Actual primary original scan (full_read) visually verified at high resolution: April 2, 1940, New York, New York County, Manhattan Borough, AD 6, Block G, SD 12, ED 31-525, Sheet 1A, Enumerator Tillie Talkin. Street column (Col. 1) reads unmistakably 'Goerck St' / 'Goerck Street' (officially renamed Baruch Place in 1939 — literally the exact same Lower East Side street as Louis Fishman's April 27, 1942 WWII Draft address '130 Baruch Place' S340, ~7 blocks from Harry & Yetta Fishman at 255 E. 7th St., S236/S338). Lines 12-13, 142 Goerck Street, Household 4, Rent $32/mo: Line 12 'Fishman, Louis', head, M, W, age 57 (matching b. May 28, 1883, S340), Married, school no, 8th grade, born Russia (code 18), citizenship 'Na' (naturalized before April 2, 1940 -> triggers pre-1940 NY naturalization search FS-L1-222!), 1935 'same house', seeking work (6 wks unemployed), 'lace cutter' in 'lace factory' (Pw, code 496 06 1 — matching Line 15 neighbor Kate Diamond 'cutting lace / at home', code 496 06 1), 13 wks in 1939 earning $260, other income no; Line 13 '[Fishman], Ida' (circled X informant), wife, F, W, age 57, Married, school no, 5th grade, born Russia, citizenship 'Na', 1935 'same house', housework 'H', 0 wks, $0. Confirms 1940 residence & pre-1940 naturalization of Mount Hebron SATANOVER BEN SOCIETY couple Louis & Ida Fishman (S340/S341), kept strictly unlinked under HYP-101/HYP-136 pending parents' names."
     }
   ]
 }

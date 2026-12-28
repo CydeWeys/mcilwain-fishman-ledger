@@ -2318,6 +2318,163 @@
         "S437",
         "S434"
       ]
+    },
+    {
+      "id": "DIS-141",
+      "run_id": "wave8-fs-receipts-batch4",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Samuel Fishman (b. 05 Aug 1923, Warsaw, Poland; June 30, 1942 Bronx WWII Draft Card, relative Clara Fishman — 1:1:WZSN-QKT2 / 3:1:3Q9M-C3H7-J38X-D; FS-L1-029 #2)",
+      "locality": "Bronx, New York City, New York, USA",
+      "years": "1923-1942",
+      "distinct_from_person_ids": [
+        "samuelFishman"
+      ],
+      "proven_identity": "NYC WWII Draft Registration Cards 1940-1947 (Collection 3288447, FS-L1-029 Entry #2, index_only, 1:1:WZSN-QKT2 / 3:1:3Q9M-C3H7-J38X-D): Samuel Fishman, White, born 05 Aug 1923 in Warsaw, Poland, registered 30 Jun 1942 in Bronx, NY, relative Clara Fishman, unemployed ('None').",
+      "reason_excluded": "Excluded on 4 independent details against samuelFishman (FS-L1-029 #1, 1:1:WZS2-HP2M; S233/S235/S236/S253): born in Warsaw, Poland (vs. Philadelphia, PA), DOB 05 Aug 1923 (vs. Jan. 1924), relative Clara Fishman (vs. father Harry Fishman), and registered in Bronx with no employer (vs. NYC / Metallizing Engineering Co).",
+      "source_ids": [
+        "S449",
+        "S233",
+        "S253"
+      ]
+    },
+    {
+      "id": "DIS-142",
+      "run_id": "wave8-fs-receipts-batch4",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Detroit & Michigan Sam/Samuel Fishman Namesakes (FS-L1-028/030/032): Sam/Schleime Bejin Fishman (b. 1877/78 David Horodok Russia x Dora Pinsky), Bay City Samuel Fishman (b. 1909 MI), Samie Fishman (b. 1882 Russia), Samuel Fishman (b. 1891 Poland), Grand Rapids Samuel Fishman (d. 1995), & Ferndale Samuel Fishman (d. 1970)",
+      "locality": "Detroit, Bay City, Grand Rapids, & Ferndale, Michigan, USA",
+      "years": "1877-2004",
+      "distinct_from_person_ids": [
+        "samuelFishman",
+        "dorisElkins"
+      ],
+      "proven_identity": "FamilySearch MI extracts (FS-L1-028/030/032, index_only) document: (1) Sam/Samuel/Schleime Bejin Fishman (b. 15 Jul 1877/78 David Horodok, Russia, wife Dora Pinsky, children Celia/Sylvia, Sarah, Sidney [6KQJ-YZP7], Helen — 1920/1930/1940/1950 Detroit censuses & 1940/1943 MI naturalizations 1:1:C278-58PZ, HC9R-1L2M, ZDJ5-Q4N2); (2) Samuel Fishman (b. 1909 MI, son of Jacob/John & Fannie, Bay City 1910-1940); (3) Samie Fishman (b. 1882 Russia, tool maker, Detroit 1940/1950); (4) Samuel Fishman (b. 1891 Poland, Detroit Ward 19, 1940); (5) Mr Samuel Fishman (d. 8 May 1995 Grand Rapids, wife Julia, 1:1:QVPB-SZJG); (6) Samuel Fishman (d. 21 Jan 1970 Ferndale, 1:1:QVK2-TMSV); and (7) Samuel & Dora Lederman Fishman (dau. Betty b. 1912 Warsaw, 6KM5-BGH2). Note: Pazner plumber (6FSP-PFJL), Evelyn (QVRB-6853), and Rose Fried (XMMH-W9PQ) duplicate DIS-001, DIS-002, and DIS-004.",
+      "reason_excluded": "Each namesake fails on birth year (15-46 years older than samuelFishman b. Jan. 1924), birthplace (Russia/Poland/MI vs. Philadelphia, PA), spouse (Dora Pinsky, Julia, Dora Lederman vs. Doris Elkins), or death date/place (1970/1995 MI vs. Nov. 27, 1986 Washington, DC). Particularly prevents conflating 'Sam & Dora Fishman' (Detroit 1920-1950) with 'Sam & Doris Fishman' (1950 Detroit Census 1:1:6FSX-7BGZ).",
+      "source_ids": [
+        "S450",
+        "S84",
+        "S86"
+      ]
+    },
+    {
+      "id": "DIS-143",
+      "run_id": "wave8-fs-receipts-batch4",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Philadelphia & Pennsylvania Harry Fishman Namesakes (FS-L1-038): Harry Fishman of Lutsk, Russia (b. 15 Apr 1892, 1921 E.D. PA Naturalization 1:1:QGJ5-T9SG/T9SP & WWI WBV9-M6MM), Harry Kennard Fishman (1896-1968 Harrisburg), Harry Fishman x Anna Seitz (parents Max & Anna), & Harry Fishman x Elizabeth Skloff (parents Morris & Rose)",
+      "locality": "Philadelphia & Harrisburg, Pennsylvania, USA",
+      "years": "1892-1968",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "proven_identity": "FamilySearch PA extract FS-L1-038 (index_only) documents four distinct PA Harry Fishman men: (1) Harry Fishman born 15 Apr 1892 in Lutsk, Russia (Volhynia), Phila WWI Draft (1:1:WBV9-M6MM / 3:1:33SQ-G1JB-VFB) and E.D. PA Naturalization Petition 9 May 1921 (1:1:QGJ5-T9SG / 3:1:33SQ-GPTZ-3KGP), Admission 10 Nov 1921 (1:1:QGJ5-T9SP / 3:1:33S7-9PTZ-32H6), & Index (1:1:KXFM-RQ1 / 3:1:33S7-9YPT-LD3); (2) Harry Kennard Fishman (b. 4 Jul 1896, mil svc 4 Feb 1919 Harrisburg PA, d. 13 Nov 1968; VA Master Index 1:1:QRSN-1VPZ & QPLV-9W73); (3) Harry Fishman (parents Max & Anna Fishman) m. Anna Seitz in Philadelphia (1:1:Q285-6PLK, ZWMR-RHZM); and (4) Harry Fishman (parents Morris & Rose Fishman) m. Elizabeth Skloff in Philadelphia (1:1:Q2ZM-3ZQ1, ZWMR-3MN2). Entry #19 (629K-52D1) is an unrelated Western District PA naturalization.",
+      "reason_excluded": "Lutsk-born Harry Fishman (b. 15 Apr 1892, naturalized May/Nov 1921) differs on European shtetl (Lutsk, Volhynia vs. Sataniv, Podolia verified across S234/S253/S233/S338) and E.D. PA naturalization date (1921 vs. March 3, 1924 soldier petition #64194 S253); Harry Kennard Fishman differs on middle name, DOB, Harrisburg residence, and 1968 death (vs. Jan. 22, 1966 S345); Seitz and Skloff grooms have completely different parents (Max/Anna and Morris/Rose vs. Samuel & Diana Fishman S229) and brides (vs. Yetta Wasserman).",
+      "source_ids": [
+        "S454",
+        "S229",
+        "S234",
+        "S253",
+        "S345"
+      ]
+    },
+    {
+      "id": "DIS-144",
+      "run_id": "wave8-fs-receipts-batch4",
+      "checked_date": "2026-12-28",
+      "namesake_name": "New York 1965 Death, 1942 WWII Draft, & NUMIDENT Harry Fishman Namesakes (FS-L1-035/036/037, incl. Philip Fishman/Mann b. 1919 Brooklyn mother Yetta Zummer 1:1:6K9Q-9CG2)",
+      "locality": "New York City & Long Island, New York, USA",
+      "years": "1882-2004",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "FamilySearch NY extracts (index_only) record: (1) FS-L1-035 four 1965 NY Harry Fishman deaths — SSDI 1:1:JBPQ-1MH (b. 10 Sep 1882, d. Aug 1965 NY), SSDI 1:1:VSF5-CZG (b. 14 May 1884, d. Jul 1965 Brooklyn), Find a Grave 1:1:Q29Y-T95B (d. 08 Sep 1965 West Babylon NY), & Find a Grave 1:1:QV25-96H8 (d. 24 Jul 1965 Flushing NY); (2) FS-L1-037 four additional 1942 NYC WWII Draft cards — 1:1:F3F5-S2D (b. 08 Nov 1894 Bronx), 1:1:F3ZD-TZD (b. 15 Dec 1892 Kings), 1:1:XT9P-KYF (Meyer Harry Fishman, b. 25 Nov 1892 NY), & 1:1:F3F5-S2Z (b. 15 Apr 1896 Bronx; note #5 XT9P-KTT = DIS-101 #3664); and (3) FS-L1-036 #16 NUMIDENT 1:1:6K9Q-9CG2 Philip Fishman / Philip Mann (b. 30 Oct 1919 Brooklyn, d. 11 Oct 2004, parents Harry Fishman & Yetta Zummer).",
+      "reason_excluded": "All four 1965 NY decedents died in 1965 (vs. Harry Fishman's locked Jan. 22, 1966 death S345/QPLJ-L13S/JRQ3-9XM); the four 1942 NYC draft cards differ on DOB and borough from our Harry Fishman's verified April 26, 1942 Manhattan card (S338 / XT9P-KTR, DOB April 22, 1892); and NUMIDENT Philip Fishman/Mann (mother Yetta Zummer, b. Oct. 1919 Brooklyn) belongs to the already-refuted Galician Harry Fishman x Jetty Zimmer couple (DIS-047/DIS-075/DIS-117).",
+      "source_ids": [
+        "S452",
+        "S453",
+        "S338",
+        "S345"
+      ]
+    },
+    {
+      "id": "DIS-145",
+      "run_id": "wave8-fs-receipts-batch4",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Yetta Fishman / Yetta Barkin (b. 15 Mar 1893, Russia/Soviet Union, parents Meyer Barkin & Rasha Unknown — NUMIDENT 1:1:6KMT-B77R; FS-L1-049 #1)",
+      "locality": "United States (Russia/Soviet Union origin)",
+      "years": "1893",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "U.S. Social Security NUMIDENT 5000016 (FS-L1-049 Entry #1, index_only, 1:1:6KMT-B77R): Yetta Fishman / Yetta Barkin, Female, White, born 15 Mar 1893 in Russia, Soviet Union, parents Meyer Barkin & Rasha Unknown.",
+      "reason_excluded": "High-risk 1893-birth namesake excluded by three independent primary facts against yettaUnknownFishman1902 (S229/S233/S345): maiden surname Barkin (vs. Wasserman), parents Meyer & Rasha Barkin (vs. Abraham HaKohen Wasserman & Bella Glacer), and DOB 15 Mar 1893 (vs. 26 Aug 1892 / 25 Jun 1893 / 13 Jul 1896).",
+      "source_ids": [
+        "S458",
+        "S229",
+        "S233",
+        "S345"
+      ]
+    },
+    {
+      "id": "DIS-146",
+      "run_id": "wave8-fs-receipts-batch4",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Michigan Obituary & SSDI Sarah Elkins Namesakes (FS-L1-026/027): Mrs Elkins (dau. of Wenford E Abbs, d. 1984 Van Buren Co.), Sara Elkin (b. 1906 d. Aug 1972 Southfield), Sallie M Elkins (1879-1968), & S Elkins (1908-1970)",
+      "locality": "Van Buren County, Southfield (Oakland County), & Michigan, USA",
+      "years": "1879-1984",
+      "distinct_from_person_ids": [
+        "sarahUnknownElkins"
+      ],
+      "proven_identity": "FS-L1-026 #1 (Michigan Obituaries 2215693, 1:1:Q2WL-LHLR): 1984 Van Buren Co. obituary of Wenford E Abbs (b. 6 Apr 1912 Eau Claire) naming daughter Mrs Elkins. FS-L1-027 #1-#3 (SSDI 1202535): #1 Sara Elkin (1:1:VSZ7-CY7, b. 02 Jan 1906, d. Aug 1972 Southfield, Oakland Co., MI — matching DIS-133 Sarah Irene Elkin d. 2 Aug 1972 Machpelah Cemetery); #2 Sallie M Elkins (1:1:V369-GQQ, b. 23 Jul 1879, d. 15 Jan 1968); #3 S Elkins (1:1:J1M5-BZ3, b. 06 Apr 1908, d. Apr 1970).",
+      "reason_excluded": "Every entry contradicts sarahUnknownElkins (b. 1887-1888 Krylow, Poland, d. likely 11 Sep 1967 Mount Clemens, MI; S113/S257/S427/NAID 217863408) on birth year (9-20 years off), given name/parents, or death year.",
+      "source_ids": [
+        "S448",
+        "S257",
+        "S427"
+      ]
+    },
+    {
+      "id": "DIS-147",
+      "run_id": "wave8-fs-receipts-batch4",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Louis Fishman Namesakes (FS-L1-045/046): NUMIDENT Louis Fishman (b. 4/24 Mar 1882-83 Soviet Union, parents Jake Fishman & Tillie/Lillie — 1:1:6KMK-78XZ/6K9M-DV7M/6K99-R1Z5) & 19 Unrelated NY Louis Fishman Households",
+      "locality": "New York City & Albany, New York, USA",
+      "years": "1882-1976",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr"
+      ],
+      "proven_identity": "FS-L1-045 (NUMIDENT 5000016, index_only) #1/#3/#4 document Louis Fishman born 4/24 Mar 1882-1883 in Soviet Union to Jake Fishman & Tillie/Lillie. FS-L1-046 (NY Search, index_only) #1-#6 & #8-#20 document 19 non-matching NY Louis Fishman households with wives Jennie, Ethel, Sophie, Anna, Mollie, Bessie, Fannie, Pauline, Blanche, and Clara, or native-born/Albany origins.",
+      "reason_excluded": "NUMIDENT Louis Fishman (b. March 1882/1883, father Jake) conflicts with HYP-101 Satanover candidate Louis Fishman (b. May 28, 1883, wife Ida, 130 Baruch Pl., S340/S341) AND with samuelFishmanSr; the 19 non-Ida NY census households in FS-L1-046 cleanly isolate Entry #7 (1:1:KQT8-36P, 1940 Manhattan AD 6 Louis & Ida Fishman, b. 1883 Russia) as the sole matching HYP-101 household on Page 1.",
+      "source_ids": [
+        "S457",
+        "S340",
+        "S341"
+      ]
+    },
+    {
+      "id": "DIS-148",
+      "run_id": "wave8-fs-receipts-batch5",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Ancel, Anna, & Phil Lax (1950 Detroit Census ED 85-787, Sheet 74, Lines 10-12, Dwelling #2477 upstairs, Serial 164 — Wholesale Butcher Business; Misgrouped Under Samuel Fishman in FamilySearch Index 1:1:6FSX-7BGZ / S450)",
+      "locality": "Detroit, Wayne County, Michigan, USA",
+      "years": "1892-1950",
+      "distinct_from_person_ids": [
+        "samuelFishman",
+        "dorisElkins",
+        "harryFishman1895",
+        "phillipElkins"
+      ],
+      "proven_identity": "Original April 10, 1950 U.S. Federal Census (Detroit, Wayne Co., MI, ED 85-787, Sheet 74, Lines 10-12, Dwelling #2477 upstairs, Serial 164; SRC_W8B5_DETROIT_1950_CENSUS_ED85_787_SH74, full_read) enumerates an entirely separate household immediately below Sam & Doris Fishman: Ancel Lax (Head, W, M, 58, Married, b. Poland, naturalized 'yes', proprietor, Wholesale Butcher Bus., 60 hrs/wk), wife Anna Lax (W, F, 46, Married, b. Poland, naturalized 'yes', proprietor, Wholesale Butcher Bus., 30 hrs/wk; Sample Line 11: same house Apr. 1949, parents Poland/Poland, S10), and son Phil Lax (W, M, 28, Divorced, b. Mich, proprietor, Wholesale Butcher Bus., 60 hrs/wk).",
+      "reason_excluded": "Definitively refutes the FamilySearch index household-merge artifact in S450 (1:1:6FSX-7BGZ), which erroneously assigned Ancel (b. 1892 Poland), Anna (b. 1904 Poland), and Phil (b. 1922 MI) the surname 'Fishman' inside Sam & Doris Fishman's household. Direct full_read inspection of Sheet 74 proves four independent separators: (1) unmistakable handwritten surname 'Lax' on Line 10 (not Fishman); (2) distinct house number (#2477 upstairs vs. Sam & Doris at #2465 downstairs); (3) distinct dwelling Serial Number (164 vs. 171); and (4) distinct family occupation/industry (Wholesale Butcher Bus. proprietors vs. auto factory Committee Man).",
+      "source_ids": [
+        "S465",
+        "S450"
+      ]
     }
   ]
 }

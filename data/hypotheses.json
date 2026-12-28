@@ -2640,6 +2640,165 @@
       ],
       "contradicting_sources": [],
       "discriminating_test": "Query AGAD Fond 424 File 35, Gesher Galicia AGD, JRI-Poland, DATO Ternopil inventories, and Yad Vashem (victim & submitter) for Abraham HaKohen Wasserman x Bella Glacer in Husiatyn/Kamenets uyezd; optionally check unread Sharavka List A (1186 Vol. 1 pp. 1-109) & Proskurov List A/B (1183 pp. 1-259, 336-649) for Kohen annotations or Abram-Yankel Vaserman."
+    },
+    {
+      "id": "HYP-132",
+      "branch": "fishman",
+      "status": "active",
+      "person_ids": [
+        "samuelFishman",
+        "dorisElkins",
+        "harryFishman1895"
+      ],
+      "claim": "Index-Level Breakthroughs for Samuel Fishman (Advancing HYP-001 & Solving COV-005 — Held Strictly index_only Awaiting Lane 2 Scans): (1) FS-L1-029 #1 (1:1:WZS2-HP2M / 3:1:3Q9M-C3H7-J3DF-8, NYC WWII Draft Card reg. June 30, 1942) records Samuel Fishman, b. '04 Jan 1924, Philadelphia, Pennsylvania', contact Harry Fishman, employer Metallizing Engineering Co — converging with father Harry's March 3, 1924 E.D. PA Petition ('Jan 5, 1924', S253), mother Yetta's Nov. 6, 1941 SDNY Petition ('Jan. 6, 1924', S233), and Lansing State Journal Nov. 28, 1986 ('Jan. 4, 1924', S84) to indicate Samuel's true birth date clustered around Jan. 4-6, 1924 in Philadelphia rather than later UAW biography 'Jan. 24, 1924' (S2/S4) or family memory 'Jan. 1923' (S001). (2) FS-L1-028/030/032 #1 (1:1:6FSX-7BGZ / 3:1:3QHJ-5QHW-PYNZ, April 10, 1950 Detroit Census) locates Samuel Fishman (26, Married, b. 1924 NY, 'Committer Man' [UAW Committeeman], Auto Factory) & wife Doris Fishman (26, b. 1924 MI) with living daughter (b. 1949 MI; sensitive living PII omitted), breaking the COV-005 NARA OCR miss while flagging three co-indexed Fishman names on the same FS entry (Anna b. 1904 Poland, Ancel b. 1892 Poland, Phil b. 1922 MI) likely representing adjacent/landlord lines misgrouped by FS. Held strictly at index_only with zero tree-event overwrite until Lane 2 direct-ARK scans 3:1:3Q9M-C3H7-J3DF-8 and 3:1:3QHJ-5QHW-PYNZ are visually verified. What would prove this wrong: Full-resolution visual inspection of 3:1:3Q9M-C3H7-J3DF-8 showing handwritten '24 Jan 1924' (indexer misread '24' as '04') or an unrelated Harry Fishman address, or inspection of 3:1:3QHJ-5QHW-PYNZ showing Sam & Doris belonged to an unrelated Detroit auto-worker family or actually resided as sub-household of Ancel & Anna Fishman.",
+      "supporting_sources": [
+        "S449",
+        "S450",
+        "S233",
+        "S253",
+        "S84"
+      ],
+      "contradicting_sources": [
+        "S001",
+        "S2",
+        "S4"
+      ],
+      "discriminating_test": "Visually inspect Lane 2 scans 3:1:3Q9M-C3H7-J3DF-8 (Samuel's 1942 NYC WWII Draft Card: exact handwritten DOB day, NYC address, Harry Fishman relationship/address, signature) and 3:1:3QHJ-5QHW-PYNZ (1950 Detroit Census: street address, dwelling/household boundary separating Sam & Doris from Anna/Ancel/Phil Fishman, exact occupation/industry, 1949 residence).",
+      "updated_date": "2026-12-28"
+    },
+    {
+      "id": "HYP-133",
+      "branch": "fishman",
+      "status": "active",
+      "person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "claim": "Harry & Yetta Fishman 1892 Birth-Year Convergence & Parent-Age-Bound Chronology Alert (Advancing HYP-065 — Strictly Held index_only Awaiting VA Scan & Death Certificates): Three newly retrieved federal index records converge both spouses onto **late summer / autumn 1892**: (1) Harry Fishman's VA Master Index Card (FS-L1-038 #4/#5, 1:1:QPLJ-L13S & QRS8-L3T2 / 3:1:3Q9M-CS1N-7964-N: b. 2 Sep 1892, d. 22 Jan 1966 [exact match to headstone S345], mil svc 13 Jul 1918 Philadelphia [1 day after S253 discharge 7/12/18]) and SSDI (FS-L1-034, 1:1:JRQ3-9XM: b. 26 Sep 1892, d. Jan 1966 NY, age 74) unite with June 1917 WWI Draft Card S234 ('9 / X / 1892', Sotoloff, Podolo, Russia; compare also 4FXQ-2CW2 / 3:1:33S7-L1VJ-KNV) and 1942 WWII Draft S338 (22 Apr 1892) around birth year **1892** (with 2 Sep vs. 26 Sep 1892 likely a digit-drop transcription variance to be checked visually on 3:1:3Q9M-CS1N-7964-N; note '26' also matches '26 Mar 1893' on S229). (2) Yetta Fishman's SSDI (FS-L1-048 #1, 1:1:VS6M-DZJ: b. 26 Aug 1892, d. Jul 1965 NY — explaining why FS-L1-047's 1893-1902 filter returned 0 hits!) reconciles mathematically with BOTH her S.S. Zeeland arrival (S254, Aug. 29, 1920, age 28 = 28 yrs 3 days!) AND her Paramus headstone (S345, July 5, 1965, 'AGED 72 YEARS' = 72 yrs 10 mos 9 days!), in contrast to sworn 1941 SDNY Petition '25 Jun 1893' (S233), 1920 Marriage App '13 Jul 1896' (S229), and 1950 Census 'abt 1902' (S87). CHRONOLOGY ALERT: Neither spouse's primary birth date in tree.json is mutated from index_only records here because shifting Yetta to 1892 (or Harry to 1892) tightens the gap against estimated Gen 4 parent birth bounds (bellaGlacerWasserman 'bef 1882' = 10 yrs; abrahamWasserman 'bef 1880' = 12 yrs; dianaUnknownFishman 'bef 1879' = 13 yrs), which must be re-estimated downward together if primary originals confirm 1892. What would prove this wrong: Visual read of VA Master Index 3:1:3Q9M-CS1N-7964-N or NYC 1965/1966 death certificates / SS-5 applications showing SSDI VS6M-DZJ belonged to a different NY Yetta Fishman who died in July 1965, or showing different exact birth dates/parents.",
+      "supporting_sources": [
+        "S454",
+        "S452",
+        "S458",
+        "S234",
+        "S254",
+        "S345"
+      ],
+      "contradicting_sources": [
+        "S229",
+        "S233",
+        "S87"
+      ],
+      "discriminating_test": "Visually inspect Lane 2 scans 3:1:3Q9M-CS1N-7964-N (VA Master Index: exact DOB '2 Sep' vs '26 Sep 1892', unit, serial/XC-number, address) and 3:1:33S7-L1VJ-KNV (WWI Draft card 4FXQ-2CW2 vs S234), and obtain NYC 1965/1966 death certificates + SSA SS-5 applications for Harry Fishman (JRQ3-9XM) and Yetta Fishman (VS6M-DZJ) to verify exact parents and DOBs before adjusting tree.json birth dates and Gen 4 parent birth bounds.",
+      "updated_date": "2026-12-28"
+    },
+    {
+      "id": "HYP-134",
+      "branch": "elkins",
+      "status": "active",
+      "person_ids": [
+        "sarahUnknownElkins",
+        "phillipElkins",
+        "chReisel"
+      ],
+      "claim": "Sarah Elkins's Open USCIS Alien Case File Located at NARA Kansas City — A-Number A1611103 / NAID 217863408 / Box 1293 (Advancing HYP-126, HYP-005, & HYP-032): FS-L1-025 (Collection 2540918, 1/1 hit: 1:1:6FYW-J1DH, Sarah Elkins, b. 3 Apr 1888 Poland) combined with live read-only NARA Catalog v3 API confirmation (RG 566, NAID 217863408, Agency-Assigned Identifier A1611103, Local ID A1611103/19-0201/Box 1293, Accession LTI-0566-2019-0003, National Archives at Kansas City, Scope: 'Date of Birth: 04/03/1888 / Country of Birth: Poland') independently corroborates the 03 Apr 1888 birth date on Find a Grave Memorial 131163147 (S427) and aligns with sarahUnknownElkins's proven lifelong non-naturalized Alien status across the 1930, 1940, and 1950 censuses (S12/S240/S13 — requiring 1940 AR-2 / A-File registration). Because Sarah was born >100 years ago (1888), A-File A1611103 is an open historical NARA record likely containing her 1940 AR-2 Alien Registration Form, photograph, maiden name (testing 'Ch. Reisel', HYP-032), parents' full names (breaking the Gen 4 Maternal Elkins brick wall!), 1920 S.S. Noordam verification, and possibly 1967 closing/death notice. What would prove this wrong: Ordering A-File A1611103 from NARA Kansas City and finding it pertains to a different Polish-born Sarah Elkins (b. Apr. 3, 1888) living outside Michigan with a different husband, arrival ship, or parents.",
+      "supporting_sources": [
+        "S446",
+        "S447",
+        "S427",
+        "S12",
+        "S240",
+        "S13"
+      ],
+      "contradicting_sources": [
+        "S257"
+      ],
+      "discriminating_test": "With explicit user approval, submit a Tier-3 historical reproduction request to National Archives at Kansas City (Afileskansascity@nara.gov) citing Sarah Elkins, A-Number A1611103, NAID 217863408, Accession LTI-0566-2019-0003, Box 1293; cross-check the returned AR-2/A-File against S113 (July 29, 1920 S.S. Noordam), S240/S13 (Mount Clemens addresses), and Find a Grave photo 131163147.",
+      "updated_date": "2026-12-28"
+    },
+    {
+      "id": "HYP-135",
+      "branch": "fishman",
+      "status": "active",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "claim": "Unlinked Sataniv Collateral Lead — Edith Fishman & Gersh Milman (Daughter Udya Milman, b. 11 Jun 1913 in 'Sata Nov, Soviet Union', d. Jul 1990 — NUMIDENT 1:1:6K4W-CSVB; FS-L1-049 #16): Buried at Entry #16 of FS-L1-049 (NUMIDENT 5000016, index_only), Udya Milman (Female, d. Jul 1990) records exact birthplace 'Sata Nov, Soviet Union' [= Sataniv, Podolia] on June 11, 1913 — nine months before harryFishman1895 emigrated from Sataniv via Hamburg — with mother 'Edith Fishman' and father 'Gersh Milman'. Because Fishman was completely absent from 1843-1875 Sataniv revision lists (HYP-100/HYP-116), any verified pre-1914 Sataniv Fishman household is exceptionally rare and makes Edith (Fishman) Milman a prime strictly UNLINKED candidate sister, aunt, or cousin of Harry Fishman (b. ~1892 Sataniv) and HYP-101 Satanover Louis Fishman (b. 1883). What would prove this wrong: Primary U.S. arrival, naturalization, marriage, or death records for Gersh & Edith (Fishman) Milman (or daughter Udya Milman) naming Edith's parents as someone other than Samuel & Diana Fishman (S229) or proving a completely unrelated Podolian Fishman branch.",
+      "supporting_sources": [
+        "S458",
+        "S229",
+        "S234",
+        "S253"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Search U.S. naturalizations, 1920-1950 censuses, Ellis Island manifests, SSDI/NUMIDENT, and Jewish cemetery registries for Udya Milman (1913-1990), Gersh/Harry Milman, and Edith/Etel/Ida (Fishman) Milman to recover Edith's parents' names, arrival date, and US sponsor.",
+      "updated_date": "2026-12-28"
+    },
+    {
+      "id": "HYP-136",
+      "branch": "fishman",
+      "status": "active",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "claim": "Advancing HYP-101 (Candidate Satanover Brother/Cousin Louis Fishman): 1940 Manhattan AD 6 Census Match for Louis & Ida Fishman (1:1:KQT8-36P / 3:1:3QS7-L9MY-1JX4, FS-L1-046 #7 — Strictly Unlinked Awaiting Lane 2 Scan): Among 20 NY Louis Fishman households in FS-L1-046, Entry #7 uniquely converges on 4 independent details with HYP-101's Mount Hebron SATANOVER BEN SOCIETY couple Louis Fishman (b. May 28, 1883 Ukraine, d. Feb. 14, 1976) & Ida Fishman (d. Dec. 22, 1967, S340/S341): (1) exact couple names Louis & Ida Fishman; (2) exact birth year 1883; (3) Russian Empire birthplace; and (4) Manhattan Assembly District 6 (exact same Lower East Side assembly district as Louis's 1942 WWII Draft address 130 Baruch Pl. AND Harry & Yetta Fishman's 1940-1942 home at 255 E. 7th St., S236/S338/S340). Kept strictly UNLINKED to harryFishman1895 / samuelFishmanSr pending primary proof of Louis's parents. What would prove this wrong: Visual scan of 3:1:3QS7-L9MY-1JX4 showing an incompatible address/occupation outside Lower East Side, or Louis Fishman's NYC naturalization/marriage/1976 death certificate naming parents other than Samuel & Diana Fishman.",
+      "supporting_sources": [
+        "S457",
+        "S340",
+        "S341",
+        "S236"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Visually read Lane 2 direct-ARK scan 3:1:3QS7-L9MY-1JX4 (confirming exact street address 130 Baruch Pl. / 77 Lewis St., occupation, citizenship, and neighbors), then pull Louis Fishman's SDNY/EDNY naturalization petition, NYC marriage to Ida, and 1976 NYC death certificate for parents' names.",
+      "updated_date": "2026-12-28"
+    },
+    {
+      "id": "HYP-137",
+      "branch": "fishman",
+      "status": "active",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "claim": "Low-Confidence Unlinked Philadelphia Kin Test for S182 / FS-L1-039 (1:1:M6YP-P4C: Frank & Rebecca [nee Fishman] Chasper/Chackler, Herman Fishman b. ~1895, & Lena Fishman b. ~1898): FS-L1-039 (1920 Philadelphia Census 1488411, 1/1 hit) surfaced Herman Fishman (25, single, b. Russia) and Lera [full_read: Lena] Fishman (22, single, b. Russia) as siblings-in-law of Frank Chackler (40, b. Russia) & Rebecca Chackler (38, b. Russia). Cross-verification against already-archived full-resolution scan S182 (T625 Roll 1634, Phila Ward 32 ED 1091 Sh. 4B, 2122 N. Natrona St., DIS-074) confirms this is the exact same household (Frank 'Chasper'/'Chackler', illiterate Russian-Jewish construction carpenter; Herman = literate dry-goods traveling salesman, already definitively excluded as harryFishman1895 himself). While Philadelphia held 10+ unrelated Russian-Jewish Fishman families (DIS-074) and Herman's age 25 sits awkwardly close to Harry's 1892-1894 birth cohort, Rebecca (Fishman) Chasper/Chackler (married to a Russian-Jewish Philadelphia carpenter!) plus siblings Herman & Lena remain a low-confidence, strictly UNLINKED collateral test until Rebecca's or Herman's parents are checked. What would prove this wrong: Philadelphia marriage, naturalization, or death records for Rebecca (Fishman) Chasper/Chackler, Herman Fishman, or Lena Fishman naming parents other than Samuel & Diana Fishman or a Russian town outside Podolia/Sataniv.",
+      "supporting_sources": [
+        "S455",
+        "S182",
+        "S229"
+      ],
+      "contradicting_sources": [
+        "S181"
+      ],
+      "discriminating_test": "Check Philadelphia marriage/naturalization/PA death certificates for Frank & Rebecca Chasper/Chackler (and 1930 census / naturalizations for Herman & Lena Fishman) to verify Rebecca's parents' names and European shtetl; reject immediately if parents != Samuel & Diana Fishman.",
+      "updated_date": "2026-12-28"
+    },
+    {
+      "id": "HYP-138",
+      "branch": "fishman",
+      "status": "active",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "claim": "Uncaptured S.S. Zeeland Page 2 U.S. Sponsor for Ita Wasserman — 'Jozef Mirocznik' (1:1:QGG8-955N, FS-L1-050 #1): FS-L1-050 #1 (1:1:J6X5-C53, Film 1571408 / DGS 007648875) matches already-archived Page 1 S.S. Zeeland manifest S254 (Aug. 29, 1920, List 31 Line 29, Ita Wasserman age 28) while revealing two indexed companion names never captured in S254's Page-1-only download: Warsaw contact 'Mr Lebensbaum' (vs. earlier S254 reading 'Lerenbaum') and Page 2 U.S. contact/sponsor 'Jozef Mirocznik' (1:1:QGG8-955N). Reading Page 2 of List 31 Line 29 will reveal Jozef Mirocznik's exact relationship to Yetta Wasserman (brother-in-law, uncle, cousin, or Philadelphia host?), exact U.S. destination street address (testing 2610 S. 9th St., Philadelphia S229!), passage payer, and Col. 29 exact birthplace (testing Husiatyn, Galicia S233). What would prove a kin link wrong: Visual inspection of S.S. Zeeland List 31 Page 2 showing 'Jozef Mirocznik' belonged to an adjacent passenger line (e.g., Line 28 or 30, FS row-shift indexing artifact) or was explicitly labeled 'friend' rather than blood/marriage relative.",
+      "supporting_sources": [
+        "S459",
+        "S254",
+        "S229",
+        "S233"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Retrieve and visually inspect Page 2 (right-hand manifest sheet) of S.S. Zeeland List 31 Line 29 arriving New York Aug. 29, 1920 (immediately adjacent frame to 3:1:3Q9M-C9PT-VSQF-J on DGS 007648875, or openly on Internet Archive NARA T715 Aug. 29, 1920 roll) to transcribe Cols. 16-29 for Ita Wasserman.",
+      "updated_date": "2026-12-28"
     }
   ]
 }

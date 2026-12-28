@@ -3,7 +3,7 @@
 McIlwain, McGlamery, Fishman & Elkins Family Archive — **Public Reproducible Genealogy Archive, Methodology & Tooling**
 
 - **Live GitHub Pages site:** https://cydeweys.github.io/mcilwain-fishman-ledger/
-- **Snapshot:** 328 people · 491 relationships · 444 sources · Gen 0–17 · exported `2026-12-27`
+- **Snapshot:** 328 people · 491 relationships · 467 sources · Gen 0–17 · exported `2026-12-28`
 - **Exported media images:** `0` (controlled via `media_policy.enabled_types` in the private rules file; zero images by default)
 
 ## What Is Included
