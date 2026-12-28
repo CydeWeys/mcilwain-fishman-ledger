@@ -5232,6 +5232,9 @@ def _exact_iso_date(person: dict[str, Any], ev_type: str) -> dt.date | None:
     return None
 
 
+# ARCHIVE-SPECIFIC TEMPLATE: Contains McIlwain-Fishman-specific proof-upgrade hints
+# (deceased ancestors only). Replace or customize these mappings when reusing this
+# script for a different family archive.
 def _bottleneck_upgrade_hint(ch_name: str, par_name: str, status: str, basis: str) -> str:
     pair = f"{ch_name} {par_name}".lower()
     if "lois eleanor mcglamery" in pair and "david" in pair:
@@ -5621,6 +5624,9 @@ def render_weakest_links_md(data: dict[str, Any], g: dict[str, Any], bn: dict[st
     return "\n".join(lines)
 
 
+# ARCHIVE-SPECIFIC TEMPLATE: Generates an owner-local 3-tier Lookup Queue with
+# McIlwain-Fishman-specific archive targets (deceased ancestors only). Customize
+# or replace the hardcoded rows below when reusing for another family archive.
 def render_lookup_queue_md(data: dict[str, Any], g: dict[str, Any], bn: dict[str, Any]) -> str:
     """Owner-local actionable 3-tier Lookup Queue combining leads + weakest-link bottlenecks."""
     title = data["config"].get("archive", {}).get("title", "Family Archive")
@@ -5695,6 +5701,9 @@ def render_lookup_queue_md(data: dict[str, Any], g: dict[str, Any], bn: dict[str
     return "\n".join(lines)
 
 
+# ARCHIVE-SPECIFIC TEMPLATE: Generates owner-local draft archive inquiry letters
+# referencing McIlwain-Fishman deceased ancestors and repositories. Replace these
+# letter bodies with your own archive requests when reusing for another family.
 def render_draft_letters_md(data: dict[str, Any]) -> str:
     """Owner-local ready-to-send email/postal request templates with exact citations."""
     today = dt.date.today().isoformat()
@@ -5844,6 +5853,9 @@ def render_draft_letters_md(data: dict[str, Any]) -> str:
 """
 
 
+# ARCHIVE-SPECIFIC TEMPLATE: Non-leading interview prompts tailored to the
+# McIlwain-Fishman family branches (deceased Gen 2-4 ancestors). Replace the
+# prompt sections below when adapting this tool to a different family archive.
 def _build_interview_prompts(data: dict[str, Any]) -> list[dict[str, Any]]:
     """Build non-leading, warm, conversational Gen 2–4 memory prompts grounded in open leads."""
     return [
@@ -5886,6 +5898,8 @@ def _build_interview_prompts(data: dict[str, Any]) -> list[dict[str, Any]]:
     ]
 
 
+# ARCHIVE-SPECIFIC TEMPLATE: Renders printable HTML interview sheet using
+# _build_interview_prompts() above (customize prompts there for other archives).
 def render_family_interview_sheet_html(data: dict[str, Any]) -> str:
     title = data["config"].get("archive", {}).get("title", "Family Archive")
     today = dt.date.today().isoformat()
@@ -5968,6 +5982,8 @@ h2{{margin:9px 0 4px;font:700 10.2px -apple-system,Segoe UI,Roboto,sans-serif;le
 """
 
 
+# ARCHIVE-SPECIFIC TEMPLATE: Renders Markdown interview sheet using
+# _build_interview_prompts() above (customize prompts there for other archives).
 def render_family_interview_sheet_md(data: dict[str, Any]) -> str:
     title = data["config"].get("archive", {}).get("title", "Family Archive")
     today = dt.date.today().isoformat()

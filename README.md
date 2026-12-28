@@ -31,7 +31,7 @@ To adapt the zero-token public export workflow for your own archive, see [docs/p
 
 ## License & Acknowledgments
 
-- **`tools/` scripts:** Licensed under [Apache-2.0](LICENSE-APACHE).
+- **`tools/` scripts:** Licensed under [Apache-2.0](LICENSE) (full verbatim license text).
 - **Documentation & research outputs:** Licensed under [CC-BY-4.0](LICENSE-CC-BY-4.0).
 - See [NOTICE](NOTICE) and [docs/archive-directory.md](docs/archive-directory.md) §5 for upstream repository acknowledgments.
 - Repository: https://github.com/CydeWeys/mcilwain-fishman-ledger

@@ -413,7 +413,7 @@ code{{font-size:.82em;background:rgba(255,255,255,.06);padding:1px 5px;border-ra
   </div>
 
   <footer>
-    <span>Dual-licensed: <a href="LICENSE-APACHE">Apache-2.0</a> (<code>tools/</code>) · <a href="LICENSE-CC-BY-4.0">CC-BY-4.0</a> (docs &amp; research) · <a href="NOTICE">NOTICE</a></span>
+    <span>Dual-licensed: <a href="LICENSE">Apache-2.0</a> (<code>tools/</code>) · <a href="LICENSE-CC-BY-4.0">CC-BY-4.0</a> (docs &amp; research) · <a href="NOTICE">NOTICE</a></span>
     <span><a href="{esc(repo_url)}">Source Repository on GitHub →</a></span>
   </footer>
 </div>
@@ -470,71 +470,12 @@ To adapt the zero-token public export workflow for your own archive, see [docs/p
 
 ## License & Acknowledgments
 
-- **`tools/` scripts:** Licensed under [Apache-2.0](LICENSE-APACHE).
+- **`tools/` scripts:** Licensed under [Apache-2.0](LICENSE) (full verbatim license text).
 - **Documentation & research outputs:** Licensed under [CC-BY-4.0](LICENSE-CC-BY-4.0).
 - See [NOTICE](NOTICE) and [docs/archive-directory.md](docs/archive-directory.md) §5 for upstream repository acknowledgments.
 - Repository: {repo_url}
 """
 
-
-LICENSE_APACHE_SUMMARY = """Apache License
-Version 2.0, January 2004
-http://www.apache.org/licenses/
-
-Applies to code and scripts under tools/ in this repository.
-
-TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-
-1. Definitions. "License" shall mean the terms and conditions for use, reproduction,
-and distribution as defined by Sections 1 through 9 of this document.
-
-2. Grant of Copyright License. Subject to the terms and conditions of this License,
-each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge,
-royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of,
-publicly display, publicly perform, sublicense, and distribute the Work and such
-Derivative Works in Source or Object form.
-
-3. Grant of Patent License. Subject to the terms and conditions of this License,
-each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge,
-royalty-free, irrevocable patent license to make, have made, use, offer to sell, sell,
-import, and otherwise transfer the Work.
-
-4. Redistribution. You may reproduce and distribute copies of the Work or Derivative
-Works thereof in any medium, with or without modifications, and in Source or Object form,
-provided that You meet the following conditions:
-  (a) You must give any other recipients of the Work a copy of this License;
-  (b) You must cause any modified files to carry prominent notices stating that You changed the files;
-  (c) You must retain all copyright, patent, trademark, and attribution notices from the Source form; and
-  (d) If the Work includes a "NOTICE" text file, You must include a readable copy of the attribution notices contained within such NOTICE file.
-
-7. Disclaimer of Warranty. Unless required by applicable law or agreed to in writing,
-Licensor provides the Work on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF
-ANY KIND, either express or implied.
-
-8. Limitation of Liability. In no event shall any Contributor be liable to You for damages
-arising out of the use or inability to use the Work.
-
-Full text: https://www.apache.org/licenses/LICENSE-2.0
-"""
-
-LICENSE_CC_BY_4 = """Creative Commons Attribution 4.0 International (CC BY 4.0)
-
-Applies to documentation, methodology playbooks, and exported research outputs
-(docs/, AGENTS.md, evidence-dossier.md, data/, and generated charts) in this repository.
-
-You are free to:
-- Share — copy and redistribute the material in any medium or format.
-- Adapt — remix, transform, and build upon the material for any purpose, even commercially.
-
-Under the following terms:
-- Attribution — You must give appropriate credit, provide a link to the license, and indicate
-  if changes were made. You may do so in any reasonable manner, but not in any way that suggests
-  the licensor endorses you or your use.
-- No additional restrictions — You may not apply legal terms or technological measures that
-  legally restrict others from doing anything the license permits.
-
-Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
-"""
 
 NOTICE_TEXT = """Third-Party Attributions & Acknowledgments
 
@@ -653,7 +594,8 @@ def _verify_staged_export(
         "AGENTS.md",
         "README.md",
         "NOTICE",
-        "LICENSE-APACHE",
+        "LICENSE",
+        "LICENSE-CC-BY-4.0",
         "LICENSE-CC-BY-4.0",
         "docs/research-methodology.md",
         "docs/archive-directory.md",
@@ -670,7 +612,7 @@ def _verify_staged_export(
     for fp in sorted(out_dir.rglob("*")):
         if not fp.is_file() or ".git" in fp.parts:
             continue
-        if fp.suffix.lower() not in text_exts and fp.name not in ("NOTICE", "LICENSE-APACHE", "LICENSE-CC-BY-4.0"):
+        if fp.suffix.lower() not in text_exts and fp.name not in ("NOTICE", "LICENSE", "LICENSE-CC-BY-4.0"):
             continue
         rel = fp.relative_to(out_dir).as_posix()
         raw_text = fp.read_text(encoding="utf-8")
@@ -797,15 +739,23 @@ def main(argv: list[str] | None = None) -> int:
     if example_rules.exists():
         bd.write_text(out_dir / "project" / "redaction-rules.example.json", example_rules.read_text(encoding="utf-8"))
 
-    # 5. Generalized scripts
+    # 5. Generalized scripts & verbatim license texts (self-contained exporter)
     for tool_name in ("build_deliverables.py", "export_public.py", "fs_trickle.py", "test_fs_trickle.py"):
         tp = archive / "tools" / tool_name
         if tp.exists():
             dest_tp = out_dir / "tools" / tool_name
             dest_tp.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(tp, dest_tp)
+    lic_src_dir = archive / "tools" / "licenses"
+    for lic_name in ("LICENSE", "LICENSE-CC-BY-4.0"):
+        lp = lic_src_dir / lic_name
+        if not lp.exists():
+            raise FileNotFoundError(f"Missing verbatim license file: {lp}")
+        lic_txt = lp.read_text(encoding="utf-8")
+        bd.write_text(out_dir / lic_name, lic_txt)
+        bd.write_text(out_dir / "tools" / "licenses" / lic_name, lic_txt)
 
-    # 6. Hub page, README, licenses, NOTICE, .gitignore
+    # 6. Hub page, README, NOTICE, .gitignore
     title = redacted_data["config"].get("archive", {}).get("title", repo_name)
     subtitle = redacted_data["config"].get("archive", {}).get("subtitle", "")
     stats = {
@@ -823,8 +773,6 @@ def main(argv: list[str] | None = None) -> int:
         out_dir / "README.md",
         _render_readme(title, subtitle, pages_url, repo_url, slug, stats, mode, len(exported_media)),
     )
-    bd.write_text(out_dir / "LICENSE-APACHE", LICENSE_APACHE_SUMMARY)
-    bd.write_text(out_dir / "LICENSE-CC-BY-4.0", LICENSE_CC_BY_4)
     bd.write_text(out_dir / "NOTICE", NOTICE_TEXT)
     bd.write_text(out_dir / ".gitignore", PUBLIC_GITIGNORE)
 
