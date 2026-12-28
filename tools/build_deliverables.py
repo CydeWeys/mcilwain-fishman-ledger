@@ -400,16 +400,26 @@ def load_provenance(archive: Path, sources: list[dict[str, Any]]) -> list[dict[s
     return rows
 
 
+def _pick_path(archive: Path, *rel_candidates: str) -> Path:
+    """Return the first existing candidate under archive (falls back to first candidate)."""
+    for rel in rel_candidates:
+        cand = archive / rel
+        if cand.exists():
+            return cand
+    return archive / rel_candidates[0]
+
+
 def load_archive(archive: Path) -> dict[str, Any]:
-    config = load_json(archive / "archive.config.json", {})
-    tree = load_json(archive / "family" / "tree.json", {"people": [], "relationships": []})
-    sources_doc = load_json(archive / "family" / "sources.json", {"sources": []})
+    config = load_json(_pick_path(archive, "archive.config.json", "data/archive.config.json"), {})
+    tree = load_json(_pick_path(archive, "family/tree.json", "data/tree.json"), {"people": [], "relationships": []})
+    sources_doc = load_json(_pick_path(archive, "family/sources.json", "data/sources.json"), {"sources": []})
     sources = sources_doc.get("sources", [])
-    hyp_doc = load_json(archive / "project" / "hypotheses.json", {"hypotheses": []})
-    dis_doc = load_json(archive / "project" / "disambiguations.json", {"entries": []})
-    cov_doc = load_json(archive / "project" / "search-coverage.json", {"entries": []})
+    hyp_doc = load_json(_pick_path(archive, "project/hypotheses.json", "data/hypotheses.json"), {"hypotheses": []})
+    dis_doc = load_json(_pick_path(archive, "project/disambiguations.json", "data/disambiguations.json"), {"entries": []})
+    cov_doc = load_json(_pick_path(archive, "project/search-coverage.json", "data/search-coverage.json"), {"entries": []})
     leads = parse_research_leads(archive / "project" / "research-leads.md")
     provenance = load_provenance(archive, sources)
+    dis_entries = dis_doc.get("entries") if "entries" in dis_doc else dis_doc.get("disambiguations", [])
     return {
         "archive_dir": archive,
         "config": config,
@@ -417,7 +427,7 @@ def load_archive(archive: Path) -> dict[str, Any]:
         "sources": sources,
         "sources_updated": sources_doc.get("updated") or tree.get("updated") or dt.date.today().isoformat(),
         "hypotheses": hyp_doc.get("hypotheses", []),
-        "disambiguations": dis_doc.get("entries", []),
+        "disambiguations": dis_entries,
         "coverage": cov_doc.get("entries", []),
         "leads": leads,
         "provenance": provenance,
@@ -858,7 +868,7 @@ def build_redacted_dataset(
     }
     meta = {
         "living_people": living_people,
-        "living_ids": sorted(living_ids) if remap_living_ids else [],
+        "living_ids": sorted(pid for pid in living_ids if id_map.get(pid, pid) != pid) if remap_living_ids else [],
         "id_map": id_map,
         "leak_terms": leak_terms,
         "forbidden_exact_dobs": forbidden_exact_dobs,
@@ -6016,8 +6026,8 @@ def export_gedcoms(
     share_ged = share_out or (out_dir / "shareable" / f"{slug}-redacted.ged")
     share_ged.parent.mkdir(parents=True, exist_ok=True)
 
-    # Owner GEDCOM 7.0 directly via official CLI (skip when caller passes share_out only)
-    if owner_out is None or owner_out != Path(os.devnull):
+    # Owner GEDCOM 7.0 directly via official CLI (skip when caller passes os.devnull OR when family/tree.json is absent)
+    if (owner_out is None or owner_out != Path(os.devnull)) and (archive / "family" / "tree.json").exists():
         subprocess.run(
             [str(gedcom_bin), "export-gedcom", "--archive", str(archive), "--format", "7.0", "--out", str(owner_ged)],
             check=True,

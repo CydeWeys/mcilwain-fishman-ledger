@@ -400,6 +400,11 @@ code{{font-size:.82em;background:rgba(255,255,255,.06);padding:1px 5px;border-ra
       <p>Full Epistemic Schema v2 playbook, blind verification workflow, multi-script research rules, and curated archive directory.</p>
       <span class="cta">Read methodology →</span>
     </a>
+    <a class="card" href="docs/private-archive-guide.md">
+      <h3>Reuse Guide (Private Archive)</h3>
+      <p>Complete directory layout, <code>.gitignore</code> boundary, and JSON/Markdown schemas for running your own private archive and zero-token public export.</p>
+      <span class="cta">Read setup guide →</span>
+    </a>
     {gallery_card}
   </section>
 
@@ -444,7 +449,7 @@ def _render_readme(
 
 - **GitHub Pages hub & deliverables:** `index.html`, interactive 3-tab `family-tree.html` (Pedigree DAG, Fan Chart, top-down Family Graph), `pedigree-tree-print.svg`, `fan-chart-print.svg`, `evidence-dossier.md`, and validated `{slug}.ged` (GEDCOM 7.0).
 - **Redacted structured data (`data/`):** `tree.json`, `sources.json`, `hypotheses.json`, `disambiguations.json`, `search-coverage.json`, and `archive.config.json`.
-- **Methodology & agent playbooks:** `AGENTS.md`, `docs/research-methodology.md`, `docs/archive-directory.md`, and `.agents/skills/export-public/SKILL.md` (zero private rules included).
+- **Methodology & agent playbooks:** `AGENTS.md`, `docs/research-methodology.md`, `docs/archive-directory.md`, `docs/private-archive-guide.md`, and `.agents/skills/export-public/SKILL.md` (zero private rules included).
 - **Generalized scripts (`tools/`):** `build_deliverables.py`, `export_public.py`, `fs_trickle.py`, `test_fs_trickle.py`, and `project/redaction-rules.example.json` (generic schema template).
 
 ## Privacy & Automated Zero-Leak Gate
@@ -461,7 +466,7 @@ This public repository is generated **one-way** from a separate private archive 
 python3 tools/build_deliverables.py --archive . --out ./out
 ```
 
-To adapt the zero-token public export workflow for your own archive, copy `project/redaction-rules.example.json` to `project/redaction-rules.json`, customize your rules, and follow `.agents/skills/export-public/SKILL.md`.
+To adapt the zero-token public export workflow for your own archive, see [docs/private-archive-guide.md](docs/private-archive-guide.md) (private repo layout &amp; canonical JSON/Markdown schemas), copy `project/redaction-rules.example.json` to `project/redaction-rules.json`, customize your rules, and follow `.agents/skills/export-public/SKILL.md`.
 
 ## License & Acknowledgments
 
@@ -652,6 +657,7 @@ def _verify_staged_export(
         "LICENSE-CC-BY-4.0",
         "docs/research-methodology.md",
         "docs/archive-directory.md",
+        "docs/private-archive-guide.md",
         ".agents/skills/export-public/SKILL.md",
         "project/redaction-rules.example.json",
         "tools/build_deliverables.py",
@@ -770,13 +776,13 @@ def main(argv: list[str] | None = None) -> int:
         json.dumps({"updated": redacted_data["sources_updated"], "sources": redacted_data["sources"]}, ensure_ascii=False, indent=2) + "\n",
     )
     bd.write_text(data_dir / "hypotheses.json", json.dumps({"hypotheses": redacted_data["hypotheses"]}, ensure_ascii=False, indent=2) + "\n")
-    bd.write_text(data_dir / "disambiguations.json", json.dumps({"disambiguations": redacted_data["disambiguations"]}, ensure_ascii=False, indent=2) + "\n")
+    bd.write_text(data_dir / "disambiguations.json", json.dumps({"entries": redacted_data["disambiguations"]}, ensure_ascii=False, indent=2) + "\n")
     bd.write_text(data_dir / "search-coverage.json", json.dumps({"entries": redacted_data["coverage"]}, ensure_ascii=False, indent=2) + "\n")
     bd.write_text(data_dir / "archive.config.json", json.dumps(redacted_data["config"], ensure_ascii=False, indent=2) + "\n")
 
     # 4. Scrubbed documentation & generic skill
     scrub_report: dict[str, list[tuple[str, int]]] = {}
-    for rel_doc in ("AGENTS.md", "docs/research-methodology.md", "docs/archive-directory.md"):
+    for rel_doc in ("AGENTS.md", "docs/research-methodology.md", "docs/archive-directory.md", "docs/private-archive-guide.md"):
         src_doc = archive / rel_doc
         if src_doc.exists():
             cleaned, stats = _scrub_doc_text(src_doc.read_text(encoding="utf-8"), rules)

@@ -5,6 +5,7 @@ This private family archive is powered by `genealogy-harness` (CLI: `genealogy`)
 See also:
 - [docs/research-methodology.md](docs/research-methodology.md) — full operational playbook (Epistemic Schema v2, weakest-link prioritization, blind verification, sibling sweeps, surname/language reverse-engineering, 3-tier lookup queue, bulk-scan offloading, and dual-edition privacy)
 - [docs/archive-directory.md](docs/archive-directory.md) — free vs. paid, CLI/API vs. browser-only archive directory and `robots.txt` manners across US, Polish/Russian-Empire Ashkenazi, and Ulster/Scotch-Irish/English repositories (incorporating curated net-new entries and upstream attributions from `danmunz/genealogy-sources-by-country.json`)
+- [docs/private-archive-guide.md](docs/private-archive-guide.md) — private repository layout, `.gitignore` boundary, canonical JSON/Markdown schemas, and quickstart for reusing this workflow with `tools/build_deliverables.py` and `tools/export_public.py`
 
 ## Day-0 Intake (Prompt, GEDCOM, or Oral-History Recording)
 If the user begins with a free-form story, family memory, or interview transcript:
