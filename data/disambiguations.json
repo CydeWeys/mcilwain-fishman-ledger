@@ -1,0 +1,2323 @@
+{
+  "disambiguations": [
+    {
+      "id": "DIS-001",
+      "namesake_name": "Samuel Fishman",
+      "locality": "Detroit, Wayne County, Michigan",
+      "years": "c. 1892-1950+",
+      "distinct_from_person_ids": [
+        "samuelFishman"
+      ],
+      "proven_identity": "1950 US Federal Census, Detroit, Wayne Co., MI, ED 85-792, Sheet 2, Line 3: Samuel Fishman, lodger in Sophie Pazner household, white male, age 58, divorced, born in Europe, plumber (building construction).",
+      "reason_excluded": "Born c. 1892 in Europe (more than 31 years older than focal ancestor), divorced lodger, plumber; visually verified on original NARA 1950 Census sheet.",
+      "source_ids": [
+        "S11"
+      ],
+      "run_id": "wave1-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-002",
+      "namesake_name": "Samuel Fishman",
+      "locality": "Detroit, Wayne County, Michigan",
+      "years": "c. 1907-1950+",
+      "distinct_from_person_ids": [
+        "samuelFishman"
+      ],
+      "proven_identity": "1950 US Federal Census, Detroit, Wayne Co., MI, ED 85-952, Sheet 72, Line 18: Samuel Fishman, head, age 43, married, born in Ohio, proprietor (scrap metal firm), with wife Evelyn (37, b. NY) and daughters Linda (10, MI) and Suzanne C. (6, MI).",
+      "reason_excluded": "Born c. 1907 in Ohio (16-17 years older), scrap metal proprietor, different wife (Evelyn) and children; visually verified on original NARA 1950 Census sheet.",
+      "source_ids": [
+        "S11"
+      ],
+      "run_id": "wave1-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-003",
+      "namesake_name": "Samuel Fishman",
+      "locality": "Detroit, Wayne County, Michigan",
+      "years": "c. 1904-1950+",
+      "distinct_from_person_ids": [
+        "samuelFishman"
+      ],
+      "proven_identity": "1950 US Federal Census, Detroit, Wayne Co., MI, ED 85-1411, Sheet 24, Line 15: Samuel Fishman, head, age 46, married, born in Russia (naturalized), proprietor (residential painter), with wife Esther (40, b. MI). Also explains the April 5, 1946 Detroit Jewish News (p. 6) listing for Samuel Fishman on the painters & decorators executive committee.",
+      "reason_excluded": "Born c. 1904 in Russia (19-20 years older), residential painter, different wife (Esther); visually verified on original NARA 1950 Census sheet.",
+      "source_ids": [
+        "S11"
+      ],
+      "run_id": "wave1-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-004",
+      "namesake_name": "Samuel Fishman",
+      "locality": "Detroit, Wayne County, Michigan",
+      "years": "c. 1907-1950+",
+      "distinct_from_person_ids": [
+        "samuelFishman"
+      ],
+      "proven_identity": "1950 US Federal Census, Detroit, Wayne Co., MI, ED 85-1176, Sheet 6, Line 27: Samuel Fishman, head, age 43, married, born in New York, salesman (auto parts), with wife Rose (40, b. CT) and children Sherwin R. (18, MI) and Phyllis S. (12, MI).",
+      "reason_excluded": "Born c. 1907 in New York (16-17 years older), auto parts salesman, different wife (Rose) and children; visually verified on original NARA 1950 Census sheet.",
+      "source_ids": [
+        "S11"
+      ],
+      "run_id": "wave1-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-005",
+      "namesake_name": "Samuel Fishman",
+      "locality": "Bay City, Bay County, Michigan",
+      "years": "c. 1878-1950+",
+      "distinct_from_person_ids": [
+        "samuelFishman"
+      ],
+      "proven_identity": "1950 US Federal Census, Bay City, Bay Co., MI, ED 9-32, Sheet 10, Line 19: Samuel Fishman, lodger, white male, age 72, never married, born in Michigan, manager (grocery store).",
+      "reason_excluded": "Born c. 1878 in Michigan (45+ years older), never married; visually verified on original NARA 1950 Census sheet.",
+      "source_ids": [
+        "S11"
+      ],
+      "run_id": "wave1-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-006",
+      "namesake_name": "Samuel Fishman",
+      "locality": "Philadelphia, Pennsylvania & Brooklyn, New York",
+      "years": "1888-1955",
+      "distinct_from_person_ids": [
+        "samuelFishman"
+      ],
+      "proven_identity": "Samuel Fishman (1888-1955), married Jennie Biederman on Feb 10, 1914 in Philadelphia, PA; children Raymond, Beatrice, and Rosalie; resided in Philadelphia and Brooklyn (FamilySearch 947P-NL2).",
+      "reason_excluded": "Earlier generation (born 1888 vs 1923/1924), married Jennie Biederman in 1914. Note: cannot be ruled in as our Samuel's father without primary evidence, as listed children are Raymond, Beatrice, and Rosalie.",
+      "run_id": "wave1-fishman",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-007",
+      "namesake_name": "Samuel 'Mickey' Fishman",
+      "locality": "Montreal, Quebec, Canada",
+      "years": "1922-1994",
+      "distinct_from_person_ids": [
+        "samuelFishman"
+      ],
+      "proven_identity": "Born April 13, 1922 in Montreal, Quebec, son of Harry (Mordechai Tzvi) and Annie Marie (Bauman) Fishman; married Pauline Feldman; died June 1994 (Geni).",
+      "reason_excluded": "Born in Montreal, Canada, married Pauline Feldman, died 1994 (focal ancestor died Nov 27, 1986, married Doris Elkins).",
+      "run_id": "wave1-fishman",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-008",
+      "namesake_name": "Samuel Fishman (Philadelphia attorney) & Rabbi Samuel Fishman (Washington, D.C.)",
+      "locality": "Philadelphia, Pennsylvania & Washington, D.C.",
+      "years": "late 20th-21st c.",
+      "distinct_from_person_ids": [
+        "samuelFishman"
+      ],
+      "proven_identity": "Contemporary unrelated namesakes surfacing in Philadelphia/DC web searches: Samuel Fishman, Esq. (Law Offices of Samuel Fishman / Chermol & Fishman, LLC, Philadelphia), Rabbi Samuel Fishman (Jewish Campus Activities Board, Washington, D.C.), and USHMM historian Samuel Fishman.",
+      "reason_excluded": "Living/later-generation unrelated individuals sharing Philadelphia, Washington D.C., or Polish-Jewish history keywords.",
+      "run_id": "wave1-fishman",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-009",
+      "namesake_name": "Samuel Elkin / Elkins (1878/1879-1929) and his second wife Sarah Elkin",
+      "locality": "Mount Clemens, Macomb County, Michigan, USA",
+      "years": "1878-1932",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins"
+      ],
+      "proven_identity": "Prominent Mount Clemens kosher hotelier (Elkin's Hotel at 33-37-41 S. Gratiot Ave. and Olympia Hotel & Bath House at 68-84 Cass Ave.; early president of Congregation Beth Tephilath Moses). Born Oct 19, 1879 (WWI draft card: Oct 16, 1878) in Grodno, Russia, son of Nachman and Rose Elkins (Prominent Jews of America 1918, p. 65). First wife Ethel/Etta Adelman died Aug 1916 (Probate #9129); second wife named Sarah Elkin appears on Samuel's 1918 WWI draft card and in 1922-1932 Mount Clemens City Directories at 33-37-41 S. Gratiot and 68-84 Cass. Samuel died Sep 1929, age 53 (Probate #14000), buried Beth Tephilath Moses Cemetery.",
+      "reason_excluded": "Completely separate Mount Clemens household living simultaneously with Phillip and Sarah Elkins (who resided at 56 Floral, 122 South Ave., 53 Church, and 102 S. Walnut and worked in scrap iron/junk dealing). Critical disambiguation because BOTH couples had a wife named Sarah Elkin(s) in Mount Clemens in 1926-1932; possible collateral kinship between Samuel and Phillip is tracked separately as an untested hypothesis.",
+      "source_ids": [
+        "S23",
+        "S15",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "run_id": "wave1-elkins",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-010",
+      "namesake_name": "Louis Elkin (1873-1932)",
+      "locality": "Mount Clemens, Macomb County, Michigan, USA",
+      "years": "1873-1932",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "Born June 27, 1873, son of Daniel Elkin and Mary Lappen; married Eliza Witkin in Springfield, MA on Aug 3, 1897 (FamilySearch GMBH-SQH); worked at Hotel Elkin / Olympia Hotel (1926-1932 Mount Clemens City Directories); died Aug 24, 1932, age 58 (MCDL Aug 25, 1932), buried Beth Tephilath Moses Cemetery alongside daughter Mary Elkin (1898-1952, GMBK-C3R).",
+      "reason_excluded": "Distinct Mount Clemens hotel-associated Elkin household (~13 years older than Phillip Elkins, different parents Daniel Elkin & Mary Lappen, different residential addresses at 33-41 S. Gratiot / 68-84 Cass / 38 Hubbard).",
+      "source_ids": [
+        "S15",
+        "S17",
+        "S19"
+      ],
+      "run_id": "wave1-elkins",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-011",
+      "namesake_name": "Nachmin / Nachmen Elkin (c. 1854-1921)",
+      "locality": "Mount Clemens, Macomb County, Michigan, USA",
+      "years": "c. 1854-1921",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "Died July 1921, age 67 (Mount Clemens Daily Leader July 16, 1921, p. 1), buried Beth Tephilath Moses Cemetery. Identified as Nachman Elkins of Grodno, Russia, father of hotelkeeper Samuel Elkins, in Prominent Jews of America (1918, p. 65).",
+      "reason_excluded": "Earlier generation (born c. 1854) and documented father of hotelier Samuel Elkins; must NOT be conflated as proven father of Phillip Elkins without primary vital/naturalization proof (tracked strictly as an untested hypothesis).",
+      "source_ids": [
+        "S23",
+        "S17",
+        "S19"
+      ],
+      "run_id": "wave1-elkins",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-012",
+      "namesake_name": "Jack Elkins and Sadie Elkins (Beth Tephilath Moses Cemetery Burial Rec VF)",
+      "locality": "Mount Clemens, Macomb County, Michigan, USA",
+      "years": "20th century",
+      "distinct_from_person_ids": [
+        "sadieElkins",
+        "harryElkins"
+      ],
+      "proven_identity": "Two entries ('Elkins, Jack' and 'Elkins, Sadie') listed alongside 'Elkins, Phillip' and 'Elkins, Sarah' in Mount Clemens Public Library's Beth Tephilath Moses Cemetery Burial Rec VF index (dates not shown in index).",
+      "reason_excluded": "Burial entry 'Elkins, Sadie' at Beth Tephilath Moses is definitively distinct from Doris's twin sister Sadie Elkins Bialock (1923-2023), who was interred May 10, 2023 at Beth El Memorial Park, Livonia, MI. Neither Jack nor Sadie Elkins can be attached to Phillip & Sarah's household without inspecting the original vertical-file dates and death records.",
+      "source_ids": [
+        "S19",
+        "S20"
+      ],
+      "run_id": "wave1-elkins",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-013",
+      "namesake_name": "Philip Duncan Elkins (1809-1897, VA/WV) & F. Phillip Elkin / Sarah H. Elkin (1963-1967, MI)",
+      "locality": "Virginia / West Virginia; Michigan, USA",
+      "years": "1800-1967",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins"
+      ],
+      "proven_identity": "Two unrelated namesakes surfacing in web searches for 'Philip/Phillip Elkin(s)' + 'Sarah': (1) Philip Elkins who married Sarah McCormick in Fauquier Co., VA in 1800 / Philip Duncan Elkins (1809-1897); (2) F. Phillip Elkin & Sarah H. Elkin married Dec 21, 1963 and separated Dec 3, 1967 in a Michigan divorce record.",
+      "reason_excluded": "Wrong century/region (1800s Virginia) and wrong marriage era (1963 marriage, 11 years after our Phillip Elkins died in September 1952).",
+      "source_ids": [],
+      "run_id": "wave1-elkins",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-014",
+      "namesake_name": "Lois Rapp McIlwain",
+      "locality": "Malvern / White Horse Village, Pennsylvania, USA",
+      "years": "c. 1929–2015",
+      "distinct_from_person_ids": [
+        "loisEleanorMcglamery"
+      ],
+      "proven_identity": "Wife of William A. McIlwain; died 26 May 2015 age 86, formerly of Malvern, PA (Daily Local News / Legacy.com obituary id=37605364).",
+      "reason_excluded": "Different maiden name (Rapp vs McGlamery), different spouse (William A. McIlwain vs Col. Robert Alexander McIlwain), different death date (2015-05-26 vs 2011-02-20), and different residence (PA vs Columbia, SC / ANC).",
+      "run_id": "wave1-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-015",
+      "namesake_name": "Roxey Bernice McGlamery",
+      "locality": "Marion, Smyth County, Virginia, USA",
+      "years": "1892–1950",
+      "distinct_from_person_ids": [
+        "berniceMaryGardner1898"
+      ],
+      "proven_identity": "Daughter in Virginia McGlamery branch who married Avery Hampton Severt; died 1950 in Marion, VA.",
+      "reason_excluded": "Different birth/death dates (1892–1950 vs 1898-10-13 – 1953-12-11), different husband (Avery Hampton Severt vs Walter Gaford McGlamery), and Virginia vs Nebraska/Oklahoma provenance.",
+      "run_id": "wave1-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-016",
+      "namesake_name": "Bernice Gardner, R.N.",
+      "locality": "Philadelphia, Pennsylvania, USA (F.A. Davis Co. nursing author)",
+      "years": "fl. 1936–1965",
+      "distinct_from_person_ids": [
+        "berniceMaryGardner1898"
+      ],
+      "proven_identity": "Registered nurse and co-author with Dr. Henry L. Woodward of the textbook 'Obstetric Management and Nursing' (1930s–1960s).",
+      "reason_excluded": "False-positive search collision triggered by co-author surname 'Woodward' matching Woodward County, OK; textbook co-author was active professionally in nursing publishing into the 1960s, whereas Bernice Mary (Gardner) McGlamery was a Mooreland, OK U.S. Post Office clerk who died 11 Dec 1953.",
+      "run_id": "wave1-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-017",
+      "namesake_name": "Prof. William H. Gardner",
+      "locality": "University Place / Lincoln, Lancaster County, Nebraska, USA",
+      "years": "1855–1939",
+      "distinct_from_person_ids": [
+        "berniceMaryGardner1898"
+      ],
+      "proven_identity": "Prominent Nebraska school superintendent (b. 19 Jul 1855 Lee Center, IL; d. 3 Oct 1939 Lincoln, NE), builder of the 1910 William H. Gardner House at 4903 Leighton Ave., Lincoln, NE.",
+      "reason_excluded": "Search engines conflated this Lincoln, NE educator (1855–1939) with William H. Gardner (1867–1959) buried in Mooreland Cemetery, Woodward County, OK. Distinct man who died in Nebraska in 1939, 20 years before the Mooreland Cemetery William H. Gardner.",
+      "run_id": "wave1-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-018",
+      "namesake_name": "Mary Strain (erroneous attribution as wife of Rev. Moses Curtis)",
+      "locality": "McDowell / Burke County, North Carolina, USA",
+      "years": "1782–1864",
+      "distinct_from_person_ids": [
+        "maryAllison1782"
+      ],
+      "proven_identity": "Misattributed maiden surname in older genealogical compilations (including Marty Grant F11010) for Mary Allison (1782–1864), wife of Rev. Moses Curtis.",
+      "reason_excluded": "Summer Term 1848 McDowell County, NC Petition for Dower of Thomas Allison Sr.'s estate explicitly names 'Moses Curtis & wife Mary' as heirs-at-law, establishing that Moses Curtis's wife was Mary Allison (daughter of Thomas Allison Sr. & Cassandra Bird), not Mary Strain.",
+      "run_id": "wave1-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-019",
+      "namesake_name": "Elizabeth (Allison) Sansbury (daughter of Charles Allison & Barbara Moore)",
+      "locality": "Frederick / Montgomery County, Maryland, USA",
+      "years": "b. 1743-09-22, fl. 1781",
+      "distinct_from_person_ids": [
+        "elizabethAllison1743"
+      ],
+      "proven_identity": "Daughter of Charles Allison (~1728–~1800) and Barbara Moore (~1729–~1795), born 22 Sep 1743 in Frederick Co., MD, who married Thomas Sansbury (proven by 12 Mar 1781 Montgomery Co., MD estate bond cited on willbraffitt.org/roots/ps02/ps02_306.html).",
+      "reason_excluded": "The 12 Mar 1781 Montgomery County, MD bond of Charles Allison's siblings/heirs names 'Thomas Sansbury, Elizabeth Sansbury, wife of the afd Thomas Sansbury', proving Charles Allison & Barbara Moore's daughter Elizabeth was NOT the Elizabeth Allison who married Benjamin Bird (parents of Cassandra Bird, b. 1760).",
+      "run_id": "wave1-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-020",
+      "namesake_name": "Robert Heyburn McIlwain (O64099)",
+      "locality": "California / West Point, New York",
+      "years": "1927-2008",
+      "distinct_from_person_ids": [
+        "robertAlexanderMcilwain"
+      ],
+      "proven_identity": "1956 Official U.S. Army Register (O64099): born 1927-11-12 California, USMA Class of 1951, Capt. U.S. Army; died 2008-11-04, buried U.S. Military Academy West Point Cemetery (VA VLM).",
+      "reason_excluded": "Born 7 years later in California (1927 vs 1920), USMA graduate (vs Oklahoma A&M / OCS), different service number (O64099 vs O55346), buried at West Point rather than Arlington.",
+      "source_ids": [
+        "S50"
+      ],
+      "run_id": "wave1-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-021",
+      "namesake_name": "Robert E. McIlvain (PFC, US Army, Arlington National Cemetery)",
+      "locality": "Arlington, Virginia",
+      "years": "1920-1982",
+      "distinct_from_person_ids": [
+        "robertAlexanderMcilwain"
+      ],
+      "proven_identity": "VA Veterans Legacy Memorial: Robert E. McIlvain, born 1920-12-27, died 1982-11-18, PFC U.S. Army, buried Arlington National Cemetery.",
+      "reason_excluded": "Different middle initial/surname spelling (E. McIlvain), born 12 days later (Dec 27 vs Dec 15, 1920), died 1982 (vs 2018), PFC (vs Colonel).",
+      "source_ids": [
+        "S49",
+        "S24"
+      ],
+      "run_id": "wave1-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-022",
+      "namesake_name": "Charles Lavertte McIlwain",
+      "locality": "Forrest & Perry Counties, Mississippi",
+      "years": "1879-1955",
+      "distinct_from_person_ids": [
+        "charlesDavidMcilwain1886"
+      ],
+      "proven_identity": "Born c. 1879 in Mississippi, married Octavia Hays (1885-1923), died 1955 in Forrest/Perry County, MS (WikiTree McIlwain-106 / MSGenWeb Forrest Co.; 1950 Census Perry Co. MS shows son/relative Charles & Grace McIlwain).",
+      "reason_excluded": "Born ~7 years earlier (1879), married Octavia Hays, remained in Forrest/Perry Co., MS and died 1955 (vs our Charles David McIlwain who married Lutie Louise Murdock, lived in Rutherford TN and Drumright OK, and died 1979-12-23 in Creek Co., OK).",
+      "source_ids": [
+        "S51",
+        "S53"
+      ],
+      "run_id": "wave1-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-023",
+      "namesake_name": "Charles H. McIlwain (Kiowa County, Oklahoma) & Charles Howard McIlwain (Harvard Historian)",
+      "locality": "Dill Township, Kiowa County, Oklahoma; Saltsburg, PA / Cambridge, MA",
+      "years": "1857-1968",
+      "distinct_from_person_ids": [
+        "charlesDavidMcilwain1886"
+      ],
+      "proven_identity": "Two distinct namesakes: (1) Charles H. McIlwain (b. c. 1857/1870, m. Sarah Maude Miller, enumerated 1910 Census Dill Twp., Kiowa Co., OK); (2) Prof. Charles Howard McIlwain (1871-1968, b. Saltsburg PA, Harvard Pulitzer-winning historian).",
+      "reason_excluded": "Earlier generations, different middle names, different spouses, and different counties/states from Charles David McIlwain of Drumright, Creek Co., OK (d. 1979-12-23).",
+      "source_ids": [
+        "S51",
+        "S53"
+      ],
+      "run_id": "wave1-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-024",
+      "namesake_name": "Charles David McIlwain (1939-2004, Kiski Township, PA) & Prof. Charlton D. McIlwain (NYU)",
+      "locality": "Kiski Township, Pennsylvania; New York, NY",
+      "years": "1939-present",
+      "distinct_from_person_ids": [
+        "charlesDavidMcilwain1886"
+      ],
+      "proven_identity": "Later-generation namesakes: Charles David McIlwain (1939-2004, Kiski Twp., PA, US Army veteran) and Prof. Charlton D. McIlwain (living NYU scholar).",
+      "reason_excluded": "Born 50+ years later in unrelated branches; distinct from Charles David McIlwain of Drumright, OK (d. 1979-12-23).",
+      "source_ids": [
+        "S53"
+      ],
+      "run_id": "wave1-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-025",
+      "namesake_name": "Dorothy Mae McIlwain (b. 1918-12-09, Creek County, OK)",
+      "locality": "Tiger Township / Drumright, Creek County, Oklahoma",
+      "years": "1918-2010",
+      "distinct_from_person_ids": [
+        "maryRuthMcilwain1917",
+        "rebeccaCarolynMcilwain1926"
+      ],
+      "proven_identity": "Born 1918-12-09 in Creek County, OK (OK2Explore) to William Clyde McIlwain (1882-1964) and Clella D. Lane (1898-1924) — first cousin (niece of Charles David McIlwain), NOT a daughter of Charles David & Lutie Louise McIlwain.",
+      "reason_excluded": "Initially surfaced in Creek County OK2Explore births right beside Rebecca Carolyn McIlwain (1926-08-17); disambiguated via FamilySearch (GQL3-5C7) and Ordway Ch. 35 p. 691 as daughter of uncle William Clyde McIlwain & Clella Lane.",
+      "source_ids": [
+        "S53",
+        "S65"
+      ],
+      "run_id": "wave1-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-026",
+      "namesake_name": "Thomas Allison of Garston, Lancashire (1659 indentured servant)",
+      "locality": "Potomac River, Virginia / Garston, Lancashire, England",
+      "years": "fl. 1659",
+      "distinct_from_person_ids": [
+        "thomasAllanson1638"
+      ],
+      "proven_identity": "Son of Thomas Allison of 'Gaston [Garston] in the County of Lancaster husbandman', bound by indenture on 8 Aug 1659 for seven years to planter Richard Smyth of Potomac, Virginia (Archives of Maryland Vol. 41, p. 386).",
+      "reason_excluded": "Cannot be the same man as Thomas Allanson, London merchant and Charles County gentleman who patented 1,000-acre Christian Temple Manor in September 1659 (one month after the Garston servant signed a seven-year indenture).",
+      "run_id": "wave2-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-027",
+      "namesake_name": "Thomas Allison (bap. 6 Oct 1639 St. Giles Cripplegate) & Thomas Allanson (minor in Elizabeth Smythe's 1646 will)",
+      "locality": "London / Westminster, England",
+      "years": "fl. 1633–1646",
+      "distinct_from_person_ids": [
+        "thomasAllanson1638"
+      ],
+      "proven_identity": "Distinct London Allanson/Allison youths: (1) Thomas s/o Thomas Allison, carpenter, bap. 6 Oct 1639 St. Giles Cripplegate (would be only age 20 in Apr 1660 & age 22 in Sep 1662); (2) minor grandson Thomas Allanson in widow Elizabeth Smythe's 20 Nov 1646 will (could not be father of the 1639 infant).",
+      "reason_excluded": "Three consistent primary-derivative ages for our Thomas Allanson (age ~22 on 17 Apr 1660, Archives of Maryland Vol. 53 p. 70; age ~24 on 4 Mar 1661/2; age ~24 on 16 Sep 1662, Harleian Vol. 33 p. 45) place his birth ca. 1637–1638, two years earlier than the 1639 Cripplegate baptism.",
+      "run_id": "wave2-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-028",
+      "namesake_name": "Susanna Belaine / 'Lees Amalie Belaine' (erroneous attribution as wife of John Posey Sr.)",
+      "locality": "Charles County, Maryland, USA",
+      "years": "1650–1690",
+      "distinct_from_person_ids": [
+        "susannaPosey1650"
+      ],
+      "proven_identity": "Misinterpretation of 1676 Charles Co. guardianship record calling John Posey 'Brother-in-Law' [half-brother] of Nicholas Belaine, compounded by a paleographic misreading of handwritten 'Susannah' as 'Lees Amalie'.",
+      "reason_excluded": "John Bolayn/Belaine's 1663 will (MD Calendar of Wills Vol. I p. 28) and 1669–1680 Charles Co. estate receipts prove John Belaine had only two children (Nicholas & Grace) — half-siblings of John Posey via mother Elizabeth — and no daughter Susanna.",
+      "run_id": "wave2-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-029",
+      "namesake_name": "Marteyn Poschet of Voyaux, Cambrai, France (alleged French noble father of Francis Posey)",
+      "locality": "Cambrai, France / London",
+      "years": "fl. 1600s",
+      "distinct_from_person_ids": [
+        "francisPosey1619"
+      ],
+      "proven_identity": "Fabricated 18th-century nobility pedigree linked to the surname Poschet with zero documentary connection to Francis Posey.",
+      "reason_excluded": "Primary London Bridewell (19 Jul 1628), Virginia patent (1637), and Maryland court records (Archives of Maryland Vol. 10 pp. 320, 382) consistently record an English youth 'Francis Posey' with no Poschet usage or French origin.",
+      "run_id": "wave2-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-030",
+      "namesake_name": "Sir Edward Gresham & Sir Thomas Gresham of Titsey, Surrey (erroneous gentry parentage of John Gresham)",
+      "locality": "Titsey, Surrey, England",
+      "years": "d. 1632–1647",
+      "distinct_from_person_ids": [
+        "johnGresham1613"
+      ],
+      "proven_identity": "English gentry family whose pedigree footnote ('John and Edward were his second and third sons') referred to Sir John (d. 1643) and Sir Edward of Titsey, not to Virginia/Maryland planter John Gresham.",
+      "reason_excluded": "Pedigree misreading refuted by Gresham Any Way You Spell It (Jan 2001) and Fredric Z. Saunders (gresham.html); parentage of Kent Island / Northumberland Co., VA immigrant John Gresham remains unknown.",
+      "run_id": "wave2-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-031",
+      "namesake_name": "Justinian Tennison Jr. (son of John Tennison, d. May 1699 St. Mary's Co., MD)",
+      "locality": "St. Mary's County, Maryland, USA",
+      "years": "d. ca. May 1699",
+      "distinct_from_person_ids": [
+        "justinianTennison1629"
+      ],
+      "proven_identity": "Nephew of Justinian Tennison Sr. (son of elder brother John Tennison); married Elizabeth Shanks, who posted administration bond in St. Mary's County in May 1699 (MD Test. Proc. 17:293).",
+      "reason_excluded": "Died intestate in St. Mary's County leaving widow Elizabeth, whereas our Justinian Tennison died testate in Charles County (will 23 Jan – 8 Jul 1699, MD Calendar of Wills Vol. II p. 176, Liber 6:251) leaving executrix widow Katherine Gresham.",
+      "run_id": "wave2-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-032",
+      "namesake_name": "Jane (McGlamery) Logan (daughter of Jesse McGlamery & Nancy Ann Roper, wife of Joseph Logan)",
+      "locality": "Rutherford / Cleveland County, North Carolina, USA",
+      "years": "1791/5–1860/70",
+      "distinct_from_person_ids": [
+        "milesAsburyMcglamery1836"
+      ],
+      "proven_identity": "Eldest child of Jesse McGlamery & Nancy Ann Roper (Apr 1809 guardianship); married Joseph Logan (1787–1860) and enumerated in Cleveland County, NC in 1850 (age 55) and 1860 (age 68), dying there 1860–1870 (logan-family.org F1.html & F3.html).",
+      "reason_excluded": "Refutes FamilySearch user-tree inversion claiming Miles Asbury McGlamery's mother was 'Jane Jenny Logan' married to 'Pruett McGlamery'. Jane (McGlamery) Logan lived in Cleveland Co., NC in 1860 (age 68) at the exact same time Jane McGlamory (age 55, b. ~1805) lived in Miles Asbury McGlamery's 1860 Union County, GA household.",
+      "run_id": "wave2-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-033",
+      "namesake_name": "Alma McGlamery (b. 1930-10-15, Muskogee County, OK)",
+      "locality": "Muskogee County, Oklahoma, USA",
+      "years": "b. 1930-10-15",
+      "distinct_from_person_ids": [
+        "rogerMarionMcglamery1930"
+      ],
+      "proven_identity": "Female infant Alma McGlamery born 15 Oct 1930 in Muskogee County, OK (sole 1930 Oklahoma 'McGlamery' civil birth registration in OK2Explore).",
+      "reason_excluded": "Different sex (F vs M), different birth date (15 Oct 1930 vs May 1930), and eastern Oklahoma (Muskogee Co.) vs Woodward Co. / Webster Co., MO provenance; confirms Roger Marion McGlamery has no 1930 Oklahoma birth entry in OK2Explore.",
+      "run_id": "wave2-mcglamery",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-034",
+      "namesake_name": "Harry Fishman & Betty Fishman (Workmen's Circle)",
+      "locality": "Mount Hebron Cemetery, Flushing, Queens, New York",
+      "years": "c. 1882-1953 / c. 1887-1965",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Mount Hebron Cemetery interments #103681 (Harry Fishman, d. 7/6/1953, age 71, Workmen's Circle, Block 113-2-7-3-32) and #141465 (Betty Fishman, d. 7/25/1965, age 78, Workmen's Circle, Block 113-2-7-3-33).",
+      "reason_excluded": "Despite matching Workmen's Circle labor affiliation, Harry's age 71 in 1953 implies birth c. 1882 (~13 years older than our Harry age 55 in April 1950) and adjacent wife Betty (age 78 in 1965 -> b. c. 1887) is ~15 years older than our Yetta (age 48 in April 1950).",
+      "source_ids": [
+        "S87"
+      ],
+      "run_id": "wave2-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-035",
+      "namesake_name": "Harry Fishman & Yetta Fishman (multiple NYC/LI Jewish cemetery pairs)",
+      "locality": "Queens & Long Island, New York",
+      "years": "1868-2000",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Mount Hebron Yetta Fishman (#156844, d. 1/2/1971 age 86, 1st Ostrowzer, beside Jacob Fishman; #193528, d. 12/4/1987 age 80, Wishnewitz Bros; #33371, d. 7/13/1930 age 62); New Montefiore Harry (d. 6/30/1980 age 92 -> b. ~1888) & Yetta (d. 3/23/1980 age 86 -> b. ~1894, Div L Blk 12), Yetta (d. 12/15/1990 age 88, beside Louis Fishman), Harry (d. 7/22/1974 age 75, beside Lillian), Yetta (d. 1/10/2000 age 93, beside Abraham); Montefiore Harry (d. 2/3/1967 age 68, beside Julia), Yetta (d. 12/3/2000 age 101, beside Samuel & Rose).",
+      "reason_excluded": "Each entry was verified directly against cemetery age and adjacent-grave spouse records and excluded due to incompatible birth year (6-15+ years off) or a different adjacent spouse (Jacob, Louis, Lillian, Abraham, Julia, Samuel).",
+      "source_ids": [
+        "S87"
+      ],
+      "run_id": "wave2-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-036",
+      "namesake_name": "Harry Fishman (1950 Census NYC namesakes & 1903/1882 biographical profiles)",
+      "locality": "Brooklyn & Manhattan, NY; Philadelphia, PA",
+      "years": "c. 1882-1950+",
+      "distinct_from_person_ids": [
+        "harryFishman1895"
+      ],
+      "proven_identity": "(1) 1950 Census Kings Co. ED 24-2147 Harry Fishman (age 43, never-married postal carrier, visually inspected); (2) 1950 Census Manhattan ED 31-995 Harry Fishman (wife Ester, children David & Jerome); (3) Harry Fishman b. Dec 12, 1903 Russia, Manhattan clothing store owner m. Naomi 'Nettie' Mines 1938; (4) Harry Fischman b. ~1882 Hungary m. Henrietta Mass, Philadelphia 1930.",
+      "reason_excluded": "Each namesake contradicts our locked Harry & Yetta Fishman (Bronx ED 3-812: Harry age 55 b. Russia, wife Yetta age 48 b. Poland) on age, birthplace, occupation, spouse, or children.",
+      "source_ids": [
+        "S87"
+      ],
+      "run_id": "wave2-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-037",
+      "namesake_name": "Dr. Bernard Lieber (1925-2023)",
+      "locality": "Flushing, Queens & Jericho, New York",
+      "years": "1925-2023",
+      "distinct_from_person_ids": [
+        "bernardLieber1920"
+      ],
+      "proven_identity": "Dr. Bernard Lieber, born July 15, 1925 in Jamaica, Queens, WWII combat veteran, Flushing dentist, died May 4, 2023 age 97 in Jericho, NY (Newsday obituary; daughter Claire Saul).",
+      "reason_excluded": "Five years younger than our Bernard Lieber (age 30 in April 1950 -> b. ~1920), different occupation (dentist vs Settlement House instructor / NYC public school teacher), different children, and died in 2023 whereas our Bernard predeceased daughter Ilene before Oct 2015.",
+      "source_ids": [
+        "S88",
+        "S89",
+        "S90"
+      ],
+      "run_id": "wave2-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-038",
+      "namesake_name": "Joel Lieber (1937-1971, novelist)",
+      "locality": "Manhattan, New York",
+      "years": "1937-1971",
+      "distinct_from_person_ids": [
+        "joelALieber1950"
+      ],
+      "proven_identity": "American novelist and screenwriter Joel Lieber (author of 'Move!' and 'Two-Way Traffic'), born 1937, died May 1971 in Manhattan.",
+      "reason_excluded": "Born 13 years earlier and died 49 years earlier than Diane & Bernard Lieber's son Joel A. Lieber (born 1950 in the Bronx, died Oct 12, 2020 age 70, buried New Montefiore Cemetery).",
+      "source_ids": [
+        "S91",
+        "S89"
+      ],
+      "run_id": "wave2-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-039",
+      "namesake_name": "Irving & Shirley Hirsch (Kings ED 24-2630) and other 1950 NYC Shirley Hirsch couples",
+      "locality": "Brooklyn, Queens, & Bronx, New York",
+      "years": "1913-1950+",
+      "distinct_from_person_ids": [
+        "shirleyFishmanHirsch"
+      ],
+      "proven_identity": "Visually inspected 1950 US Census sheets: Kings ED 24-2630 Irving (37) & Shirley Hirsch (37, b. NY, sons Martin 13, Howard 8, Steven 1); Kings ED 24-2504 Al (56) & Shirley (45); Kings ED 24-2987 Nathan (60) & Shirley (46); Queens ED 41-997 Willard K. (33) & Shirley (28, b. NY); and unverified proximity candidate Bronx [redacted ED] Norman Hirsch & Shirley Hirsch (20, b. NY, [redacted address], 8 blocks from Harry & Yetta).",
+      "reason_excluded": "Irving, Al, Nathan, and Willard's wives are all too old (born c. 1904-1922; our Shirley was younger than Diane b. Feb 26, 1922) and born in NY. Bronx [redacted ED] Norman & Shirley Hirsch (b. ~1930 NY) is noted only as an unverified lead and strictly excluded from attachment without marriage-record proof.",
+      "source_ids": [
+        "S89",
+        "S86"
+      ],
+      "run_id": "wave2-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-042",
+      "namesake_name": "Shirley Hersch (Manhattan ED 31-759) & Shirley Claire (Walode) Hirsch (c. 1925-2024)",
+      "locality": "Manhattan, Bronx, Queens & New Jersey",
+      "years": "1899-2024",
+      "distinct_from_person_ids": [
+        "shirleyFishmanHirsch"
+      ],
+      "proven_identity": "1950 Census Manhattan ED 31-759 Sheet 12 Line 1 Shirley Hersch (age 51, b. Russia, visually read); Shirley Claire Hirsch née Walode (d. Apr 19, 2024 age 98, Bronx/NJ, brother Howard Walode); New Montefiore Shirley Hirsch (d. 12/19/1993 age 80 -> b. ~1913); Beth Moses Shirley Hirsch (d. 8/10/1963 & d. 9/17/2001 beside Moe & Mary Hirsch).",
+      "reason_excluded": "Incompatible maiden names (Walode), birthplaces (Russia), birth years (~1899, ~1913), death dates (1963 — ours alive Dec 1986), or family burial groupings.",
+      "source_ids": [
+        "S95",
+        "S93"
+      ],
+      "run_id": "wave3-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-043",
+      "namesake_name": "John Potts (ca. 1781-1826, Bedford Co., TN) & John Potts (d. Apr 26, 1826, age ~78, Revolutionary pensioner)",
+      "locality": "Mecklenburg County, North Carolina / Bedford County, Tennessee",
+      "years": "1748-1826",
+      "distinct_from_person_ids": [
+        "johnPotts1756"
+      ],
+      "proven_identity": "1901 Potts Family book pp. 391-392 and Mecklenburg NRHP Potts Plantation records distinguish (1) John Potts (ca. 1781-1826, son of Robert Potts Sr. & Elizabeth McKeown, removed to Bedford Co., TN) and (2) an older Revolutionary pensioner John Potts reported dying April 26, 1826 age ~78 (b. ~1748) from our Six-Mile Run John Potts.",
+      "reason_excluded": "Our John Potts (b. c. 1756, d. May 23, 1809) remained on Six-Mile Run (Mecklenburg/Union Co., NC), married Nancy/Agnes Houston (1830 Mecklenburg will naming all 8 children), and passed his Six-Mile Run plantation to son William Erskine Potts (1788-1856).",
+      "source_ids": [
+        "S104",
+        "S64"
+      ],
+      "run_id": "wave2-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-044",
+      "namesake_name": "Dr. William A. Ardrey (1798-1861, s/o William & Mary Ardrey) & William Ardrey (1765-1831, m. Jane Amberson Nichols)",
+      "locality": "York District, South Carolina / Mecklenburg County, North Carolina",
+      "years": "1765-1861",
+      "distinct_from_person_ids": [
+        "margaretArdrey1785"
+      ],
+      "proven_identity": "Alexander (1902, pp. 182-183) documents William & Mary Ardrey (from Ireland after 1776 -> York District SC; youngest son Dr. William A. Ardrey b. Apr 19, 1798, m. Lydia L. Cureton d/o Capt. John Potts), while Fairfield County Genealogy Society documents William Ardrey (1765-1831, m. widow Jane Amberson Nichols; children Mary A., Jane, Robert, John, Nancy Agnes m. James McCallum). Secondary trees split on whether Margaret Ardrey (~1785, m. Charles McIlwain) was a daughter of William Ardrey or Alexander Ardrey.",
+      "reason_excluded": "Logged explicitly so Margaret Ardrey's father is NOT prematurely attached to either William Ardrey or Alexander Ardrey without inspecting York County SC probate packets and Winthrop University William Boyce White Jr. Papers.",
+      "source_ids": [
+        "S105",
+        "S63"
+      ],
+      "run_id": "wave2-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-045",
+      "namesake_name": "David McIlwain (d. Oct 18, 1856 York District, SC, in 78th year) & David S. McSwain (age 45, 1850 York District SC Census p. 264)",
+      "locality": "York District, South Carolina",
+      "years": "1778-1856",
+      "distinct_from_person_ids": [
+        "davidMcilwain1820"
+      ],
+      "proven_identity": "Two distinct York District, SC contemporaries: (1) David McIlwain, died Oct 18, 1856 in his 78th year (b. ~1778, Yorkville Enquirer Oct 23, 1856 via SCGenWeb — likely an older brother or kinsman of Charles McIlwain 1782-1854); and (2) David S. McSwain (age 45, b. York District, $1200, Family 1605/1605 in visually read 1850 York District SC Census M432 Roll 860 p. 264, initially resembling 'McIlwain' at low resolution before high-res reading confirmed 'McSwain').",
+      "reason_excluded": "Our Dr./Rev. David McIlwain was born 1820 in Rock Hill, York Co., SC, married Sarah A. Presley in Marshall Co., MS in 1847, ministered in Rienzi/Booneville, MS (1868-1881), and died 1901 in Gibson County, TN.",
+      "source_ids": [
+        "S62",
+        "S63",
+        "S65"
+      ],
+      "run_id": "wave2-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-046",
+      "namesake_name": "Ayrshire Lairds of Grimmet Branch (Ordway Ch. 1-10: Nigel M'Ylveine ~1395 -> John McIlvaine 1656-1735 Ballykeel, Ireland)",
+      "locality": "Ayrshire, Scotland / Islandmagee, County Antrim, Ireland",
+      "years": "1395-1747",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "Documented Ayrshire Scottish gentry line (Lairds of Grimmet, Attiquin, and Thomaston Castle; 1529 Charter of James V; 1678 Covenanter fine; Ballykeel gravestone 1735) presented in Ordway's Introduction (02-introduction.pdf, pp. 1-23).",
+      "reason_excluded": "Ordway's own table on page 23 ('Linking Ten American Family Groups') explicitly connects ONLY Chapters 1-10 to the Lairds of Grimmet, leaving Chapter 35 (our John McIlwain b. ~1750 Ireland -> York Co., SC) completely unlinked. Logged here so no unproved bridge is fabricated.",
+      "source_ids": [
+        "S106",
+        "S65"
+      ],
+      "run_id": "wave2-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-047",
+      "namesake_name": "Harry Fishman (b. ~1889 Galicia, Waiter) & Jetty/Jetti Zimmer (b. ~1894 Galicia) — Manhattan 1916 Marriage Certificate #4651",
+      "locality": "Manhattan, New York City, New York, USA",
+      "years": "1889-1916",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Original NYC Municipal Archives Manhattan Marriage Certificate #4651 (Feb 21, 1916, SRC_FISH_MN16_CERT_4651_DISAMBIG) documents groom Harry Fishman (age 27, b. ~1889 'Galizie Ost' [Galicia, Austria], Waiter, 364 E 10th St, parents Philip & Jennie Kornbluth) marrying bride Jetty/Jetti Zimmer (age 22, b. ~1894 'Galizie Ost', 635 E 9th St, parents Josel & Sophia Reif) at 145 Suffolk St, Manhattan.",
+      "reason_excluded": "Primary-source refutation of the Wave 2 GGG marriage candidate: four independent disqualifiers — bride's maiden surname is Zimmer (vs. verified Wasserman on Bronx 1948 #[redacted]), birthplaces are Galicia, Austria (vs. Russia and Poland on 1950 Census S87 and Bronx 1948 #[redacted]), ages are ~6-8 years too old (~1889 & ~1894 vs. ~1895 & ~1902), and occupation is waiter (vs. carpenter).",
+      "source_ids": [
+        "S109",
+        "S108",
+        "S87"
+      ],
+      "run_id": "wave4-fishman-open",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-048",
+      "namesake_name": "Morris Fishman (b. ~1858 Hungary, 603 E. 6th St, 1930 Census) & 1946 Manhattan Telephone Directory Harry Fishman Listings",
+      "locality": "Manhattan, New York City, New York, USA",
+      "years": "1930, 1946",
+      "distinct_from_person_ids": [
+        "harryFishman1895"
+      ],
+      "proven_identity": "1930 U.S. Census Manhattan ED 31-183 Sheet 22B (603 E. 6th St, lines 88-91) enumerates Morris Fishman (72, b. Hungary, with wife Anna 69 and sons Jonas 41 & Herman 36); 1946 Manhattan Telephone Directory p. 399 lists four Harry Fishmans (1815 Riverside Dr, 207 W 98th St, 1 W 34th St dentist, 157 W 116th St furrier).",
+      "reason_excluded": "Morris Fishman (age 72, Hungary) is unrelated to Russian-born carpenter Harry Fishman (age ~35 in 1930); the four 1946 Manhattan directory Harry Fishmans are uptown/midtown residents and professionals (dentist, furrier), not a working-class Lower East Side/Bronx carpenter.",
+      "source_ids": [
+        "S87",
+        "S108"
+      ],
+      "run_id": "wave4-fishman-open",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-049",
+      "namesake_name": "1908-1913 Rotterdam HAL Emigrants: Leib Elkis Mosche (1911), Simmoschi Elkin (1910), Israel Elkin (1910), Simsche Elkon (1910), Juda Elkin (1909), Schmiel Elkind (1912)",
+      "locality": "Rotterdam, Netherlands -> New York, Boston, & Rochester, USA",
+      "years": "1908-1913",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "Individual Eastern European Jewish emigrants recorded in Stadsarchief Rotterdam Archive 318-04 (Holland-America Line Passage A) between 1908 and 1913 under Elkis/Elkin/Elkon/Elkind variants, bound for New York, Boston, MA, and Rochester, NY.",
+      "reason_excluded": "Checked during systematic 1908-1913 Rotterdam HAL sweep for Phillip Elkins's c. 1910-1911 emigration; none matched Phillip's given name (Phillip/Feiwel/Fishel/Filip) or Michigan destination.",
+      "source_ids": [],
+      "run_id": "wave2-elkins-michiganology",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-050",
+      "namesake_name": "Philip Elkus (Detroit retail merchant, Todd's Menswear, husband of Estelle Elkus)",
+      "locality": "Detroit / Metro Detroit, Michigan, USA",
+      "years": "1967-2010s",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "Prominent Detroit retail businessman (owner of Todd's Menswear stores on Livernois, Gratiot, and downtown; Detroit Historical Society 1967 oral history subject; philanthropist with wife Estelle Elkus at Friendship Circle Michigan).",
+      "reason_excluded": "Surfaces in Detroit web searches under phonetic Elkis/Elkus variants; completely distinct younger generation, spouse (Estelle vs. Sarah), and occupation from scrap/junk dealer Phillip Elkins (c. 1886-Sep. 1952).",
+      "source_ids": [],
+      "run_id": "wave2-elkins-michiganology",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-051",
+      "namesake_name": "Col. George Reade of Virginia (1608–1671, royal-descent gateway ancestor, s/o Robert Reade & Mildred Windebank of Hampshire)",
+      "locality": "Faccombe & Linkenholt, Hampshire, England / York County, Virginia",
+      "years": "1608–1671",
+      "distinct_from_person_ids": [
+        "georgeReade1580"
+      ],
+      "proven_identity": "Acting Governor of Virginia & Burgess; gentry son of Robert Reade of Linkenholt, Hampshire & Mildred Windebank (niece of Secretary of State Sir Francis Windebank); died October 1671 in York County, Virginia.",
+      "reason_excluded": "Anti-royalty-fraud disambiguation: our George Reade the elder (ca. 1580–1645) was a St. Andrew Holborn victualler/innholder (PCC will 126 Rivers proved 3 Oct 1645 by relict Mary, Matthews Vol. 4 p. 55), and his eldest son George Reade Jr. (bap. 6 Jan 1613/4 St. Andrew Holborn) was still alive in St. Clement Danes, London on 6 Aug 1672 aged ~58 (Harleian Vol. 23 p. 206) — nearly a year after Col. George Reade died in Virginia.",
+      "run_id": "wave3-colonial-britain",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-052",
+      "namesake_name": "Sir William Allanson (ca. 1605–1656, Lord Mayor of York & MP, s/o Christopher Allanson of Ampleforth, Yorkshire)",
+      "locality": "York & Ampleforth, Yorkshire, England",
+      "years": "ca. 1605–1656",
+      "distinct_from_person_ids": [
+        "thomasAllanson1638"
+      ],
+      "proven_identity": "Draper, twice Lord Mayor of York (1633, 1655), and Parliamentarian MP for York; son of Christopher Allanson of Ampleforth, North Yorkshire.",
+      "reason_excluded": "Anti-nobility-fraud disambiguation: online user trees attach Charles County, MD gentleman/merchant Thomas Allanson (b. ca. 1637–1638, patentee of Christian Temple Manor 1659) to Sir William Allanson without a single primary record connecting Sir William's Yorkshire family or probate to Thomas Allanson of St. Andrew Holborn & Maryland.",
+      "run_id": "wave3-colonial-britain",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-053",
+      "namesake_name": "Elizabeth Foster (1637 Virginia headright on William Farrar's 40-person Henrico patent, VA Patents 1:436)",
+      "locality": "Henrico County, Virginia",
+      "years": "fl. 1637",
+      "distinct_from_person_ids": [
+        "elizabethPosey1625"
+      ],
+      "proven_identity": "One of 40 headrights transported by William Farrar in his 11 June 1637 Henrico County patent (Nugent, Cavaliers and Pioneers Vol. 1 p. 60), appearing alongside 'Fr. Posey' on the same patent list.",
+      "reason_excluded": "Francis Posey explicitly testified in his 1650 Maryland land patent demand (MD Patents AB&H:42) that his wife Elizabeth was transported into Maryland as Cuthbert Fenwick's indentured servant ca. 1643 — six years after Farrar's 1637 Virginia patent — and she appears in Charles Co. Court on 3 Nov 1663 as 'Elisabeth the Relict of John Belayne' (Archives of Maryland Vol. 53 p. 407) with no evidence of surname Foster.",
+      "run_id": "wave3-colonial-britain",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-054",
+      "namesake_name": "John Roberts of Woolstone Grange (nephew, s/o Edward Roberts, age ~20 in 1608, rebuilt The Grange in 1639)",
+      "locality": "Woolstone, Gloucestershire, England",
+      "years": "ca. 1588–aft 1639",
+      "distinct_from_person_ids": [
+        "johnRoberts1559"
+      ],
+      "proven_identity": "Son of Edward Roberts of Woolstone (PCC will 1617, 44 Weldon, BRS Vol. 43 p. 379); listed age ~20 in the 1608 Woolstone muster roll and rebuilt Woolstone Grange in 1639 (VCH Gloucestershire Vol. 8 p. 106).",
+      "reason_excluded": "Prevents conflating VCH Gloucestershire Vol. 8 p. 106's 1639 Grange builder with his uncle John Roberts (b. ca. 1559, husbandman age ~40 in 1608, father of London draper George Roberts), who died shortly before 29 Nov 1615 (Gloucester Probate Act Book 1615–1625 p. 20).",
+      "run_id": "wave3-colonial-britain",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-055",
+      "namesake_name": "Annika (Stedham) Skagen/Shagan (granddaughter of Dr. Timen Stiddem) & Thomas Bird of Christiana Hundred, DE (d. Dec 1726, wife Sarah Empson)",
+      "locality": "Wilmington & Christiana Hundred, New Castle County, Delaware",
+      "years": "1691–1726",
+      "distinct_from_person_ids": [
+        "benjaminBird1725"
+      ],
+      "proven_identity": "Holy Trinity (Old Swedes) Church, Wilmington records (Burr 1890, p. 294 & marriage list) show Annika Stedham married Jonas Skagen/Shagan (baptizing daughter Elizabeth in Mar 1725, entry #10), while Thomas Bird of Christiana Hd. (will 20 Nov – 10 Dec 1726, Calendar of Delaware Wills p. 26) left widow Sarah [Empson] and no son Benjamin; meanwhile Thomas Bird & wife Hannah baptized Benjamin on 27 Jun 1725 (entry #17) and a Benjamin & Margreta Bird baptized son Benjamin at the exact same Wilmington church on 20 Sep 1761 (p. 597).",
+      "reason_excluded": "Exposes a multi-layer online user-tree conflation linking Benjamin Bird (husband of Elizabeth Allison in Frederick Co., MD 1760–1762 & Wilkes/Burke Co., NC) to New Sweden surgeon Dr. Timen Stiddem via an unproven 'Anna/Hannah Stedham = wife of Thomas Bird' equation and ignoring Benjamin & Margreta Bird still baptizing a child in Wilmington, DE in September 1761.",
+      "run_id": "wave3-colonial-britain",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-056",
+      "namesake_name": "Nancy (Ball) Warren (daughter of Moses Ball Jr. & Mary Ann Hardin, wife of Isaac Warren)",
+      "proven_identity": "Daughter explicitly named as 'Nancy Warren' in Moses Ball Jr.'s verbatim 15 Dec 1831 Hawkins County, TN will (Palmer R. Ball, 1933, pp. 7-8), wife of Isaac Warren.",
+      "reason_excluded": "Online WikiTree/Geni compilations appear to have conflated husband 'Isaac Warren' with 'Isaac Levi Joseph Wallingsford' (husband of Nancy in Madison Co., AL / Gibson Co., TN). Until primary Hawkins/Madison/Gibson records show Nancy Wallingsford was identical to or distinct from Nancy Warren, Moses Ball Jr.'s parentage is marked disputed and Fairfax Ball ancestors are NOT attached.",
+      "sources": [
+        "SRC_W3_BALL_1933_WILLS",
+        "S79"
+      ],
+      "run_id": "wave3-mcglamery",
+      "distinct_from_person_ids": [
+        "nancyAnnBall1796"
+      ],
+      "locality": "Hawkins County, Tennessee & Gibson County, Tennessee, USA",
+      "years": "1812-1861",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-057",
+      "namesake_name": "Col. William Ball of Lancaster County, VA / Mary Ball Washington lineage",
+      "proven_identity": "Distinct Tidewater Lancaster County, VA Ball family (ancestors of President George Washington), separate from Stafford/Fairfax County landowner Moses Ball Sr. (1717-1792, son of John Ball & Winifred Williams of Stafford Co., VA).",
+      "reason_excluded": "Although Moses Ball Sr. of Fairfax County was a Four Mile Run neighbor who surveyed boundaries with and borrowed £10 from Gen. George Washington (Founders Online 1785/1795; Fairfax Will Book F:176), modern genealogical scholarship and Palmer R. Ball (1933) confirm no documented descent from Col. William Ball of Millenbeck / Mary Ball Washington.",
+      "sources": [
+        "SRC_W3_BALL_1933_WILLS"
+      ],
+      "run_id": "wave3-mcglamery",
+      "distinct_from_person_ids": [
+        "mosesBall1748"
+      ],
+      "locality": "Fairfax County & Lancaster County, Virginia, USA",
+      "years": "1717-1792",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-058",
+      "namesake_name": "William Gately household (1850 Henderson County, TN, p. 112A Dwelling 31/31: wife Sarah, daughter Rachael age 2)",
+      "proven_identity": "Younger brother/neighbor William Gately (age 29, Miller, $370, b. TN) enumerated two houses from widowed Henry Gately (age 34, Dwelling 29/29 p. 111B) in District No. 1, Henderson County, TN on Aug 28, 1850.",
+      "reason_excluded": "High-resolution inspection confirmed Dwelling 31/31 is William Gately with daughter Rachael (2), cleanly separating him from widowed Henry Gately at Dwelling 29/29 with daughter Mahala Gately (5, b. TN).",
+      "sources": [
+        "SRC_W3_1850_TN_HENDERSON_GATELY"
+      ],
+      "run_id": "wave3-mcglamery",
+      "distinct_from_person_ids": [
+        "henryChambersGately1816",
+        "mahalaJaneGatley1845"
+      ],
+      "locality": "District No. 1, Henderson County, Tennessee, USA",
+      "years": "1850",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-059",
+      "namesake_name": "Milton Cook (p. 38), R. A. Cochran (p. 37), and Joseph Howard (p. 41) in 1880 Magazine Township, Yell County, AR",
+      "proven_identity": "Unrelated Magazine Township households enumerated by Macon S. Cox in ED 219 (including Milton Cook 36 with daughter Martha 4 on p. 38).",
+      "reason_excluded": "High-resolution visual inspection distinguished all three households from Macon S. Cox's actual household on p. 42 (Dwelling 388/388, Lines 24-33: Macon S. Cox 42 County Treasurer, Mahala Jane 35, Martha E. 10).",
+      "sources": [
+        "SRC_W3_1880_AR_YELL_MAGAZINE"
+      ],
+      "run_id": "wave3-mcglamery",
+      "distinct_from_person_ids": [
+        "maconSobieskieCox1837",
+        "marthaElizabethCox1869"
+      ],
+      "locality": "Magazine Township, Yell County, Arkansas, USA",
+      "years": "1880",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-060",
+      "namesake_name": "David McSwaine, John McSwaine, & Jonathan McSwaine (1800 York County, SC Census p. 962, leaf 207)",
+      "locality": "York County, South Carolina, USA",
+      "years": "1800",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "charlesMcilwain1782"
+      ],
+      "proven_identity": "Three consecutive households at the bottom of Page 962 / 626 (leaf 207) of the 1800 US Federal Census of York County, SC (M32 Roll 49), visually verified via full 2400px zoomed row crop as 'David McSwaine', 'John McSwaine', and 'Jonathan McSwaine' (same York County McSwain surname later seen in 1850 David S. McSwain, DIS-045).",
+      "reason_excluded": "At low/medium microfilm resolution 'McSwaine' closely resembles 'McIlwaine', risking misidentifying John McSwaine (p. 962) as our ancestor. High-resolution visual inspection confirms 'McSwaine', proving 'John McElwane' on Page 954 (leaf 203, Males 0-0-2-0-1 / Females 0-1-0-1-0) is the SOLE McIlwain household in 1800 York County, SC.",
+      "source_ids": [
+        "S147"
+      ],
+      "run_id": "wave3-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-061",
+      "namesake_name": "Dr. James J. McIlwain (age 38, Physician, S.C.), Robert J. McIlwain (age 37, S.C.), & William A. McIlwain (age 21, N.C.) — 1860 Union County, NC",
+      "locality": "Walkersville / Monroe, Union County, North Carolina, USA",
+      "years": "1860",
+      "distinct_from_person_ids": [
+        "williamMauriceMcilwain1818"
+      ],
+      "proven_identity": "Three distinct McIlwain households visually observed on original 1860 Union County, NC Census schedules (M653 Roll 915): (1) Page 14 (leaf 212) Dwelling 111: 'James J. McIlwain' (38, M, Physician, $4,000/$10,000, S.C., wife Jane 23, children Allen 11, Lucy 9, Martha 3, Jane 1); (2) Page 14 (leaf 212) Dwelling 109: 'Robert J. McIlwain' (37, M, Farmer, $700/$6,500, S.C., wife Jane E. 29); and (3) Page 25 (leaf 223) Dwelling 192: 'William A. McIlwain' (21, M, Farmer, $500/$2,500, N.C., Margaret 20 S.C., Sarah 22, John J. 18).",
+      "reason_excluded": "Distinct contemporaries (likely Lancaster/York SC kinsmen) from our ancestor Dr. William Maurice McIlwain (Page 28 leaf 226, Dwelling 212: 'William McIlwain', age 40, Physician, $1,300/$5,000, S.C., wife Levicy 33 N.C., children Charles 14, William 13, Jefferson 8, John 6, Levena 4, Robert J. 4/12). Note especially Dr. James J. McIlwain (also an SC-born physician in Walkersville/Monroe!) and young William A. McIlwain (age 21).",
+      "source_ids": [
+        "S146"
+      ],
+      "run_id": "wave3-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-062",
+      "namesake_name": "John Houston (1689-1754) & Margaret Mary Cunningham of Timber Ridge, Rockbridge County, Virginia",
+      "locality": "Augusta / Rockbridge County, Virginia, USA",
+      "years": "1689-1754",
+      "distinct_from_person_ids": [
+        "jamesHouston1729"
+      ],
+      "proven_identity": "Prominent Scotch-Irish pioneer John Houston (1689-1754) & wife Margaret Cunningham of Timber Ridge, Augusta/Rockbridge County, VA (ancestors of Gov. Sam Houston), widely attached on crowdsourced Geni/Ancestry trees as parents of Mecklenburg County, NC delegate James Houston (1729-1802, m. Grizelda Newell).",
+      "reason_excluded": "Virginia probate and Timber Ridge family records do NOT prove that John & Margaret (Cunningham) Houston had a son James who relocated permanently to Mecklenburg County, NC and married Grace Newell; multiple 18th-century James Houstons lived across VA and NC. Explicitly refused attachment pending primary probate proof.",
+      "source_ids": [
+        "S101",
+        "S107"
+      ],
+      "run_id": "wave3-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-063",
+      "namesake_name": "Joseph Louis Crockett & Jeanne deVigne (Huguenot Crockett Tradition / Southwest Virginia Line)",
+      "locality": "Maryland / Southwest Virginia, USA",
+      "years": "1676-1750",
+      "distinct_from_person_ids": [
+        "robertCrockettSr1708"
+      ],
+      "proven_identity": "Distinct Crockett line/tradition associated with Joseph Louis Crockett and Jeanne deVigne (often linked in secondary literature to Baltimore and Southwest Virginia Crocketts).",
+      "reason_excluded": "Our Great Calfpasture ancestor Robert Crockett Sr. proved his own 1740 Orange County, VA headright importation from Ireland via Philadelphia ('1740. CROCKET, ROBT.', Scott 1907 p. 225) and left his Nov 16, 1746 Augusta County will (Chalkley Vol. III). No primary record connects him to Joseph Louis Crockett & Jeanne deVigne; kept strictly unattached.",
+      "source_ids": [
+        "S150",
+        "S151",
+        "S103"
+      ],
+      "run_id": "wave3-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-064",
+      "namesake_name": "John Potts of Coddle Creek (will May 1, 1783) & Quaker John Potts / Elizabeth McVaugh (Pennsylvania)",
+      "locality": "Mecklenburg County, NC / Pennsylvania, USA",
+      "years": "1719-1783",
+      "distinct_from_person_ids": [
+        "jamesPotts1719"
+      ],
+      "proven_identity": "Two conflicting/unproven secondary parentage claims for James Potts (c. 1719-1781, m. Margaret McKee) and his brother-in-law Moses Potts (m. Jane McKee): (1) Worth S. Ray's Mecklenburg Signers and Their Neighbors (1946) asserts James Potts was son of 'John Potts, of Coddle Creek, who bought land in Mecklenburg in 1763' (whereas John Potts's May 1, 1783 will names a living son James two years after our James Potts died May 8, 1781!); and (2) crowdsourced trees falsely attach Presbyterian Moses/James Potts to Pennsylvania Quakers John Potts & Elizabeth McVaugh.",
+      "reason_excluded": "Chronological clash (our James Potts died May 8, 1781, two years before the May 1, 1783 Coddle Creek John Potts will) and denominational/geographic mismatch with PA Quakers. Refused unverified Gen 9 Potts attachment pending primary 1781 Mecklenburg Will Book F pp. 6-8 and Lancaster PA records.",
+      "source_ids": [
+        "S107",
+        "S149"
+      ],
+      "run_id": "wave3-mcilwain",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-065",
+      "namesake_name": "George Sutton (1613-1669, Scituate MA -> Perquimans Co. NC) & Sarah Tilden — Disproven Parentage of William Sutton (1641-1718, Piscataway NJ)",
+      "locality": "Scituate, Plymouth Colony, MA & Piscataway, Middlesex County, NJ",
+      "years": "1613-1718",
+      "distinct_from_person_ids": [
+        "williamSutton1641"
+      ],
+      "proven_identity": "George Sutton (arr. 1634 on Hercules, m. Sarah Tilden Mar 13, 1636/37 Scituate MA, removed to Perquimans Precinct, Albemarle Co., NC by 1668, d. 1669) left documented Quaker children in Scituate Vital Records (Elizabeth, Lydia, Sarah, John, etc.) and NC — none named William.",
+      "reason_excluded": "Older secondary compilations (including bjhughes.org sutton.html) falsely attached William Sutton of Eastham MA & Piscataway NJ (d. 1718) as a son of George Sutton & Sarah Tilden. Modern colonial scholarship and Y-DNA testing have disproven this link, and Scituate Vital Records Vol. 1 (inspected on Archive.org) show no birth/baptism of William Sutton under George Sutton.",
+      "source_ids": [
+        "S99"
+      ],
+      "run_id": "wave3-murdock",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-066",
+      "namesake_name": "Peter Runyon (1680-1755) & Providence Blackford (1683-1760) — Unproven Parentage of Elizabeth Runyon (2nd wife of Jonas Sutton Sr.)",
+      "locality": "Piscataway, Middlesex County, New Jersey",
+      "years": "1680-1764",
+      "distinct_from_person_ids": [
+        "elizabethRunyon1731"
+      ],
+      "proven_identity": "Peter Runyon (brother-in-law of Richard Sutton in 1722/1732 will) wrote his will Sept 20, 1750 (proved Nov 3, 1755, Lib. F p. 288) naming wife Providence and children Joseph, Peter, Richard, Benjamin, Ann Layton, Grace Cooper, Rosannah Davison, and Providence Bowman; widow Providence's 1759 will also omits any daughter Elizabeth.",
+      "reason_excluded": "Although online trees routinely claim Elizabeth Runyon (m. Jonas Sutton Sr. Sept 22, 1764) was a daughter of Peter Runyon & Providence Blackford, complete omission from both parents' wills refutes or severely undermines that parentage (as cautioned by Runyon researcher Harmon R. Clark Jr.). Peter & Providence are deliberately excluded as Elizabeth's parents pending primary proof.",
+      "source_ids": [
+        "S163",
+        "S165"
+      ],
+      "run_id": "wave3-murdock",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-067",
+      "namesake_name": "William R. Murdock (Joliet, Will County, Illinois — Western United Gas & Electric foreman) & LDS Pioneers John Murdock (1792-1871) / John Riggs Murdock (1826-1913, m. Almira Henrietta Lott)",
+      "locality": "Joliet, Illinois; Orange, Cuyahoga County, Ohio; Lehi, Utah; Meigs County, Ohio",
+      "years": "1792-1941",
+      "distinct_from_person_ids": [
+        "williamRootMurdock1860",
+        "johnMurdock1826",
+        "elmiraRoot1830"
+      ],
+      "proven_identity": "Three distinct namesakes surfacing in web searches: (1) William R. Murdock, general foreman for Western United Gas & Electric in Joliet, Will Co., IL; (2) early LDS missionary John Murdock (1792-1871) & son John Riggs Murdock (1826 Cuyahoga Co. OH - 1913 UT, m. Almira Henrietta Lott in Salt Lake City 1849); (3) Meigs Co. OH John Murdock (b. c. 1856 s/o Ezekiel Murdock & Mary Ann Sutton).",
+      "reason_excluded": "Our William Root Murdock (b. Nov 27, 1860 OH, d. Aug 17, 1941 Rutherford, TN) resided continuously in Rutherford, Gibson Co., TN from at least 1910 through 1920-1941 (visually verified on original 1910 & 1920 censuses as traveling cooper and farm owner with wife Lutie Sutton and children Bertha & Charles) and is buried in Rutherford Cemetery; John Riggs Murdock emigrated to Utah in 1847-49 and was not fathering children in Ohio in Nov 1860 with Elmira Root.",
+      "source_ids": [
+        "S96",
+        "S154",
+        "S98",
+        "S100"
+      ],
+      "run_id": "wave3-murdock",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-068",
+      "namesake_name": "Almira Root (1829-1876, Seneca Co. OH -> Hillsdale/Lenawee Co. MI, m. Edward Gay) & Almira Root (1824-1837, Cincinnati OH)",
+      "locality": "Seneca County & Hamilton County, Ohio",
+      "years": "1824-1876",
+      "distinct_from_person_ids": [
+        "elmiraRoot1830"
+      ],
+      "proven_identity": "(1) Almira Root (b. Sept 25, 1829 Republic, Seneca Co., OH, d/o Anson Root & Minerva Johnson) married Edward Gay Nov 14, 1852 in Hillsdale, MI and died Aug 19, 1876 in Hudson, Lenawee Co., MI; (2) Almira Root (b. Apr 12, 1824 Cincinnati, OH, d/o Rev. David Root & Almira Alden) died at age 13 on July 7, 1837 (Root Genealogical Records 1870).",
+      "reason_excluded": "Neither married John Murdock nor bore William Root Murdock in Ohio on Nov 27, 1860.",
+      "source_ids": [
+        "S100"
+      ],
+      "run_id": "wave3-murdock",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-069",
+      "namesake_name": "George Read of St. Andrew's, Holborn, merchant-tailor (1612/13) & George Reade of Fetter Lane, hosier (1613)",
+      "locality": "St. Andrew Holborn & Fetter Lane, Middlesex / London, England",
+      "years": "fl. 1612–1613",
+      "distinct_from_person_ids": [
+        "georgeReade1580"
+      ],
+      "proven_identity": "Two distinct contemporary tradesmen in Middlesex Sessions New Series Vol. 1 (BHO): (1) 'George Read of St. Andrew's, Holborn, merchanttailor' standing surety on 23 Mar 1612/13 for John Butt & Jerome Reade of Westminster (p. 43, Sess. Roll 518/8, 10, 17); (2) 'George Reade of Fetter Lane, hosier' standing surety in May 1613 for victualler William Pytt of East Bedfont (p. 116, Sess. Reg. 1/619).",
+      "reason_excluded": "Both men practiced entirely different trades (merchant-tailor; hosier) — and the second resided on Fetter Lane — whereas our ancestor georgeReade1580 is consistently documented as a victualler/innholder of Gray's Inn Lane (and headborough/sub-constable of High Holborn) across St. Andrew Holborn parish entries (1614–1645), Middlesex Sessions Vols. 3–4 (1615–1616, Vol. 4 p. 80 explicitly 'George Reade of Gray's Inn Lane, victualler'), and PCC probate (1645, 126 Rivers).",
+      "run_id": "wave4-colonial-uk-discovery",
+      "checked_date": "2026-12-26",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-070",
+      "namesake_name": "Armigerous London Allanson Pedigrees of 1633–1635: Farringdon Without (Huby, Yorks) & Farringdon Within / Norwood, Middlesex (Harleian Vol. 15 pp. 12–13)",
+      "locality": "Farringdon Without & Within, London; Norwood, Middlesex; Huby & Nunburnholme, Yorkshire, England",
+      "years": "fl. 1580–1635",
+      "distinct_from_person_ids": [
+        "thomasAllanson1638"
+      ],
+      "proven_identity": "Two armigerous Yorkshire-origin London gentry/vintner families recorded in the 1633–1635 Visitation of London (Harleian Vol. 15 pp. 12–13, visually inspected): (1) Farringdon Without (p. 12, arms confirmed by William Camden; Durham -> Huby, Yorks -> Christopher Allanson of London, vintner, signed Mary Allanson) with zero Thomas Allanson; (2) Farringdon Within / Norwood, Middx. (p. 13, arms exemplified Jan 1633/4 by Sir John Borough Garter to John Allanson of Norwood, gent., living 1634, signed John Allanson) listing five sons: John (Middle Temple), Edward, Henry, George, and 5th son Thomas — all already living by 1634.",
+      "reason_excluded": "Anti-nobility-fraud disambiguation: online genealogies speculate linking Charles County, MD gentleman Thomas Allanson to the armigerous Norwood/London Allansons, yet Farringdon Without has no Thomas, and Norwood's 5th son Thomas was already born before 1634 (age >=28 by Sep 1662), contradicting three independent primary ages for thomasAllanson1638 (~22 in Apr 1660, ~24 in Mar 1661/2, ~24 in Sep 1662 -> born ca. 1637–1638), with zero documentary link to St. Andrew Holborn or Maryland.",
+      "run_id": "wave4-colonial-uk-discovery",
+      "checked_date": "2026-12-26",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-071",
+      "namesake_name": "Thomas Roberts Sr. (d. 1635) & Thomas Roberts Jr. (d. 1635) of Bengrove, Beckford, Gloucestershire",
+      "locality": "Bengrove, Parish of Beckford, Gloucestershire, England",
+      "years": "fl. 1626–1636",
+      "distinct_from_person_ids": [
+        "thomasRoberts1500",
+        "johnRoberts1559"
+      ],
+      "proven_identity": "Freeholder yeoman family holding 1 virgate in Bengrove, Beckford (3 miles east of Woolstone) of the King in chief by knight's service: William Roberts (will 23 Mar 1626, widow Mary living 1636) -> son Thomas Roberts Sr. (d. 10 May 1635) -> minor sons Thomas Roberts Jr. (d. 30 Dec 1635 aged ~8) and Isaac Roberts (aged 5 yrs 30 days in Apr 1636; Gloucestershire IPMs Charles I Pt. II, BRS Vol. 13 p. 18, Inq. p. m. 12 Charles I p. 3 No. 72, visually inspected).",
+      "reason_excluded": "Distinct neighboring-parish Roberts freeholder line in Beckford with incompatible succession (William -> Thomas Sr. -> Thomas Jr. & Isaac) and zero documentary link to Woolstone husbandman Thomas Roberts (d. 1557) or his grandson John Roberts (d. 1615).",
+      "run_id": "wave4-colonial-uk-discovery",
+      "checked_date": "2026-12-26",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-072",
+      "namesake_name": "Mr. John Gresham (1696 Vestryman of West River / Anne Arundel County, MD) & Henry Allanson / Allenson (1675–1676 Anne Arundel County, MD)",
+      "locality": "Anne Arundel County, Maryland, USA",
+      "years": "fl. 1675–1696",
+      "distinct_from_person_ids": [
+        "johnGresham1613",
+        "thomasAllanson1638"
+      ],
+      "proven_identity": "Two distinct Anne Arundel County, MD contemporaries recorded in Archives of Maryland: (1) 'Mr. John Gresham', chosen Vestryman of West River / Herring Creek Parish in 1696 (Vol. 23 p. 109); (2) 'Henry Allanson / Allenson' of Anne Arundel County suing Robert Francklin in Provincial Court in 1675–1676 (Vol. 65 p. 618 & Vol. 66).",
+      "reason_excluded": "John Gresham of Kent Island & Northumberland Co., VA (johnGresham1613) died in Feb 1656 — forty years before the 1696 Anne Arundel vestryman; Henry Allanson of Anne Arundel County has no proven kinship to Charles County gentleman Thomas Allanson (thomasAllanson1638).",
+      "run_id": "wave4-colonial-uk-discovery",
+      "checked_date": "2026-12-26",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-073",
+      "namesake_name": "Moische Elkis (b. ~1892, arr. Jan. 23, 1911 on S.S. Nieuw Amsterdam) & brother Hersch Elkis (arr. June 1907 on S.S. Potsdam, 222 Essex St., NY), sons of Itzig Elkis of Husiatyn, Podolia",
+      "locality": "Husiatyn, Podolia -> New York City, New York, USA",
+      "years": "1907-1911",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "leibElkins"
+      ],
+      "proven_identity": "Original NARA T715 Roll 1621, S.S. Nieuw Amsterdam (arr. Jan. 23, 1911), List 5, Line 5 (full_read): Moische Elkis, age 19, Single, Tailor, born and last resided Husiatyn, Podolia, father Itzig Elkis of Husiatyn, joining brother Hersch Elkis (Rotterdam HAL June 8, 1907 S.S. Potsdam) at 222 Essex St., New York.",
+      "reason_excluded": "Primary-original refutation of the Rotterdam HAL index string 'Leib Elkis Mosche' (1911-01-14), which risked conflation with Phillip Elkins's father Leib Elkins (S133) and Phillip's 1911 immigration year (S116). Actual manifest proves different father (Itzig Elkis vs. Leib Elkins), different town/province (Husiatyn, Podolia vs. Krylow, Lublin), single 19-year-old tailor (vs. married ~25-year-old Phillip), and NYC destination.",
+      "source_ids": [
+        "S176"
+      ],
+      "run_id": "wave4-elkins-krylow-fan",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-074",
+      "namesake_name": "Herman Fishman (age 25, Russia, 2122 N. Natrona St., Philadelphia — Dry Goods Traveling Salesman) & 9 Other 1920 PA Soundex Harry Fishman Namesakes (incl. Harry [50] & Esther [52] Fishman of 1739 Ninth St.)",
+      "locality": "Philadelphia, Allegheny, & Washington Counties, Pennsylvania, USA",
+      "years": "1920-1921",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "1920 U.S. Census Philadelphia Ward 32 ED 1091 Sh. 4B Line 61 (SRC_FISH_1920_PHILA_HERMAN_DISAMBIG, full_read) proves Herman Fishman (25, Single, Russia/Yiddish, Al, brother-in-law of carpenter Frank Chasper at 2122 N. Natrona St.) was a 'Traveling Salesman — Dry Goods'. 1920 PA Soundex M1584 R184 n940-n945 (SRC_FISH_1920_SOUNDEX_PA_NY, full_read) documents 9 distinct Harry Fishman/Fichman/Fishmann men in PA, including Harry Fishman (50, Russia, Na) & wife Esther (52, Russia, Na) at 1739 Ninth St., Philadelphia (Vol. 216 ED 24 Sh. 7 Ln. 92), plus Harry (38 Austria, 2141 N. 15th), Harry (41 Podolsk, 846 Franklin, w. Rebecca), Harry (34 Roumania, 616 60th), Harry (43 Russia, 300 Ritner, w. Ida), Harry (32 Russia, 2011 S. 5th, w. Jennie), Harry (44 Russia, Allegheny Co., w. Sarah), Harry (41 Russia, 2014 31st West Side, w. Minie), and Harry (18 Russia, PA Training School).",
+      "reason_excluded": "Herman Fishman (25) had the wrong occupation (dry goods traveling salesman vs. carpenter Harry Fishman) and different given name; all 9 PA Harry Fishman Soundex entries have wrong ages (18 or 32-50 vs. ~25), wrong birthplaces, or different wives already present in Jan. 1920. Crucially, Harry (50) & Esther (52) Fishman of 1739 Ninth St. directly disambiguate the Mar./Apr. 1921 Philadelphia Evening Public Ledger gas-pressure article quoting 'Mrs. Harry Fishman, of 1739 South Ninth street' (proving she was 52-year-old Esther Fishman, NOT newlywed Yetta Wasserman Fishman).",
+      "source_ids": [
+        "S181",
+        "S182",
+        "S178"
+      ],
+      "run_id": "wave4-fishman-soundex-fan",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-075",
+      "namesake_name": "1920 Brooklyn Harry Fishman (32, Austria) x Yetta (25, Austria), 131-3 Division Ave. & Bronx Harry Fishman (37, Austria) x Betty (33, Roumania), 2118 Clinton Ave.",
+      "locality": "Brooklyn (Kings County) & Bronx, New York City, New York, USA",
+      "years": "1920",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "1920 NY Soundex M1578 Roll 237 Frame n1242 (SRC_FISH_1920_SOUNDEX_PA_NY, full_read): (1) Kings Co. (Brooklyn), 131-3 Division Ave. (Vol. 137 ED 195 Sh. 23 Ln. 17) enumerates Harry Fishman (32, Austria, 1904 Al), wife Yetta (25, Austria, Al), daughter Beatrice (3 11/12, NY), and son Phillip (1/12, NY); (2) Bronx, 2118 Clinton Ave. (Vol. 120 ED 384 Sh. 25 Ln. 46) enumerates Harry Fishman (37, Austria, 1900 Na 1918), wife Betty (33, Roumania), and sons Isidor (12), Irving (11), & Samuel (7, NY).",
+      "reason_excluded": "Brooklyn 131-3 Division Ave. is the exact 1920 household of the already-refuted Feb. 21, 1916 Manhattan Marriage #4651 Galician-Austrian couple (DIS-047: Harry Fishman x Jetty Zimmer, with eldest child Beatrice born ~Feb. 1916-1917 and son Phillip born Dec. 1919 — incompatible birthplaces, ages, and children vs. Russian Harry & Polish Yetta Wasserman who licensed to marry in Philadelphia in Oct. 1920). Bronx 2118 Clinton Ave. has Austrian/Roumanian parents and a son Samuel born ~1912-1913 (a decade older than Samuel Fishman b. 1923/24).",
+      "source_ids": [
+        "S181",
+        "S178"
+      ],
+      "run_id": "wave4-fishman-soundex-fan",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-076",
+      "namesake_name": "Yetta (Dubner) Wasserman (b. ~1905 Russia, 1458/1468 Seabury Pl., Bronx — wife/widow of Morris Wasserman) & 1924 Philadelphia Inquirer Yetta Wasserman (4843 N. 9th St.)",
+      "locality": "Bronx, New York & Philadelphia, Pennsylvania, USA",
+      "years": "1924-1953",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "1950 U.S. Census Bronx ED 3-815 Sh. 13 (SRC_FISH_1950_BX815_MORRIS_WASS, full_read), Nov. 8, 1953 New York Post (SRC_FISH_NYPOST_1948_1953_FAN, full_read), and GGG Bronx Marriage #8134 (Nov. 1, 1931, SRC_FISH_GGG_BRONX_8134_MTHEBRON, index_only) establish that 'Mrs. Yetta Wasserman' of 1458/1468 Seabury Pl., Bronx (mother of Grayce & Shirley Wasserman) was born Yetta Dubner (~1905, Russia, daughter of Israel Dubner) and acquired 'Wasserman' by marriage to Morris Wasserman. Separately, a 1924 Philadelphia Inquirer marriage license lists a distinct bride 'Yetta Wasserman, 4843 N. 9th St.' (marrying Herbert E. Peaman/Parris).",
+      "reason_excluded": "Prevents severe conflation between Yetta (Wasserman) Fishman (maiden name Wasserman, b. ~1902 Poland, m. Harry Fishman Oct. 1920 Philadelphia, lived at 901 E. 172nd St., Bronx) and her married-name namesake Yetta (Dubner) Wasserman living literally one block away on Seabury Place (potential sister-in-law if Morris Wasserman was Yetta Wasserman's brother, but a completely distinct woman!). The 1924 Philadelphia bride Yetta Wasserman (4843 N. 9th St.) married four years after our Yetta Wasserman married Harry Fishman (Oct. 1920) and two years after Diane Fishman's birth (Feb. 1922).",
+      "source_ids": [
+        "S183",
+        "S184",
+        "S185",
+        "S178"
+      ],
+      "run_id": "wave4-fishman-soundex-fan",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-077",
+      "namesake_name": "[redacted] ([redacted address]., Bronx — 1948 Wedding Witness on S108/#[redacted])",
+      "locality": "Bronx, New York City, New York, USA",
+      "years": "1948",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902",
+        "shirleyFishmanHirsch"
+      ],
+      "proven_identity": "New York Post and The Home News, Sunday, March 28, 1948, p. 12M (SRC_FISH_NYPOST_1948_1953_FAN, full_read) identifies [redacted] as Bronx '[redacted]' officiating/singing at Bronx Jewish community functions three months prior to Shirley Fishman's 1948 wedding at [redacted congregation] ([redacted venue].).",
+      "reason_excluded": "Clarifies the second witness on Bronx Marriage Certificate #[redacted] (S108): unlike witness #1 Bernard A. Lieber (Shirley's brother-in-law), [redacted] ([redacted address].) was a local Bronx cantor acting as ritual officiant witness alongside [redacted officiant], NOT a Fishman, Wasserman, or Hirsch family relative.",
+      "source_ids": [
+        "S184",
+        "S108"
+      ],
+      "run_id": "wave4-fishman-soundex-fan",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-078",
+      "namesake_name": "George R. Gardner (b. May 1853 Pennsylvania) & Minerva 'Minnie' (Gammon) Gardner (b. Nov 1867 Iowa)",
+      "proven_identity": "Distinct Nebraska Gardner couple married 28 Jan 1886 in Sidney, Fremont Co., Iowa and enumerated in Laird Precinct, Frontier Co., NE in June 1900 (T1057-35 leaf 1989, literally ONE leaf after our George M. Gardener on leaf 1988!) with children Jennie (1886), Ray (1887), Blanche (1889), Minnie (1892), and Nettie (1897).",
+      "reason_excluded": "Classic near-neighbor namesake trap: despite matching 'father born PA / mother born IA' and wife 'Minnie', George R. & Minerva Gardner lived in Frontier Co., NE, had NO daughters Bernice or Eunice, NO son Herbert, and NO Woodward County, OK connection, whereas George M. & Minnie L. Gardner (leaf 1988) had twins Bernice M. & Eunice L. (b. Oct 1897 NE) and moved directly to Woodward County, OK by 1910.",
+      "sources": [
+        "SRC_W4_1900_NE_PLATTE_GARDNER",
+        "SRC_W4_1910_OK_WOODWARD_GARDNER"
+      ],
+      "run_id": "wave4-mcglamery-soundex-curtis",
+      "distinct_from_person_ids": [
+        "georgeMGardner1862",
+        "minnieLGardner1871"
+      ],
+      "locality": "Frontier County, Nebraska & Fremont County, Iowa, USA",
+      "years": "1853-1900",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-079",
+      "namesake_name": "George Martin Gardner (26 Dec 1862 Dearborn Co., Indiana – 20 Jun 1942)",
+      "proven_identity": "Indiana-born namesake documented on WikiTree with the same birth month/year (Dec 1862).",
+      "reason_excluded": "Born in Dearborn County, Indiana, whereas our George M. Gardner was consistently recorded as born December 1862 in Illinois (father PA, mother IL) across the 1900 Platte Co., NE, 1910 Woodward Co., OK, and 1920 Woods Co., OK Federal Censuses.",
+      "sources": [
+        "SRC_W4_1900_NE_PLATTE_GARDNER",
+        "SRC_W4_1910_OK_WOODWARD_GARDNER",
+        "SRC_W4_1920_OK_WOODS_GARDNER"
+      ],
+      "run_id": "wave4-mcglamery-soundex-curtis",
+      "distinct_from_person_ids": [
+        "georgeMGardner1862"
+      ],
+      "locality": "Dearborn County, Indiana, USA",
+      "years": "1862-1942",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-080",
+      "namesake_name": "John A. Gardner (1873–1957, Co. B 1st NE Inf.) & William H. Gardner (1867–1959) of Mooreland, Woodward Co., OK",
+      "proven_identity": "Distinct Nebraska-origin Mooreland/Quinlan Gardner family (sons of Milton T. & Louisa Jane Gardner; John A. married Mary Elizabeth Mullins and had 10 children including Gladys Mae b. 1923 and Robert E. b. 1929).",
+      "reason_excluded": "Tested under Wave 2 hypothesis HYP-020; superseded by the direct Wave 4 Soundex/census recovery of Bernice M. Gardner (b. Oct 1897 NE, twin of Eunice L.) in George M. & Minnie L. Gardner's 1900 Platte Co., NE and 1910 Irwin Twp, Woodward Co., OK households plus the 29 Aug 1919 Mooreland Leader item naming Geo. Gardner and wife as parents of Bernice and Eunice.",
+      "sources": [
+        "SRC_W4_1900_NE_PLATTE_GARDNER",
+        "SRC_W4_1910_OK_WOODWARD_GARDNER",
+        "SRC_W4_1919_MOORELAND_LEADER_GARDNER"
+      ],
+      "run_id": "wave4-mcglamery-soundex-curtis",
+      "distinct_from_person_ids": [
+        "georgeMGardner1862",
+        "berniceMaryGardner1898"
+      ],
+      "locality": "Woodward County, Oklahoma & Nance County, Nebraska, USA",
+      "years": "1867-1959",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-081",
+      "namesake_name": "Valentine Bell (age 72, b. North Carolina, 1850 Gibson Co., TN Dwelling 74)",
+      "proven_identity": "Elderly North Carolina-born farmer enumerated two dwellings from Isac & Nancy Wallingsford on 1850 Gibson Co., TN p. 128B (Dwelling 74: Valentine Bell 72 NC, Aletha 25 NC, children b. TN).",
+      "reason_excluded": "Low-resolution inspection initially misread 'Valentine Bell 72 NC' as 'Valentine Ball 33 AL'; high-resolution inspection (tn1850_gib_257_s2.jpg) proved he is a Bell from NC, NOT a Ball kinsman of Nancy (___) Wallingsford.",
+      "sources": [
+        "SRC_W4_1850_TN_GIBSON_WALLINGSFORD"
+      ],
+      "run_id": "wave4-mcglamery-soundex-curtis",
+      "distinct_from_person_ids": [
+        "nancyAnnBall1796"
+      ],
+      "locality": "Civil District No. 1, Gibson County, Tennessee, USA",
+      "years": "1850",
+      "checked_date": "2026-12-25",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-082",
+      "run_id": "wave4-murdock-soundex-sutton",
+      "checked_date": "2026-12-25",
+      "namesake_name": "4 Competing 1860 Ohio & 8 Competing 1880 Ohio Soundex John Murdock Namesakes (Highland Paint p. 211, Knox Milford p. 118, Hamilton Cincinnati W4 p. 305, plus Cuyahoga/Williams/Greene/Columbiana/Carroll/Mahoning/Wood Cos.)",
+      "locality": "Highland, Knox, Hamilton, Cuyahoga, Williams, Greene, Columbiana, Carroll, Mahoning, & Wood Counties, Ohio, USA",
+      "years": "1860-1880",
+      "distinct_from_person_ids": [
+        "johnMurdock1826",
+        "elmiraRoot1830",
+        "williamRootMurdock1860"
+      ],
+      "proven_identity": "Original NARA M653 scans (archived locally) and T767 Roll 91 Soundex cards (leaves 2165-2204, full_read) identify each competing Ohio John Murdock: Highland Paint p. 211 is John Murdoch (48 VA, Farmer) & wife Mary (42 OH); Knox Milford p. 118 is John Murdock (38 OH, Farmer) & wife Nancy (33 PA, Insane); Hamilton Ward 4 p. 305 is unmarried polisher/boarder Jno. Murdock (36 VA); Williams Brady is John Franklin Murdock (b. 1841 OH) & Delilah Ellen Sowers; plus 7 non-matching 1880 Soundex John Murdocks (Cuyahoga 33 Ireland, Hamilton 60 NY, Greene 43 OH w/ Mary R., Columbiana 29 PA w/ Emilia, Carroll w/ Martha, Mahoning 24 OH w/ Mary E., Wood 22 OH w/ Anna E.).",
+      "reason_excluded": "None of these competing 1860 or 1880 Ohio John Murdocks had wife Elmira/Almyra (b. Virginia), cooper occupation, or children Ellen J., David (b. 1855), and William (b. c. 1859-1860) — leaving John Murdock (Cooper, OH) & Almyra (VA) of Dresden, Jefferson Twp., Muskingum Co., OH (M653 R1019 p. 533; previously Zanesville Ward 3, 1850 M432 R717 p. 243) as the sole statewide 1860 Ohio match.",
+      "sources": [
+        "S_W4_1860_OH_INDEX_AND_DISAMBIG",
+        "S_W4_1860_OH_MUSKINGUM_DRESDEN_MURDOCK"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "DIS-083",
+      "run_id": "wave4-murdock-soundex-sutton",
+      "checked_date": "2026-12-25",
+      "namesake_name": "Joseph Luten, James M. Luten, Jackson Luten, & Abed Luten (1840 Perry County, Tennessee, M704 Roll 530 leaves 25 & 41)",
+      "locality": "Perry County, Tennessee, USA",
+      "years": "1840",
+      "distinct_from_person_ids": [
+        "joshuaSutton1785",
+        "josephRatikinSutton1816"
+      ],
+      "proven_identity": "Four distinct Luten households (Joseph Luten, James M. Luten, Jackson Luten, Abed Luten) enumerated in 1840 Perry County, Tennessee (NARA M704 Roll 530 leaves 25 & 41).",
+      "reason_excluded": "High-resolution 2400px visual inspection confirms the handwritten initial letter is 'L' ('Luten', not 'Sutton'); zero Sutton households appear across all 38 odd leaves of the 1840 Perry County, TN schedule, establishing that Joshua & Joseph R. Sutton moved into Perry County between 1840 and 1850.",
+      "sources": [
+        "S_W4_1850_TN_PERRY_JOSHUA_SUTTON"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "DIS-084",
+      "run_id": "wave4-murdock-soundex-sutton",
+      "checked_date": "2026-12-25",
+      "namesake_name": "Daniel Stephens (age 34, b. TN, Manager, 1850 Hickman Co. TN p. 81B) & Oscar Sutton (age 14, b. MS, 1850 Hickman Co. TN p. 57A)",
+      "locality": "Hickman County, Tennessee, USA",
+      "years": "1850",
+      "distinct_from_person_ids": [
+        "williamAndersonStephens1802",
+        "josephRatikinSutton1816"
+      ],
+      "proven_identity": "1850 Hickman County, TN original schedule (M432 Roll 884): leaf 499 (p. 81B, Dw. 1162) is Danl Stephens (34, b. TN, Manager) & wife Martha (25, b. VA); leaf 450 (p. 57A, Dw. 804) is Oscar Sutton (14, b. MS) enumerated in John McCollum's household.",
+      "reason_excluded": "Wrong given names, ages, birth states (TN/MS vs. William A. Stephens b. 1802 VA and J. R. Sutton b. 1816 KY in Perry Co. 1850), and family composition; confirms neither William A. Stephens nor Joseph R. Sutton had moved into Hickman County by 1850.",
+      "sources": [
+        "S160",
+        "S_W4_1900_SPENCE_HICKMAN_TN"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "DIS-085",
+      "namesake_name": "Robert Crockett (b. Aug 12, 1755, d. Mar 17, 1820) and wife Janet Crockett (b. Sept 9, 1749, d. Dec 15, 1813) of Old Waxhaw Churchyard",
+      "locality": "Old Waxhaw Churchyard, Lancaster County, South Carolina, USA",
+      "years": "1749-1820",
+      "distinct_from_person_ids": [
+        "robertCrockett1739",
+        "jennetMcculloh1742"
+      ],
+      "proven_identity": "Worth S. Ray, Mecklenburg Signers and Their Neighbors (1946, p. 410, full_read) transcribes Old Waxhaw Churchyard stones for Robert Crockett (Aug 12, 1755 - Mar 17, 1820) and wife Janet Crockett (Sept 9, 1749 - Dec 15, 1813), buried beside David Morrow (d. 1785) and John Crockett (1730-1800).",
+      "reason_excluded": "Incompatible birth and death dates: this Robert Crockett was born in 1755 (age 11 in Aug 1766, far too young to co-convey Calfpasture land as a married grantor in Augusta Co., VA Deed Book 13 p. 392) and died in 1820, whereas our Robert Crockett Jr. (b. ca. 1739, minor son in 1746 will) was married to Jennet in Mecklenburg Co. by Aug 6, 1766 and died Dec 3, 1801.",
+      "source_ids": [
+        "S226",
+        "S227"
+      ],
+      "run_id": "wave4-mcilwain-probate-ulster",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-086",
+      "namesake_name": "1810 York SC McSwain/McCrocket & 1820 Mecklenburg NC Coddle Creek Potts Households (pp. 167, 176, 177)",
+      "locality": "York District, South Carolina & Mecklenburg County, North Carolina, USA",
+      "years": "1810-1820",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "charlesMcilwain1782",
+        "williamErskinePotts1788",
+        "agnesHouston1760"
+      ],
+      "proven_identity": "1810 York District SC (populationschedu0061unix, full_read) records distinct families Jonathan McSwain & David McSwain (leaf 468, p. 265A) and Robert McCrocket (leaf 459, p. 261). 1820 Mecklenburg County NC (populationsc18200084unit, full_read) records distinct northern/Coddle Creek Potts households: Samuel Potts & John Potts (p. 167), James Potts (p. 176), and John Potts & Thomas Potts (p. 177), plus visually verified non-Potts lookalikes Azara Ross (p. 195) and Jas. Belt (p. 196).",
+      "reason_excluded": "Geographic, surname, and enslaved-count disambiguation: McSwain/McCrocket are distinct York SC surnames (paralleling DIS-061 from 1800 York SC), and the Coddle Creek Potts branch (descended from Coddle Creek John Potts, will 1783) is distinct from the Six-Mile Creek / New Providence branch enumerated on Page 200 (Agnes Potts four doors from William Potts with exactly 10 enslaved persons).",
+      "source_ids": [
+        "S222",
+        "S224"
+      ],
+      "run_id": "wave4-mcilwain-probate-ulster",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-087",
+      "namesake_name": "Joseph M. Pope (b. Dec 1852 NC, wife Callie b. MS, son Charley b. 1886 TN) in 1900 Rutherford, Gibson County, TN",
+      "locality": "Civil District No. 9, Rutherford, Gibson County, Tennessee, USA",
+      "years": "1900",
+      "distinct_from_person_ids": [
+        "jeffersonMarlboroMcilwain1853",
+        "charlesDavidMcilwain1886"
+      ],
+      "proven_identity": "1900 US Federal Census, Civil District No. 9, Rutherford, Gibson Co., TN, ED 42, Sheet 1B, Lines 90-95 (12thcensusofpopu1570unit leaf 584, full_read): Joseph M. Pope (b. Dec 1852 NC), wife Callie (b. MS), and children Charley (13, TN), Myrtle (11), Kate (6), and Mary (2).",
+      "reason_excluded": "Superficial demographic decoy in the exact town (Rutherford, TN) with matching NC-born father (1852), MS-born mother, and son Charley (~1886), excluded by surname (Pope vs. McIlwain) and completely different spouse/children names (Callie/Myrtle/Kate/Mary vs. Mary Ann/William Clyde/John Bailey Potts/Robert A.).",
+      "source_ids": [],
+      "run_id": "wave4-mcilwain-probate-ulster",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-088",
+      "namesake_name": "Morris Wasserman (b. ~1901-02 Russia, 800 Jennings St. / 1458 Seabury Pl., Bronx — son of Harry & Gussie Wasserman) — REFUTED as Biological Brother of Yetta (Wasserman) Fishman",
+      "locality": "Bronx, New York City, New York, USA",
+      "years": "1931-1953",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Primary original NYC Bronx Marriage Certificate #8134 (Nov. 1, 1931, SRC_FISH_BX31_CERT_8134, full_read) proves Morris Wasserman (age 29, 800 Jennings St., Millinary, b. Russia; later 1950 Bronx ED 3-815 hat operator at 1458 Seabury Pl., S183) was the son of Harry Wasserman and Gussie [maiden surname omitted], marrying Yetta Dubner (parents Israel & Lilia. Dubner).",
+      "reason_excluded": "Primary-to-primary biological sibling refutation: Yetta ('Yedy') Wasserman's sworn Oct. 26, 1920 Philadelphia Marriage Application (SRC_FISH_PHILA_1920_APP, full_read) proves Yetta's biological parents were Abraham Wasserman (Carpenter) and Bella Glacer [uncertain], NOT Harry & Gussie Wasserman. While Morris & Yetta could theoretically have been paternal cousins (if Abraham & Harry Wasserman were brothers) or unrelated East Bronx neighbors, Morris Wasserman is definitively excluded as Yetta's biological brother and is NOT attached to family/tree.json.",
+      "source_ids": [
+        "S230",
+        "S229",
+        "S183"
+      ],
+      "run_id": "wave4-fishman-phila-1920-app",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-089",
+      "namesake_name": "Harry (45, Russia, Na) & Gussie (43, Russia, Na) Wasserman (3803 N. 17th St., Philadelphia — daughter Yetda [Yetta] 18 b. England) & Hyman (35) & Gussie (30) Wasserman (803 Snyder Ave., Philadelphia — son Morris 12 b. NY)",
+      "locality": "Philadelphia, Pennsylvania, USA",
+      "years": "1920",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "1920 PA Soundex M1584 Roll 672 (SRC_FISH_1920_W265_HARRY_GUSSIE, full_read): Frame n2393 (3803 N. 17th St., North Philadelphia) enumerates Harry (45, Russia, Na) & Gussie (43, Russia, Na) Wasserman with 6 daughters including Yetda [Yetta] (18, England, Na); Frame n2398 (803 Snyder Ave., South Philadelphia) enumerates Hyman (35, Russia) & Gussie (30, Russia) Wasserman with son Morris (12, NY).",
+      "reason_excluded": "Double disambiguation: Yetda (18, England, Na) at 3803 N. 17th St. had parents Harry & Gussie in Philadelphia and was born in England (unlike our Yetta Wasserman of 2610 S. 9th St., born July 13, 1896 in Russia/Poland to Abraham & Bella living in Russia); Hyman & Gussie's son Morris (12, NY) is too young and U.S.-born.",
+      "source_ids": [
+        "S231",
+        "S229"
+      ],
+      "run_id": "wave4-fishman-phila-1920-app",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-090",
+      "namesake_name": "Hyman (48, Galicia) & Anna (46, Galicia) Wasserman with son Morris (21, Galicia) at 908 Jennings St., Bronx (1920)",
+      "locality": "Bronx, New York City, New York, USA",
+      "years": "1920",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman"
+      ],
+      "proven_identity": "1920 NY Soundex M1578 Roll 837 Frame n161 (SRC_FISH_1920_W265_HARRY_GUSSIE, full_read): 908 Jennings St., Bronx enumerates Hyman (48, Galicia) & Anna (46, Galicia) Wasserman with children Rose (22), Morris (21, Galicia), Sophie (18), Nettie (15), and Eva (13).",
+      "reason_excluded": "Near-miss Jennings St. namesake (1 block from Morris Wasserman's 1931 address 800 Jennings St.), excluded by parents' names (Hyman & Anna vs. Harry & Gussie on #8134 and vs. Abraham & Bella on Yetta's 1920 Phila application).",
+      "source_ids": [
+        "S231",
+        "S230"
+      ],
+      "run_id": "wave4-fishman-phila-1920-app",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-091",
+      "namesake_name": "Yetta Fishman SDNY Naturalization Candidates #347010 (May 24, 1940, b. 1902) & #341076 (Apr. 22, 1940, b. 1903) [and 1939/1940 wives of Max & Louis Fishman on FamilySearch]",
+      "locality": "Southern District of New York (Manhattan / Bronx), New York, USA",
+      "years": "1939-1940",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Primary original SDNY Petition #390220 (filed Nov. 6, 1941; naturalized May 12, 1943, Cert. #5316597, SRC_FISH_YETTA_1941_SDNY, full_read) proves our Yetta (Wasserman) Fishman did NOT naturalize in 1940 under #347010 or #341076; FamilySearch 2060123 search also confirmed 1940 Yetta Fishman (7X1V-YRN2, b. Dec. 25, 1901 Radziechow) was wife of Max Fishman and 1939 Yetta Fishman (7WVR-K12M, b. Apr. 18, 1903 Woroshilovka) was wife of Louis Fishman.",
+      "reason_excluded": "Supersedes and disambiguates Wave 2/3/4 GGG naturalization candidates #347010 and #341076: our Yetta (Wasserman) Fishman was still Alien ('Al') in April 1940 (SRC_FISH_1940_CENSUS_NYC), filed Petition #390220 on Nov. 6, 1941, and took her Oath on May 12, 1943 (Cert. #5316597).",
+      "source_ids": [
+        "S233",
+        "S236"
+      ],
+      "run_id": "wave5-fs-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-093",
+      "run_id": "wave6-batch3-fishman",
+      "checked_date": "2026-12-26",
+      "namesake_name": "Samuel Fishman (b. Oct. 12, 1901 Canada, d. Apr. 10, 1986 Carlsbad / San Diego Co., CA — mother Beir)",
+      "locality": "Carlsbad, San Diego County, California, USA",
+      "years": "1901-1986",
+      "distinct_from_person_ids": [
+        "samuelFishman"
+      ],
+      "proven_identity": "FamilySearch SSDI (1:1:VMPM-RZD) and California Death Index 1940-1997 (1:1:VPM9-W9X, index_only) document a Samuel Fishman born Oct. 12, 1901 in Canada (mother's maiden surname Beir) who died April 10, 1986 in San Diego County, California.",
+      "reason_excluded": "Excluded by 22-year birth offset (1901 vs. Jan. 1924), birthplace (Canada vs. Philadelphia, PA), mother's surname (Beir vs. Yetta Wasserman), death date (Apr. 10 vs. Nov. 27, 1986), and death place (San Diego, CA vs. Washington, DC).",
+      "source_ids": [
+        "S279"
+      ]
+    },
+    {
+      "id": "DIS-094",
+      "run_id": "wave6-batch3-fishman",
+      "checked_date": "2026-12-26",
+      "namesake_name": "Samuel Fishman (b. Feb. 4, 1894, d. Oct. 1986 Brooklyn, Kings County, NY)",
+      "locality": "Brooklyn, Kings County, New York, USA",
+      "years": "1894-1986",
+      "distinct_from_person_ids": [
+        "samuelFishman"
+      ],
+      "proven_identity": "FamilySearch SSDI (1:1:JB5Y-K2R, index_only) documents a Samuel Fishman born Feb. 4, 1894 who died October 1986 in Brooklyn, Kings County, New York.",
+      "reason_excluded": "Excluded by 30-year birth offset (1894 vs. Jan. 1924), death month (Oct. vs. Nov. 27, 1986), and residence/death place (Brooklyn, NY vs. Lansing, MI / Washington, DC).",
+      "source_ids": [
+        "S279"
+      ]
+    },
+    {
+      "id": "DIS-095",
+      "namesake_name": "Archabald D. Crockett deceased (Lancaster District, SC — Dec. 7, 1818 Heir-Partition Deed to Benjamin Massey, 3:1:3Q9M-CSLV-5LB) — Distinct from Robert Crockett Jr. (d. Dec. 3, 1801)",
+      "locality": "Lancaster County, South Carolina, USA",
+      "years": "1785-1819",
+      "distinct_from_person_ids": [
+        "robertCrockett1739",
+        "levicaJaneCrockett1786"
+      ],
+      "proven_identity": "Primary original Lancaster District Land Records 1800-1819 pp. 168-169 (3:1:3Q9M-CSLV-5LB, SRC_W7B3_LANCASTER_1818_ARCHIBALD_CROCKETT_HEIRS_DEED, full_read) explicitly identify the nine Dec. 7, 1818 grantors — John McK. A. Wallis & Margaret M. Wallis (Mecklenburg Co., NC), John McKinzie & Sarah D. McKinzie, John Crockett, Robert K. Crockett, Ann Crockett, Betsey Crockett, and Elijah Crockett (Lancaster Dist., SC) — as 'heirs at law to Archabald D. Crockett deceast', selling 220-acre 'Bells old place' (originally granted to Archabald Davie deceast July 4, 1785; adjoining Andw Crockett and heirs of Elijah Crockett deceast) to Benjamin Massey for $400.",
+      "reason_excluded": "The Dec. 7, 1818 deed explicitly settles land of Archabald D. Crockett deceased (not Robert Crockett Jr., d. Dec. 3, 1801), and the heir named 'Robert K. Crockett' is a younger-generation heir of Archibald D. Crockett rather than Robert Crockett Jr. Prevents conflating Archibald D. Crockett's children with Robert Crockett Jr.'s heirs (Levica Jane & Eleanor Crockett Potts).",
+      "source_ids": [
+        "S295",
+        "S283"
+      ],
+      "run_id": "wave7-batch3-direct-arks",
+      "checked_date": "2026-12-26"
+    },
+    {
+      "id": "DIS-096",
+      "namesake_name": "Joseph Russ (b. March 1893, Austria; 68 Lexington St., Newark Ward 12, NJ — 1915 NJ State Census 3:1:3QS7-L9QP-5XSX) & Joe Russ (b. Dec. 1, 1898, Lodz, Poland — Newark Naturalizations 3:1:3Q9M-CSMK-SQ6L-Y, 3:1:3Q9M-CSMK-SQ6B-6, 3:1:3QHV-J3D5-SJKL) — Distinct from 1912 Sponsor Brother-in-Law Jossel Russ (404 Elm St., Newark, NJ)",
+      "locality": "Newark, Essex County, New Jersey, USA",
+      "years": "1912-1925",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins"
+      ],
+      "proven_identity": "Direct-ARK inspection of the June 2, 1915 New Jersey State Census (Newark Ward 12, District 5, Sheet 5B, 3:1:3QS7-L9QP-5XSX, SRC_W7B5_NJ_NEWARK_J_RUSS_P1_INDEX) proves Joseph Russ (b. March 1893 Austria, Laborer, 5 yrs in US, Alien) and wife Kate Russ (b. Nov. 1896 Austria) with son Frank (b. Aug. 1912 NJ) resided at 68 Lexington St. amidst Polish/Slovak Catholic neighbors (St. Casimir / St. Aloysius parochial schools). Separately, Search S3 Newark naturalization entries — Entries #8-#9 (3:1:3Q9M-CSMK-SQ6L-Y), Entry #10 (6PN3-LHBM, 3:1:3Q9M-CSMK-SQ6B-6), and Entry #12 (ZMRJ-LNMM, 3:1:3QHV-J3D5-SJKL) — document Joe Russ born Dec. 1, 1898 in Lodz, Poland (wife Jean b. 1904 Tremboula, Austria).",
+      "reason_excluded": "Joseph Russ of 68 Lexington St. (b. March 1893 Austria, Catholic Ward 12 neighborhood) does not match Feivel Elkis's Dec. 21, 1912 S.S. President Lincoln sponsor brother-in-law 'Jossel Russ' at 404 Elm St., Newark (Volhynia/Lublin Yiddish/Jewish network, S275), and Joe Russ born Dec. 1, 1898 in Lodz was only age 14 in December 1912 (too young to be an adult Newark household sponsor). Prevents false conflation while keeping LEAD-082 open for direct street-level browsing of 404 Elm St.",
+      "source_ids": [
+        "S306",
+        "S275"
+      ],
+      "run_id": "wave7-batch5-surgical-resolutions",
+      "checked_date": "2026-12-26"
+    },
+    {
+      "id": "DIS-097",
+      "namesake_name": "Henach Fishman (b. ~1888-1889, Dsevskaja, Russia; arrived Ellis Island March 22, 1914 aboard S.S. Cedric from Liverpool; Father Schloime Fishman; Brother J. Fishman, 41 Canal St., NY — 1:1:JJ7X-14D / 3:1:3QS7-99ND-L5L4 & 3:1:3QS7-L9ND-LRML) — Distinct from Harry Fishman (Sataniv, Podolia; Hamburg departure; Carpenter; X-mark; Philadelphia)",
+      "locality": "Ellis Island, New York, USA / Dsevskaja, Russian Empire",
+      "years": "1914",
+      "distinct_from_person_ids": [
+        "harryFishman1895"
+      ],
+      "proven_identity": "Full-resolution visual verification of both left and right manifest pages of the S.S. Cedric (sailing Liverpool March 12, 1914, arriving Port of New York March 22, 1914; List 22, p. 121, Line 13; Images 574 [3:1:3QS7-99ND-L5L4] & 575 [3:1:3QS7-L9ND-LRML], crops test-05.jpg & test-06.jpg) documents Henach Fishman: age 25, male, single, labourer, able to read and write (yes/yes), Russia/Hebrew, last permanent residence and birthplace 'Dsevskaja' ('Dzeuskaja' in Col. 29), Russia, Father 'Schloime Fishman, Dsevskaja', destined to New York ($25 cash, self-paid) joining 'Brother: J. Fishman, 41 Canal St. New York', height 5 ft 6 in, light complexion, dark hair, brown eyes.",
+      "reason_excluded": "Despite the superficially tempting coincidence of arrival on March 22, 1914 (4 days from Harry's 1924 petition '26 March 1914', S253) and father 'Schloime Fishman' (= Samuel Fishman, S229), Henach Fishman fails on 6 independent primary criteria against Harry Fishman (harryFishman1895): (1) birthplace & last residence 'Dsevskaja' / 'Dzeuskaja' vs. Sataniv ('Sotoloff'/'Satanof'/'Sotonof'), Podolia Governorate proved across three independent primary originals (S234, S233, S253); (2) given name Henach (Enoch/Chanoch) vs. Harry/Hirsch; (3) embarked from Liverpool aboard S.S. Cedric vs. Hamburg, Germany sworn on E.D. PA Petition #64194 (S253); (4) age 25 in March 1914 (b. ~1888-89) vs. Harry's 1891-1895 primary range; (5) literate ('yes'/'yes') laborer vs. carpenter signing by X-mark across 1917, 1920, and 1924 primary records (S234, S229, S253); (6) joining brother J. Fishman at 41 Canal St., NY vs. Harry settled in Philadelphia by June 1917 through 1930.",
+      "source_ids": [
+        "S310",
+        "S311",
+        "S253",
+        "S234",
+        "S233",
+        "S229"
+      ],
+      "run_id": "wave7-batch6-high-roi",
+      "checked_date": "2026-12-26"
+    },
+    {
+      "id": "DIS-098",
+      "run_id": "wave8-maternal-shtetl",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Gloger / Glogier Families of Husiatyn, Galicia (Berl & Golde Gloger/Glogier; Wolf & Henie/Enie Gloger — 1868-1873 Births in AGAD Fond 300 Sygn. 253)",
+      "locality": "Husiatyn, Ternopil Oblast, Ukraine (Austrian Galicia)",
+      "years": "1868-1873",
+      "distinct_from_person_ids": [
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Full 3500px native-resolution inspection of AGAD Fond 300 Sygn. 253 confirms four births belong to the surname Gloger / Polish Glogier (clear 'o' and 'g', not 'a' and 'z'/'c'): Dawid Leib Gloger (May 1868, p. 70 #59, Berl & Golde), Lea Gloger (Aug. 3, 1869, p. 74 #63, Wolf & Henie), Sloma Glogier (Oct. 17, 1871, p. 82 #97, Berl & Golde), and Abrohm Hersch Gloger (Feb. 13, 1873, p. 86 #6, Wolf & Enie).",
+      "reason_excluded": "Distinct Ashkenazi surname Gloger/Glogier (derived from Glogau/Glogow) rather than Bella's maiden surname Glacer/Glazer/Glaser (S229); also zero Bella/Beile birth recorded in either Gloger family.",
+      "source_ids": []
+    },
+    {
+      "id": "DIS-099",
+      "run_id": "wave8-maternal-shtetl",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Fisher (Фишеръ / פישער), Tishman (Тишманъ), & Fiks (Фиксъ) Families of Sataniv, Podolia (1843 DAKhO 227/1d/274 & 1875 DAKhO 226/80/1186 Vol. 5)",
+      "locality": "Sataniv, Proskurov Uyezd, Podolia Governorate, Russian Empire (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1843-1875",
+      "distinct_from_person_ids": [
+        "samuelFishmanSr",
+        "harryFishman1895"
+      ],
+      "proven_identity": "Full-read primary scans of 1843 Sataniv births (DAKhO 227/1d/274 #12 Khaim Volyovich Fisher & #53 Berko Fisher, confirmed פישער in Hebrew) and the 1875 Sataniv Jewish Census (DAKhO 226/80/1186 Vol. 5: Fisher #370/#377, Tishman #489/#618, Fiks #382) document distinct Sataniv families with orthographically similar surnames.",
+      "reason_excluded": "Distinct surnames confirmed across Russian Cyrillic and Hebrew script (Fisher, Tishman, Fiks) rather than Fishman (Фишман); prevents false matching or conflation with Samuel and Harry Fishman.",
+      "source_ids": [
+        "S331",
+        "S332"
+      ]
+    },
+    {
+      "id": "DIS-100",
+      "run_id": "wave8-maternal-shtetl",
+      "checked_date": "2026-12-27",
+      "namesake_name": "East-Bank Russian Podolian Husiatyn Vaserman/Wasserman Households (Gabai Yosef Vaserman 1854-1863 & Horodok Townsman Shmul Meer Vaserman 1854, DAKhO 227/1d dd. 453-619)",
+      "locality": "Husiatyn, Khmelnytskyi Oblast, Ukraine (Kamianets Uyezd, Podolia Governorate, Russian Empire — east bank of Zbruch)",
+      "years": "1854-1863",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "DAKhO Fond 227/1d dd. 453, 543, 562, 584, 604, 619 document Synagogue Gabai Yosef Vaserman (יוסף וואסערמאן, daughter Malka Lea m. 1862 to Simcha Yosef of Sataniv) and Horodok townsman Shmul Meer Vaserman (son Gershko b. 1854) in East-Bank Russian Podolian Husiatyn.",
+      "reason_excluded": "Jurisdictionally distinct town (Russian Empire Podolia east bank vs. Austrian Galicia west bank where Yetta Wasserman was born per S233) and lacking >=2 corroborating details (no Abraham, carpenter trade, or Bella Glacer link); retained strictly as an unlinked cross-border context cluster.",
+      "source_ids": [
+        "S334",
+        "S335"
+      ]
+    },
+    {
+      "id": "DIS-101",
+      "run_id": "wave8-maternal-cousins",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Four Manhattan 1942 WWII Draft Card Harry Fishman Namesakes (NAID 501286763 #3655, #3658, #3660, #3664)",
+      "locality": "Manhattan, New York County, New York, USA",
+      "years": "1885-1942",
+      "distinct_from_person_ids": [
+        "harryFishman1895"
+      ],
+      "proven_identity": "Four distinct Manhattan Harry Fishman registrants immediately flanking our Harry Fishman (#3662/#3663) on NARA NAID 501286763 (full_read): #3655/3656 (355 E 4th St., b. Aug. 1888 Kovel Austria, wife Ester), #3658 (11 Pike St., b. 1885 Chotin Russia), #3660 (1815 Riverside Dr., b. 1886 Russia, wife Fannie), and #3664-3666 (25 Vermilyea Ave., b. July 15, 1892 Dumbrowitz Russia).",
+      "reason_excluded": "Each differs on address, wife/contact, birth date, and European shtetl from our Harry Fishman (#3662/#3663: 255 East 7th St., wife Yetta Fishman, DOB April 22, 1892, Zatkonoff/Sataniv, Russia, WPA employer).",
+      "source_ids": [
+        "S338"
+      ]
+    },
+    {
+      "id": "DIS-102",
+      "run_id": "wave8-maternal-cousins",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Fourteen Age-Excluded NYC Jewish Cemetery Joseph Wasserman Decedents + Mount Hebron KLECZAWER SOCIETY Wassermans (Bertha 1947 & Morris 1952)",
+      "locality": "Queens & Suffolk Counties, New York, USA",
+      "years": "1880-2002",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Mount Hebron (7 post-1950 Joseph Wassermans: 1952 age 67, 1953 age 62, 1954 age 67, 1956 age 70, 1962 age 82 1ST POTOK ZLOTY w/ Annie, 1963 age 78, 1992 age 80), New Montefiore (4 age-excluded: 1968 age 75, 1981 age 73, 1993 age 72, 2002 age 85), Montefiore Springfield (3: 1921 age 20, 1950 age 100, 1964 age 72), plus Mount Hebron KLECZAWER SOCIETY (Bertha d. 1947 age 55, Morris d. 1952 age 62, 1918 S/B — Kleczew, Greater Poland) and NARA M1675 NAID 482930428 (Joseph Louis Wasserman admitted Oct. 1, 1917 Pet #16586).",
+      "reason_excluded": "Every one of the 14 cemetery decedents yields a birth year 7-20 years off from 1950 Census Joseph Wasserman (b. ~1900 Poland, S110); KLECZAWER SOCIETY represents Kleczew in Greater Poland (not Husiatyn) and contains zero Joseph Wassermans; Joseph Louis Wasserman (nat. 1917) naturalized 13-14 years too early.",
+      "source_ids": [
+        "S341",
+        "S110"
+      ]
+    },
+    {
+      "id": "DIS-103",
+      "run_id": "wave8-maternal-cousins",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Newark, Ohio City Directory (1913-1914) & Arlington, Massachusetts City Directory (1912) on Internet Archive",
+      "locality": "Newark, Ohio & Arlington, Massachusetts, USA",
+      "years": "1912-1914",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "Internet Archive items newark-city-directory-1913-1914 (Newark, Licking County, Ohio) and arlingtoncitydir1912arli (Arlington, Middlesex County, Massachusetts).",
+      "reason_excluded": "Wrong states/municipalities — distinct from Newark, Essex County, NJ and the Arlington section of Kearny, Hudson County, NJ.",
+      "source_ids": [
+        "S342"
+      ]
+    },
+    {
+      "id": "DIS-104",
+      "run_id": "wave8-maternal-cousins",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Oscar Kersh (d. 1986, Georgia) & Unrelated Shirley Hirsch NYC Cemetery Decedents (1948, 1963, 1993, 1997, 2001)",
+      "locality": "Georgia & New York, USA",
+      "years": "1948-2001",
+      "distinct_from_person_ids": [
+        "oscarKersh1914",
+        "shirleyFishmanHirsch"
+      ],
+      "proven_identity": "Unrelated Georgia Oscar Kersh (d. 1986) and five earlier NYC/LI Shirley Hirsch / Hirschhorn burials (Mount Hebron 1948, Beth Moses 1963 & 2001, New Montefiore 1993, Mount Lebanon 1997).",
+      "reason_excluded": "Georgia Oscar Kersh conflicts with Staten Island Oscar Kersh (d. abt 1970); all five Shirley Hirsch burials predate our Shirley (Fishman) Hirsch's Sept. 27, 2006 NUMIDENT death (S237).",
+      "source_ids": [
+        "S337",
+        "S341",
+        "S237"
+      ]
+    },
+    {
+      "id": "DIS-105",
+      "run_id": "wave8-maternal-cousins",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Bronx 1950 Adjacent Wasserman Households (EDs 3-809 Aaron/Rose, 3-823 Isaac/Rebecca, 3-824 Sam) & Romanian-Born Louis/Rebecca Fishman (ED 3-142)",
+      "locality": "Bronx, Bronx County, New York, USA",
+      "years": "1950",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Three Bronx 1950 Census Wasserman households near Minford Place (ED 3-809 Aaron 49 & Rose 42 b. Austria; ED 3-823 Isaac 72 & Rebecca 67 b. Russia; ED 3-824 Sam 62 widower b. Austria) and ED 3-142 Louis & Rebecca Fishman (b. Romania).",
+      "reason_excluded": "Given names, ages, marital statuses, and birthplaces do not match Abraham & Bella Wasserman, Joseph Wasserman (b. ~1900 Poland, S110), or Sataniv/Ukrainian-born Harry & Louis Fishman.",
+      "source_ids": [
+        "S110"
+      ]
+    },
+    {
+      "id": "DIS-106",
+      "run_id": "wave8-fs-receipts-batch1",
+      "checked_date": "2026-12-27",
+      "namesake_name": "1913 Kearny/Harrison Directory Namesakes (Julius Reiss, Soldiers Home; John R. Reuss, 54 Rutherford Pl.; Joseph Ross, GE Co., 15 S. 3rd St., Harrison; Joseph Ruscheck, 15 Cleveland Ave., Harrison)",
+      "locality": "Harrison & Kearny (Arlington), Hudson County, New Jersey, USA",
+      "years": "1913",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins"
+      ],
+      "proven_identity": "Price & Lee's 1913 Harrison, Kearny, East Newark, and Arlington Directory (full_read, pp. 409, 410, 421, 424) records only Julius Reiss (boarder at NJ Home for Disabled Soldiers), John R. Reuss (bookbinder, 54 Rutherford Pl., Arlington), Joseph Ross (GE Co. employee at 15 S. 3rd St., Harrison in an Irish/Scottish Ross household with Margaret, Nellie, Robert G., and Alexander Ross), and Joseph Ruscheck (laborer, 15 Cleveland Ave., Harrison).",
+      "reason_excluded": "None resided at 404 Elm St., Kearny/Arlington or matched Feivel Elkis's Dec. 21, 1912 Eastern European Yiddish/Jewish brother-in-law sponsor Jossel Russ (S276); prevents false linkage to Harrison GE/Soldiers Home namesakes.",
+      "source_ids": [
+        "S352",
+        "S276"
+      ]
+    },
+    {
+      "id": "DIS-107",
+      "run_id": "wave8-fs-receipts-batch1",
+      "checked_date": "2026-12-27",
+      "namesake_name": "1920 Newark Census FS-L1-001 Non-Joseph Russia-Born Ross & Rothsad Households (15 of 18 Entries: Hyman/Katie, Harry/Esther, Harry/Ida x2, Louis/Bessie, Samuel/Rose, Herman/Lauria, Lea Ross/Tasner, Abe/Mary Rothsad)",
+      "locality": "Newark, Essex County, New Jersey, USA",
+      "years": "1920",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins"
+      ],
+      "proven_identity": "FamilySearch Collection 1488411 query FS-L1-001 (index_only) returned 18 entries spanning 11 distinct Newark households, 9 of which (15 entries) have heads/spouses with non-Joseph given names (Hyman, Harry x3, Louis, Samuel, Herman, widowed Lea mother of Jennie Tasner, and Abe Rothsad).",
+      "reason_excluded": "Given names do not match Jossel/Joseph Russ (S276); cleanly isolates strictly the remaining two Russia-born Joe/Joseph Ross households (1:1:M45P-92Q & 1:1:M4R4-19R) for Lane 2 original-scan review.",
+      "source_ids": [
+        "S351",
+        "S276"
+      ]
+    },
+    {
+      "id": "DIS-108",
+      "run_id": "wave8-paternal-open",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Thomas Seay (1820 US Federal Census, Henry County, VA, NARA M33 Roll 139, leaf 45, top half p. 37B, line 5)",
+      "locality": "Henry County, Virginia, USA",
+      "years": "1820",
+      "distinct_from_person_ids": [
+        "thomasStacy1769"
+      ],
+      "proven_identity": "High-resolution 7544x8800 visual inspection of NARA M33 Roll 139 leaf 45 proves that top half p. 37B line 5 reads 'Thomas Seay' (clear four-letter 'S-e-a-y'; household: 2 M <10, 1 M 26-45 | 1 F <10, 2 F 10-16, 1 F 16-26; 1 agriculture), whereas the true 'Thomas Stacy' (clear five-letter 'S-t-a-c-y'; household: 3 M <10, 1 M 10-16, 1 M 26-45 | 3 F <10, 1 F 10-16, 1 F 26-45, 1 F 45+; 3 agr, 1 manuf) sits on the bottom half of the exact same microfilm scan (stamped p. 38, line 15, four lines above T divider, verified in blind crop test-06.jpg).",
+      "reason_excluded": "Distinct surname ('Seay', a well-known Piedmont Virginia surname) and mismatched household composition (no female aged 26-45 matching Keziah Braswell and 7 total persons [3 males + 4 females] vs. Thomas Stacy's 11-person household on the bottom half of the same leaf).",
+      "source_ids": [
+        "S356"
+      ]
+    },
+    {
+      "id": "DIS-109",
+      "run_id": "wave8-paternal-open",
+      "checked_date": "2026-12-27",
+      "namesake_name": "John Stacy & wife Anne of Albemarle Parish, Surry/Sussex County, Virginia (Uncle John Stacy, 1722-1770; Richards 1958 p. 261)",
+      "locality": "Albemarle Parish, Sussex County, Virginia, USA",
+      "years": "1757-1764",
+      "distinct_from_person_ids": [
+        "johnStacy1740"
+      ],
+      "proven_identity": "Register of Albemarle Parish (Richards 1958, p. 261, full_read) records 'Sarah d. of John Stacy and w. Anne; b. Jan 3; c. Feb 25, 1759; gdpts. Joseph Stacy, Mary Stacy, Faith Bradley' (part of a 1757-1764 cluster of children Robert, Sarah, John, and Anne born to John Stacy & wife Anne, identifying Simon Stacy b. 1711's younger brother John Stacy b. 1722).",
+      "reason_excluded": "Generationally older brother of simonStacy1711 (already fathering children in Albemarle Parish by 1757-1759), distinct from simonStacy1711's son johnStacy1740 (b. abt 1740-1741); flags why the April 17, 1763 Albemarle Parish godparent 'John Stacy' (p. 43) must be evaluated cautiously at likely/indirect_records rather than treated as unambiguous proof.",
+      "source_ids": [
+        "S357"
+      ]
+    },
+    {
+      "id": "DIS-110",
+      "run_id": "wave8-paternal-open",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Hugh Roberts of St. Andrew Holborn, Yeoman (21 Sept. 1614 Licence, Foster col. 1139) & John Allisson [Allanson] of St. Bartholomew the Great, Barber Chirurgeon (PCC 1673 fol. 119, BRS Vol. 67 p. 4)",
+      "locality": "London (St. Andrew Holborn & St. Bartholomew the Great), England",
+      "years": "1614-1673",
+      "distinct_from_person_ids": [
+        "georgeRoberts1601",
+        "thomasAllanson1638"
+      ],
+      "proven_identity": "Foster 1887 col. 1139 (full_read) records 'Hugh Roberts, of St. Andrew, Holborn, yeoman' marrying 'Elizabeth Joye, of same, spinster, daughter of John Joye, deceased—at St. Andrew, Holborn. 21 Sept. 1614. B.' (when georgeRoberts1601 was aged 13 in Woolstone, Gloucestershire); BRS Vol. 67 p. 4 (full_read, crop test-10.jpg) records PCC will of 'Allisson, [Allanson] John, St. Bartholomew the Great, Lond., barber chirurgeon, 1673, fol. 119' (PROB 11/343).",
+      "reason_excluded": "Hugh Roberts (1614) is an unrelated earlier adult namesake in St. Andrew Holborn; John Allisson [Allanson] (1673) is a high-value parish-cluster lead in Mary Roberts's exact 1645/6 baptismal parish (St. Bartholomew the Great) but lacks primary will inspection proving kinship to thomasAllanson1638 (must remain unlinked until PROB 11/343 is read).",
+      "source_ids": [
+        "S359",
+        "S360"
+      ]
+    },
+    {
+      "id": "DIS-111",
+      "run_id": "wave8-paternal-open",
+      "checked_date": "2026-12-27",
+      "namesake_name": "John M'Ilwain of Artrea Parish (1796 Flax Growers, 4 wheels) & 1831 Artrea Catholic/Established Church McElwane Households (Ballymaguigan & Ballyronan More)",
+      "locality": "Artrea Parish, Loughinsholin Barony, County Londonderry, Northern Ireland",
+      "years": "1796-1831",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "1796 Co. Londonderry Flax Growers List (#213) awards 4 spinning wheels to 'John M'Ilwain' in Artrea Parish alongside Alexander (#232), Robert (#259), and Rose (#262) M'Ilwain; the 1831 Co. Londonderry Census additionally enumerates Roman Catholic 'John McElwane' in Ballymaguigan (#13794) and Established Church 'Shal [?] McElwane' in Ballyronan More (#14567) alongside Presbyterian McElwan/McEwane families in Ballymulligan and Ballyneill Beg.",
+      "reason_excluded": "If charlesMcilwain1782 was born in South Carolina in 1782 (S63), then johnMcilwain1750 had already emigrated before 1796 — proving the 1796 Artrea flax grower John M'Ilwain (and 1831 non-Presbyterian Artrea households) cannot be identical to johnMcilwain1750, though the 1740-1796 Presbyterian Ballyneill Beg/Ballymulligan cluster remains a strong regional origin candidate.",
+      "source_ids": [
+        "S361"
+      ]
+    },
+    {
+      "id": "DIS-112",
+      "run_id": "wave8-fs-receipts-batch2",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Joseph Ross (b. ~1876 Russia, imm. 1896 Na 1914, Dentist, 3 Farley Ave., Newark Ward 16, NJ; wife Esther b. ~1886 NJ; bro. Ralph Ross imm. 1893; mother-in-law Rose Klein [Kleus] imm. 1862 — 1920 Census 1:1:M4R4-19R)",
+      "locality": "Newark, Essex County, New Jersey, USA",
+      "years": "1893-1920",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins"
+      ],
+      "proven_identity": "1920 U.S. Census, Newark Ward 16, ED 291, Sheets 11A-11B (3:1:33S7-9RF4-ZR4 & 3:1:33S7-9RF4-ZLY, full_read, crops test-05.jpg..test-09.jpg) documents Joseph Ross (age 44, b. Russia, mother tongue Russian, imm. 1896 Na 1914, Dentist) owning 3 Farley Ave. with wife Esther (34, b. NJ to a French-born father and Russian-born mother), sons Ira (5) and Milton (8), single brother Ralph Ross (52, b. Russia/Russian, imm. 1893, wholesale confectioner), and widowed mother-in-law Rose Klein [indexed Kleus] (67, b. Russia/Yiddish, imm. 1862 Na 1889).",
+      "reason_excluded": "Fails on four independent primary grounds against Feivel Elkis's Dec. 21, 1912 brother-in-law sponsor Jossel Russ (404 Elm St., S276): (1) wife Esther was born in New Jersey ~1886 to a French-born father and a Russian mother who immigrated in 1862 (ruling out Esther being a sister of Feivel Elkis of Ustyluh, Volhynia); (2) Joseph (imm. 1896) and older brother Ralph (imm. 1893) were an established pre-1900 Russian-speaking professional/merchant family with no link to Sura Elkis's mother Ch. Reisel in Krylow; (3) distinct surname 'Ross' (not Russ); (4) distinct address (3 Farley Ave., Ward 16 vs. 404 Elm St.). Prevents false conflation.",
+      "source_ids": [
+        "S363",
+        "S276"
+      ]
+    },
+    {
+      "id": "DIS-113",
+      "run_id": "wave8-fs-receipts-batch2",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Israel Fishman (b. ~1886 Russia, imm. 1905 Na 1916, Commercial Salesman Grocery, 151 Spruce St., Newark Ward 3, NJ; wife Rebecca 31; ch. Louis 15 Russia, Theodore 12, Jacob 10, Pearl 7 NJ — 1920 Census 3:1:33SQ-GRXX-9KT)",
+      "locality": "Newark, Essex County, New Jersey, USA",
+      "years": "1905-1920",
+      "distinct_from_person_ids": [
+        "harryFishman1895"
+      ],
+      "proven_identity": "1920 U.S. Census, Newark Ward 3, ED 122, Sheet 10A, Lines 42-47 (3:1:33SQ-GRXX-9KT, full_read) enumerates Israel Fishman (age 34, M W, b. Russia, mother tongue Jewish, imm. 1905 Na 1916, Commercial Salesman Grocery) at 151 Spruce St. with wife Rebecca (31, Russia/Jewish, imm. 1906 Na 1916) and four children: Louis (15, Russia), Theodore (12, NJ), Jacob (10, NJ), and Pearl (7, NJ).",
+      "reason_excluded": "Completely distinct from Harry Fishman (harryFishman1895, b. 1891-1895 Sataniv, Podolia, imm. 1914, carpenter, Philadelphia, m. Yetta Wasserman 1917): immigrated 9 years earlier (1905), already had a 15-year-old son Louis born ~1905 in Russia and NJ-born children from ~1908, lived in Newark, NJ rather than Philadelphia, and worked as a commercial grocery salesman. Logged during full-page scan audit of FS-L2-009 to prevent future Newark Fishman conflation.",
+      "source_ids": [
+        "S362"
+      ]
+    },
+    {
+      "id": "DIS-114",
+      "run_id": "wave8-maternal-europe",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Waitman / Weitman, Weilman, & Fleischman Families of Pre-1859 Husiatyn, Galicia (AGAD Fond 300 Sygn. 253 pp. 1-44, 1815-1858)",
+      "locality": "Husiatyn, Ternopil Oblast, Ukraine (Austrian Galicia)",
+      "years": "1830-1858",
+      "distinct_from_person_ids": [
+        "abrahamWasserman"
+      ],
+      "proven_identity": "Native 3500px visual inspection of AGAD Fond 300 Sygn. 253 pp. 1-44 proves over a dozen W...man entries belong to distinct surnames Waitman/Weitman (e.g. Burch/Buruh Weitman 1830-31 p. 11; Leipe Weitman 1833 p. 15; Joseph, Abrahm J., & Fedes Waitman 1839 p. 19; Abrahm & Schlome Waitman 1840-41 p. 21; Lippe & Nissin Waitman 1843 p. 23; Israel & Marcus J. Weitman 1857 pp. 42-43), Weilman (Hersch Weilman 1856 p. 39), and Fleischman (Rachela dau of Basie Fleischman, Odpis XIX, 1857).",
+      "reason_excluded": "Distinct surnames confirmed stroke-by-stroke at 3500px (clear -it-, -il-, or Fl- rather than Wasserman/Waserman); confirms zero Wasserman births in Husiatyn, Galicia prior to Dec. 1871.",
+      "source_ids": [
+        "S376"
+      ]
+    },
+    {
+      "id": "DIS-115",
+      "run_id": "wave8-maternal-europe",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Kesel (Кесель), Rendel / Rendler (Рендель), Roksel, Ruf / Ruff, Rejzer, Rojzen, & Erlich Families of Ustyluh, Volhynia (1858 DAZhO 118/14/300 & 1928-1938 DAVO Lists)",
+      "locality": "Ustyluh (Uscilug), Volyn Oblast, Ukraine",
+      "years": "1858-1938",
+      "distinct_from_person_ids": [
+        "leibElkins",
+        "phillipElkins",
+        "chReisel"
+      ],
+      "proven_identity": "300 DPI crop inspection across 1858 Ustyluh (DAZhO 118/14/300) and 1928/1937/1938 Ustyluh lists (DAVO 283/1/80, 46/9/4100, 46/9/4397) proves: (1) 1928 p. 17L #404/#405/#411 sit in the alphabetical K-section surrounded by Koltun/Krejmer/Kac/Kaminski/Krajcer and are Kesel (scribe's cursive K mimics R; independently confirmed by 1858 #19/#23 Кесель), NOT Resel; (2) 1858 #308 is Rendel (Рендель, matching 1937-38 Rendler), #314 is Roksel (Роксель), #200 is Peirel (Пейрель), #107 is Rif/Ruf (matching 1928-38 Ruf/Ruff), #248/#189/#36 is Erlich, and 1928 #634-635 Rejzer / #648-649 Rojzen have clear final -r / -n.",
+      "reason_excluded": "Orthographically distinct surnames confirmed via alphabetical section placement and 300 DPI letterforms; prevents paleographic misreads of Kesel/Rendel/Ruf/Erlich as Reisel, Russ, or Elkis.",
+      "source_ids": [
+        "S371",
+        "S373"
+      ]
+    },
+    {
+      "id": "DIS-116",
+      "run_id": "wave8-maternal-europe",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Fisher (Фишеръ / פישער), Fisherman (Фишерманъ), Fleishman (Флейшманъ), Tishman (Тишманъ / טישמאן), Fik (Фикъ), Scheidwasser, & Vaser (Васеръ) Families in Sataniv, Podolia (1847-1918)",
+      "locality": "Sataniv, Proskurov Uyezd, Podolia Governorate, Russian Empire (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1847-1918",
+      "distinct_from_person_ids": [
+        "samuelFishmanSr",
+        "harryFishman1895",
+        "abrahamWasserman"
+      ],
+      "proven_identity": "Full-read primary scans across 1847 Sataniv metricals (DAKhO 227/2dop/353), 1875 Sataniv List B (DAKhO 226/80/1184), 1882-1884 Sataniv box-tax (DAKhO 52/1/45), and 1918 election protocols (TsDAVO 1748/1/79) document distinct families: Proskurov-registered Fisher (#227-241 Berko & Khaim Fisher 1875; Avrum/Abram Fisher אברהם פישער 1918), Balta Fisherman (#24 1875), Kuzmin Fleishman (#153 1875), Sataniv Tishman (1847 Gershko & Vol טישמאן), Vigdor Fik (1882), Yakov Scheidwasser (1918), and Volochysk Vaser (#473 1875).",
+      "reason_excluded": "Distinct Ashkenazi surnames confirmed in both Russian Cyrillic and Hebrew/Yiddish script rather than Fishman (Фишманъ / פישמאן) or Wasserman (Васерманъ).",
+      "source_ids": [
+        "S378",
+        "S380",
+        "S381"
+      ]
+    },
+    {
+      "id": "DIS-117",
+      "run_id": "wave8-fs-receipts-batch3",
+      "checked_date": "2026-12-27",
+      "namesake_name": "NUMIDENT Children of Unrelated Harry Fishman Couples (Samuel Fishman b. 1912-02-27 Brooklyn, mother Betty; Shirley Fishman Utevsky b. 1923-01-28 Manhattan, mother Bessie Ehrlich; Beatrice Rosalie Fishman Lewis b. 1916-11-30 Brooklyn, mother Yetta Zummer — FS-L1-005)",
+      "locality": "Brooklyn & Manhattan, New York City, New York, USA",
+      "years": "1912-1999",
+      "distinct_from_person_ids": [
+        "samuelFishman",
+        "shirleyFishmanHirsch",
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "FamilySearch NUMIDENT 5000016 index extract (FS-L1-005, index_only) records: (1) Samuel Fishman (1:1:6K9S-5HJL, b. 27 Feb 1912 Brooklyn NY, d. 23 Jan 1997, parents Harry Fishman & Betty Fishman); (2) Shirley Fishman Utevsky (1:1:6K9Q-FRNM, b. 28 Jan 1923 Manhattan NY, d. 12 Jun 1989 Seattle WA, parents Harry Fishman & Bessie Ehrlich); and (3) Beatrice Rosalie Fishman Lewis (1:1:6K97-7RZQ, b. 30 Nov 1916 Brooklyn NY, d. 22 Nov 1999 Cranbury NJ, parents Harry Fishman & Yetta Zummer).",
+      "reason_excluded": "Each namesake contradicts our locked Philadelphia-born children of Harry Fishman & Yetta Wasserman (S229, S233, S253): Samuel Fishman b. 1912 Brooklyn (d. 1997, mother Betty) is 12 years older than samuelFishman (b. Jan. 1924 Phila, d. Nov. 27, 1986); Shirley Fishman Utevsky b. 1923 Manhattan (d. 1989 WA, mother Bessie Ehrlich) differs on DOB, birthplace, mother, married name, and death from shirleyFishmanHirsch (b. Sept. 15, 1929 Phila, d. Sept. 2006, m. Norman Hirsch); and Beatrice Fishman's parents Harry Fishman & Yetta Zummer independently corroborate DIS-047 (1916 Manhattan Marriage #4651 Harry Fishman x Jetty Zimmer) as an unrelated Brooklyn couple.",
+      "source_ids": [
+        "S385",
+        "S229",
+        "S233"
+      ]
+    },
+    {
+      "id": "DIS-118",
+      "run_id": "wave8-fs-receipts-batch3",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Harry Fishman (b. ~1901 Russia, arrived Philadelphia 1905 with Anne, Betsy, Louis, Jack, & Sammy Fishman — Collection 1921481 1:1:QV9W-RBF3 / 3:1:33S7-9P1H-93D)",
+      "locality": "Philadelphia, Pennsylvania, USA",
+      "years": "1901-1905",
+      "distinct_from_person_ids": [
+        "harryFishman1895"
+      ],
+      "proven_identity": "Philadelphia Passenger Lists 1883-1945 (Collection 1921481, FS-L1-004 index_only, 1:1:QV9W-RBF3, image 3:1:33S7-9P1H-93D) enumerates a child Harry Fishman (b. 1901 Russia) arriving in Philadelphia in 1905 alongside Anne (b. 1873), Betsy (b. 1890), Louis (b. 1896), Jack (b. 1903), and Sammy (b. 1905) Fishman.",
+      "reason_excluded": "Arrived 9 years too early (1905 vs. March 1914 sworn on S253), born ~6-8 years too late (1901 vs. 1891-1895 primary range across S229/S233/S234/S253), and traveled as a 4-year-old child with mother Anne rather than arriving alone from Hamburg to Philadelphia as an adult carpenter (parents Samuel & Diana Fishman).",
+      "source_ids": [
+        "S384",
+        "S253"
+      ]
+    },
+    {
+      "id": "DIS-119",
+      "run_id": "wave8-fs-receipts-batch3",
+      "checked_date": "2026-12-27",
+      "namesake_name": "John James Elkis (b. 2 May 1884, United States; Detroit, Wayne Co., MI WWI Draft Registration Card, relative Martha Elkis — 1:1:7TVW-7QN2 / 1:1:WHMQ-KRW2)",
+      "locality": "Detroit, Wayne County, Michigan, USA",
+      "years": "1884-1918",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "1917-1918 US WWI Draft Registration Cards (Collection 1968530, FS-L1-015 index_only; 1:1:7TVW-7QN2 / 3:1:33S7-91ZF-4M & 1:1:WHMQ-KRW2 / 3:1:33S7-L169-3X) record John James Elkis, White, born 2 May 1884 in the United States, registering in Detroit, Wayne Co., MI with relative Martha Elkis.",
+      "reason_excluded": "Despite sharing the rare surname Elkis, Detroit residence, and a 1-day-apart DOB (2 May 1884 vs. Philip Elkis's 1 May 1884), John James Elkis has a distinct given name, United States birthplace (vs. Ustyluh/Krylow, Russian Empire, S275/S255), and relative Martha Elkis (vs. wife Sarah/Sura and landlord Max Shupak). Direct-ARK scan queued as FS-L2-026 to confirm on full_read.",
+      "source_ids": [
+        "S387",
+        "S275"
+      ]
+    },
+    {
+      "id": "DIS-120",
+      "run_id": "wave8-elkis-wwi-originals",
+      "checked_date": "2026-12-27",
+      "namesake_name": "NYC Joseph Wasserman Namesakes from FS-L1-006 (Joseph/Josef b. 1920-03-12 Poland, parents Moische & Beila Najow; Joseph & Ettie/Ettel b. 1895 Poland via Wattenscheid, Germany; 1915 Bronx Joseph b. 1901, parents Aaron & Theresa)",
+      "locality": "Bronx, Brooklyn, & Queens, New York City, New York, USA",
+      "years": "1895-2008",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman"
+      ],
+      "proven_identity": "FamilySearch FS-L1-006 (index_only) documents: (1) NUMIDENT 1:1:6KM1-3KVZ & Public Records 1:1:KNBT-G36 Joseph/Josef Wasserman (b. 12 Mar 1920 Poland, d. 8 Jan 1994 Bronx, parents Moische Wasserman & Beila Najow); (2) 1940 Brooklyn (1:1:KQSM-Q2H) & 1950 Queens Village (1:1:6XYW-CRK3) Joseph Wasserman (b. 1895 Poland, wife Ettie/Ettel b. 1895 Poland, 1935 residence Wattenscheid, Germany, sons Carl/Isaac b. 1925 & Alvin b. 1926 Germany); and (3) 1915 Bronx State Census (1:1:K9XT-2L8) Joseph Wasserman (b. 1901, son of Aaron Wasserman b. 1850 & Theresa b. 1861).",
+      "reason_excluded": "None matches HYP-030 candidate Joseph Wasserman (b. ~1900 Poland, never married, 1465 Minford Pl., Apt. 1B in 1950, S110) or parents Abraham Wasserman & Bella Glacer (S229): the 1920 man is 20 years too young with parents Moische & Beila Najow; the 1895 man was married with German-born sons from Wattenscheid; and the 1901 Bronx boy had parents Aaron & Theresa.",
+      "source_ids": [
+        "S392",
+        "S110",
+        "S229"
+      ]
+    },
+    {
+      "id": "DIS-121",
+      "run_id": "wave8-maternal-europe-2",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Leib Moshkovich Leytsis (Лейбъ Мошковичъ Лейцисъ / ליב ... לייציס) — 1863 Ustyluh 2nd Guild Merchant (DAZhO 118/14/319 pp. 741-743 & 747-749)",
+      "locality": "Ustyluh (Uscilug), Vladimir-Volynsk Uyezd, Volhynia Governorate, Russian Empire (Volyn Oblast, Ukraine)",
+      "years": "1863",
+      "distinct_from_person_ids": [
+        "leibElkins"
+      ],
+      "proven_identity": "Native 180 DPI scans of DAZhO 118/14/319 pp. 741-743 (8 Oct 1863) & pp. 747-749 (29 Aug 1863) prove this Ustyluh man is 2nd Guild Merchant 'Лейбъ Мошковичъ Лейцисъ' (signed in his own Hebrew cursive 'ליב ... לייציס'), age 50 in 1863 (b. ca. 1813), wife Pesya (49), with adult sons Aba Moishe (35), Moshko (32), and Zysio Volf (16), and daughters Sheiva (31) and Beilya (21).",
+      "reason_excluded": "Completely distinct surname (Leytsis vs. Elkis, confirmed in both Cyrillic and Hebrew autograph), estate (2nd Guild Merchant vs. meshchanin), and generation (b. ca. 1813 vs. 1858 meshchanin Leib Moshkovich Elkis b. ca. 1834); prevents a dangerous given-name + patronymic + town homonym error.",
+      "source_ids": [
+        "S399"
+      ]
+    },
+    {
+      "id": "DIS-122",
+      "run_id": "wave8-maternal-europe-2",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Mekhel Kishman (Кишманъ), Fidelman, Fiksman, Frish, Fleishman, Fisherman, Fishbein, Finkelman, Tenenboim, & Trufman Look-Alikes of Kuzmin & Tarnoruda (1852-1885 DAKhO Records)",
+      "locality": "Kuzmin, Tarnoruda, Sarnov, & Felshtin, Proskurov Uyezd, Podolia Governorate, Russian Empire (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1852-1885",
+      "distinct_from_person_ids": [
+        "samuelFishmanSr",
+        "harryFishman1895"
+      ],
+      "proven_identity": "270-400 DPI visual crop inspection across DAKhO 226/80/1186 Vol. 2, 52/1/48, 226/80/1020, 52/1/50, and 226/80/1184 confirms distinct Proskurov-uyezd families: Mekhel Kishman (DAKhO 52/1/48 p. 9 #6, 400 DPI confirms capital 'К', not 'Ф'), Shlioma Fidelman ('שלמה פידלמן'), Moshko Fiksman ('משה פיקסמן'), Aizik & Shmul Frish (p. 5 #29-#30), Luzer & Yankel Fleishman (1852 & 1875 Kuzmin), Froim Fisherman (1875 Kuzmin List B #63, Balta uyezd), Moshko & Duvid Fishbein (1875 Tarnoruda Rev. #18), Fraibish Finkelman/Fikelman (1852 & 1875 Kuzmin), Mordko Tenenboim (1883-85 Tarnoruda), and Peisakh-Yudko Trufman (Proskurov).",
+      "reason_excluded": "Orthographically distinct surnames verified stroke-by-stroke on 270-400 DPI Cyrillic and Hebrew autographs; cleanly separates genuine Kuzmin Fishman (Rev. #6) and Sataniv Fish (List B #60-62) from phonetic/cursive look-alikes.",
+      "source_ids": [
+        "S393",
+        "S396"
+      ]
+    },
+    {
+      "id": "DIS-123",
+      "run_id": "wave8-maternal-europe-2",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Jakob Moses Waserman (Son of Schaje & Chaje Waserman), Asriel Gottesfeld Glaser (Occupation), & Moses Leib Duxbaum of Skala Podolska (AGAD Fond 300 Sygn. 1859 & 2177, 1893-1898)",
+      "locality": "Skala-Podilska, powiat Borszczow, Ternopil Oblast, Ukraine (Austrian Galicia)",
+      "years": "1893-1898",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "High-resolution inspection of AGAD 300/2177 p. 129 Act #18 (21 June 1898) confirms groom Jakob Moses Waserman (age 30, b. ca. Feb 1868, Materialhandler in Skala) was the son of Schaje & Chaje Waserman of Skala; AGAD 300/1859 p. 15 Act #70 (19 June 1893) reads 'Asriel Gottesfeld Glaser' (occupation glazier, surname Gottesfeld); and AGAD 300/1859 p. 98 Act #88 (7 Aug 1896) reads 'Moses Leib Duxbaum' (surname Duxbaum, occupation Hausmann).",
+      "reason_excluded": "Gottesfeld and Duxbaum are distinct surnames misreadable at low resolution as Glaser/Waserman, and Jakob Moses Waserman descends from Schaje & Chaje Waserman of Skala with no demonstrated link to Abraham HaKohen Wasserman of Husiatyn.",
+      "source_ids": [
+        "S402"
+      ]
+    },
+    {
+      "id": "DIS-124",
+      "run_id": "wave8-maternal-europe-2",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Golus (Голусъ), Feigel (Файгель), Reiter/Roiter, Roit/Reit, Rayts (Раицъ), Rubin, Lats, & Grois Families of 1858 Korytnytsia & Poryck (DAZhO 118/14/300)",
+      "locality": "Korytnytsia & Poryck (Pavlivka), Volodymyr-Volynskyi Uyezd, Volhynia (Volyn Oblast, Ukraine)",
+      "years": "1858",
+      "distinct_from_person_ids": [
+        "chReisel",
+        "leibElkins"
+      ],
+      "proven_identity": "300 DPI tight-crop verification in DAZhO 118/14/300 proves Korytnytsia p. 487 #91 Abram Mendelevich Golus (Голусъ, not Russ), p. 465 #22 Feigel (Файгель, not Reisel), p. 482 #73 Reiter/Roiter, and Poryck #57/#88/#120/#131/#136 Roit/Reit (cursive t with top bar), #30 Rayts (Раицъ), #85/#89 Rubin, #187 Lats, and #204 Grois are all distinct non-target surnames.",
+      "reason_excluded": "Orthographically distinct surnames confirmed at 300 DPI; prevents false phonetic/paleographic merges with Reisel/Rayz or Russ.",
+      "source_ids": [
+        "S401"
+      ]
+    },
+    {
+      "id": "DIS-125",
+      "run_id": "wave8-lieber-open",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Izrael / Isreal ('Srul') Lieber (b. March 15, 1875, Galicia; 59 Lewis St. Manhattan -> 89 Grand Extension, Brooklyn; EDNY Pet. #184635)",
+      "locality": "Manhattan & Brooklyn, New York City, New York, USA",
+      "years": "1875-1933",
+      "distinct_from_person_ids": [
+        "bernardLieber1920"
+      ],
+      "proven_identity": "Original full_read SDNY Declaration #265375 (Apr. 27, 1928) and EDNY Petition #184635 (Aug. 18, 1933, SRC_W8LO_EDNY_184635_SRUL_DISAMBIG, crop test-08.jpg) document tailor/merchant Izrael ('Srul') Lieber, b. March 15, 1875 in Galicia, Poland, arrived NY Dec. 10, 1899 on Graf Waldersee, married Sarah Dec. 12, 1898 in Galicia, with exactly three NYC-born children: Morris (b. Oct. 23, 1901), Michael (b. Apr. 12, 1905), and Becky (b. June 1910).",
+      "reason_excluded": "Definitively ruled out as father of HYP-105 plot-mate Jonas H. Lieber (b. Dec. 19, 1904 — only 114 days before Michael's Apr. 12, 1905 birth, a biological impossibility) and Bernard A. Lieber (b. Sept. 12, 1919 — absent from his complete sworn 1933 family roster). Distinct from prime candidate father Israel Lieber (b. Sept. 15, 1878 Polana, Poland; wife Annie; 108-10 E. 4th St.).",
+      "source_ids": [
+        "S413",
+        "S408"
+      ]
+    },
+    {
+      "id": "DIS-126",
+      "run_id": "wave8-lieber-open",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Israel Lieber & Mrs. Lena Lieber (13 South Ninth Ave., Mount Vernon, NY; d. Oct. 8, 1945, age 73)",
+      "locality": "Mount Vernon, Westchester County & Bronx, New York, USA",
+      "years": "1872-1945",
+      "distinct_from_person_ids": [
+        "bernardLieber1920"
+      ],
+      "proven_identity": "Full-read Oct. 10, 1945 Mount Vernon Daily Argus p. 2 obituary (SRC_W8LO_MTVERNON_1945_DISAMBIG, crop test-09.jpg) documents Mrs. Lena Lieber, age 73, born Poland, 15-year Mount Vernon resident, widow of Israel Lieber, died Oct. 8, 1945 at Montefiore Hospital (Bronx), survived by four children: Mrs. Samuel Brandwein, William Lieber (Binghamton), Mrs. Louis Berman (Port Chester), and Morris Lieber (Brooklyn).",
+      "reason_excluded": "Wrong wife (Lena d. 1945 vs. Annie d. 1955), wrong residence (Mount Vernon since ~1930 vs. 108-10 E. 4th St. Manhattan), and complete four-child survivor roster contains neither Jonas nor Bernard.",
+      "source_ids": [
+        "S414"
+      ]
+    },
+    {
+      "id": "DIS-127",
+      "run_id": "wave8-lieber-open",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Additional NY Lieber Namesakes: Beth Moses Israel Lieber (d. 2012-04-27), 1950 Brooklyn Siblings Hyman (35) & Sally (32) Lieber (ED 24-3654), & 1942 R.H.H.S. Bernard Lieber (DIS-037)",
+      "locality": "Brooklyn, Queens, & Suffolk County, New York, USA",
+      "years": "1915-2012",
+      "distinct_from_person_ids": [
+        "bernardLieber1920"
+      ],
+      "proven_identity": "Beth Moses Cemetery lists Israel Lieber d. April 27, 2012 (Cong. Yesoidey Hatorah Sec. 2 Blk. 18 Row 7 Gr. 25, far too young); 1950 Census Brooklyn ED 24-3654 Sheet 11 (407 Williams Ave.) enumerates unmarried Russian-born siblings Sally Lieber (32) and Hyman Lieber (35); and The Record (Richmond Hill, July 2, 1942, p. 9, SRC_W8LO_RICHMOND_1942_DIS037) confirms R.H.H.S. graduate and music-award winner Bernard Lieber (= DIS-037 Dr. Bernard Lieber, 1925-2023).",
+      "reason_excluded": "Prevents conflating (a) the 2012 Beth Moses Israel Lieber with candidate father Israel Lieber (1878-1943); (b) unmarried Russian-born Hyman & Sally Lieber with NY-born commercial artist Jonas Hyman Lieber (45) & wife Sally/Sadie (43) at 117 Van Buren St.; and (c) Richmond Hill HS 1942 graduate Bernard Lieber with Seward Park HS alumnus Bernard A. Lieber (1919-2006).",
+      "source_ids": [
+        "S416",
+        "S407"
+      ]
+    },
+    {
+      "id": "DIS-128",
+      "run_id": "wave8-e-elkis-detroit",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Joseph Wasserman (1940 Brooklyn AD 22, ED 24-2715, Sheet 1A, Line 5, 594 Sutter Ave., b. ~1905 Poland, Painter, Mother Tongue Polish; FS-L2-027)",
+      "locality": "Brooklyn, Kings County, New York, USA",
+      "years": "1905-1940",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman"
+      ],
+      "proven_identity": "Original 1940 U.S. Federal Census scan (FS-L2-027, ARK 3:1:3QS7-89MY-PRKF, full_read, crops test-09.jpg..test-11.jpg): Joseph Wasserman, lodger in Mary Morowitz household at 594 Sutter Ave., Brooklyn (AD 22, ED 24-2715, Sheet 1A, Line 5), M, W, age 35 (b. ~1905), Single, grade H1, born Poland, Naturalized, 1935 Same place, seeking work (69 wks), Painter (PW); Supplemental Line 5: Father Poland, Mother Poland, Mother Tongue Polish (code 13), Veteran No, Social Security No.",
+      "reason_excluded": "Fails >=2 independent details against HYP-030 candidate S110 (Joseph Wasserman, age 50 in 1950 -> b. ~1900 Poland, unable to work, lodging at 1465 Minford Pl., Apt. 1B, Bronx) and Yetta Wasserman's Yiddish-speaking family: 5-year age discrepancy (b. ~1905 vs. ~1900), Brooklyn East New York residence (594 Sutter Ave., 1935 & 1940) rather than Bronx, active painter trade vs. unable to work, and Supplemental Line 5 Mother Tongue recorded as Polish rather than Yiddish.",
+      "source_ids": [
+        "S425",
+        "S110"
+      ]
+    },
+    {
+      "id": "DIS-129",
+      "run_id": "wave8-e-elkis-detroit",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Abraham Shupak (1950 Detroit ED 85-580, 1620 Gladstone, b. ~1897 Poland, Baker, via Germany) & Mary Shupick (1950 Detroit ED 85-1376, Poland -> PA)",
+      "locality": "Detroit, Wayne County, Michigan, USA",
+      "years": "1897-1957",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "Original NARA 1950 Detroit scans (full_read): (1) ED 85-580 Sheet 17 Lines 8-10 (crop test-08.jpg): Abraham Shupak (53, Poland, Nat Yes, Baker), wife Esther (52, Poland), son Jack (28, Germany, assembly line auto factory, WWII vet; Sample Line 10 parents Poland/Poland), residing 1620 Gladstone Apt. 306 (and 4075 Tuxedo by May 1957 per Detroit Jewish News); (2) ED 85-1376 Sheet 11 Lines 14-18: Mary Shupick (74 Wd, Poland) with Pennsylvania-born children Anthony, Mary Johnson, Theodore (43 PA), Thomas (42 PA).",
+      "reason_excluded": "Completely distinct from phillipElkins's 1918/1920 Detroit landlord/nearest-relative Max Shupake (S116 & SRC_W8ED_1920_SDX_MAX_SHUPAKE: b. ~1892 Russia Poland, imm. 1909, in Detroit by ~1915, wife Edna, children Harry, Evelyn, Julius): Abraham Shupak arrived after his son Jack's c. 1922 birth in Germany (absent from 1920 MI Soundex S-120), and Mary Shupick's family settled in Pennsylvania.",
+      "source_ids": [
+        "S423",
+        "S419",
+        "S116"
+      ]
+    },
+    {
+      "id": "DIS-130",
+      "run_id": "wave8-e-elkis-detroit",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Detroit 1920/1950 Native-Born & Non-Target Elkis/Elkiss/Elkus/Elkins/Ellis Namesakes (Della & John Elkis WV; Rose Elkiss MI; Philip Elkus MI; Nathan, Edward & Edmund J. Elkins; Isadore Ellis)",
+      "locality": "Detroit, Wayne County, Michigan, USA",
+      "years": "1884-1950",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "blumaUnknownElkins"
+      ],
+      "proven_identity": "Visually verified on original 1920 Soundex M1568 Roll 73 & NARA 1950 Detroit sheets (full_read): (1) 1920 Soundex E-422 n1478 Della Elkis (33 WV, 80 Foster Ave.) & n1505 John Elkis (34 WV, 36 Foster Ave., wife Martha Germany, son Edward 13 WV — confirming DIS-119); (2) 1920 Soundex E-420 n809 Isadore Ellis (30 Russia, 273 Hendrie, wife Rose Austria); (3) 1950 ED 85-2216 Sheet 72 Line 27 Rose Elkiss (51, Mich., parents U.S./U.S.); (4) 1950 ED 85-1173 Sheet 15 Philip Elkus (23, Mich., clothing salesman); (5) 1950 ED 85-1195 Sheet 6 Nathan Elkins (41, NY, wife Anna NY), ED 85-2641 Sheet 10 Edward Elkins (22, TX, stepson of George Bartell), and ED 85-146 Sheet 74 Edmund J. Elkins (30, NY, dentist).",
+      "reason_excluded": "Every individual is excluded by birthplace/parentage/surname mismatch against Russian-Poland-born Feivel/Philip Elkis (parents Leib & Bluma Elkis), E. Elkis (b. Feb. 15, 1889 Russia), and Isadore Elkiss (b. ~1888 Russia-Poland).",
+      "source_ids": [
+        "S417",
+        "S391"
+      ]
+    },
+    {
+      "id": "DIS-131",
+      "run_id": "wave8-e-elkis-detroit",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Sydney Elkes (1920 Detroit Ward 3, ED 103, 257 E. Hancock Ave., b. ~1893 Russia/Yiddish, Single, Commercial Traveler; later Royal Oak, MI)",
+      "locality": "Detroit, Wayne County & Royal Oak, Oakland County, Michigan, USA",
+      "years": "1893-1952",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "Original 1920 Soundex (M1568 Roll 73 n1522, crop test-01.jpg) & 1920 Census (T625 Roll 804 ED 103 Sheet 4B Line 64, crop test-02.jpg, full_read): Elkes, Sydney, roomer with Julius Feinberg at 257 E. Hancock Ave., Detroit Ward 3, M, W, age 27 (b. ~1893), Single, imm. 1913 Pa, Russia/Yiddish (parents Russia/Yiddish), commercial traveler in wholesale clothing; open press/obituary snippets trace him to Royal Oak, MI (wife Arna, daughter Norma Lee Elkes married March 1952).",
+      "reason_excluded": "Disambiguated from E. Elkis (S390: married with 4 children under 12 in June 1917, junk peddler, b. Feb. 15, 1889) and from Isadore Elkiss (ED 85-1418: b. ~1888, scrap-iron proprietor, wife Goldie, 4 sons b. 1918-1926). Kept unlinked to phillipElkins (zero shared parentage or shtetl evidence; noted only as a separate Detroit Ward 3 Russian-Yiddish Elkes resident).",
+      "source_ids": [
+        "S417",
+        "S418",
+        "S390"
+      ]
+    },
+    {
+      "id": "DIS-132",
+      "run_id": "wave8-lieber-fs-batch1",
+      "checked_date": "2026-12-27",
+      "namesake_name": "FS-L1-018 NUMIDENT Non-Principal Parent Look-Alikes: Bernard C. Leiber (Philadelphia, PA; wife Bernice Blitz) & Frank B. Lieber (Waterbury, CT; wife Margaret P. Finkle)",
+      "locality": "Philadelphia, Pennsylvania & Waterbury, New Haven County, Connecticut, USA",
+      "years": "1926-2004",
+      "distinct_from_person_ids": [
+        "bernardLieber1920"
+      ],
+      "proven_identity": "FamilySearch FS-L1-018 (Collection 5000016 NUMIDENT, index_only) lists: (1) Entry #5 (1:1:6K9K-L3R4): non-principal father Bernard C. Leiber & mother Bernice Blitz, parents of Carolyn Eleanor Leiber/Shepard (b. July 25, 1932, Philadelphia, PA; d. May 10, 2004); and (2) Entries #19-#20 (1:1:6KML-HJDJ, 1:1:6KMV-JX7K): non-principal father Frank B. Lieber & mother Margaret P. Finkle, parents of Francis August Lieber (b. Apr. 2, 1928, Waterbury, CT; d. Mar. 3, 2004) and Hazel Elaine Lieber/Courchaine (b. Apr. 16, 1926, Waterbury, CT; d. Nov. 15, 1997).",
+      "reason_excluded": "Both men were already fathering children in 1926-1932 in Pennsylvania and Connecticut (when our Bernard A. Lieber, b. Sept. 12, 1919 in NY, was ages 6-12), with unrelated wives (Bernice Blitz; Margaret P. Finkle) and unrelated children.",
+      "source_ids": [
+        "S426"
+      ]
+    },
+    {
+      "id": "DIS-133",
+      "run_id": "wave8-sarah-elkins-fs",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Sarah Irene Elkin (d. 1972-08-02, Machpelah Cemetery, Ferndale, Oakland Co., MI; FS-L1-017 Entry #2 GRid 50740888)",
+      "locality": "Ferndale, Oakland County, Michigan, USA",
+      "years": "1972",
+      "distinct_from_person_ids": [
+        "sarahUnknownElkins"
+      ],
+      "proven_identity": "FamilySearch FS-L1-017 Entry #2 (1:1:QVK2-R1Y8 / 1:2:Q29T-RFJ8, Find a Grave Index GRid 50740888, index_only): Sarah Irene Elkin, died Aug. 2, 1972, buried at Machpelah Cemetery, Ferndale, Oakland County, Michigan.",
+      "reason_excluded": "Distinct from sarahUnknownElkins (buried at Beth Tephilath Moses Cemetery in Mount Clemens, Macomb Co. alongside Phillip Elkins per S19 & Entry #1 GRid 131163147, d. 11 Sep 1967): bears middle name 'Irene', spells surname 'Elkin' (singular), died Aug. 2, 1972, and is buried at Machpelah Cemetery in Ferndale, Oakland County.",
+      "source_ids": [
+        "S427",
+        "S19",
+        "S257"
+      ]
+    },
+    {
+      "id": "DIS-134",
+      "run_id": "wave8-sarah-elkins-fs",
+      "checked_date": "2026-12-27",
+      "namesake_name": "FS-L1-017 Unrelated Michigan/US Sarah Elkins Namesakes (Entries #3, #6-#12, #14, #16-#17, #19-#20)",
+      "locality": "Michigan, Indiana, Massachusetts, & Missouri, USA",
+      "years": "1858-2023",
+      "distinct_from_person_ids": [
+        "sarahUnknownElkins"
+      ],
+      "proven_identity": "FamilySearch FS-L1-017 (index_only) documents 13 unrelated women named Sarah Elkins: #3 Sarah Sue Elkins (dau. of Claudie Melvin Webster, b. 1945 MO); #6 Sarah Elkins x Jacob Bayes (son Herbert E Bayes b. 1887 WV); #7 Sarah Elkins x Benjamin Franklin Howard (dau. b. 1873 Chicago); #8 Sarah Elkins x James H Snyder (son b. 1877 IN); #9 Sarah Elkins Ritz x Ormal Ritz (Muskegon, MI); #10/#12 Sarah Elkins Mcintosh x James D Mcintosh (LaPorte, IN); #11 Sarah Elkins x Peter Lofgren (dau. b. 1873); #14/#19 Sarah Elkins (b. 1924 MI, dau. of Rolland & Irene Elkins, Grand Rapids/Ottawa Co.); #16 Sarah Elkins (b. 1916 MA, wife of William Elkins, Chelsea, MA); #17 Sarah E Elkins (b. 1871 MO, wife of Stephen E Elkins, Lansing, MI); and #20 Sarah Elkins (b. 1858 IL, sister of Jamesn Elkins, Mecosta Co., MI).",
+      "reason_excluded": "Every entry mismatches sarahUnknownElkins (b. 1887-1888 Krylow, Poland, wife of Phillip Elkins of Mount Clemens, MI) on spouse, generation/birth year, birthplace, and county of residence.",
+      "source_ids": [
+        "S427",
+        "S12",
+        "S257"
+      ]
+    },
+    {
+      "id": "DIS-135",
+      "run_id": "wave8-lieber-europe",
+      "checked_date": "2026-12-27",
+      "namesake_name": "Israel & Leah Lieber (b. abt 1864 Galicia, imm. 1913; 164 Broome St., Manhattan — 1920 Census ED 359) & George Lieber (b. ~1918-19, d. 1959, Lutowisker Y.M.B.S.)",
+      "locality": "Manhattan & Queens, New York City, New York, USA",
+      "years": "1864-1959",
+      "distinct_from_person_ids": [
+        "israelLieber1878",
+        "annaLieber1883",
+        "bernardLieber1920"
+      ],
+      "proven_identity": "Original 1920 NY Soundex M1578 Roll 448 image 2264 (SRC_W8LE_1920_SOUNDEX_2264_DISAMBIG, crop test-06.jpg) documents Israel Lieber (age 56, b. ~1864 Galicia, imm. 1913 Al, 164 Broome St., Manhattan, ED 359 Sh. 5 Ln. 89), wife Leah (52, Galicia), and daughter Anna (21, Galicia). Simultaneously, original 1920 Census Manhattan ED 381 Sheet 5A-5B (SRC_W8LE_1920_ED381_SH5A) proves our Israel ('Isie') & Anna Lieber's Family 97 ended at Line 50 (Beny, 4/12) with NO son George.",
+      "reason_excluded": "164 Broome St. Israel Lieber is 14 years older (56 vs. 42), immigrated 9 years later (1913 vs. 1904), had wife Leah instead of Anna, and had no sons Hyman or Bernard. Separately, Montefiore Lutowisker Y.M.B.S. decedent George Lieber (d. Aug. 15, 1959 age 40 -> b. ~Aug. 1918-Aug. 1919, S410) was absent from Isie & Anna Lieber's complete Jan. 6, 1920 household (resolving the <240-day maternal spacing flag from HYP-123: George was a separate Lutowiska kinsman/cousin, not Bernard's brother).",
+      "source_ids": [
+        "S430",
+        "S428",
+        "S410"
+      ]
+    },
+    {
+      "id": "DIS-136",
+      "run_id": "wave8-maternal-europe-3",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Kuzmin, Chernyi Ostriv, & Yarmolyntsy 'Фиксманъ' (Fiksman) Families (Faibish & Moshko Fiksman 1858-1861; Volf, Volko, & San Fiksman 1858-1860; Leiba Itskovich Fiksman 1882)",
+      "locality": "Kuzmin, Chernyi Ostriv, Yarmolyntsi, & Proskurov, Proskurov Uyezd, Podolia Governorate, Russian Empire (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1857-1882",
+      "distinct_from_person_ids": [
+        "samuelFishmanSr",
+        "harryFishman1895"
+      ],
+      "proven_identity": "300-dpi paleographic verification of DAKhO 54/1/50 (pp. 77, 80, 81, 94, 97) and DAKhO 52/1/41 (pp. 71-73) proves Kuzmin 1861 #6 Faibish Fiksman & Basya (son Kalman b. 16 Jul 1861, d. 7 Mar 1862 #3), Kuzmin 1858 #1 Moshko Fiksman & Khaya Feika (son Ios), Chernyi Ostriv 1858 #20 Volf Fiksman, 1860 #4 San Fiksman, 1860 #23 Volko Fiksman, and Yarmolyntsy/Proskurov 1882 Leiba Itskovich Fiksman (son Moshko adopted by Proskurov Jew Aron Veksler FL #61) all bore the surname 'Фиксманъ' (Fiksman).",
+      "reason_excluded": "Orthographically distinct surname ('Фиксманъ' lacks the scribal horizontal underline bar under 'ш' consistently applied by the exact same clerk to 'Алтеръ Фишманъ' #14 and 'Мордко Фишъ' #19 on p. 77, and to 'Файбишъ'/'Мошко' on the very same lines as 'Фиксманъ'); prevents false conflation with genuine Fishman lineages.",
+      "source_ids": [
+        "S441",
+        "S443"
+      ]
+    },
+    {
+      "id": "DIS-137",
+      "run_id": "wave8-maternal-europe-3",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Sataniv Artisan Guild 'Фишеръ' (Fisher, Art. Rev. #38 Vol Iosievich -> Proskurov Merchants 1872 & Art. Rev. #46 Leizor Zelmanovich) and 'Тишманъ' (Tishman, Art. Rev. #75 & #77)",
+      "locality": "Sataniv, Proskurov Uyezd, Podolia Governorate, Russian Empire (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1857-1875",
+      "distinct_from_person_ids": [
+        "samuelFishmanSr",
+        "harryFishman1895"
+      ],
+      "proven_identity": "Cross-linked across 1857-1861 Sataniv births (DAKhO 54/1/50 pp. 43, 45, 49, 52) and 1875 Sataniv Absent/Present List A (DAKhO 226/80/1186 Vol. 5 pp. 109-110, 113-114, 121, 222-223, 236, 270): Artisan Rev. #38 Vol Iosievich Fisher (81) & sons Berko (56, son Kopel b. 21 Apr 1857) & Khaim (52) transferred to Proskurov Merchants 15 Dec 1872 No. 10466; Artisan Rev. #46 dec. Leizor Zelmanovich Fisher (46, sons Khaim-Ios b. 9 Sep 1857 & Mendel 1860-1867, bros Khaskel & Ios in Horodok); Artisan Rev. #75/#77 Tishman (Ios, Volko, Moshko).",
+      "reason_excluded": "Distinct surnames ('Фишеръ' Fisher & 'Тишманъ' Tishman) and Artisan Guild ('цеховые') registration, cleanly separated from Sataniv Meshchane Rev. #35 Itsko Shimshonovich Fish ('Фишъ') and from Kuzmin Fishman ('Фишманъ').",
+      "source_ids": [
+        "S436",
+        "S441"
+      ]
+    },
+    {
+      "id": "DIS-138",
+      "run_id": "wave8-maternal-europe-3",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Proskurov City Rev. #35 Merchant Leibish/Leib Volevich Fish (d. 1869; Nephew Leiba Faibishevich -> Odessa Merchants 1872) & Derazhnia Meshchanin Ruvin Shliomovich Fish (b. ca. 1819)",
+      "locality": "Proskurov (Khmelnytskyi) & Derazhnia, Podolia Governorate, Russian Empire (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1858-1875",
+      "distinct_from_person_ids": [
+        "samuelFishmanSr",
+        "harryFishman1895"
+      ],
+      "proven_identity": "Cross-linked across DAKhO 54/1/50 (pp. 16 & 105, Proskurov 1858 #94: Proskurov Merchant Leib Volfovich Fish -> son Khaim-Yankel 1858-1861) and DAKhO 226/80/1186 Vol. 1 (Proskurov Add. List A Rev. #35 pp. 180-181 #30 Leibish Volevich Fish d. 1869, son Abramko d. 1869, nephew Mordko d. 1870; pp. 282-283 #283 nephew Leiba Faibishevich Fish transferred to Odessa Merchants 29 Nov 1872 No. 1349); plus DAKhO 226/80/1186 Vol. 5 pp. 319-320 #43 Derazhnia meshchanin Ruvin Shliomovich Fish (56).",
+      "reason_excluded": "Distinct Podolian Fish households in Proskurov City and Derazhnia with distinct estates and patronymics from Sataniv Rev. #35 Itsko Shimshonovich Fish (and zero demonstrated link to samuelFishmanSr).",
+      "source_ids": [
+        "S440",
+        "S441",
+        "S435"
+      ]
+    },
+    {
+      "id": "DIS-139",
+      "run_id": "wave8-maternal-europe-3",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Four Proskurov-Uyezd Podolian 'Васерманъ' Dynasties (Felshtin Meshchane Rev. #146 -> Kuzmin; Felshtin Artisan Rev. #24 -> Solobkivtsi/Kamenets; Felshtin Meshchane Rev. #165 -> Sharavka incl. Abram-Yankel b. ~1848; Proskurov Rev. #57 / FL #53 Naftula Ideliovich -> Tarnoruda)",
+      "locality": "Felshtin, Kuzmin, Sharavka, Proskurov, & Tarnoruda, Proskurov Uyezd, Podolia Governorate, Russian Empire (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1857-1875",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Cross-linked across DAKhO 226/80/1184 (Felshtin List A/Supp. A), DAKhO 226/80/1186 Vol. 1 (Sharavka List B & Proskurov Add. List A), and DAKhO 54/1/50 (Felshtin 1857 #24 & Tarnoruda 1859/1861): (1) Felshtin Rev. #146 Gershko Duvidovich Vaserman -> sons Shlioma & Itsko in Kuzmin; (2) Felshtin Artisan Rev. #24 Leizor Berkovich -> Duvid & Sruel; (3) Felshtin Rev. #165 Meer Iosiovich -> Sumer, Abram-Yankel (b. ~1848), & Leiba in Sharavka; (4) Proskurov Rev. #57 / FL #53 Naftula Ideliovich Vaserman (d. 1863) -> Tarnoruda sons Duvid (1859) & Ida Leib (1861).",
+      "reason_excluded": "All four Proskurov-uyezd Vaserman dynasties carry zero Kohen ('Коганъ'/'Кацъ') markers and zero documented links to Bella Glacer or Husiatyn (including Abram-Yankel Meerovich Vaserman b. ca. 1848); kept strictly unlinked to Abraham HaKohen Wasserman.",
+      "source_ids": [
+        "S437",
+        "S438",
+        "S439",
+        "S440",
+        "S442"
+      ]
+    },
+    {
+      "id": "DIS-140",
+      "run_id": "wave8-maternal-europe-3",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Proskurov City List V (DAKhO 226/80/1183 pp. 260-335), Felshtin List A (1184), & Sataniv List A (1186 Vol. 5) Look-Alike Surnames (Vagner, Laigener, Kraizer, Fenman, Vaks, Shtromvaser, Glazshtein, Zeltser, Beizer, Greiber, Gvozder, Fishbar, Fishbein)",
+      "locality": "Proskurov, Felshtin, & Sataniv, Proskurov Uyezd, Podolia Governorate, Russian Empire (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1875",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "samuelFishmanSr"
+      ],
+      "proven_identity": "Full-resolution scan and tight-crop inspection across DAKhO 226/80/1183 (pp. 260-335: Fisher p. 298, Fenman p. 309, Vagner p. 314, Laigener p. 320, Kraizer p. 327, Frish p. 281), DAKhO 226/80/1184 (Felshtin List A/Supp. A: Fishbar, Fishbein, Fleisher, Fikeman, Neiman, Beizer, Greiber, Gvozder), and DAKhO 226/80/1186 Vol. 5 (Sataniv: Vaks, Shtromvaser, Fiks, Dikis, Glazshtein, Zeltser).",
+      "reason_excluded": "Orthographically distinct surnames confirmed at native/300-dpi resolution; eliminates low-resolution cursive false positives for Wasserman, Glacer/Glazer, Fish, and Fishman.",
+      "source_ids": [
+        "S437",
+        "S434"
+      ]
+    }
+  ]
+}

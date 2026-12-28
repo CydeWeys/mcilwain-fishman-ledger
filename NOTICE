@@ -1,0 +1,20 @@
+Third-Party Attributions & Acknowledgments
+
+This archive and its methodology playbooks draw on ideas, archive lists, and tools
+from the following open repositories. Repository acknowledgments supplement, and do
+not replace, citations to underlying primary genealogical records:
+
+- Maintainers and contributors of Tracery-Genealogy/genealogy-toolkit
+  (https://github.com/Tracery-Genealogy/genealogy-toolkit)
+- Maintainers and contributors of mattprusak/autoresearch-genealogy
+  (https://github.com/mattprusak/autoresearch-genealogy)
+- Maintainers and contributors of sliday/genealogy-research
+  (https://github.com/sliday/genealogy-research)
+- Maintainers and contributors of anihakutin/genealogy-research-skill
+  (https://github.com/anihakutin/genealogy-research-skill)
+- Maintainers and contributors of ItIsCuthNotCup/genealogy-agent-skills
+  (https://github.com/ItIsCuthNotCup/genealogy-agent-skills — Apache-2.0)
+
+Curated global source entries were filtered from:
+- danmunz/genealogy-sources-by-country.json
+  (https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2)

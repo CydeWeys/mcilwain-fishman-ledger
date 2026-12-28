@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "living_policy": {
+    "mode": "first_last",
+    "drop_middle": true,
+    "drop_maiden_parens": true,
+    "strip_unknown_surname_marker": true,
+    "include_birth_year": true,
+    "remap_living_ids": true,
+    "gedcom_no_living": false
+  },
+  "media_policy": {
+    "enabled_types": [],
+    "available_types": {
+      "historic_town_pd_cc": {
+        "description": "Verified public-domain / Creative Commons historic town, synagogue, church, and steamship photos",
+        "globs": [
+          "documents/contributions/*/media/*.jpg",
+          "documents/contributions/*/media/*.png"
+        ],
+        "exclude_globs": [
+          "*obituary*",
+          "*portrait*"
+        ]
+      },
+      "deceased_headstones": {
+        "description": "User-owned and public-domain headstone photos of deceased relatives only",
+        "globs": [],
+        "exclude_globs": [
+          "*/crops/*"
+        ]
+      },
+      "pd_us_federal_records": {
+        "description": "Public-domain US federal primary scans (pre-1930 census, draft cards, passenger manifests)",
+        "globs": [],
+        "exclude_globs": [
+          "*/crops/*"
+        ]
+      }
+    },
+    "strip_exif": true,
+    "require_zero_exif_gate": true
+  },
+  "public_repo": {
+    "owner": "your-github-username",
+    "name": "example-family-ledger",
+    "local_dir": "../example-family-ledger",
+    "pages_url": "https://your-github-username.github.io/example-family-ledger/",
+    "default_branch": "main"
+  },
+  "run_id_renames": {},
+  "shield_pats": [
+    "Dr\\.\\s+John\\s+Doe\\s*\\(1820[^)]*\\)"
+  ],
+  "phrase_subs": [
+    ["\\bJane\\s+Marie\\s+Doe\\b", "Jane Doe"],
+    ["\\b123\\s+Main\\s+Street\\b", "[redacted address]"],
+    ["\\b1985-04-15\\b", "1985"],
+    ["https?://photos\\.app\\.goo\\.gl/\\S+", "[private family album redacted]"],
+    ["/home/[^\\s\"'<>)]+", "[owner-local archive]"],
+    ["documents/contributions/[^\\s\"'<>),;]+", "[archived locally]"],
+    ["documents/inbox/?[^\\s\"'<>),;]*", "[owner-local inbox]"]
+  ],
+  "anonymous_phrase_subs": [
+    ["\\bJane\\s+Marie\\s+Doe\\b", "Living"],
+    ["\\bJane\\s+Doe\\b", "Living"]
+  ],
+  "doc_phrase_subs": [
+    ["/home/example-user", "/path/to/private-archive"]
+  ],
+  "person_overrides": {},
+  "source_overrides": {},
+  "lead_overrides": {},
+  "forbidden_regexes": [
+    ["\\bJane\\s+Marie\\s+Doe\\b", "Jane Marie Doe (middle name)"],
+    ["\\b123\\s+Main\\s+Street\\b", "123 Main Street"],
+    ["\\b1985-04-15\\b", "exact living DOB"],
+    ["photos\\.app\\.goo\\.gl", "photos.app.goo.gl"],
+    ["documents/contributions/", "documents/contributions/"],
+    ["documents/inbox/", "documents/inbox/"]
+  ]
+}

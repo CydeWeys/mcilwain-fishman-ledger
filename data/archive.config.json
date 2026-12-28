@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "harness_compat": ">=0.2,<1.0",
+  "archive": {
+    "title": "The McIlwain–Fishman Ledger",
+    "subtitle": "McIlwain, McGlamery, Fishman & Elkins Family Archive",
+    "default_root": "living_01"
+  },
+  "perspectives": [
+    {
+      "id": "living_01",
+      "label": "Benjamin McIlwain",
+      "tier": "primary_bio"
+    }
+  ],
+  "secondary_roots": [],
+  "thin_bio_anchors": [],
+  "worlds": [
+    {
+      "id": "mcilwain",
+      "name": "McIlwain",
+      "short": "McIlwain",
+      "country": "",
+      "side": "living_01",
+      "color": "#4fa3eb",
+      "anchors": [
+        "robertAlexanderMcilwain"
+      ],
+      "progress_roots": [
+        {
+          "id": "robertAlexanderMcilwain",
+          "weight": 1.0,
+          "kind": "biological"
+        }
+      ],
+      "task_prefixes": [
+        "mcilwain"
+      ]
+    },
+    {
+      "id": "mcglamery",
+      "name": "McGlamery",
+      "short": "McGlamery",
+      "country": "",
+      "side": "living_01",
+      "color": "#32c9c2",
+      "anchors": [
+        "loisEleanorMcglamery"
+      ],
+      "progress_roots": [
+        {
+          "id": "loisEleanorMcglamery",
+          "weight": 1.0,
+          "kind": "biological"
+        }
+      ],
+      "task_prefixes": [
+        "mcglamery"
+      ]
+    },
+    {
+      "id": "fishman",
+      "name": "Fishman",
+      "short": "Fishman",
+      "country": "",
+      "side": "living_01",
+      "color": "#e8a538",
+      "anchors": [
+        "samuelFishman"
+      ],
+      "progress_roots": [
+        {
+          "id": "samuelFishman",
+          "weight": 1.0,
+          "kind": "biological"
+        }
+      ],
+      "task_prefixes": [
+        "fishman"
+      ]
+    },
+    {
+      "id": "elkins",
+      "name": "Elkins",
+      "short": "Elkins",
+      "country": "",
+      "side": "living_01",
+      "color": "#be7af2",
+      "anchors": [
+        "dorisElkins"
+      ],
+      "progress_roots": [
+        {
+          "id": "dorisElkins",
+          "weight": 1.0,
+          "kind": "biological"
+        }
+      ],
+      "task_prefixes": [
+        "elkins"
+      ]
+    }
+  ],
+  "paths": {
+    "contributions_media_dir": "documents/contributions"
+  },
+  "privacy": {
+    "living_cutoff_years": 110
+  }
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>The McIlwain–Fishman Ledger — Public Research Archive</title>
+<style>
+:root{
+  --bg:#0f1116; --surface:#161a23; --surface2:#1c212c; --border:#2a3140;
+  --text:#f0eadf; --muted:#9aa4b5; --accent:#d6b277; --ok:#42c478;
+  --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;}
+body{margin:0;min-height:100vh;background:
+  radial-gradient(circle at 50% 0%, rgba(214,178,119,.08) 0%, rgba(15,17,22,0) 55%),
+  var(--bg);color:var(--text);font:15px/1.6 var(--sans);}
+.wrap{max-width:1080px;margin:0 auto;padding:3rem 1.35rem 4rem;}
+.hero{display:flex;align-items:flex-start;gap:1.1rem;border-bottom:1px solid var(--border);padding-bottom:1.65rem;}
+.crest{width:54px;height:54px;border-radius:50%;flex:0 0 auto;border:1.8px solid var(--accent);
+  display:grid;place-items:center;font:700 20px var(--serif);color:var(--accent);background:rgba(214,178,119,.08);}
+h1{margin:0;font:700 2.1rem/1.15 var(--serif);letter-spacing:.01em;}
+.sub{margin:.35rem 0 0;color:var(--muted);font-size:.96rem;}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.75rem;margin:1.5rem 0 2rem;}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:.85rem 1rem;}
+.stat .num{font:700 1.45rem/1.1 var(--serif);color:var(--accent);}
+.stat .lbl{font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin-top:.2rem;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:1rem;}
+.card{display:flex;flex-direction:column;gap:.45rem;text-decoration:none;color:var(--text);
+  background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.15rem 1.25rem;
+  transition:border-color .15s,background .15s,transform .15s;}
+.card:hover{border-color:var(--accent);background:var(--surface2);transform:translateY(-1px);}
+.card h3{margin:0;font:700 1.12rem/1.25 var(--serif);color:var(--text);}
+.card p{margin:0;font-size:.87rem;color:var(--muted);flex:1 1 auto;}
+.cta{font-size:.8rem;font-weight:600;color:var(--accent);margin-top:.3rem;}
+.notice{margin-top:2rem;background:rgba(214,178,119,.06);border:1px solid rgba(214,178,119,.3);
+  border-radius:10px;padding:.9rem 1.1rem;font-size:.85rem;color:#dcd5c8;}
+footer{margin-top:2.25rem;padding-top:1.1rem;border-top:1px solid var(--border);
+  font-size:.79rem;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;}
+footer a{color:var(--accent);text-decoration:none;}
+footer a:hover{text-decoration:underline;}
+code{font-size:.82em;background:rgba(255,255,255,.06);padding:1px 5px;border-radius:4px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="crest">MF</div>
+    <div>
+      <h1>The McIlwain–Fishman Ledger</h1>
+      <p class="sub">McIlwain, McGlamery, Fishman &amp; Elkins Family Archive — Public Reproducible Genealogy Archive &amp; Methodology</p>
+    </div>
+  </header>
+
+  <section class="stats" aria-label="Archive statistics">
+    <div class="stat"><div class="num">328</div><div class="lbl">People Tracked</div></div>
+    <div class="stat"><div class="num">491</div><div class="lbl">Relationships</div></div>
+    <div class="stat"><div class="num">444</div><div class="lbl">Cited Sources</div></div>
+    <div class="stat"><div class="num">Gen 0–17</div><div class="lbl">Generations</div></div>
+    <div class="stat"><div class="num">2026-12-27</div><div class="lbl">Last Export</div></div>
+  </section>
+
+  <section class="grid" aria-label="Archive resources">
+    <a class="card" href="family-tree.html">
+      <h3>Interactive Family Tree</h3>
+      <p>Three views in one offline viewer: deduplicated <strong>Pedigree DAG</strong>, radial <strong>Fan Chart</strong>, and top-down classical <strong>Family Graph</strong> with Hourglass Focus and kinship path tracing.</p>
+      <span class="cta">Open interactive viewer →</span>
+    </a>
+    <a class="card" href="pedigree-tree-print.svg">
+      <h3>Pedigree Tree (Print SVG)</h3>
+      <p>Archival vector chart with true pedigree-collapse diamond merges (one node per unique ancestor, zero duplicates).</p>
+      <span class="cta">Open SVG →</span>
+    </a>
+    <a class="card" href="fan-chart-print.svg">
+      <h3>Radial Fan Chart (Print SVG)</h3>
+      <p>360° leaf-weighted fan chart showing Epistemic Schema v2 confidence shading across all ancestral branches.</p>
+      <span class="cta">Open SVG →</span>
+    </a>
+    <a class="card" href="evidence-dossier.md">
+      <h3>Evidence Dossier</h3>
+      <p>Structured Markdown report covering biographical summaries, sources, open hypotheses, excluded namesakes, and search coverage logs.</p>
+      <span class="cta">Read dossier →</span>
+    </a>
+    <a class="card" href="mcilwain-fishman.ged">
+      <h3>GEDCOM 7.0 Export</h3>
+      <p>Validated GEDCOM 7.0 file matching the public privacy policy for import into Gramps, Ancestry, or desktop genealogy tools.</p>
+      <span class="cta">Download .ged →</span>
+    </a>
+    <a class="card" href="docs/research-methodology.md">
+      <h3>Methodology &amp; Archive Directory</h3>
+      <p>Full Epistemic Schema v2 playbook, blind verification workflow, multi-script research rules, and curated archive directory.</p>
+      <span class="cta">Read methodology →</span>
+    </a>
+    
+  </section>
+
+  <div class="notice">
+    <strong>Privacy Policy:</strong> Living individuals display <strong>First + Last name</strong> and <strong>birth year only</strong> (when known); exact DOBs, middle/maiden names, addresses, certificate numbers, and private notes are omitted. Private oral histories, local paths, portal usernames, raw DNA files, and non-public portal scans are strictly excluded from this public export. Every refresh runs deterministically and passes an automated zero-leak gate before publication.
+  </div>
+
+  <footer>
+    <span>Dual-licensed: <a href="LICENSE-APACHE">Apache-2.0</a> (<code>tools/</code>) · <a href="LICENSE-CC-BY-4.0">CC-BY-4.0</a> (docs &amp; research) · <a href="NOTICE">NOTICE</a></span>
+    <span><a href="https://github.com/CydeWeys/mcilwain-fishman-ledger">Source Repository on GitHub →</a></span>
+  </footer>
+</div>
+</body>
+</html>
