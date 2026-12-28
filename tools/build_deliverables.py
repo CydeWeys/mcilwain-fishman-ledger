@@ -4147,6 +4147,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
           state.tracePid = null;
           state.sharedPid = null;
           applyActiveHighlights();
+          syncUrlHash();
         }});
       }} else {{
         traceSummary.style.display = "none";
@@ -4233,6 +4234,18 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       }}
     }}
     if (shouldOpenDrawer) openDrawer(pid);
+  }}
+
+  function syncUrlHash() {{
+    const params = new URLSearchParams();
+    params.set("view", state.view);
+    if (state.view === "graph" && state.graphFocusPid) params.set("focus", state.graphFocusPid);
+    if (state.view === "graph" && state.tracePid) params.set("trace", state.tracePid);
+    if (state.selectedPid) params.set("person", state.selectedPid);
+    const nextHash = "#" + params.toString();
+    if (location.hash !== nextHash) {{
+      try {{ history.replaceState(null, "", nextHash); }} catch (_) {{}}
+    }}
   }}
 
   function openDrawer(pid) {{
@@ -4393,13 +4406,14 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         setView("graph", true);
       }} else {{
         applyActiveHighlights();
+        syncUrlHash();
       }}
       dtb.textContent = (state.tracePid === pid) ? "Clear Path" : "Trace to Root";
     }});
 
     drawer.classList.add("open");
     drawer.setAttribute("aria-hidden", "false");
-    history.replaceState(null, "", "#person=" + encodeURIComponent(pid));
+    syncUrlHash();
   }}
 
   function closeDrawer() {{
@@ -4407,6 +4421,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
     drawer.setAttribute("aria-hidden", "true");
     state.selectedPid = null;
     applyActiveHighlights();
+    syncUrlHash();
   }}
 
   function renderCurrent(shouldFit=true) {{
@@ -4426,6 +4441,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
     }});
     renderLegend();
     renderCurrent(shouldFit);
+    syncUrlHash();
   }}
 
   // View Switcher & Toggles
@@ -4435,15 +4451,18 @@ const ARCHIVE = {_safe_json_for_script(payload)};
   document.getElementById("graph-focus-select").addEventListener("change", e => {{
     state.graphFocusPid = e.target.value || null;
     renderCurrent(true);
+    syncUrlHash();
   }});
   document.getElementById("btn-trace-root").addEventListener("click", () => {{
     if (state.tracePid || state.sharedPid) {{
       state.tracePid = null;
       state.sharedPid = null;
       applyActiveHighlights();
+      syncUrlHash();
     }} else if (state.selectedPid) {{
       state.tracePid = state.selectedPid;
       applyActiveHighlights();
+      syncUrlHash();
     }} else {{
       document.getElementById("search-input").focus();
     }}
@@ -4511,6 +4530,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       closeDrawer();
       fitView();
     }}
+    syncUrlHash();
   }});
 
   // Download SVG
@@ -4573,19 +4593,36 @@ const ARCHIVE = {_safe_json_for_script(payload)};
   }});
 
   window.addEventListener("resize", () => fitView());
-  renderLegend();
-  renderCurrent(true);
 
-  // Honor deep link #person=<id> synchronously (works cleanly with instant load)
-  function checkHash() {{
-    const m = location.hash.match(/^#person=([^&]+)$/);
-    if (m) {{
-      const pid = decodeURIComponent(m[1]);
-      if (pby[pid]) jumpToPerson(pid, true);
+  // Honor deep links (#view=graph&focus=<id>&trace=<id>&person=<id>; also legacy #person=<id> and ?view=...)
+  function applyHashState() {{
+    const raw = (location.hash || "").replace(/^#/, "") || (location.search || "").replace(/^\\?/, "");
+    const params = new URLSearchParams(raw);
+    const v = params.get("view");
+    const viewName = (v === "pedigree" || v === "fan" || v === "graph") ? v : "pedigree";
+    const focus = params.get("focus");
+    const trace = params.get("trace");
+    const person = params.get("person");
+
+    state.view = viewName;
+    state.graphFocusPid = (focus && pby[focus]) ? focus : null;
+    state.tracePid = (trace && pby[trace]) ? trace : null;
+    state.sharedPid = null;
+    ["pedigree", "fan", "graph"].forEach(tab => {{
+      const btn = document.getElementById("btn-" + tab);
+      btn.classList.toggle("active", tab === viewName);
+      btn.setAttribute("aria-selected", tab === viewName ? "true" : "false");
+    }});
+    renderLegend();
+    renderCurrent(true);
+    if (person && pby[person]) {{
+      jumpToPerson(person, true);
+    }} else {{
+      syncUrlHash();
     }}
   }}
-  window.addEventListener("hashchange", checkHash);
-  checkHash();
+  window.addEventListener("hashchange", applyHashState);
+  applyHashState();
 }})();
 </script>
 </body>
