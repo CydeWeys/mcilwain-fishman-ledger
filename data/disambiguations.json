@@ -602,8 +602,8 @@
       "distinct_from_person_ids": [
         "shirleyFishmanHirsch"
       ],
-      "proven_identity": "Visually inspected 1950 US Census sheets: Kings ED 24-2630 Irving (37) & Shirley Hirsch (37, b. NY, sons Martin 13, Howard 8, Steven 1); Kings ED 24-2504 Al (56) & Shirley (45); Kings ED 24-2987 Nathan (60) & Shirley (46); Queens ED 41-997 Willard K. (33) & Shirley (28, b. NY); and unverified proximity candidate Bronx [redacted ED] Norman Hirsch & Shirley Hirsch (20, b. NY, [redacted address], 8 blocks from Harry & Yetta).",
-      "reason_excluded": "Irving, Al, Nathan, and Willard's wives are all too old (born c. 1904-1922; our Shirley was younger than Diane b. Feb 26, 1922) and born in NY. Bronx [redacted ED] Norman & Shirley Hirsch (b. ~1930 NY) is noted only as an unverified lead and strictly excluded from attachment without marriage-record proof.",
+      "proven_identity": "Visually inspected 1950 US Census sheets: Kings ED 24-2630 Irving (37) & Shirley Hirsch (37, b. NY, sons Martin 13, Howard 8, Steven 1); Kings ED 24-2504 Al (56) & Shirley (45); Kings ED 24-2987 Nathan (60) & Shirley (46); Queens ED 41-997 Willard K. (33) & Shirley (28, b. NY); and unverified proximity candidate Bronx ED 3-633 Norman (23) & Shirley Hirsch (20, b. NY, 1210 Wheeler Ave, 8 blocks from Harry & Yetta).",
+      "reason_excluded": "Irving, Al, Nathan, and Willard's wives are all too old (born c. 1904-1922; our Shirley was younger than Diane b. Feb 26, 1922) and born in NY. Bronx ED 3-633 Norman & Shirley Hirsch (b. ~1930 NY) is noted only as an unverified lead and strictly excluded from attachment without marriage-record proof.",
       "source_ids": [
         "S89",
         "S86"
@@ -613,20 +613,20 @@
     },
     {
       "id": "DIS-040",
-      "namesake_name": "Norman Hirsch (c. 1938-2014) & Shirley Scarlott-Hirsch",
+      "namesake_name": "Norman Henry Hirsch (c. 1938-2014) & Shirley Scarlott-Hirsch",
       "locality": "Illinois / New York / Auburndale, Florida / Metter, Georgia",
       "years": "c. 1938-2014",
       "distinct_from_person_ids": [
         "normanHHirsch1926",
         "shirleyFishmanHirsch"
       ],
-      "proven_identity": "Norman Hirsch, born c. 1938 in Illinois, retired New York Times newspaper printer and chef, died July 23, 2014 age 76 at Ogeechee Hospice (Metter, GA; formerly Auburndale, FL), survived by wife Shirley Scarlott-Hirsch (Kennedy Funeral Home obituary).",
-      "reason_excluded": "High-risk trap namesake sharing exact name 'Norman Hirsch' and wife's first name 'Shirley', but born ~1938 in Illinois (~11-12 years younger than our Norman Hirsch, age 23 in April 1950, born New York) and married to Shirley Scarlott rather than Shirley Fishman.",
+      "proven_identity": "Norman Henry Hirsch, born c. 1938 in Illinois, retired New York Times newspaper printer and chef, died July 23, 2014 age 76 at Ogeechee Hospice (Metter, GA; formerly Auburndale, FL), survived by wife Shirley Scarlott-Hirsch (Kennedy Funeral Home obituary).",
+      "reason_excluded": "High-risk trap namesake sharing exact name 'Norman H. Hirsch' and wife's first name 'Shirley', but born ~1938 in Illinois (~11-12 years younger than our Norman H. Hirsch, age 23 in April 1950, born New York) and married to Shirley Scarlott rather than Shirley Fishman.",
       "source_ids": [
         "S94",
         "S95"
       ],
-      "run_id": "wave3-fishman",
+      "run_id": "wave3-fishman-hersh",
       "checked_date": "2026-12-25"
     },
     {
@@ -642,7 +642,7 @@
       "source_ids": [
         "S95"
       ],
-      "run_id": "wave3-fishman",
+      "run_id": "wave3-fishman-hersh",
       "checked_date": "2026-12-25"
     },
     {
@@ -659,7 +659,7 @@
         "S95",
         "S93"
       ],
-      "run_id": "wave3-fishman",
+      "run_id": "wave3-fishman-hersh",
       "checked_date": "2026-12-25"
     },
     {
@@ -741,7 +741,7 @@
         "yettaUnknownFishman1902"
       ],
       "proven_identity": "Original NYC Municipal Archives Manhattan Marriage Certificate #4651 (Feb 21, 1916, SRC_FISH_MN16_CERT_4651_DISAMBIG) documents groom Harry Fishman (age 27, b. ~1889 'Galizie Ost' [Galicia, Austria], Waiter, 364 E 10th St, parents Philip & Jennie Kornbluth) marrying bride Jetty/Jetti Zimmer (age 22, b. ~1894 'Galizie Ost', 635 E 9th St, parents Josel & Sophia Reif) at 145 Suffolk St, Manhattan.",
-      "reason_excluded": "Primary-source refutation of the Wave 2 GGG marriage candidate: four independent disqualifiers — bride's maiden surname is Zimmer (vs. verified Wasserman on Bronx 1948 #[redacted]), birthplaces are Galicia, Austria (vs. Russia and Poland on 1950 Census S87 and Bronx 1948 #[redacted]), ages are ~6-8 years too old (~1889 & ~1894 vs. ~1895 & ~1902), and occupation is waiter (vs. carpenter).",
+      "reason_excluded": "Primary-source refutation of the Wave 2 GGG marriage candidate: four independent disqualifiers — bride's maiden surname is Zimmer (vs. verified Wasserman on Bronx 1948 #5355), birthplaces are Galicia, Austria (vs. Russia and Poland on 1950 Census S87 and Bronx 1948 #5355), ages are ~6-8 years too old (~1889 & ~1894 vs. ~1895 & ~1902), and occupation is waiter (vs. carpenter).",
       "source_ids": [
         "S109",
         "S108",
@@ -1224,7 +1224,7 @@
     },
     {
       "id": "DIS-077",
-      "namesake_name": "[redacted] ([redacted address]., Bronx — 1948 Wedding Witness on S108/#[redacted])",
+      "namesake_name": "Cantor Abraham Sokolow (1248 Bronx River Ave., Bronx — 1948 Wedding Witness on S108/#5355)",
       "locality": "Bronx, New York City, New York, USA",
       "years": "1948",
       "distinct_from_person_ids": [
@@ -1232,8 +1232,8 @@
         "yettaUnknownFishman1902",
         "shirleyFishmanHirsch"
       ],
-      "proven_identity": "New York Post and The Home News, Sunday, March 28, 1948, p. 12M (SRC_FISH_NYPOST_1948_1953_FAN, full_read) identifies [redacted] as Bronx '[redacted]' officiating/singing at Bronx Jewish community functions three months prior to Shirley Fishman's 1948 wedding at [redacted congregation] ([redacted venue].).",
-      "reason_excluded": "Clarifies the second witness on Bronx Marriage Certificate #[redacted] (S108): unlike witness #1 Bernard A. Lieber (Shirley's brother-in-law), [redacted] ([redacted address].) was a local Bronx cantor acting as ritual officiant witness alongside [redacted officiant], NOT a Fishman, Wasserman, or Hirsch family relative.",
+      "proven_identity": "New York Post and The Home News, Sunday, March 28, 1948, p. 12M (SRC_FISH_NYPOST_1948_1953_FAN, full_read) identifies Abraham Sokolow as Bronx 'Cantor Abraham Sokolow' officiating/singing at Bronx Jewish community functions three months prior to Shirley Fishman's June 26, 1948 wedding at Congregation Ein Jacob (1426 Minford Pl.).",
+      "reason_excluded": "Clarifies the second witness on Bronx Marriage Certificate #5355 (S108): unlike witness #1 Bernard A. Lieber (Shirley's brother-in-law), Abraham Sokolow (1248 Bronx River Ave.) was a local Bronx cantor acting as ritual officiant witness alongside Rabbi Noah Chodos, NOT a Fishman, Wasserman, or Hirsch family relative.",
       "source_ids": [
         "S184",
         "S108"
@@ -1577,7 +1577,7 @@
         "harryFishman1895"
       ],
       "proven_identity": "Full-resolution visual verification of both left and right manifest pages of the S.S. Cedric (sailing Liverpool March 12, 1914, arriving Port of New York March 22, 1914; List 22, p. 121, Line 13; Images 574 [3:1:3QS7-99ND-L5L4] & 575 [3:1:3QS7-L9ND-LRML], crops test-05.jpg & test-06.jpg) documents Henach Fishman: age 25, male, single, labourer, able to read and write (yes/yes), Russia/Hebrew, last permanent residence and birthplace 'Dsevskaja' ('Dzeuskaja' in Col. 29), Russia, Father 'Schloime Fishman, Dsevskaja', destined to New York ($25 cash, self-paid) joining 'Brother: J. Fishman, 41 Canal St. New York', height 5 ft 6 in, light complexion, dark hair, brown eyes.",
-      "reason_excluded": "Despite the superficially tempting coincidence of arrival on March 22, 1914 (4 days from Harry's 1924 petition '26 March 1914', S253) and father 'Schloime Fishman' (= Samuel Fishman, S229), Henach Fishman fails on 6 independent primary criteria against Harry Fishman (harryFishman1895): (1) birthplace & last residence 'Dsevskaja' / 'Dzeuskaja' vs. Sataniv ('Sotoloff'/'Satanof'/'Sotonof'), Podolia Governorate proved across three independent primary originals (S234, S233, S253); (2) given name Henach (Enoch/Chanoch) vs. Harry/Hirsch; (3) embarked from Liverpool aboard S.S. Cedric vs. Hamburg, Germany sworn on E.D. PA Petition #64194 (S253); (4) age 25 in March 1914 (b. ~1888-89) vs. Harry's 1891-1895 primary range; (5) literate ('yes'/'yes') laborer vs. carpenter signing by X-mark across 1917, 1920, and 1924 primary records (S234, S229, S253); (6) joining brother J. Fishman at 41 Canal St., NY vs. Harry settled in Philadelphia by June 1917 through 1930.",
+      "reason_excluded": "Despite the superficially tempting coincidence of arrival on March 22, 1914 (4 days from Harry's 1924 petition '26 March 1914', S253) and father 'Schloime Fishman' (= Samuel Fishman, S229), Henach Fishman fails on 6 independent primary criteria against Harry Fishman (harryFishman1895): (1) birthplace & last residence 'Dsevskaja' / 'Dzeuskaja' vs. Sataniv ('Sotoloff'/'Satanof'/'Sotonof'), Podolia Governorate proved across three independent primary originals (S234, S233, S253); (2) given name Henach (Enoch/Chanoch) vs. Harry/Hersh; (3) embarked from Liverpool aboard S.S. Cedric vs. Hamburg, Germany sworn on E.D. PA Petition #64194 (S253); (4) age 25 in March 1914 (b. ~1888-89) vs. Harry's 1891-1895 primary range; (5) literate ('yes'/'yes') laborer vs. carpenter signing by X-mark across 1917, 1920, and 1924 primary records (S234, S229, S253); (6) joining brother J. Fishman at 41 Canal St., NY vs. Harry settled in Philadelphia by June 1917 through 1930.",
       "source_ids": [
         "S310",
         "S311",
@@ -1933,7 +1933,7 @@
         "yettaUnknownFishman1902"
       ],
       "proven_identity": "FamilySearch NUMIDENT 5000016 index extract (FS-L1-005, index_only) records: (1) Samuel Fishman (1:1:6K9S-5HJL, b. 27 Feb 1912 Brooklyn NY, d. 23 Jan 1997, parents Harry Fishman & Betty Fishman); (2) Shirley Fishman Utevsky (1:1:6K9Q-FRNM, b. 28 Jan 1923 Manhattan NY, d. 12 Jun 1989 Seattle WA, parents Harry Fishman & Bessie Ehrlich); and (3) Beatrice Rosalie Fishman Lewis (1:1:6K97-7RZQ, b. 30 Nov 1916 Brooklyn NY, d. 22 Nov 1999 Cranbury NJ, parents Harry Fishman & Yetta Zummer).",
-      "reason_excluded": "Each namesake contradicts our locked Philadelphia-born children of Harry Fishman & Yetta Wasserman (S229, S233, S253): Samuel Fishman b. 1912 Brooklyn (d. 1997, mother Betty) is 12 years older than samuelFishman (b. Jan. 1924 Phila, d. Nov. 27, 1986); Shirley Fishman Utevsky b. 1923 Manhattan (d. 1989 WA, mother Bessie Ehrlich) differs on DOB, birthplace, mother, married name, and death from shirleyFishmanHirsch (b. Sept. 15, 1929 Phila, d. Sept. 2006, m. Norman Hirsch); and Beatrice Fishman's parents Harry Fishman & Yetta Zummer independently corroborate DIS-047 (1916 Manhattan Marriage #4651 Harry Fishman x Jetty Zimmer) as an unrelated Brooklyn couple.",
+      "reason_excluded": "Each namesake contradicts our locked Philadelphia-born children of Harry Fishman & Yetta Wasserman (S229, S233, S253): Samuel Fishman b. 1912 Brooklyn (d. 1997, mother Betty) is 12 years older than samuelFishman (b. Jan. 1924 Phila, d. Nov. 27, 1986); Shirley Fishman Utevsky b. 1923 Manhattan (d. 1989 WA, mother Bessie Ehrlich) differs on DOB, birthplace, mother, married name, and death from shirleyFishmanHirsch (b. Sept. 15, 1929 Phila, d. Sept. 2006, m. Norman H. Hirsch); and Beatrice Fishman's parents Harry Fishman & Yetta Zummer independently corroborate DIS-047 (1916 Manhattan Marriage #4651 Harry Fishman x Jetty Zimmer) as an unrelated Brooklyn couple.",
       "source_ids": [
         "S385",
         "S229",
@@ -4002,6 +4002,509 @@
       "reason_excluded": "Belong to distinct genetic, geographic, or post-emancipation families outside the York SC johnMcilwain1750 (R-L21) patrilineal descent; logged so future FamilySearch receipt sweeps skip them immediately.",
       "source_ids": [
         "S698"
+      ]
+    },
+    {
+      "id": "DIS-226",
+      "run_id": "wave17-patrilineal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Four Expanded Pre-1800 PRONI eCatalogue McIlwaine Refs (D300/2/1/2/1 James of Ballyalbanagh Antrim 1775; D652/38 James & Joseph of Lisfannon Donegal 1768; D3010/4/1 Margaret of Lisfannan Donegal 1793; D491/76 Hugh dec'd of Belfast 1799) + Non-Target PRONI D3167/2/109 (Dublin 1795), D2892/1/1 (1847-49), & MIC1F/3/35 (Moravian)",
+      "locality": "Ballyalbanagh (Co. Antrim), Lisfannon (Co. Donegal), Belfast, & Dublin, Ireland",
+      "years": "1768-1849",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "proven_identity": "Polite PRONI eCatalogue verbatim expansions (HTTP 200): (1) D300/2/1/2/1 (5 Oct 1775): Earl of Donegall 3-life/41-yr lease of 108a 3r 30p in Ballyalbanagh, Co. Antrim to James McIlwaine; (2) D652/38 (1 Aug 1768): Earl of Donegall 31-yr lease to James & Joseph McIlwaine, linen merchants of Lisfannon, Co. Donegal; (3) D3010/4/1 (20 Nov 1793): Pre-marriage settlement of Henry Orr (Ballybrillam, Co. Londonderry) & Margaret McIlwaine (Lisfannan, Co. Donegal); (4) D491/76 (9 Oct 1799): Assignment of lease (£610) from reps of Hugh McIlwaine dec'd, Belfast, to John Gregg, Dublin; (5) D3167/2/109 (Mar 1795): Dublin/Molesworth estate rental (not Cookstown); (6) D2892/1/1 (1847-49 Londonderry passenger book) & MIC1F/3/35 (Moravian Synod/Gracefield).",
+      "reason_excluded": "Belong to well-documented separate Donegal (Lisfannon linen merchants), Antrim (Ballyalbanagh & Belfast merchant Hugh), Dublin, or 19th-century Moravian/famine records distinct from Cluster A (Artrea/Derryloran) and Cluster B (Mid-Down); closes LEAD-186 cleanly.",
+      "source_ids": [
+        "S707",
+        "S670"
+      ]
+    },
+    {
+      "id": "DIS-227",
+      "run_id": "wave17-patrilineal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "PROI 1803 Diocese of Dromore Will — John McIlwain (No. 4, Belfast District Registry, FS-L2-059) & PROI 1817 Diocese of Down Will — John McIlwain of Newtownards Parish (FS-L2-060)",
+      "locality": "Diocese of Dromore (Mid-County Down) & Newtownards Parish (Diocese of Down, Co. Down), Northern Ireland",
+      "years": "1803-1817",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "Original PROI Testamentary Index books (full_read): FS-L2-059 (3:1:3QS7-894X-BTLH) proves 'John McIlwain, 1803, No. 4' (residence blank) was proved in the Diocese of Dromore (Mid-County Down, stored in District Registry Belfast Bay 1 A Tray 105 — correcting FS index 'Belfast, Ireland'!), sitting immediately above 'Robert McIlwain, Drumgevlin [Drumgavlin], 1833' and matching Phillimore Vol. 4 p. 93 (S667); FS-L2-060 (3:1:3QS7-994X-1HFB) records 'John McIlwain, Newtonards Par:, 1817' in Diocese of Down (Tray 114) alongside Andrew (Killearn 1835), David (Tonaghmore 1838), James (Dundonald 1818), & Patrick (Tonaghmore 1852/53).",
+      "reason_excluded": "Both testators died and had wills proved in County Down, Ireland (1803 and 1817), whereas johnMcilwain1750 was already enumerated in York County, SC in 1800 (S147) and died there before March 17, 1828 (S280/S287). However, 1803 Dromore John McIlwain (directly above 1833 Drumgavlin Robert) remains an important unlinked elder-generation data point for Cluster B (Mid-County Down).",
+      "source_ids": [
+        "S705",
+        "S706",
+        "S147",
+        "S280",
+        "S667"
+      ]
+    },
+    {
+      "id": "DIS-228",
+      "run_id": "wave17-patrilineal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "FS-L1-125 Non-Target Tennessee David McElwain / McIlvain Records (Hardeman Co., TN David A. McElwain x Ann E. Abraham; 1863 Memphis David G. McIlvain) & Collateral Grandson David Weakley McIlwain (1883-1963)",
+      "locality": "Hardeman, Shelby (Memphis), Gibson, & Crockett Counties, Tennessee, USA",
+      "years": "1863-1963",
+      "distinct_from_person_ids": [
+        "davidMcilwain1820"
+      ],
+      "proven_identity": "Structured mining of FS-L1-125 (David McIlwain 1845-1885 TN, 918 total, p. 1 = 20 hits) separates: (1) Hardeman Co., TN David A. McElwain m. Ann E. Abraham (8 index/marriage entries #09-#16) and Memphis David G. McIlvain (d. June 28, 1863, #07) — unrelated lines; from (2) David Weakley McIlwain (b. July 20, 1883 TN, d. Feb. 4, 1963 Friendship, Crockett Co., TN, s/o Rev. John A. McIlwain & Donna Hamilton, #01/#03/#04/#05/#08) — collateral grandson of davidMcilwain1820 (corroborating S62).",
+      "reason_excluded": "Prevents conflating Hardeman/Shelby TN David McElwain/McIlvain men or grandson David Weakley McIlwain (1883-1963) with direct ancestor Dr./Rev. David M. McIlwain (1820-1901).",
+      "source_ids": [
+        "S707",
+        "S700",
+        "S62"
+      ]
+    },
+    {
+      "id": "DIS-229",
+      "run_id": "wave17-patrilineal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "FS-L1-127 & FS-L1-128 Non-Target Diaspora John McIlwain (1801 Union SC, 1765/1812 Armstrong PA, 1787 Fayette IN, 1810 Westmoreland PA, 1818 Armagh->Cheltenham) & Mary Hutton (1793 Dublin, 1807 Kilkenny Catholic, 1791-1809 Canada/England/NY) Hits",
+      "locality": "Union SC; Armstrong & Westmoreland PA; Fayette IN; Cass MO; Franklin NY; Cheltenham England; Ontario/Quebec Canada; Dublin & Kilkenny, Ireland",
+      "years": "1765-1901",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "proven_identity": "Structured mining of FS-L1-127 (John McIlwain Ireland 1730-1820, 2,805 hits, p. 1 = 20) & FS-L1-128 (Mary Hutton Ireland 1740-1810, 1,881 hits, p. 1 = 20) confirms all remaining page-1 hits post-date johnMcilwain1750 & maryHutton1755 by 15-65 years (b. 1765-1820) or belong to unrelated Irish/Catholic/Canadian/English/PA/IN/Union-SC families.",
+      "reason_excluded": "Impossible birth years (1765-1820) or conflicting 1850-1901 residences outside York District, SC; logged so future FamilySearch receipt sweeps do not re-examine them.",
+      "source_ids": [
+        "S707"
+      ]
+    },
+    {
+      "id": "DIS-230",
+      "run_id": "wave17-bottlenecks",
+      "checked_date": "2026-12-29",
+      "namesake_name": "George Roberts of Little Berkhampstead, Herts (PROB 11/267/21, 1657), George Roberts D.D. of Hambleden, Bucks (PROB 11/304/85, 1661 & C 8/114/176, 1653), & John Daston (PROB 11/298/497, D847240)",
+      "locality": "Hertfordshire, Buckinghamshire, Oxfordshire, & Gloucestershire, England",
+      "years": "1653-1661",
+      "distinct_from_person_ids": [
+        "georgeRoberts1601"
+      ],
+      "proven_identity": "Official UK TNA Discovery API (HTTP 200): D777481 (PROB 11/267/21, 1 Aug 1657, George Roberts of Little Berkhampstead, Herts); D837890 (PROB 11/304/85, 20 Apr 1661, George Roberts, Doctor of Divinity & Rector of Hambleden, Bucks — also defendant in C 8/114/176 1653 Roberts v Roberts re Oxford estate of Ralph Kettell DD); and D847240 (PROB 11/298/497, 2 May 1660, John Daston of Northway, Glos.).",
+      "reason_excluded": "Exhaustive 40-year PCC PROB 11 sweep (1630-1670) proves ONLY PROB 11/233/70 (D792999, 12 April 1654, 'George Roberts, Draper of Saint Andrew Holborn, Middlesex') matches ancestor georgeRoberts1601, correcting LEAD-039's erroneous PROB 11/238 reference and eliminating the two contemporary PCC George Roberts namesakes.",
+      "source_ids": [
+        "S708"
+      ]
+    },
+    {
+      "id": "DIS-231",
+      "run_id": "wave17-bottlenecks",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Robert Bickerton & Anne Bickerton of Egham, Surrey (Chancery C 10/182/16 Cooke v Moore, 1675 & C 10/494/9 Bickerton v Knightbridge, 1676)",
+      "locality": "Egham, Surrey, England",
+      "years": "1675-1676",
+      "distinct_from_person_ids": [
+        "anneReade1618"
+      ],
+      "proven_identity": "UK TNA Discovery API Chancery pleadings C 10/182/16 (C5635892, 1675): plaintiffs Brian Cooke, Anne Cooke, Robert Bickerton, Anne Bickerton, Joan Bickerton, Elizabeth Bickerton, and Hugh Bickerton concerning the personal estate of Hugh Bickerton of Egham, Surrey; followed by C 10/494/9 (C5632829, 1676) Bickerton v Knightbridge re Surrey marriage contract.",
+      "reason_excluded": "Co-plaintiff Anne Bickerton appears alongside siblings Joan, Elizabeth, and Hugh Bickerton over the estate of Hugh Bickerton of Egham, Surrey — a distinct Surrey Bickerton kinship cluster that must not be blindly conflated with anneReade1618 (widow Anne Roberts who married Merchant Taylor Robert Bickerton of St. Clement Danes on 30 Jan 1654/5, S118, and was buried 1 Aug 1675 at St. Andrew Holborn) unless original pleadings establish identity.",
+      "source_ids": [
+        "S708"
+      ]
+    },
+    {
+      "id": "DIS-232",
+      "run_id": "wave17-bottlenecks",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Capt. James McKee (5th Battalion, Cumberland County, Pennsylvania Militia, Dec. 1776 — NARA M881 naId=141424903)",
+      "locality": "Cumberland County, Pennsylvania, USA",
+      "years": "1776",
+      "distinct_from_person_ids": [
+        "jamesMckee1705"
+      ],
+      "proven_identity": "Visually full_read NARA M881 service card (naId=141424903, 2 scans): Capt. James McKee commanding his own company in the 5th Battalion of Cumberland County, PA Militia (Col. Joseph Armstrong), roll dated Dec. 25, 1776, entered service Dec. 5, 1776.",
+      "reason_excluded": "Chronologically impossible to be ancestor jamesMckee1705 of Derry Township, Lancaster County, PA, whose will was proved November 1762 (14 years before Capt. James McKee entered Revolutionary service in Cumberland County).",
+      "source_ids": [
+        "S713"
+      ]
+    },
+    {
+      "id": "DIS-233",
+      "run_id": "wave17-bottlenecks",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Pvt. Simon Stacy/Stacey (Capt. Thomas Edmunds' Sussex Co. Co., 15th VA Regt., Oct.-Dec. 1777 — NARA M881 naId=141803411) & John Potts (Capt. Robert Porter's Tryon Co. NC Militia, Nov.-Dec. 1776 — NARA M881 naId=141378769)",
+      "locality": "Sussex County, Virginia & Tryon County, North Carolina, USA",
+      "years": "1776-1777",
+      "distinct_from_person_ids": [
+        "simonStacy1711",
+        "johnPotts1756"
+      ],
+      "proven_identity": "Visually full_read NARA M881 cards: (1) naId=141803411 Pvt. Simon Stacy/Stacey in Capt. Thomas Edmunds' (Sussex Co.) Co., 15th VA Regt., Oct.-Dec. 1777; (2) naId=141378769 John Potts on Oct. 30, 1777 list of Capt. Robert Porter's Tryon Co., NC Militia (46 days, Nov. 15 - Dec. 30, 1776).",
+      "reason_excluded": "Ancestor simonStacy1711 (b. Jan. 1711) was age 66 in 1777, making Capt. Edmunds' Sussex Co. private almost certainly his son Simon Stacy Jr. (named 'Simon Stacy jr' as 1766 Albemarle Parish godparent in S357). Similarly, Tryon County militia private John Potts (west of the Catawba River, Nov.-Dec. 1776) cannot be conflated without further proof with Six-Mile Run Mecklenburg ancestor johnPotts1756 (fought at Hanging Rock Aug. 6, 1780 per S64).",
+      "source_ids": [
+        "S712",
+        "S713"
+      ]
+    },
+    {
+      "id": "DIS-234",
+      "run_id": "wave17-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Mojzesz Wasserman (b. 1904 Warsaw, Parents Szmul & Basia, Wife Wiera)",
+      "locality": "Warsaw & Szczecin, Poland",
+      "years": "1904-1947",
+      "distinct_from_person_ids": [
+        "mosesZallelWasserman1904"
+      ],
+      "proven_identity": "Warsaw-born merchant Mojzesz Wasserman (b. 1904 Warsaw, parents Szmul & Basia, grandfather Hersz, prewar Leszno 33, wartime Kant USSR, postwar Szczecin executive board member with wife Wiera & 1943 twins Mikolaj/Nina; Arolsen 3.1.1.3 ObjIds 78786787 & 78786793, full_read).",
+      "reason_excluded": "Completely different birthplace (Warsaw vs. Husiatyn), different parents (Szmul & Basia vs. Abraham Glaser & Beila Wasserman), different occupation (merchant vs. carpenter), and different spouse (Wiera vs. Doba Altschüler, S559).",
+      "source_ids": [
+        "S716"
+      ]
+    },
+    {
+      "id": "DIS-235",
+      "run_id": "wave17-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Zalel Wasserman (Kraków Ghetto 14291449), Doba Altshuler (Kiev 1900 7268571), & Doba Vaserman/Wasserman (Riga 1938 654609 / Łódź 6627961 / Odessa 1901)",
+      "locality": "Kraków, Kiev, Riga, Łódź, & Odessa",
+      "years": "1878-1944",
+      "distinct_from_person_ids": [
+        "mosesZallelWasserman1904",
+        "dobaAltschulerWasserman1904"
+      ],
+      "proven_identity": "Distinct Kraków Ghetto, Kiev (b. 1900 evacuee), Riga (b. 1938), Łódź, and Odessa (1901 bride d/o Beniomin) namesakes across Yad Vashem and JewishGen.",
+      "reason_excluded": "Incompatible towns, birth years, and patronymics relative to Husiatyn/Kopyczyńce couple Moses Zallel Wasserman (b. 1904-04-19 Husiatyn) & Doba Altschüler (b. 1904-07-01 Kopyczyńce, d/o Lea Altschüler, S559). Keeps their WWII fate honestly open rather than misassigning Holocaust death tags.",
+      "source_ids": [
+        "S725",
+        "S720"
+      ]
+    },
+    {
+      "id": "DIS-236",
+      "run_id": "wave17-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Jack Glasser (d. Mar. 14, 1957 Old Mount Carmel, NY) & Jacob Glazer (d. Nov. 11, 1955 Riverside, NJ)",
+      "locality": "New York & New Jersey, USA",
+      "years": "1884-1957",
+      "distinct_from_person_ids": [
+        "jakobGlaserWasserman1901"
+      ],
+      "proven_identity": "Pre-June 1957 deceased U.S. namesakes in JewishGen JOWBR NY/NJ (T05/T06).",
+      "reason_excluded": "Both died BEFORE June 28, 1957, when sister Klara Stein explicitly reported surviving brother Jakób Glaser alive in America ('יעקב באמריקה', S566); Jacob Glazer (d. 1955 age 71 -> b. ~1884) is also 17 years too old.",
+      "source_ids": [
+        "S720"
+      ]
+    },
+    {
+      "id": "DIS-237",
+      "run_id": "wave17-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Norman Hirsch (d. 2022 Mt. Golda NY; 1913-2008 FL) & Shirley Hirsch (d. 1948 Mount Hebron NY; 1919-2002 Westchester Hills NY)",
+      "locality": "New York & Florida, USA",
+      "years": "1913-2022",
+      "distinct_from_person_ids": [
+        "normanHHirsch1926",
+        "shirleyFishmanHirsch"
+      ],
+      "proven_identity": "Distinct deceased NY/FL JOWBR namesakes surfaced by Wave 17 deceased-only JOWBR queries (JG01-JG02, T02-T04).",
+      "reason_excluded": "Incompatible birth and death dates compared with normanHHirsch1926 (b. Oct. 26, 1926, d. March 1993, NUMIDENT 1:1:6KMV-T5KF) and shirleyFishmanHirsch (b. Sept. 15, 1929, d. Sept. 27, 2006, S237).",
+      "source_ids": [
+        "S719",
+        "S715"
+      ]
+    },
+    {
+      "id": "DIS-238",
+      "run_id": "wave17-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Zipora Wallach née Gabel (b. 1901 Husiatyn, Parents Yaakov & Pesya, Husband Jzak Wallach)",
+      "locality": "Husiatyn, Tarnopol, Poland",
+      "years": "1899-1957",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "keileWassermanStein1894"
+      ],
+      "proven_identity": "Married Husiatyn couple Jzak Wallach (b. 1899, mother Sara, merchant) & Zipora Gabel (b. 1901, parents Yaakov & Pesya), documented via Jan. 4, 1957 Haifa PoTs #438,594-#438,595 (Items 1464386 & 749075, full_read).",
+      "reason_excluded": "Disambiguated from Cipre Kaniuk (b. Sept. 22, 1902 Husiatyn, d/o ritual father Jonas Wallach & Freide Kaniuk, W16_14 AGAD 4116 p. 144) by parents' names (Yaakov & Pesya Gabel vs. Jonas Wallach & Freide Kaniuk) and spouse.",
+      "source_ids": [
+        "S721",
+        "S722"
+      ]
+    },
+    {
+      "id": "DIS-239",
+      "run_id": "wave17-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Estera Ames (b. ~1836, d. 1921 Czaszyn, Wife of Dawid Ames) & Sara Stark (Partner of Hersch Ames of Bystre, Mother of Samuel b. ~1885)",
+      "locality": "Czaszyn, Lesko, & Bystre near Lutowiska, Galicia",
+      "years": "1836-1942",
+      "distinct_from_person_ids": [
+        "estherUnknownAmes",
+        "annaLieber1883"
+      ],
+      "proven_identity": "Two distinct Bieszczady Ames maternal lines: (1) Dawid & Estera Ames of Czaszyn (Lesko 1921 D #54 age 85 -> b. ~1836; son Samuel b. ~1860, Mościska 1892 M #40); (2) Hersch Ames & Sara Stark of Bystre (S641 + withheld 1991 Yad Vashem PoT 2018177 confirming mother 'Sara', NOT Esther).",
+      "reason_excluded": "Within the strict Lieber Gen+2 cap, Estera Ames of Czaszyn (~47 years older than Anna b. ~1883, living in Sanok/Czaszyn rather than Lutowiska) is an unlikely older-cohort namesake, while Bystre's Hersch Ames x Sara Stark is confirmed to have mother Sara (not Esther). Preserves candidate mother estherUnknownAmes honestly pending primary U.S. death/naturalization proof (e.g., Anna's 1943 SDNY Petition #427297 or 1955 NYC death certificate).",
+      "source_ids": [
+        "S726",
+        "S725"
+      ]
+    },
+    {
+      "id": "DIS-240",
+      "run_id": "wave18-patrilineal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Jane (Maharg) McIlwain (d. March 3, 1896, Davenport, Delaware Co., NY, Cert. #9143 — Wife of Kortright NY Dean F. McIlwain)",
+      "locality": "Davenport & Kortright, Delaware County, New York (falsely assigned 'York, SC' in Ordway 2024 Ch. 33/35 FTM merge)",
+      "years": "1816-1896",
+      "distinct_from_person_ids": [
+        "charlesMcilwain1782",
+        "margaretArdrey1785"
+      ],
+      "proven_identity": "Official 1896 New York State Death Index (Reclaim The Records, leaf 511, p. 508, left column, full_read): 'McIlwain | Jane | 3 Mar [1896] | Davenport | 9143'. Davenport directly adjoins Kortright, Delaware Co., NY, where Dean F. McIlwain & Jane [Maharg] lived in 1860 (p. 42 Dw. 333) & 1870. Matches Ordway's exact death date '03 Mar 1896' while refuting the FTM-corrupted place 'York, York Co., SC' (LEAD-176 Part 1 / DIS-207).",
+      "reason_excluded": "Proves zero late-19th-century migration or death of Kortright NY R-S900 Jane (Maharg) McIlwain in York County, South Carolina; closes LEAD-176 Part 1 permanently.",
+      "source_ids": [
+        "S728"
+      ]
+    },
+    {
+      "id": "DIS-241",
+      "run_id": "wave18-patrilineal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Union County, SC Namesakes: Patriot James Mayes (d. Oct. 1818 ae 89) & Wife Jane Mayes (1746–25 June 1824, Fair Forest Presb.) + 1850 Union Village Brick Mason John McIlwain (49, Ireland)",
+      "locality": "Jonesville (Fair Forest Presbyterian Church) & Village of Union, Union County, South Carolina",
+      "years": "1729-1850",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782"
+      ],
+      "proven_identity": "(1) 1958 Cemetery Records of Union County, SC p. 23 (leaf 47, full_read) proves Fair Forest Presbyterian gravestones belong to Revolutionary patriot James Mayes (d. Oct. 1818 ae 89) and 'Jane Mayes, wife of James Mayes' (b. 1746, d. 25 June 1824) — conclusively refuting Ordway Ch. 35 p. 692's phantom 'James McIlwain (1712)' marriage to Jane Mayes (LEAD-176 Part 3); (2) 1850 Union Village SC Census Dw. 549 (FS-L2-069, full_read) proves Union Village John McIlwain (49, Brick Mason, $2000, Ireland) & wife Martha (49, Ireland) are a separate 19th-century Irish immigrant family.",
+      "reason_excluded": "Eliminates both the phantom 1712 'James McIlwain x Jane Mayes' merge and the 1850 Union Village brick mason namesake from York District patrilineal ancestry.",
+      "source_ids": [
+        "S729",
+        "S730"
+      ]
+    },
+    {
+      "id": "DIS-242",
+      "run_id": "wave18-patrilineal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Regional Namesakes: 1850 Benton Co., TN Henry (28) & Alex. McIlwain (35, SC); 1880 Cane Creek, Lancaster Co., SC Charles (B, 34) & Hettie McIlwain; & Lancaster I-M223 Perry–McIlwain–McDow House",
+      "locality": "Benton County, Tennessee; Cane Creek / Rum Creek, Lancaster County, South Carolina",
+      "years": "1760-1880",
+      "distinct_from_person_ids": [
+        "charlesMcilwain1782",
+        "davidMcilwain1820",
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "(1) FS-L2-070 (1850 Benton Co., TN p. 282 Dw. 46, full_read) documents Henry McIlwain (28, TN), Mary Ann (28, TN), and Alex. McIlwain (35, School Teacher, SC) in West TN prior to davidMcilwain1820's post-1865 move to Gibson Co., TN; (2) FS-L2-071 (1880 Cane Creek, Lancaster Co., SC ED 77 p. 29 Dw. 259, full_read) documents African American freedman farmer Charles McIlwain (34, SC) & wife Hettie (22); (3) NRHP Nomination 11000650.pdf (NAID 118998057) documents Lancaster Co. Rum Creek I-M223 McIlwains (Andrew & Robert McIlwain).",
+      "reason_excluded": "Prevents conflation of West Tennessee, Lancaster County freedman, and Lancaster County I-M223 Rum Creek McIlwains with our R-L21 York District SC / Union NC / Gibson TN patrilineal line.",
+      "source_ids": [
+        "S731",
+        "S732",
+        "S736"
+      ]
+    },
+    {
+      "id": "DIS-243",
+      "run_id": "wave18-patrilineal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Military & Colonial Namesakes: Pvt. David Andrew McElwain (2nd MS Inf. / 2nd MS State Cav., Ripley MS), Pvt. Wm. McIlwain (Holcombe Legion, Abbeville SC), Pvt. Robert McIlwain (War of 1812 SC), & Colonial NC/MA Namesakes",
+      "locality": "Ripley (Tippah Co.), Mississippi; Abbeville District, South Carolina; Johnston Co., North Carolina; Bolton, Massachusetts",
+      "years": "1718-1865",
+      "distinct_from_person_ids": [
+        "davidMcilwain1820",
+        "williamMauriceMcilwain1818",
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "NARA primary full_read cards prove: (1) NAID 17699651 & 144426948 identify Tippah Co., MS soldier 'David McElwain' as 'David Andrew McElwain' (enlisted Dec. 15, 1862 at Ripley, MS, Co. A 2nd MS State Cav.), distinct from physician Dr. David M. McIlwain (davidMcilwain1820); (2) NAID 108065378 identifies Holcombe Legion Co. F Pvt. Wm. McIlwain as an Aug. 4, 1863 Abbeville District enlistee (distinct from Dr. William Maurice McIlwain of Union Co., NC); (3) NAID 71813662 documents War of 1812 Pvt. Robert McIlwain (Felder's Batt'n Art'y, SC Militia); (4) DocSouth / Bolton 1910 p. 155 identify 1757 Johnston Co. NC JP James McIlwaine & Bolton MA Andrew McElwain.",
+      "reason_excluded": "Prevents misattribution of Tippah Co. MS and Abbeville SC Confederate military records or colonial coastal NC / New England namesakes onto our direct patrilineal ancestors.",
+      "source_ids": [
+        "S735",
+        "S736"
+      ]
+    },
+    {
+      "id": "DIS-244",
+      "run_id": "wave18-bottlenecks",
+      "checked_date": "2026-12-29",
+      "namesake_name": "John Allisson [signed 'John Allanson'], Barber Chirurgeon of St. Bartholomew the Great, London (PCC PROB 11/343/75, 1673)",
+      "locality": "St. Bartholomew the Great, City of London, England",
+      "years": "1673",
+      "distinct_from_person_ids": [
+        "thomasAllanson1638"
+      ],
+      "proven_identity": "Original PCC registered will PROB 11/343/75 (D3369512, 119 Pye, dated 22 Sept. 1673, proved 3 Oct. 1673, visually full_read): leaves £10 to cousin Elizabeth Gibson, spinster, and entire residue to nephew & sole executor Thomas Alexander.",
+      "reason_excluded": "Resolves HYP-112: while proving Allisson/Allanson/Allison orthographic interchangeability in St. Bartholomew the Great (same parish where Mary Roberts was baptized 1645/6), the will names zero Allanson brothers, sons, or Maryland kin and cannot be linked as parent or proven relative of thomasAllanson1638.",
+      "source_ids": [
+        "S740"
+      ]
+    },
+    {
+      "id": "DIS-245",
+      "run_id": "wave18-bottlenecks",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Collateral Woolstone Yeoman Roberts Line — Edward Roberts (PROB 11/129/604, 1617), John Roberts (PROB 11/216/504, 1651), & John Roberts (PROB 11/373/22, 1683)",
+      "locality": "Woolstone (Wollson/Wolston), Gloucestershire, England",
+      "years": "1616-1683",
+      "distinct_from_person_ids": [
+        "johnRoberts1559",
+        "georgeRoberts1601"
+      ],
+      "proven_identity": "Three visually full_read original PCC wills reconstructing Edward Roberts of Wollson (d. 1617, wife Anne, sons John & apprentice Edward, brother George, overseer William Milton) -> son John Roberts of Wolston, yeoman (d. 1650/1, wife Katherine, sons John, William, Joshua, Nicholas, daughters Anne & Mary, grandchild Katherine Milton) -> son John Roberts of Woolston, yeoman (d. 1682/3, wife Mary, sons John, Edward, Thomas, cousin Nicholas Smithsend of Fiddington).",
+      "reason_excluded": "Cleanly separates the 1651 and 1683 PCC testators named John Roberts of Woolstone (descendants of Edward Roberts d. 1617) from ancestor johnRoberts1559 (d. 1615, Gloucester Consistory Court) and proves none of the three Woolstone PCC wills mentions London draper georgeRoberts1601 (d. 1654).",
+      "source_ids": [
+        "S739"
+      ]
+    },
+    {
+      "id": "DIS-246",
+      "run_id": "wave18-bottlenecks",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Vincent Runyon Jr. of Piscataway, Middlesex Co., NJ (Will 16 Feb. 1723/4 - 18 Mar. 1723/4, Wife Mary — NJ Archives Vol. XXIII p. 398)",
+      "locality": "Piscataway, Middlesex County, New Jersey, USA",
+      "years": "1692-1724",
+      "distinct_from_person_ids": [
+        "vincentRunyon1645"
+      ],
+      "proven_identity": "NJ Archives Vol. XXIII p. 398 (Lib. A p. 282, full_read): yeoman Vincent Runyon of Piscataway, wife Mary, children Vincent, Reuben, Reune, Reziah, Sarah Veghten, Martha Holtem, Ann, Rizpha, and granddaughter Elizabeth Webster (matching 'Runyon: Vincent and Mary' births 1692-1697 on Piscataway Register p. 12).",
+      "reason_excluded": "Son of ancestor vincentRunyon1645 (whose Middlesex Co. administration was granted Dec. 5, 1713 to widow Martha Rugnion on the exact same page, NJ Archives Vol. XXIII p. 398, Lib. 1 p. 436); must never be conflated with father Vincent Sr. or wife Anne Martha Boutcher.",
+      "source_ids": [
+        "S742"
+      ]
+    },
+    {
+      "id": "DIS-247",
+      "run_id": "wave18-bottlenecks",
+      "checked_date": "2026-12-29",
+      "namesake_name": "John Stacy & Wife Anne of Albemarle Parish, Sussex Co., VA (Parents of Robert 1757, Sarah 1759, John 1762, & Anne 1764 — Uncle of johnStacy1740)",
+      "locality": "Albemarle Parish, Sussex County, Virginia, USA",
+      "years": "1748-1764",
+      "distinct_from_person_ids": [
+        "johnStacy1740"
+      ],
+      "proven_identity": "Register of Albemarle Parish (Richards 1958, full_read pp. 126, 224, 242, 249, 261): adult godparent John Stacy in May 1748 (p. 249) and husband of Anne baptizing Robert (b. Mar. 25, 1757, gdpt. Simon Stacy, p. 224), Sarah (b. Jan. 3, 1759, p. 261), John (b. Feb. 5, 1762, p. 126), and Anne (b. Jan. 29, 1764, p. 242).",
+      "reason_excluded": "Brother of simonStacy1711 (already adult godparent in 1748 and fathering children from 1757); chronologically distinct from nephew johnStacy1740 (son of Simon Stacy b. ~1740, father of Thomas Stacy b. ~1769-1775).",
+      "source_ids": [
+        "S743"
+      ]
+    },
+    {
+      "id": "DIS-248",
+      "run_id": "wave18-bottlenecks",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Rutherford/Tryon Co. Commissioner John Potts (SRNC Vol. 24 p. 237, 1779) & Orange Co. Commissioner Joshua Potts (SRNC Vol. 24 p. 334, 1780 — Mis-Indexed as 'James Potts')",
+      "locality": "Rutherford/Tryon County & Orange County, North Carolina, USA",
+      "years": "1776-1788",
+      "distinct_from_person_ids": [
+        "johnPotts1756",
+        "jamesPotts1719"
+      ],
+      "proven_identity": "DocSouth State Records of NC Vol. 24 (csr24-0005 p. 237, Jan.-Feb. 1779): John Potts appointed courthouse/prison commissioner for newly erected Rutherford County (split from Tryon Co., aligning with Wave 17 Tryon Militia NARA M881 naId=141378769); csr24-0008 p. 334 (Apr.-May 1780): Joshua Potts (not James Potts as mis-indexed in Weeks Vol. 3!) appointed commissioner for selling confiscated property in Orange County (also 1788 Innes Academy trustee csr24-0019).",
+      "reason_excluded": "Proves both State Records of NC Vol. 24 commissioners belong to distinct Rutherford/Tryon and Orange/Wilmington Potts men rather than Six-Mile Run Mecklenburg ancestors johnPotts1756 (ae ~22 in 1779) and jamesPotts1719 (d. 1781).",
+      "source_ids": [
+        "S744"
+      ]
+    },
+    {
+      "id": "DIS-249",
+      "run_id": "wave18-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Jack (Jacob) Glaser (b. July 29, 1928/1929, Glod, Romania; SDNY Petition #636412; Arolsen T/D 417.686; USC Shoah Foundation)",
+      "locality": "Glod, Romania & New York, USA",
+      "years": "1928-1954",
+      "distinct_from_person_ids": [
+        "jakobGlaserWasserman1901"
+      ],
+      "proven_identity": "Romanian-born Holocaust survivor Jack/Jacob Glaser (b. July 29, 1928/1929 Glod, Romania; naturalized SDNY Petition #636412 July 12, 1954; Arolsen T/D 417.686; USC Shoah Foundation interviewee; YV submitter for Glod Romania Glazer family 9416660-9416666).",
+      "reason_excluded": "Born 27 years later (1928/29 vs. Aug. 19, 1901 S557 / Nov. 28, 1902 T/D 483.554) in Glod, Romania rather than Husiatyn, Galicia.",
+      "source_ids": [
+        "S753",
+        "S755",
+        "S754"
+      ]
+    },
+    {
+      "id": "DIS-250",
+      "run_id": "wave18-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Jakub Glaser (b. Feb. 4, 1902, Bánffyhunyad, Ebensee Survivor — Arolsen ObjId 78782491) & Jacob Glazer (b. Feb. 28, 1906, Rzeszów)",
+      "locality": "Bánffyhunyad (Huedin), Transylvania / Rzeszów, Poland / Italy",
+      "years": "1902-1946",
+      "distinct_from_person_ids": [
+        "jakobGlaserWasserman1901"
+      ],
+      "proven_identity": "Stateless Ebensee concentration camp survivor Jakub Glaser (b. Feb. 4, 1902 Bánffyhunyad) and Polish survivor Jacob Glazer (b. Feb. 28, 1906 Rzeszów), both visually full_read on Arolsen 3.1.1.3 Italy 1943-1946 Jewish refugee list p. 27 (ObjId 78782491).",
+      "reason_excluded": "Exact birthplaces (Bánffyhunyad and Rzeszów) and birth dates (Feb. 4, 1902 and Feb. 28, 1906) do not match Husiatyn-born jakobGlaserWasserman1901 (b. Aug. 19, 1901 Husiatyn, S557).",
+      "source_ids": [
+        "S751"
+      ]
+    },
+    {
+      "id": "DIS-251",
+      "run_id": "wave18-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Yaakov Glazer (1955 Jerusalem Submitter of YV PoT #310310 / Item 425473 for Sister Rosa Glaser b. 1920 Chodorów)",
+      "locality": "Chodorów, Eastern Galicia & Jerusalem, Israel",
+      "years": "1920-1955",
+      "distinct_from_person_ids": [
+        "jakobGlaserWasserman1901"
+      ],
+      "proven_identity": "Jerusalem-resident Yaakov Glazer, son of Moshe & Lea Glazer of Chodorów, Poland, who submitted handwritten Hebrew PoT #310310 (Item 425473) on April 21, 1955 for his sister Rosa Glaser (b. 1920 Chodorów, perished 1941).",
+      "reason_excluded": "Different parents (Moshe & Lea vs. Abraham Glaser & Beila Wasserman), different Galician town (Chodorów vs. Husiatyn/Kopyczyńce), and living in Jerusalem in 1955 rather than America (S566).",
+      "source_ids": [
+        "S752"
+      ]
+    },
+    {
+      "id": "DIS-252",
+      "run_id": "wave18-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Kasiel (Kisyel) Glaser (b. ~1839 Czortków, s/o Jakob & Feige Glaser, House #137, Wife Ita)",
+      "locality": "Czortków & Białobożnica, Tarnopol Voivodeship, Galicia",
+      "years": "1839-1908",
+      "distinct_from_person_ids": [
+        "yaakovGlazer",
+        "feigaUnknownGlazer",
+        "abrahamWasserman",
+        "simaGlazerGoldring1872"
+      ],
+      "proven_identity": "Czortków House #137 Glaser patriarch Kasiel/Kisyel Glaser (age 69y 4m 18d at 1908 M #31 -> b. ~1839 to older Czortków parents Jakob & Feige Glaser; married Ita Glaser; father of Izrael Leib b. ~1864 & Breina Glaser, maternal grandfather of Feiga Glaser b. Aug. 16, 1902 Białobożnica per AGD #1314:9).",
+      "reason_excluded": "Although parent given names (Jakob & Feige Glaser) match yaakovGlazer x feigaUnknownGlazer, Kasiel was born ~1839 (a full generation earlier than abrahamWasserman b. ~1870 & simaGlazerGoldring1872 b. 1872) and anchored exclusively to Czortków House #137 / Białobożnica.",
+      "source_ids": [
+        "S756",
+        "S757"
+      ]
+    },
+    {
+      "id": "DIS-253",
+      "run_id": "wave18-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "namesake_name": "El'ka Polonskiy (b. 1887 Odessa Birth #1054) & Elka Vol'fovna Polonskaia (b. 1883 USSR)",
+      "locality": "Odessa & USSR",
+      "years": "1883-1887",
+      "distinct_from_person_ids": [
+        "elkaPolonskaGlazer1902"
+      ],
+      "proven_identity": "Odessa 1887 birth registrant El'ka Polonskiy (JewishGen ODESSABIR #1054) and 1883-born Elka Vol'fovna Polonskaia (mother of USC interviewee Elizaveta Gel'fond).",
+      "reason_excluded": "Born 15-19 years earlier (1887 / 1883) than elkaPolonskaGlazer1902 (b. Oct. 6, 1902 Odessa, daughter of Gershon & Lea Poloński, S557).",
+      "source_ids": [
+        "S755"
+      ]
+    },
+    {
+      "id": "DIS-254",
+      "run_id": "wave18-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Mania Iosifovna El'kis (b. 1921 Moscow, Tashkent Refugee EY.746) & USC Maternal Aunt Mania Elkis",
+      "locality": "Moscow / Tashkent, USSR",
+      "years": "1921-1945",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "Female Soviet Jewish refugee Mania Iosifovna El'kis (b. 1921 Moscow, Tashkent list EY.746) and maternal aunt Mania Elkis (USC testimony of Svetlana Klimenko).",
+      "reason_excluded": "Both are female Russian/Soviet 'Mania' namesakes, distinct from male husband Mania (Manny) Elkis of Chaja Elkis née Fajl in Włodzimierz Wołyński (YV 9147677) and from phillipElkins.",
+      "source_ids": [
+        "S755",
+        "S754"
       ]
     }
   ]

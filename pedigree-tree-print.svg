@@ -104,10 +104,10 @@
 <path data-child="jonasSutton1764" data-parent="jonasSutton1721" d="M 2606.0 621.1 H 2620.0 Q 2626.0 621.1 2626.0 615.1 V 595.1 Q 2626.0 589.1 2632.0 589.1 H 2662.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
 <path data-child="jonasSutton1721" data-parent="richardSutton1676" d="M 2896.0 589.1 H 2910.0 Q 2916.0 589.1 2916.0 583.1 V 563.1 Q 2916.0 557.1 2922.0 557.1 H 2952.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
 <path data-child="richardSutton1676" data-parent="williamSutton1641" d="M 3186.0 557.1 H 3200.0 Q 3206.0 557.1 3206.0 551.1 V 491.1 Q 3206.0 485.1 3212.0 485.1 H 3242.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
-<path data-child="richardSutton1676" data-parent="damarisBishop1646" d="M 3186.0 557.1 H 3202.0 Q 3206.0 557.1 3206.0 553.1 V 553.1 Q 3206.0 549.1 3210.0 549.1 H 3242.0" fill="none" stroke="#3875a9" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
+<path data-child="richardSutton1676" data-parent="damarisBishop1646" d="M 3186.0 557.1 H 3202.0 Q 3206.0 557.1 3206.0 553.1 V 553.1 Q 3206.0 549.1 3210.0 549.1 H 3242.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
 <path data-child="jonasSutton1721" data-parent="sarahRunyon1686" d="M 2896.0 589.1 H 2910.0 Q 2916.0 589.1 2916.0 595.1 V 615.1 Q 2916.0 621.1 2922.0 621.1 H 2952.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
 <path data-child="sarahRunyon1686" data-parent="vincentRunyon1645" d="M 3186.0 621.1 H 3202.0 Q 3206.0 621.1 3206.0 625.1 V 625.1 Q 3206.0 629.1 3210.0 629.1 H 3242.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
-<path data-child="sarahRunyon1686" data-parent="anneMarthaBoutcher1650" d="M 3186.0 621.1 H 3200.0 Q 3206.0 621.1 3206.0 627.1 V 687.1 Q 3206.0 693.1 3212.0 693.1 H 3242.0" fill="none" stroke="#3875a9" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
+<path data-child="sarahRunyon1686" data-parent="anneMarthaBoutcher1650" d="M 3186.0 621.1 H 3200.0 Q 3206.0 621.1 3206.0 627.1 V 687.1 Q 3206.0 693.1 3212.0 693.1 H 3242.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
 <path data-child="jonasSutton1764" data-parent="elizabethRunyon1731" d="M 2606.0 621.1 H 2620.0 Q 2626.0 621.1 2626.0 627.1 V 647.1 Q 2626.0 653.1 2632.0 653.1 H 2662.0" fill="none" stroke="#3875a9" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
 <path data-child="joshuaSutton1785" data-parent="sarahWilson1764" d="M 2316.0 694.7 H 2331.2 Q 2336.0 694.7 2336.0 689.9 V 689.9 Q 2336.0 685.1 2340.8 685.1 H 2372.0" fill="none" stroke="#3875a9" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
 <path data-child="josephRatikinSutton1816" data-parent="maryPollyRatikin1789" d="M 2026.0 883.7 H 2040.0 Q 2046.0 883.7 2046.0 877.7 V 764.7 Q 2046.0 758.7 2052.0 758.7 H 2082.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
@@ -170,7 +170,7 @@
 <path data-child="oliverBurch1647" data-parent="annasBirtch1625" d="M 3476.0 1254.0 H 3490.0 Q 3496.0 1254.0 3496.0 1260.0 V 1312.0 Q 3496.0 1318.0 3502.0 1318.0 H 3532.0" fill="none" stroke="#24908b" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
 <path data-child="barbaraBurch1697" data-parent="barbaraTennison1660" d="M 3186.0 1239.6 H 3200.0 Q 3206.0 1239.6 3206.0 1245.6 V 1312.0 Q 3206.0 1318.0 3212.0 1318.0 H 3242.0" fill="none" stroke="#24908b" stroke-width="1.90" stroke-opacity="0.94"/>
 <path data-child="barbaraTennison1660" data-parent="justinianTennison1629" d="M 3476.0 1318.0 H 3502.0 Q 3508.0 1318.0 3508.0 1324.0 V 1392.0 Q 3508.0 1398.0 3514.0 1398.0 H 3532.0" fill="none" stroke="#1d7358" stroke-width="1.90" stroke-opacity="0.94"/>
-<path data-child="barbaraTennison1660" data-parent="katherineGresham1640" d="M 3476.0 1318.0 H 3502.0 Q 3508.0 1318.0 3508.0 1324.0 V 1456.0 Q 3508.0 1462.0 3514.0 1462.0 H 3532.0" fill="none" stroke="#1d7358" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
+<path data-child="barbaraTennison1660" data-parent="katherineGresham1640" d="M 3476.0 1318.0 H 3502.0 Q 3508.0 1318.0 3508.0 1324.0 V 1456.0 Q 3508.0 1462.0 3514.0 1462.0 H 3532.0" fill="none" stroke="#1d7358" stroke-width="1.90" stroke-opacity="0.94"/>
 <path data-child="katherineGresham1640" data-parent="johnGresham1613" d="M 3766.0 1462.0 H 3822.0" fill="none" stroke="#24908b" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
 <path data-child="thomasAllison1755" data-parent="maryBird1734" d="M 2606.0 1279.6 H 2622.0 Q 2626.0 1279.6 2626.0 1275.6 V 1275.6 Q 2626.0 1271.6 2630.0 1271.6 H 2662.0" fill="none" stroke="#24908b" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
 <path data-child="maryAllison1782" data-parent="cassandraBird1760" d="M 2316.0 1334.7 H 2331.6 Q 2336.0 1334.7 2336.0 1339.1 V 1339.1 Q 2336.0 1343.6 2340.4 1343.6 H 2372.0" fill="none" stroke="#1d7358" stroke-width="1.90" stroke-opacity="0.94"/>
@@ -676,11 +676,11 @@
 <text class="node-badge" x="1438.0" y="1509.3" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-georgeMGardner1862" data-pid="georgeMGardner1862">
-<title>George M. Gardner (b. 1862-12) — Gen 4 — Documented</title>
+<title>George M. Gardner (1862-12–1940-07-11) — Gen 4 — Documented</title>
 <rect x="1212.0" y="1253.3" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
 <rect x="1212.0" y="1254.3" width="5" height="54" rx="2" fill="#24908b" opacity="1"/>
 <text class="node-name" x="1224.0" y="1274.3">George M. Gardner</text>
-<text class="node-dates" x="1224.0" y="1290.3">b. 1862</text>
+<text class="node-dates" x="1224.0" y="1290.3">1862–1940</text>
 <text class="node-badge" x="1438.0" y="1301.3" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-jeffersonMarlboroMcilwain1853" data-pid="jeffersonMarlboroMcilwain1853">
@@ -728,11 +728,11 @@
 <text class="node-badge" x="1430.0" y="898.6" text-anchor="middle" fill="#b56908">!</text>
 </g>
 <g id="ped-minnieLGardner1871" data-pid="minnieLGardner1871">
-<title>Minnie L. Chambers (b. 1871-03) — Gen 4 — Documented</title>
+<title>Minnie L. Chambers (1871-03–1950-11-19) — Gen 4 — Documented</title>
 <rect x="1212.0" y="1317.3" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
 <rect x="1212.0" y="1318.3" width="5" height="54" rx="2" fill="#24908b" opacity="1"/>
 <text class="node-name" x="1224.0" y="1338.3">Minnie L. Chambers</text>
-<text class="node-dates" x="1224.0" y="1354.3">b. 1871</text>
+<text class="node-dates" x="1224.0" y="1354.3">1871–1950</text>
 <text class="node-badge" x="1438.0" y="1365.3" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-samuelFishmanSr" data-pid="samuelFishmanSr">
@@ -1434,12 +1434,12 @@
 <text class="node-badge" x="2888.0" y="1291.6" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
 </g>
 <g id="ped-simonStacy1711" data-pid="simonStacy1711">
-<title>Simon Stacy (1711-01-29–1784) — Gen 9 — Candidate</title>
+<title>Simon Stacy (1711-01-29–1784) — Gen 9 — Strongly Supported</title>
 <rect x="2662.0" y="1027.6" width="234" height="56" rx="6" fill="#f5f2ea" stroke="#5a55b8" stroke-width="1.5" stroke-dasharray="4,3"/>
 <rect x="2662.0" y="1028.6" width="5" height="54" rx="2" fill="#3875a9" opacity="0.68"/>
 <text class="node-name" x="2674.0" y="1048.6">Simon Stacy</text>
 <text class="node-dates" x="2674.0" y="1064.6">1711–1784</text>
-<text class="node-badge" x="2888.0" y="1075.6" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
+<text class="node-badge" x="2888.0" y="1075.6" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
 </g>
 <g id="ped-barbaraBurch1697" data-pid="barbaraBurch1697">
 <title>Barbara Burch (abt 1697–1750-06-21) — Gen 10 — Candidate</title>
@@ -1482,12 +1482,12 @@
 <text class="node-badge" x="3178.0" y="1195.6" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-anneMarthaBoutcher1650" data-pid="anneMarthaBoutcher1650">
-<title>Anne Martha Boutcher (b. abt 1650) — Gen 11 — Candidate</title>
-<rect x="3242.0" y="665.1" width="234" height="56" rx="6" fill="#f5f2ea" stroke="#5a55b8" stroke-width="1.5" stroke-dasharray="4,3"/>
-<rect x="3242.0" y="666.1" width="5" height="54" rx="2" fill="#3875a9" opacity="0.68"/>
+<title>Anne Martha Boutcher (abt 1650–aft 1713-12-05) — Gen 11 — Documented</title>
+<rect x="3242.0" y="665.1" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
+<rect x="3242.0" y="666.1" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="3254.0" y="686.1">Anne Martha Boutcher</text>
-<text class="node-dates" x="3254.0" y="702.1">b. c. 1650</text>
-<text class="node-badge" x="3468.0" y="713.1" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
+<text class="node-dates" x="3254.0" y="702.1">c. 1650–aft. 1713</text>
+<text class="node-badge" x="3468.0" y="713.1" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-barbaraTennison1660" data-pid="barbaraTennison1660">
 <title>Barbara Tennison (abt 1660–bef 1743-06-14) — Gen 11 — Candidate</title>
@@ -1507,8 +1507,8 @@
 </g>
 <g id="ped-damarisBishop1646" data-pid="damarisBishop1646">
 <title>Damaris Bishop (abt 1646–1683-02-26) — Gen 11 — Likely</title>
-<rect x="3242.0" y="521.1" width="234" height="56" rx="6" fill="#f5f2ea" stroke="#5a55b8" stroke-width="1.5" stroke-dasharray="4,3"/>
-<rect x="3242.0" y="522.1" width="5" height="54" rx="2" fill="#3875a9" opacity="0.68"/>
+<rect x="3242.0" y="521.1" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
+<rect x="3242.0" y="522.1" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="3254.0" y="542.1">Damaris Bishop</text>
 <text class="node-dates" x="3254.0" y="558.1">c. 1646–1683</text>
 <text class="node-badge" x="3468.0" y="569.1" text-anchor="end" fill="#9b650c">LIKELY</text>
@@ -1538,12 +1538,12 @@
 <text class="node-badge" x="3468.0" y="1050.0" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
 </g>
 <g id="ped-vincentRunyon1645" data-pid="vincentRunyon1645">
-<title>Vincent Runyon (abt 1645–1713-11) — Gen 11 — Candidate</title>
-<rect x="3242.0" y="601.1" width="234" height="56" rx="6" fill="#f5f2ea" stroke="#5a55b8" stroke-width="1.5" stroke-dasharray="4,3"/>
-<rect x="3242.0" y="602.1" width="5" height="54" rx="2" fill="#3875a9" opacity="0.68"/>
+<title>Vincent Runyon (abt 1645–bef 1713-12-05) — Gen 11 — Documented</title>
+<rect x="3242.0" y="601.1" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
+<rect x="3242.0" y="602.1" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="3254.0" y="622.1">Vincent Runyon</text>
-<text class="node-dates" x="3254.0" y="638.1">c. 1645–1713</text>
-<text class="node-badge" x="3468.0" y="649.1" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
+<text class="node-dates" x="3254.0" y="638.1">c. 1645–bef. 1713</text>
+<text class="node-badge" x="3468.0" y="649.1" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-williamSutton1641" data-pid="williamSutton1641">
 <title>William Sutton (abt 1641–1718-04-28) — Gen 11 — Likely</title>
@@ -1698,12 +1698,12 @@
 <text class="node-badge" x="4338.0" y="967.3" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
 </g>
 <g id="ped-maryReade1585" data-pid="maryReade1585">
-<title>Mary Reade (d. aft 1645-10-03) — Gen 14 — Strongly Supported</title>
+<title>Mary Reade (d. aft 1645-10-03) — Gen 14 — Documented</title>
 <rect x="4112.0" y="1063.3" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
 <rect x="4112.0" y="1064.3" width="5" height="54" rx="2" fill="#24908b" opacity="1"/>
 <text class="node-name" x="4124.0" y="1084.3">Mary Reade</text>
 <text class="node-dates" x="4124.0" y="1100.3">d. aft. 1645</text>
-<text class="node-badge" x="4338.0" y="1111.3" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
+<text class="node-badge" x="4338.0" y="1111.3" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-elizabethClevely1539" data-pid="elizabethClevely1539">
 <title>Elizabeth Clevely (abt 1539–aft 1580) — Gen 15 — Candidate</title>

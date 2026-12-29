@@ -108,7 +108,7 @@ Direct-line searches stall quickly in 19th- and early-20th-century records; coll
 - **Sibling Sweeps:** Trace **every** sibling of a brick-wall ancestor, prioritizing:
   - **Late-dying siblings** (died in the 1940s–2020s, when death certificates, Social Security applications, and obituaries routinely list both parents' full names, mother's maiden name, and birth towns — *e.g., Diane (Fishman) Lieber's 2025 obituary unlocked Harry & Yetta Fishman and Sam's Philadelphia origin!*).
   - **Childless or unmarried siblings** (estates divide explicitly among brothers, sisters, nieces, and nephews, naming married surnames!).
-  - **Siblings who married before 1949 in NYC or in states with rich license indexes** (parents' names and mothers' maiden surnames appear on the marriage certificate itself — *e.g., Shirley Fishman's 1948 Bronx marriage record and Diane Fishman's 1943 marriage*).
+  - **Siblings who married before 1949 in NYC or in states with rich license indexes** (parents' names and mothers' maiden surnames appear on the marriage certificate itself — *e.g., Shirley Fishman's 1948 Bronx License `#5355` and Diane Fishman's 1943 marriage*).
 - **Follow the Money (when vital records stop):**
   - **Heir deeds & estate partitions** (often name every surviving child and spouse — *e.g., 1899 Union Co. NC deed `UCDB 29/404-409` naming "Jefferson and Mary McIlwain"*).
   - **Probate packets, wills & dower petitions** (*e.g., 1848 McDowell Co. Thomas Allison dower petition; 1677/1698/1729 MD Calendar of Wills*).
@@ -124,7 +124,7 @@ Direct-line searches stall quickly in 19th- and early-20th-century records; coll
   - **Never** research private street addresses, SSNs, phone numbers, or emails of living individuals.
 
 ### Additional High-Leverage Research Tactics
-- **FAN-Club & Same-Tenement / Same-Block Archaeology (Neighbors, Boarders & In-Laws):** Immigrants from one village, shtetl, or Ulster townland often settled on the exact same city block. When an ancestor's own record is missing or illegible, trace next-door neighbors, boarders, landlords, wedding witnesses, and adjacent ship-manifest travel companions (e.g., Polish-born `Joseph Wasserman` at `1465 Minford Pl.` near Diane Lieber and Harry & Yetta, Phillip Elkins's 1920 Detroit landlord `Max Shupake` at `62 Brewster St.`, `168 Elliott St.`, `901 E. 172nd St.`, and `7th St. & Ave. C`).
+- **FAN-Club & Same-Tenement / Same-Block Archaeology (Neighbors, Boarders & In-Laws):** Immigrants from one village, shtetl, or Ulster townland often settled on the exact same city block. When an ancestor's own record is missing or illegible, trace next-door neighbors, boarders, landlords, wedding witnesses, and adjacent ship-manifest travel companions (e.g., Polish-born `Joseph Wasserman` at `1465 Minford Pl.` near Diane Lieber and Harry & Yetta, 1948 wedding witness `Abraham Sokolow`, Phillip Elkins's 1920 Detroit landlord `Max Shupake` at `62 Brewster St.`, `168 Elliott St.`, `901 E. 172nd St.`, and `7th St. & Ave. C`).
 - **$O(\log N)$ Binary-Searching Digitized Microfilm Rolls (`archive.org`):** When web search engines never indexed a family, jump binary-search-style across digitized NARA 1900–1920 Soundex microfilm rolls and city directories on Internet Archive:
   - *Fishman:* 1920 Pennsylvania Soundex (`M1584`, `F-255`) for Harry Fishman in Philadelphia.
   - *Gardner:* 1900 & 1910 Nebraska Soundex (`G-635`) for Bernice Mary Gardner (`b. Oct 1898 NE`, father PA, mother IA).

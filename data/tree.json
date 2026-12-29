@@ -1109,7 +1109,8 @@
         "S38",
         "S36",
         "S37",
-        "S273"
+        "S273",
+        "S714"
       ],
       "events": [
         {
@@ -1133,7 +1134,8 @@
           "date": "2004-07-01",
           "status": "verified",
           "source": "S33",
-          "note": "Inscribed JULY 1, 2004 on Mooreland Cemetery headstone; corroborated by Times-Picayune / Legacy.com obituary."
+          "note": "Inscribed JULY 1, 2004 on Mooreland Cemetery headstone (S33), corroborated by obituary (S38) and Oklahoma State Dept. of Health OK2Explore Public Death Index (SRC_W17B_OK2EXPLORE_DEATHS_2026): MCGLAMERY, ROBERT G, deathDate 2004-07-01, Woodward County, M.",
+          "place": "Woodward County, Oklahoma, USA"
         },
         {
           "type": "burial",
@@ -1158,7 +1160,8 @@
         "S36",
         "S37",
         "S48",
-        "S272"
+        "S272",
+        "S714"
       ],
       "events": [
         {
@@ -1180,11 +1183,12 @@
         },
         {
           "type": "death",
-          "date": "1964-12",
-          "status": "likely",
-          "basis": "secondary_compilation",
-          "source": "S48",
-          "note": "Dec 1964 per FamilySearch MZ9D-W36 & Braffitt CurtisDescendants.txt; confirmed deceased before 2008 by sister Muriel's obituary."
+          "date": "1964-11-29",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S714",
+          "note": "Upgraded & refined from '1964-12' (likely/secondary_compilation, S48) via Oklahoma State Department of Health OK2Explore Public Death Index: MCGLAMERY, ROGER M, deathDate 1964-11-29, Washington County, OK, M.",
+          "place": "Washington County, Oklahoma, USA"
         }
       ]
     },
@@ -1309,7 +1313,8 @@
         "S186",
         "S187",
         "S188",
-        "S245"
+        "S245",
+        "S714"
       ],
       "events": [
         {
@@ -1331,9 +1336,10 @@
         {
           "type": "death",
           "date": "1981-11-04",
-          "status": "documented",
+          "status": "verified",
           "source": "S31",
-          "note": "Inscribed NOV. 4, 1981 on Mooreland Cemetery footstone."
+          "note": "Upgraded from documented (S31 Mooreland Cemetery footstone 'NOV. 4, 1981') to verified via independent corroboration by Oklahoma State Department of Health OK2Explore Public Death Index (SRC_W17B_OK2EXPLORE_DEATHS_2026): MCGLAMERY, WALTER G, deathDate 1981-11-04, Woodward County, M.",
+          "place": "Woodward County, Oklahoma, USA"
         },
         {
           "type": "burial",
@@ -1404,7 +1410,8 @@
         "S190",
         "S192",
         "S193",
-        "S245"
+        "S245",
+        "S714"
       ],
       "events": [
         {
@@ -1426,9 +1433,10 @@
         {
           "type": "death",
           "date": "1953-12-11",
-          "status": "documented",
+          "status": "verified",
           "source": "S32",
-          "note": "Inscribed DEC. 11, 1953 on Mooreland Cemetery footstone."
+          "note": "Upgraded from documented (S32 Mooreland Cemetery footstone 'DEC. 11, 1953') to verified via independent corroboration by Oklahoma State Department of Health OK2Explore Public Death Index (SRC_W17B_OK2EXPLORE_DEATHS_2026): MCGLAMERY, BERNICE M, deathDate 1953-12-11, Woodward County, F.",
+          "place": "Woodward County, Oklahoma, USA"
         },
         {
           "type": "burial",
@@ -1675,7 +1683,8 @@
       "sources": [
         "S29",
         "S39",
-        "S44"
+        "S44",
+        "S714"
       ],
       "events": [
         {
@@ -1698,9 +1707,10 @@
           "type": "death",
           "date": "1966-05-03",
           "place": "Ponca City, Kay County, Oklahoma, USA",
-          "status": "likely",
-          "basis": "secondary_compilation",
-          "source": "S44"
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S714",
+          "note": "Upgraded from likely/secondary_compilation (S44) via Oklahoma State Department of Health OK2Explore Public Death Index: MCGLAMERY, IRBY, deathDate 1966-05-03, Kay County, OK, M."
         }
       ]
     },
@@ -1717,7 +1727,8 @@
       "sources": [
         "S30",
         "S39",
-        "S44"
+        "S44",
+        "S714"
       ],
       "events": [
         {
@@ -1738,10 +1749,12 @@
         },
         {
           "type": "death",
-          "date": "1969",
-          "status": "likely",
-          "basis": "secondary_compilation",
-          "source": "S44"
+          "date": "1969-04-01",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S714",
+          "place": "Payne County, Oklahoma, USA",
+          "note": "Upgraded & refined from '1969' (likely/secondary_compilation, S44) via Oklahoma State Department of Health OK2Explore Public Death Index: MCGLAMERY, HARRY E, deathDate 1969-04-01, Payne County, OK, M."
         }
       ]
     },
@@ -1758,7 +1771,8 @@
       "sources": [
         "S40",
         "S39",
-        "S44"
+        "S44",
+        "S714"
       ],
       "events": [
         {
@@ -1770,10 +1784,12 @@
         },
         {
           "type": "death",
-          "date": "1930-07-23",
-          "status": "likely",
+          "date": "1930-07-28",
+          "status": "documented",
           "basis": "indirect_records",
-          "source": "S40"
+          "source": "S714",
+          "place": "Beaver County, Oklahoma, USA",
+          "note": "Official Oklahoma State Department of Health OK2Explore Public Death Index records MCGLAMERY, T C, deathDate 1930-07-28, Beaver County, OK, M (5-day variance vs. Elmwood Cemetery roster S40 '1930-07-23')."
         },
         {
           "type": "burial",
@@ -1932,7 +1948,8 @@
       "sources": [
         "S40",
         "S39",
-        "S44"
+        "S44",
+        "S714"
       ],
       "events": [
         {
@@ -1944,10 +1961,12 @@
         },
         {
           "type": "death",
-          "date": "1942-12-05",
-          "status": "likely",
+          "date": "1943-12-05",
+          "status": "documented",
           "basis": "indirect_records",
-          "source": "S40"
+          "source": "S714",
+          "place": "Kay County, Oklahoma, USA",
+          "note": "Corrected 1-year typo in Elmwood Cemetery roster (S40 '1942-12-05') via official Oklahoma State Department of Health OK2Explore Public Death Index: MCGLAMERY, FLOY E, deathDate 1943-12-05, Kay County, OK, F (nine days after father Thomas A. McGlamery's Nov. 26, 1943 death)."
         },
         {
           "type": "burial",
@@ -3554,7 +3573,11 @@
         "S173",
         "S167",
         "S503",
-        "S528"
+        "S528",
+        "S709",
+        "S710",
+        "S740",
+        "S741"
       ],
       "events": [
         {
@@ -3664,6 +3687,33 @@
           "basis": "indirect_records",
           "source": "S528",
           "note": "Archives of Maryland Vol. 60 p. 55 (Liber C:114, Jan. 1666/7, official MSA PDF full_read): witnessed George Glosse indenture (Jan. 8, 1666/7) and brought wife Mary into Charles Co. Court to consent to Boyden & Montague ('French Lewis', Nangemy Creeke) conveyances. (Note: Vol. 66 p. 111 Feb. 8, 1675/6 writ 'late of Charles County' returned non est inventus is attached via source only rather than as a 1676 residence.)"
+        },
+        {
+          "type": "residence",
+          "date": "1661-07-29",
+          "place": "St. Mary's County, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S710",
+          "note": "Archives of Maryland Vol. 41 pp. 474-475 (Liber P. C. R. pp. 488-489, official MSA PDFs visually full_read): 'Allanson v. Brookes' — petition of Thomas Allanson ('being Overseer to the Right honoble the Governors Servants at the Quarter', called 'Mr Allanson' by witness Penelope Hall ae 23 before Philip Calvert) winning 300 lb tobacco jury verdict for assault."
+        },
+        {
+          "type": "immigration",
+          "date": "1662",
+          "place": "Maryland, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S709",
+          "note": "MSA Early Settlers Database (MSA SC 4341, Liber 5:240-1, Original FF:423-24,425, Transcript 10:364,366-68, index_only): 'Allanson, Thomas — In Maryland by 1662, when he transported Mary Allanson, his wife, Peter Dawson, Thomas Jenkins, Elizabeth Monke, & Lydia Sparrow'."
+        },
+        {
+          "type": "residence",
+          "date": "1673-11-12",
+          "place": "St. Mary's City, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S741",
+          "note": "Archives of Maryland Vol. 65 p. 144 (Liber MM p. 82, Provincial Court 12 Nov. 1673, official MSA PDF visually full_read): 'Thomas Alanson' served as first-named lead juror in Thomas Simson agt Richard Edelen & Justinian Tennison (linking ancestors Thomas Allanson and Justinian Tennison on the exact same 1673 court record!)."
         }
       ]
     },
@@ -3686,7 +3736,9 @@
         "S77",
         "S117",
         "S126",
-        "S528"
+        "S528",
+        "S709",
+        "S737"
       ],
       "events": [
         {
@@ -3742,6 +3794,15 @@
           "basis": "indirect_records",
           "source": "S528",
           "note": "Archives of Maryland Vol. 60 p. 277 (Liber D:73-74, running header 1668-1670, official MSA PDF full_read): Thomas Allanson deed to Richard Harrison warranting free of dower claims of 'Mary the Wife of the sd Thoms Allanson'."
+        },
+        {
+          "type": "immigration",
+          "date": "1662",
+          "place": "Maryland, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S709",
+          "note": "MSA Early Settlers Database (MSA SC 4341, Liber 5:240, SR 7347, Original FF:423-25, index_only): 'Allanson, Mary — Wife of Thomas Allanson, transported by 1662' (matching their Sept. 18, 1662 Clerkenwell marriage S117 & Oct. 7, 1662 London witnessing before Capt. Miles Cooke S503)."
         }
       ]
     },
@@ -4356,7 +4417,8 @@
         "S149",
         "S499",
         "S694",
-        "S695"
+        "S695",
+        "S733"
       ],
       "events": [
         {
@@ -4436,7 +4498,8 @@
         "S149",
         "S499",
         "S694",
-        "S695"
+        "S695",
+        "S733"
       ],
       "events": [
         {
@@ -4492,7 +4555,8 @@
       "aliases": [
         "Dr. David McIlwain",
         "Rev. David McIlwain",
-        "David McElwain"
+        "David McElwain",
+        "David M. McIlwain"
       ],
       "summary": "Paternal 3rd great-grandfather of Benjamin McIlwain; South Carolina-born physician and Cumberland Presbyterian minister (brother of Dr. William Maurice McIlwain). Visually verified in the original August 11, 1870 U.S. Federal Census of Township 4 Range 7, Prentiss County, Mississippi (Booneville P.O., Page 14, Dwelling 108) as 'McElwain, David', age 50, Physician ($1,000 real / $600 personal estate), born South Carolina, with SC-born wife Sarah (45) and six Mississippi-born children: Rachel (14), Mary (13), William L. (12), John A. (9), Sarah E. (4), and James W. (1). Pastored Rienzi and Booneville Cumberland Presbyterian churches (1868-1881, S62), later moved to Gibson County, Tennessee, and died in 1901.",
       "sources": [
@@ -4500,7 +4564,11 @@
         "S65",
         "S66",
         "S145",
-        "S693"
+        "S693",
+        "S700",
+        "S701",
+        "S702",
+        "S703"
       ],
       "events": [
         {
@@ -4545,6 +4613,14 @@
           "status": "documented",
           "source": "S693",
           "note": "Primary original 1850 U.S. Federal Census, Northern Division, DeSoto County, Mississippi, Stamped p. 376 (handwritten 751) Lines 41-42 & p. 376B (752) Lines 1-3, enumerated Sept. 7, 1850, Dwelling 131 / Family 131 (NARA M432 Roll 371, ARKs 3:1:S3HT-6QD8-3G & 3:1:S3HT-6QDD-J9, full_read via 1:1 crops): 'David McIlwain', age 28, M, Farmer, $1,000 real estate, born S.C., with wife Sarah (25, F, S.C.), Mississippi-born children Margaret (2, F) and Charles (6/12, M), and Robert Ardry (45, M, Blacksmith, born S.C. — high-ROI maternal Ardrey kinsman anchor). Documents David & Sarah in Mississippi 20 years earlier than 1870 Prentiss County (S145)."
+        },
+        {
+          "type": "residence",
+          "date": "1880-06-22",
+          "place": "Civil District 3, Gibson County, Tennessee, USA",
+          "status": "documented",
+          "source": "S700",
+          "note": "Primary original 1880 U.S. Federal Census, Civil District 3, Gibson County, Tennessee, ED 34, Page 42, enumerated June 22, 1880 by W. J. McAfee, Dwelling 248 / Family 248, Line 10 (ARK 3:1:33S7-9YBG-Y8C, full_read via 1:1 crop): 'McIlwain David', W, M, age 60, Married, 'M. D.', born 'S. C.', Father born 'Ireland' (independent primary corroboration of charlesMcilwain1782's Irish nativity!), Mother born 'S. C.'; enumerated with wife Sarrah A. (55, S.C., both parents S.C.) and children William L. (21, MS), S. E. (12, MS), and James D. (10, S.C.). Son James David McIlwain's 1942 Gibson Co. TN death certificate (SRC_W17_1942_TN_DEATH_JAMES_DAVID_MCILWAIN) records father's name as 'David M McIlwain' (South Carolina), while three children's Tennessee death certificates independently corroborate parents David McIlwain (S.C.) & Sarah Presley (S.C.)."
         }
       ]
     },
@@ -4564,7 +4640,11 @@
         "S66",
         "S145",
         "S148",
-        "S693"
+        "S693",
+        "S700",
+        "S701",
+        "S702",
+        "S703"
       ],
       "events": [
         {
@@ -4599,6 +4679,14 @@
           "status": "documented",
           "source": "S693",
           "note": "Primary original 1850 U.S. Federal Census, Northern Division, DeSoto County, Mississippi, Stamped p. 376 (handwritten 751) Line 42, Dwelling 131 / Family 131 (ARK 3:1:S3HT-6QD8-3G, full_read): 'Sarah [McIlwain]', age 25, F, born S.C., enumerated with husband David McIlwain (28, Farmer, $1,000, S.C.), children Margaret (2, MS) & Charles (6/12, MS), and Robert Ardry (45, Blacksmith, S.C.) on p. 376B."
+        },
+        {
+          "type": "residence",
+          "date": "1880-06-22",
+          "place": "Civil District 3, Gibson County, Tennessee, USA",
+          "status": "documented",
+          "source": "S700",
+          "note": "Primary original 1880 U.S. Federal Census, Civil District 3, Gibson County, Tennessee, ED 34, Page 42, enumerated June 22, 1880, Dwelling 248 / Family 248, Line 11 (ARK 3:1:33S7-9YBG-Y8C, full_read via 1:1 crop): 'Sarrah A [McIlwain]', W, F, age 55, Wife, Married, 'house keeper', born 'S. C.', Father born 'S C', Mother born 'S C' — new primary proof that BOTH parents of Sarah A. Presley were born in South Carolina. Maiden surname 'Sarah Presley' independently confirmed on all three original Tennessee death certificates of her children (1932 Sarah Lizzie Bailey [correcting FS index 'Sarah Persley'], 1942 James David McIlwain, and 1943 William Lambert McIlwain)."
         }
       ]
     },
@@ -4627,7 +4715,9 @@
         "S468",
         "S501",
         "S500",
-        "S692"
+        "S692",
+        "S700",
+        "S727"
       ],
       "events": [
         {
@@ -4728,7 +4818,9 @@
         "S223",
         "S281",
         "S501",
-        "S500"
+        "S500",
+        "S700",
+        "S727"
       ],
       "events": [
         {
@@ -4756,6 +4848,14 @@
           "status": "documented",
           "source": "S500",
           "note": "Primary original 1850 US Federal Census, York District, SC, p. 170B (M432 Roll 860 leaf 113, Dwelling 100, Family 100, Line 40, full_read, crop test-04.jpg): 'Margaret' [McElwain], age 62, F, b. York Dist, enumerated with husband Charles McElwain (67, Farmer, $2250, Ireland) and daughters Letecia (22, York Dist) & Margaret (20 [2x], York Dist)."
+        },
+        {
+          "type": "residence",
+          "date": "1860-07-11",
+          "place": "Rock Hill, York District, South Carolina, USA",
+          "status": "documented",
+          "source": "S727",
+          "note": "Primary original 1860 U.S. Federal Census, York County, SC, P.O. Rock Hill, p. 38 (NARA M653 Roll 1228 leaf 172, July 11, 1860, Ass't Marshal H. H. Drennan, Dw. 311 / Fam. 311, Line 13, full_read via 1:1 crop): 'Margaret McElwain', age 73, F, real estate $1,120 (half of charlesMcilwain1782's $2,250 1850 estate matching his 1854 140-acre life-estate will S281), personal estate $300, birthplace 'Y D S C' [York District, SC]. Enumerated in the household of youngest son Charles McElwain (26) & Violet [Jane McCallum] (21) with sons Jas (6) & John M. (2), two doors from daughter Letta [Letecia] Adkins (31, Y D S C) & Wm Adkins (30), matching FS-L2-066 Slave Schedule p. 29/466 Line 33 (S704). Proves Margaret survived in Rock Hill, York District, SC through July 11, 1860 (refuting Ordway's 'Dec. 1856 Mississippi' death tradition) and converges on the Feb. 2, 1862 Yorkville Enquirer death notice."
         }
       ]
     },
@@ -4996,7 +5096,8 @@
         "S104",
         "S107",
         "S226",
-        "S536"
+        "S536",
+        "S713"
       ],
       "events": [
         {
@@ -5541,7 +5642,8 @@
         "S76",
         "S77",
         "S350",
-        "S530"
+        "S530",
+        "S709"
       ],
       "events": [
         {
@@ -5570,6 +5672,15 @@
           "basis": "indirect_records",
           "source": "S530",
           "note": "MSA SE4 Colonial Probate Index card SE4-2 #05063 (visually read at high resolution): 'ACCOUNTS | Birch, Barbara | 1730 | Charles | Liber 10, folio 246' — surviving widow/accountant on late husband Oliver Birch's 1730 Charles Co. estate account (SE4-2 #05071 Liber 10:246; Barbara lived until bef. June 14, 1743; queued via proposed FS-L1-248)."
+        },
+        {
+          "type": "immigration",
+          "date": "bef 1668",
+          "place": "Maryland, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S709",
+          "note": "MSA Early Settlers Database (MSA SC 4341-5328, Liber GG:485; Transcript 11:526, 12:185; Original HH:226, index_only): 'Dennis, Barbara — Transported by 1668 by Justinian Dennis, her father' (with mother Katherin and siblings Jeane, Justinean, & Mary)."
         }
       ]
     },
@@ -5591,7 +5702,10 @@
         "S126",
         "S171",
         "S528",
-        "S531"
+        "S531",
+        "S709",
+        "S710",
+        "S741"
       ],
       "events": [
         {
@@ -5638,6 +5752,33 @@
           "basis": "indirect_records",
           "source": "S528",
           "note": "Archives of Maryland Vol. 60 pp. 587 & 611 (Liber F:11 & 34, late 1674, official MSA PDFs full_read): 'John Posie' registers horse/cattle brand figure '3' on near buttock with both ears underkeeled (p. 587) and testifies under oath in Charles Co. Court in Adam v. Thomas Bradley (p. 611)."
+        },
+        {
+          "type": "residence",
+          "date": "1679",
+          "place": "Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S710",
+          "note": "Archives of Maryland Vol. 68 p. 140 (Liber N N p. 802, Provincial Court 1678/9, official MSA PDF visually full_read): 'John Mould agt John Posey — These foure actions are agreed' (directly pairing John Posey Sr. with brother-in-law John Mould, husband of Francis Posey's daughter Anne Posey)."
+        },
+        {
+          "type": "occupation",
+          "date": "1682",
+          "place": "Charles County, Maryland, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S709",
+          "note": "MSA Early Settlers Database (MSA SC 4341, Liber WC5:284, Transcript 21:410, index_only): 'Posey, John — Carpenter, of Charles County by 1682, when 75 acres were surveyed for him'."
+        },
+        {
+          "type": "residence",
+          "date": "1671-06",
+          "place": "Charles County, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S741",
+          "note": "Archives of Maryland Vol. 60 p. 332 (Liber E, June 1671, official MSA PDF full_read): 'Fra: Lamb dema a warrt agt John Posey accon case ... Concordantur B Rozer Sheriffe' (earliest 1671 Charles Co. court entry; also pp. 438 & 494 in 1672-1673 re Edward Salmon's estate directly below brother-in-law John Mould)."
         }
       ]
     },
@@ -5704,7 +5845,10 @@
         "S77",
         "S174",
         "S530",
-        "S529"
+        "S529",
+        "S709",
+        "S710",
+        "S741"
       ],
       "events": [
         {
@@ -5724,6 +5868,24 @@
           "basis": "indirect_records",
           "source": "S75",
           "note": "Will of Justinian Tennis, Charles Co., MD (Liber 6:251; MD Calendar of Wills Vol. II p. 176) dated 23 Jan 1699 and proved 8 Jul 1699."
+        },
+        {
+          "type": "immigration",
+          "date": "bef 1668",
+          "place": "Maryland, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S709",
+          "note": "MSA Early Settlers Database (MSA SC 4341-5328, Liber GG:485 [SR 8205]; Transcript 11:526 [SR 7353], 12:185 [SR 7354]; Original HH:226 [SR 8206], index_only): 'Dennis, Justinean — By 1668 transported himself, Katherin, his wife, Jeane, Barbra, Justinean, & Mary, his children, & William Somersett, his servant'. Corroborated by Liber WT:682-83 ('Teneson, Tennistone, Tennis, Justinean — Of St. Mary's County by 1669, when he was assigned a patent')."
+        },
+        {
+          "type": "residence",
+          "date": "1673-11-12",
+          "place": "St. Mary's County, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S741",
+          "note": "Archives of Maryland Vol. 65 pp. 143-144 (Liber MM p. 82, 12 Nov. 1673, official MSA PDFs full_read): 'Justinian Tennison late of St Maryes County planter' co-defendant with Deputy Surveyor Richard Edelen in Thomas Simson's suit re Feb. 6, 1670/1 land resurvey (with Thomas Alanson as lead juror; also Vol. 66 p. 382 1676 & Vol. 70 p. 76 1681, noting DIS-031 Sr./Jr. ambiguity)."
         }
       ]
     },
@@ -5740,7 +5902,8 @@
         "Kat. Dennis"
       ],
       "sources": [
-        "S77"
+        "S77",
+        "S709"
       ],
       "events": [
         {
@@ -5758,6 +5921,15 @@
           "status": "candidate",
           "basis": "secondary_compilation",
           "source": "S77"
+        },
+        {
+          "type": "immigration",
+          "date": "bef 1668",
+          "place": "Maryland, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S709",
+          "note": "MSA Early Settlers Database (MSA SC 4341-5328, Liber GG:485; Transcript 11:526, 12:185; Original HH:226, index_only): 'Dennis, Katherine — By 1668 transported by Justinian Dennis, her husband' (alongside children Jeane, Barbra, Justinean, & Mary). Maiden surname Gresham remains pending Northumberland Co., VA 1655/6 Order Book scan (FS-L1-155)."
         }
       ]
     },
@@ -5827,7 +5999,9 @@
         "S77",
         "S118",
         "S121",
-        "S123"
+        "S123",
+        "S708",
+        "S737"
       ],
       "events": [
         {
@@ -5856,6 +6030,22 @@
           "basis": "secondary_compilation",
           "source": "S77",
           "note": "Buried 29 Mar 1654 St. Andrew Holborn; PCC will 1654 (26 Alchin) names children including Mary and Edward Roberts."
+        },
+        {
+          "type": "probate",
+          "date": "1654-04-12",
+          "place": "Prerogative Court of Canterbury, London, England",
+          "status": "verified",
+          "source": "S737",
+          "note": "Original PCC registered will PROB 11/233/70 (D792999, 26 Alchin, folio 205, full_read via authorized free TNA account) written 18 February 1653/4 ('George Roberts of Saint Andrewes Holborne in the Countie of Middlesex Draper') and proved 12 April 1654 at Westminster by oath of 'Anne Roberts the Relict and sole Executrix' — naming eldest son George Roberts (20s at 24), eldest daughter Sibella Roberts (20s at 24), son Edward Roberts, daughters Mary, Elizabeth, and Susanna (20s [twenty shillings] apiece at 24, interlined in right margin), and witness John Reade (brother-in-law). Independently corroborated verbatim by Matthews Commonwealth Probates Vol. VII (1654 Alchin, p. 251, full_read)."
+        },
+        {
+          "type": "occupation",
+          "date": "1654-02-18",
+          "place": "St. Andrew, Holborn, Middlesex, England",
+          "status": "verified",
+          "source": "S737",
+          "note": "Self-described in his 18 February 1653/4 PCC will PROB 11/233/70 (folio 205, full_read): 'I George Roberts of Saint Andrewes Holborne in the Countie of Middlesex Draper'."
         }
       ]
     },
@@ -5876,7 +6066,9 @@
         "S74",
         "S77",
         "S118",
-        "S120"
+        "S120",
+        "S737",
+        "S738"
       ],
       "events": [
         {
@@ -5926,7 +6118,9 @@
         "S128",
         "S170",
         "S173",
-        "S528"
+        "S528",
+        "S709",
+        "S710"
       ],
       "events": [
         {
@@ -5964,6 +6158,15 @@
           "basis": "indirect_records",
           "source": "S127",
           "note": "Returned and seated as Burgess for St. Clement's Hundred ('Mr ffrancis Poesey') in the Lower House of the Maryland General Assembly in April 1650 (Archives of Maryland Vol. 1 pp. 260–261; also Assembly 1641/42, 1642B, 1647/48 & Deputy Sheriff 1642–1644 per Vol. 426 p. 656)."
+        },
+        {
+          "type": "probate",
+          "date": "1658-04-06",
+          "place": "St. Mary's County, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S710",
+          "note": "Archives of Maryland Vol. 41 pp. 46-47 (Liber P. C. R. pp. 10-11, official MSA PDFs visually full_read): Letters of Administration granted 6 April 1658 to principal creditor Walter Hall of Newtown, St. Mary's Co. (1,600 lb tobacco bond, signed Philip Calvert Secr.) explicitly reciting 'Whereas ffrancis Poesey deceased, dyed wth out any Will'."
         }
       ]
     },
@@ -5983,7 +6186,8 @@
         "S77",
         "S125",
         "S127",
-        "S528"
+        "S528",
+        "S709"
       ],
       "events": [
         {
@@ -6018,6 +6222,15 @@
           "basis": "indirect_records",
           "source": "S528",
           "note": "Archives of Maryland Vol. 53 pp. 352 & 423 (Liber B:110 & 212, official MSA PDFs full_read): warrant against 'John and Elisabeth belaine' (spring 1663, just before John Bolayn's May 23, 1663 will S74) and widow 'Elisabeth Belaine' caveat against David Prichard's estate (Dec. 1663, 595 lb tobacco)."
+        },
+        {
+          "type": "immigration",
+          "date": "abt 1643",
+          "place": "Maryland, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S709",
+          "note": "MSA Early Settlers Database (MSA SC 4341-5955, Liber 2:258 [SR 7342], Transcript 3:3-4; AB&H:42,137, index_only): 'Posey, Poesy, Elizabeth — Wife of Francis Posey, transported about 1643, service by 1650'."
         }
       ]
     },
@@ -6036,7 +6249,9 @@
         "S77",
         "S129",
         "S130",
-        "S170"
+        "S170",
+        "S709",
+        "S710"
       ],
       "events": [
         {
@@ -6083,6 +6298,15 @@
           "basis": "indirect_records",
           "source": "S170",
           "note": "Kent County Court 2 Oct 1648 (Archives of Maryland Vol. 54 p. 2, Deeds Liber A pp. 1–2, fol. 10, visually inspected): Capt. Robert Vaughan obtained execution for 1,600 lbs tobacco against John Gresham, noting notice sent ~8 months earlier (ca. Feb 1647/8) and Gresham's signed letter authorizing sale of his Kent Island estate, plantation, and cattle; Vol. 54 p. 135 (Liber B fol. 39, Salter v. South) confirms his Beaver Neck plantation was 'Forfited to the Lord propriatory: by his Rebellion & Treason' under Lord Baltimore's special warrant dated 26 August 1651."
+        },
+        {
+          "type": "immigration",
+          "date": "bef 1640",
+          "place": "Kent Island, Maryland, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S709",
+          "note": "MSA Early Settlers Database (MSA SC 4341, Liber 1:80, Transcript AB&H:84, index_only): 'Gresham, John — Of the Isle of Kent, transported himself by 1640'; Beaver Neck plantation forfeiture independently corroborated in Provincial Court Proceedings Vol. 41 p. 110 (July-Aug. 1658, visually full_read)."
         }
       ]
     },
@@ -6157,7 +6381,9 @@
         "S77",
         "S120",
         "S119",
-        "S166"
+        "S166",
+        "S708",
+        "S738"
       ],
       "events": [
         {
@@ -6181,10 +6407,9 @@
           "type": "probate",
           "date": "1645-10-03",
           "place": "Prerogative Court of Canterbury, London, England",
-          "status": "strongly_supported",
-          "basis": "indirect_records",
-          "source": "S120",
-          "note": "Directly verified in Matthews, Abstracts of Probate Acts in the PCC (Vol. 4: 1645–1649, p. 55): 'READ, GEORGE, the elder, of p. St. Andrew Holborn, Middx. Will [126 Rivers] pr. Oct. 3 [1645] by relict MARY.'"
+          "status": "verified",
+          "source": "S738",
+          "note": "Original PCC registered will PROB 11/194/100 (D7233522, 126 Rivers, folio 121, full_read via authorized free TNA account) written 6 September 1645 ('George Read the Elder of the parish of St Andrewes in high Holborne in the Countie of Middx Inholder') and proved 3 October 1645 at London by oath of 'Marie Read relicte dicti defuncti et Executricis' — naming eldest son George Read (tenement near Gray's Inn Lane), younger son John Read (freehold land purchased of John Baker after wife Mary's decease), youngest daughter Susanna Read (£200 with consent of her mother), daughter 'Anne Roberts' (£20 'in regard her portion was the least'), daughter Margery [Hunnings/Hanninge] (20s ring), and overseers kinsman John Read and neighbor Humphry Wiggins. Independently corroborated by Matthews Vol. 4 p. 55 (S120)."
         },
         {
           "type": "residence",
@@ -6203,6 +6428,14 @@
           "basis": "indirect_records",
           "source": "S166",
           "note": "Middlesex Sessions 3–4 Dec 1616 (Cal. Middx. Sessions New Series Vol. 4 p. 80, Sess. Reg. 2/360): 'George Reade of Gray's Inn Lane, victualler, for detaining Drue Lovett prisoner in his house until he procured a warrant from Mr. Michell... having formerly received warrant from Sir Thomas Fowler, Sir Baptist Hickes and Mr. Spiller' — triple corroboration beyond name (street Gray's Inn Lane + exact trade victualler + peace-officer warrant role)."
+        },
+        {
+          "type": "occupation",
+          "date": "1645-09-06",
+          "place": "St. Andrew, Holborn, Middlesex, England",
+          "status": "verified",
+          "source": "S738",
+          "note": "Self-described in his 6 September 1645 PCC will PROB 11/194/100 (folio 121, full_read): 'George Read the Elder of the parish of St Andrewes in high Holborne in the Countie of Middx Inholder' (corroborating Middlesex Sessions 'victualler' S166)."
         }
       ]
     },
@@ -6218,17 +6451,17 @@
       ],
       "sources": [
         "S77",
-        "S120"
+        "S120",
+        "S738"
       ],
       "events": [
         {
           "type": "death",
           "date": "aft 1645-10-03",
           "place": "London, England",
-          "status": "strongly_supported",
-          "basis": "indirect_records",
-          "source": "S120",
-          "note": "Alive on 3 Oct 1645 when she proved husband George Read the elder's PCC will (126 Rivers) as 'relict Mary' (Matthews Vol. 4 p. 55, visually inspected)."
+          "status": "documented",
+          "source": "S738",
+          "note": "Alive on 3 October 1645 when she proved husband George Read the elder's original PCC will PROB 11/194/100 (folio 121, full_read) as 'Marie Read relicte dicti defuncti et Executricis', corroborated by Matthews Vol. 4 p. 55 (S120)."
         }
       ]
     },
@@ -6245,7 +6478,9 @@
         "S121",
         "S123",
         "S168",
-        "S504"
+        "S504",
+        "S708",
+        "S739"
       ],
       "events": [
         {
@@ -6756,7 +6991,8 @@
       ],
       "sources": [
         "S79",
-        "S144"
+        "S144",
+        "S745"
       ],
       "events": [
         {
@@ -6774,6 +7010,24 @@
           "status": "candidate",
           "basis": "secondary_compilation",
           "source": "S79"
+        },
+        {
+          "type": "residence",
+          "date": "1782",
+          "place": "Fairfax County, Virginia, USA",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S745",
+          "note": "Official 1782 Fairfax County, Virginia State Enumeration (U.S. Census Bureau 1908, p. 16, List of William Ramsay, full_read scan): 'Ball, Moses, Junr | White: 7 | Black: 1' (with 'Ball, Moses' [Sr.] & 'Ball, Jas.' on p. 17)."
+        },
+        {
+          "type": "residence",
+          "date": "1785",
+          "place": "Fairfax County, Virginia, USA",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S745",
+          "note": "Official 1785 Fairfax County, Virginia State Enumeration (U.S. Census Bureau 1908, p. 87, List of George Gilpin, full_read scan): 'Ball, Moses, Junr. | White souls: 7 | Dwellings: 1 | Other buildings: 2', listed directly between 'Ball, Moses' (Sr., 5 white) and 'Ball, James' (5 white), on the same list as 'Harden, Elihue' and 'Harden, Moses'."
         }
       ]
     },
@@ -6946,7 +7200,7 @@
           "place": "901 East 172nd Street, Apt 9, Bronx, Bronx County, New York, USA",
           "status": "documented",
           "source": "S87",
-          "note": "Directly observed on primary NARA 1950 U.S. Federal Census (Bronx ED 3-812, Sheet 10, Line 5 & Sample Line 5): naturalized U.S. citizen ('Yes'), resided in same house one year earlier (April 1949), completed 8th grade (S8), worked 40 weeks in 1949 earning $1,700, non-veteran, living directly across East 172nd Street from daughter Diane & Bernard Lieber (1458 Minford Place, ED 3-813). Household address '901 East 172nd St., Bronx 60, N.Y.' is independently corroborated on 1948 via unmarried daughter Shirley Fishman's Bronx Marriage License & Affidavit #[redacted] (S108)."
+          "note": "Directly observed on primary NARA 1950 U.S. Federal Census (Bronx ED 3-812, Sheet 10, Line 5 & Sample Line 5): naturalized U.S. citizen ('Yes'), resided in same house one year earlier (April 1949), completed 8th grade (S8), worked 40 weeks in 1949 earning $1,700, non-veteran, living directly across East 172nd Street from daughter Diane & Bernard Lieber (1458 Minford Place, ED 3-813). Household address '901 East 172nd St., Bronx 60, N.Y.' is independently corroborated on June 5, 1948 via unmarried daughter Shirley Fishman's Bronx Marriage License & Affidavit #5355 (S108)."
         },
         {
           "type": "death",
@@ -7114,7 +7368,7 @@
           "place": "901 East 172nd Street, Apt 9, Bronx, Bronx County, New York, USA",
           "status": "documented",
           "source": "S87",
-          "note": "Directly observed on primary NARA 1950 U.S. Federal Census (Bronx ED 3-812, Sheet 10, Line 6) as wife of Harry Fishman, naturalized U.S. citizen ('Yes'), living across East 172nd Street from daughter Diane & Bernard Lieber. Household residency at 901 East 172nd Street dates back at least to 1948 (S108)."
+          "note": "Directly observed on primary NARA 1950 U.S. Federal Census (Bronx ED 3-812, Sheet 10, Line 6) as wife of Harry Fishman, naturalized U.S. citizen ('Yes'), living across East 172nd Street from daughter Diane & Bernard Lieber. Household residency at 901 East 172nd Street dates back at least to June 5, 1948 (S108)."
         },
         {
           "type": "death",
@@ -7145,7 +7399,7 @@
         "דינה בת הערש ואיתא",
         "Diana Fishman"
       ],
-      "summary": "Older sister of Samuel Fishman (maternal great-aunt of Benjamin McIlwain). Born February 26, 1922 in Philadelphia, Pennsylvania (primary 1950 US Census confirms 'Pennsylvania', age 28) to Harry Fishman and Yetta Wasserman; moved with younger siblings Sam and Shirley (b. Sept. 14, 1929 in NY) to Manhattan's Lower East Side. Graduated from Seward Park High School, where she met Bernard A. 'Ben' Lieber; married him in 1943 and raised two children, Ilene (1945-2015) and Joel (1950-2020). Resided at 1456-1458 Minford Place, Bronx in 1948-1950 (directly across East 172nd St from her parents; husband Bernard A. Lieber witnessed sister Shirley's 1948 wedding at [redacted venue].) before living 70 years in Glen Oaks, Queens, NY. Named as surviving sister of Samuel Fishman in Dec 1986; passed away July 15, 2025 in Little Neck, Queens, NY at age 103.",
+      "summary": "Older sister of Samuel Fishman (maternal great-aunt of Benjamin McIlwain). Born February 26, 1922 in Philadelphia, Pennsylvania (primary 1950 US Census confirms 'Pennsylvania', age 28) to Harry Fishman and Yetta Wasserman; moved with younger siblings Sam and Shirley (b. Sept. 14, 1929 in NY) to Manhattan's Lower East Side. Graduated from Seward Park High School, where she met Bernard A. 'Ben' Lieber; married him in 1943 and raised two children, Ilene (1945-2015) and Joel (1950-2020). Resided at 1456-1458 Minford Place, Bronx in 1948-1950 (directly across East 172nd St from her parents; husband Bernard A. Lieber witnessed sister Shirley's June 26, 1948 wedding at 1426 Minford Pl.) before living 70 years in Glen Oaks, Queens, NY. Named as surviving sister of Samuel Fishman in Dec 1986; passed away July 15, 2025 in Little Neck, Queens, NY at age 103.",
       "sources": [
         "S88",
         "S89",
@@ -7241,7 +7495,7 @@
         "Bernard A. Lieber",
         "Beny Lieber"
       ],
-      "summary": "Husband of Samuel Fishman's older sister Diane ('Diana') Fishman (maternal great-uncle by marriage); youngest son of Galician immigrants Israel ('Isie') Lieber (1878-1943, b. Polana, Galicia) and Anna/Annie Lieber (abt 1883-1955) and younger brother of Jonas Hyman Lieber (1904-1969), Louis (abt 1906), Joseph (abt 1908), Jenny (abt 1912), and Nathan (abt 1915) (strongly_supported across 5 interlocking primary originals: Jan. 6, 1920 Census ED 381 Sh. 5A 'Beny' age 4/12 at 91 Willett St. alongside parents Isie & Anna and brother Hyman age 15; Nov. 6, 1941 witness address 108 East 4th St. on S233 matching Israel & Annie Lieber's Apr. 1942 WWII Draft address 108-10 E. 4th St. on S408; and adjacent Paramus headstones S347 with Jonas's Hebrew patronymic 'son of Reb Yisrael'). Signed sister-in-law Shirley Fishman's 1948 marriage certificate as 'Bernard A. Lieber' (S108). Born Sept. 12, 1919 in New York (S347); met Diane Fishman at Seward Park High School; obtained Bronx County Marriage License #12638 on Dec. 4, 1942 (S404/S405; ceremony late Dec. 1942 or Jan. 1943 per S89). Worked as a Settlement House instructor (Boys Club East Village), NYC public school teacher, and Catskills summer camp director; resided 1456-1458 Minford Pl., Bronx (1948-1950) and Glen Oaks, Queens; father of Ilene (1945-2015) and Joel (1950-2020). Died Dec. 4, 2006 (S347) and buried between Diane and brother Jonas Hyman Lieber in the LIEBER / FISHMAN plot, Cedar Park & Beth El Cemeteries, Paramus, NJ.",
+      "summary": "Husband of Samuel Fishman's older sister Diane ('Diana') Fishman (maternal great-uncle by marriage); youngest son of Galician immigrants Israel ('Isie') Lieber (1878-1943, b. Polana, Galicia) and Anna/Annie Lieber (abt 1883-1955) and younger brother of Jonas Hyman Lieber (1904-1969), Louis (abt 1906), Joseph (abt 1908), Jenny (abt 1912), and Nathan (abt 1915) (strongly_supported across 5 interlocking primary originals: Jan. 6, 1920 Census ED 381 Sh. 5A 'Beny' age 4/12 at 91 Willett St. alongside parents Isie & Anna and brother Hyman age 15; Nov. 6, 1941 witness address 108 East 4th St. on S233 matching Israel & Annie Lieber's Apr. 1942 WWII Draft address 108-10 E. 4th St. on S408; and adjacent Paramus headstones S347 with Jonas's Hebrew patronymic 'son of Reb Yisrael'). Signed sister-in-law Shirley Fishman's June 26, 1948 marriage certificate as 'Bernard A. Lieber' (S108). Born Sept. 12, 1919 in New York (S347); met Diane Fishman at Seward Park High School; obtained Bronx County Marriage License #12638 on Dec. 4, 1942 (S404/S405; ceremony late Dec. 1942 or Jan. 1943 per S89). Worked as a Settlement House instructor (Boys Club East Village), NYC public school teacher, and Catskills summer camp director; resided 1456-1458 Minford Pl., Bronx (1948-1950) and Glen Oaks, Queens; father of Ilene (1945-2015) and Joel (1950-2020). Died Dec. 4, 2006 (S347) and buried between Diane and brother Jonas Hyman Lieber in the LIEBER / FISHMAN plot, Cedar Park & Beth El Cemeteries, Paramus, NJ.",
       "sources": [
         "S88",
         "S89",
@@ -7269,11 +7523,11 @@
         },
         {
           "type": "residence",
-          "date": "1948",
+          "date": "1948-06-26",
           "place": "1456 Minford Place, Bronx, Bronx County, New York, USA",
           "status": "documented",
           "source": "S108",
-          "note": "Signed as witness 'Bernard A. Lieber' with residence '1456 Minford Pl., Bx' on sister-in-law Shirley Fishman's 1948 Bronx Marriage Certificate #[redacted] (S108) — immediately adjacent to / same building complex as his April 15, 1950 Census address '1458 Minford Place, Apt 3C' (S88)."
+          "note": "Signed as witness 'Bernard A. Lieber' with residence '1456 Minford Pl., Bx' on sister-in-law Shirley Fishman's June 26, 1948 Bronx Marriage Certificate #5355 (SRC_FISH_BX48_CERT_5355) — immediately adjacent to / same building complex as his April 15, 1950 Census address '1458 Minford Place, Apt 3C' (S88)."
         },
         {
           "type": "residence",
@@ -7348,8 +7602,13 @@
       "sex": "F",
       "living": false,
       "branch": "fishman",
-      "aliases": [],
-      "summary": "Youngest sister of Samuel Fishman and Diane (Fishman) Lieber; daughter of Harry and Yetta Fishman. Born abt 1929–1930 in New York (per 1950 U.S. Federal Census, proving relocation from Philadelphia to New York City by 1929–1930). Married Norman Hirsch in the Bronx, New York in 1948 (exact marriage date, license number, address, and sensitive details omitted for living privacy). Predeceased sister Diane (d. July 2025).",
+      "aliases": [
+        "Shirley Hirsch",
+        "Shirley (Fishman) Hirsch",
+        "Shirley Hersh",
+        "Shirley (Fishman) Hersh"
+      ],
+      "summary": "Youngest sister of Samuel Fishman and Diane (Fishman) Lieber (maternal great-aunt); verified daughter of Harry Fishman (b. Sataniv, Podolia) and Yetta Wasserman (b. Husiatyn, Galicia). Born September 15, 1929 in Philadelphia, Pennsylvania (verified across 1930 Philadelphia Census age 7/12 PA, 1940 Manhattan Census age 10 PA, mother Yetta's sworn Nov. 6, 1941 SDNY Naturalization Petition #390220 'Philadelphia, Pa., Sept. 15, 1929', and Shirley's own Social Security NUMIDENT '15 September 1929, Philadelphia, Pennsylvania'; note 1-day/state slip Sept. 14, 1929 / NY on 1948-1950 Bronx records). Moved with her parents from Philadelphia to 255 East 7th Street, Lower East Side, Manhattan between 1930 and 1935, and to 901 East 172nd Street, Bronx by June 1948. Married Norman H. Hirsch on June 26, 1948 in the Bronx (License #5355). Named as surviving sister 'Shirley Hirsch' of New York City in Samuel Fishman's Dec. 1986 obituary; resided with Norman at 1762 166th Street, Whitestone, Queens, New York (SRC_W16DK_EMAIL_20261229, corroborating S237). Died September 27, 2006 (Whitestone, Queens, NY per Social Security NUMIDENT S237, corroborated as '2006' by SRC_W16DK_EMAIL_20261229, predeceasing sister Diane Lieber) and buried with Norman at Cedar Park and Beth El Cemeteries, Paramus, New Jersey (SRC_W16DK_EMAIL_20261229, family_memory).",
       "sources": [
         "S86",
         "S89",
@@ -7371,7 +7630,7 @@
           "place": "Philadelphia, Pennsylvania, USA",
           "status": "verified",
           "source": "S233",
-          "note": "Verified across four independent records: mother Yetta Fishman's sworn Nov. 6, 1941 SDNY Naturalization Petition #390220 ('Shirley, F, born Philadelphia, Pa., Sept. 15, 1929', SRC_FISH_YETTA_1941_SDNY), 1930 Philadelphia Census (age 7/12, PA, SRC_FISH_1930_CENSUS_PHILA), 1940 Manhattan Census (age 10, PA, SRC_FISH_1940_CENSUS_NYC), and Shirley's own Social Security NUMIDENT ('15 September 1929, Philadelphia, Pennsylvania', SRC_FISH_SHIRLEY_NUMIDENT). Supersedes the 1-day/state slip ('Sept. 14, 1929, USA' on 1948 Bronx Marriage #[redacted] S108; 'New York' on 1950 Census S95) and proves the family moved from Philadelphia to NYC between April 1930 and April 1935."
+          "note": "Verified across four independent records: mother Yetta Fishman's sworn Nov. 6, 1941 SDNY Naturalization Petition #390220 ('Shirley, F, born Philadelphia, Pa., Sept. 15, 1929', SRC_FISH_YETTA_1941_SDNY), 1930 Philadelphia Census (age 7/12, PA, SRC_FISH_1930_CENSUS_PHILA), 1940 Manhattan Census (age 10, PA, SRC_FISH_1940_CENSUS_NYC), and Shirley's own Social Security NUMIDENT ('15 September 1929, Philadelphia, Pennsylvania', SRC_FISH_SHIRLEY_NUMIDENT). Supersedes the 1-day/state slip ('Sept. 14, 1929, USA' on 1948 Bronx Marriage #5355 S108; 'New York' on 1950 Census S95) and proves the family moved from Philadelphia to NYC between April 1930 and April 1935."
         },
         {
           "type": "residence",
@@ -7391,27 +7650,27 @@
         },
         {
           "type": "residence",
-          "date": "1948",
+          "date": "1948-06-05",
           "place": "901 East 172nd Street, Bronx, Bronx County, New York, USA",
           "status": "documented",
           "source": "S108",
-          "note": "Pre-marriage residence at parents' home (901 East 172nd St., Bronx, NY) from 1948 NYC Municipal Archives marriage record (exact date, certificate number, and living-spouse sensitive details omitted)."
+          "note": "Pre-marriage residence ('901 E. 172nd St. Bx.' / '901 EAST 172nd St., BRONX 60, N.Y.') and occupation ('Clerk') directly recorded on primary original NYC Bronx Marriage License and Sworn Affidavit #5355 (S108) — matching her parents Harry and Yetta Fishman's verified April 1950 Census building (S87)."
         },
         {
           "type": "marriage",
-          "date": "1948",
-          "place": "Bronx, Bronx County, New York, USA",
+          "date": "1948-06-26",
+          "place": "1426 Minford Place, Bronx, Bronx County, New York, USA",
           "status": "verified",
           "source": "S108",
-          "note": "1948 NYC Marriage License Index (Bronx) confirms marriage to Norman Hirsch; exact date, license number, and sensitive details omitted for living privacy."
+          "note": "Licensed June 5, 1948 (Bronx Marriage License #5355, S93/S94) and solemnized June 26, 1948 at 11:30 P.M. at 1426 Minford Pl., Bronx (Affidavit header: 'Church: Cong. En Jacob, Location: 1424 Minford Pl., Bx') by Rabbi Noah Chodos (885 Jennings St., Bx); witnesses Bernard A. Lieber (1456 Minford Pl., Bx — Shirley's brother-in-law) and Abraham Sokolow (1248 Bronx River Ave., Bx); filed Bronx County Clerk Sept. 27, 1948 (S108)."
         },
         {
           "type": "residence",
           "date": "1950-04-05",
-          "place": "Bronx, Bronx County, New York, USA",
+          "place": "1210 Wheeler Avenue, Apt 2, Bronx, Bronx County, New York, USA",
           "status": "documented",
           "source": "S95",
-          "note": "1950 U.S. Federal Census (Bronx, NY) documents Shirley Fishman living with spouse; exact ED, street address, line numbers, and living-spouse sensitive details omitted."
+          "note": "Directly observed on primary NARA 1950 U.S. Federal Census (Bronx ED 3-633, Sheet 71, Line 29) as wife of Norman Hirsch (23), working 40 hrs/week as a restaurant bookkeeper, 8 blocks east of parents Harry & Yetta Fishman (901 E. 172nd St) and sister Diane & Bernard Lieber (1458 Minford Pl)."
         },
         {
           "type": "residence",
@@ -7563,61 +7822,69 @@
     },
     {
       "id": "normanHHirsch1926",
-      "name": "Norman Hirsch",
+      "name": "Norman H. Hirsch",
       "sex": "M",
       "living": false,
       "branch": "fishman",
-      "aliases": [],
-      "summary": "Husband of Samuel Fishman's sister Shirley Fishman (maternal great-uncle by marriage). Born abt 1926-1927 in New York (age 23 on April 5, 1950 U.S. Federal Census, S95). Married Shirley Fishman in the Bronx, New York on 1948 (NYC Municipal Clerk Marriage [redacted license], recording canonical name 'Norman Hirsch', S93/S94; solemnized 1948, S108; Benjamin recalled oral-history variant 'Norman Hirsch'/'Hirsch'). Resided with Shirley at [redacted address], Bronx on April 5, 1950, employed as a [redacted occupation] in a ladies specialty department store (S95), and later maintained his primary residence with Shirley at 1762 166th Street, Whitestone, Queens, New York (SRC_W16DK_EMAIL_20261229, corroborating Shirley's NUMIDENT S237). Passed away in 1993 and buried with Shirley at Cedar Park and Beth El Cemeteries, Paramus, New Jersey per David Kersh's Dec. 29, 2026 family-memory email (SRC_W16DK_EMAIL_20261229; exact death date/place and burial plot await SSDI/NUMIDENT and cemetery verification).",
+      "aliases": [
+        "Norman Hirsch",
+        "Norman Hersh",
+        "Norman Herbert Hirsch"
+      ],
+      "summary": "Husband of Samuel Fishman's sister Shirley Fishman (maternal great-uncle by marriage). Full legal name Norman Herbert Hirsch; born Oct. 26, 1926 in the Bronx, New York City, New York, son of Morris Hirsch and Gussie Block (U.S. Social Security NUMIDENT 1:1:6KMV-T5KF, S715, and SSDI 1:1:VMJX-H3X, independently corroborating age 23 born New York on April 5, 1950 U.S. Federal Census, S95). Married Shirley Fishman in the Bronx, New York on June 5, 1948 (NYC Municipal Clerk Marriage License #5355, recording 'Norman H. Hirsch', S93/S94; solemnized June 26, 1948, S108; Benjamin recalled oral-history variant 'Norman Hersh'/'Hirsch'). Resided with Shirley at 1210 Wheeler Avenue, Apt 2, Bronx on April 5, 1950, employed as a stock clerk in a ladies specialty department store (S95), and later maintained his primary residence with Shirley at 1762 166th Street, Whitestone, Queens, New York (S699, independently corroborated by both Norman's NUMIDENT S715 and Shirley's NUMIDENT S237). Died in March 1993 at age 67, last residence Whitestone, Queens, New York (independently corroborated by both NUMIDENT 1:1:6KMV-T5KF, S715, and SSDI 1:1:VMJX-H3X — neither SSA index records an exact March day; independently verifies David Kersh's S699 1993 passing report) and buried with Shirley at Cedar Park and Beth El Cemeteries, Paramus, New Jersey per S699 (cemetery ledger is office-only and JOWBR Paramus coverage is partial, S719).",
       "sources": [
         "S94",
         "S93",
         "S95",
         "S348",
-        "S699"
+        "S699",
+        "S715",
+        "S719",
+        "S746"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "abt 1926",
-          "place": "New York, USA",
-          "status": "likely",
-          "basis": "estimated",
-          "source": "S95",
-          "note": "Age 23 on April 5, 1950 U.S. Federal Census (Bronx [redacted ED], Sheet 71, Line 28 -> born April 1926-April 1927), birthplace 'New York'."
+          "date": "1926-10-26",
+          "place": "Bronx, New York City, New York, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S715",
+          "note": "Exact birth date Oct. 26, 1926 ('1926-10-26') and birthplace 'N Y Bx, New York, United States' (The Bronx, NYC) recorded in U.S. Social Security NUMIDENT (1:1:6KMV-T5KF, parents Morris Hirsch & Gussie Block, S715, index_only), independently corroborated by SSDI (1:1:VMJX-H3X, FS-L1-302) and age 23 born New York on April 5, 1950 U.S. Federal Census (S95)."
         },
         {
           "type": "marriage",
-          "date": "1948",
+          "date": "1948-06-05",
           "place": "Bronx, Bronx County, New York, USA",
           "status": "documented",
           "source": "S94",
-          "note": "NYC Municipal Clerk Marriage License Index, Bronx 1948, [redacted license], 1948: Groom 'Norman Hirsch' ([redacted leaf]) matched to Bride 'Fishman, Shirley' ([redacted leaf], S93)."
+          "note": "NYC Municipal Clerk Marriage License Index, Bronx 1948, License #5355, June 5, 1948: Groom 'Hirsch, Norman H.' (leaf n329) matched to Bride 'Fishman, Shirley' (leaf n250, S93)."
         },
         {
           "type": "residence",
           "date": "1950-04-05",
-          "place": "[redacted address], Bronx, Bronx County, New York, USA",
+          "place": "1210 Wheeler Avenue, Apt 2, Bronx, Bronx County, New York, USA",
           "status": "documented",
           "source": "S95",
-          "note": "Directly observed on primary NARA 1950 U.S. Federal Census (Bronx [redacted ED], Sheet 71, Line 28): Head, W, M, 23, Mar, b. New York, [redacted occupation]."
+          "note": "Directly observed on primary NARA 1950 U.S. Federal Census (Bronx ED 3-633, Sheet 71, Line 28): Head, W, M, 23, Mar, b. New York, Stock Clerk (Ladies Spec. Department Store, P, 40 hrs)."
         },
         {
           "type": "residence",
-          "date": "bef 1993",
+          "date": "bef 1993-03",
           "place": "1762 166th Street, Whitestone, Queens County, New York, USA",
-          "status": "likely",
-          "basis": "family_memory",
-          "source": "S699",
-          "note": "Primary address with wife Shirley (Fishman) Hirsch recalled by David Kersh (Dec. 29, 2026 email: \"Primary address was 1762 166th st Whitestone NY 11357\", family_memory), independently aligning with Shirley's Social Security NUMIDENT Whitestone, Queens, NY residence (S237)."
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S715",
+          "note": "Residence 'Whitestone, Queens, New York, United States' recorded in U.S. Social Security NUMIDENT (1:1:6KMV-T5KF, S715) and 'Queens, New York' in SSDI (1:1:VMJX-H3X, FS-L1-302), independently corroborating wife Shirley's NUMIDENT (S237) and David Kersh's exact street-address recollection ('1762 166th st Whitestone NY 11357', S699)."
         },
         {
           "type": "death",
-          "date": "1993",
-          "status": "likely",
-          "basis": "family_memory",
-          "source": "S699",
-          "note": "Death year 1993 recalled by David Kersh (Dec. 29, 2026 email: \"Norman Hirsch passed in 1993\", family_memory); exact death date and place await SSDI/NUMIDENT and Cedar Park & Beth El Cemeteries verification."
+          "date": "1993-03",
+          "place": "Whitestone, Queens County, New York, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S715",
+          "note": "Death month March 1993 ('1993-03', age 67) and last residence Whitestone, Queens, NY independently recorded in both U.S. Social Security NUMIDENT (1:1:6KMV-T5KF, S715, index_only) and SSDI (1:1:VMJX-H3X, FS-L1-302, index_only — confirming SSA indexes omit exact March day), verifying David Kersh's S699 family-memory death year ('1993')."
         },
         {
           "type": "burial",
@@ -7625,7 +7892,7 @@
           "status": "likely",
           "basis": "family_memory",
           "source": "S699",
-          "note": "Shared burial with wife Shirley (Fishman) Hirsch recalled by David Kersh (Dec. 29, 2026 email: \"Both buried here… Cedar Park and Beth El Cemeteries In paramus nj\", family_memory); exact section/plot details await cemetery verification."
+          "note": "Shared burial with wife Shirley (Fishman) Hirsch recalled by David Kersh (S699, family_memory). Wave 17 confirmed Cedar Park & Beth El's official website has no public online burial lookup and JOWBR holds only a partial 2,818-row Paramus subset omitting both S345 (Harry/Yetta Fishman) and Norman/Shirley Hirsch (S719); exact plot/section and exact March 1993 death day await cemetery office inquiry or user-only Find a Grave check."
         }
       ]
     },
@@ -8518,7 +8785,8 @@
         "S103",
         "S107",
         "S227",
-        "S535"
+        "S535",
+        "S744"
       ],
       "events": [
         {
@@ -8630,7 +8898,8 @@
         "S103",
         "S107",
         "S150",
-        "S151"
+        "S151",
+        "S744"
       ],
       "events": [
         {
@@ -9462,7 +9731,9 @@
       "sources": [
         "S164",
         "S357",
-        "S358"
+        "S358",
+        "S712",
+        "S743"
       ],
       "events": [
         {
@@ -9504,7 +9775,10 @@
       "summary": "Candidate paternal 7th great-grandfather (son of Joseph Stacy of Charles Parish, York Co., VA). Born January 29, 1711 in Charles Parish, York County, Virginia; died 1784 leaving a will naming grandson Thomas Stacy as son of John Stacy (Simon Stacy of Virginia V3 pp. 41 & 260). Pending original York/Brunswick/Charles Parish primary scan.",
       "sources": [
         "S164",
-        "S357"
+        "S357",
+        "S711",
+        "S712",
+        "S743"
       ],
       "events": [
         {
@@ -9519,11 +9793,11 @@
         {
           "type": "death",
           "date": "1784",
-          "place": "Virginia, USA",
-          "status": "candidate",
-          "basis": "secondary_compilation",
-          "source": "S164",
-          "note": "Simon Stacy V3 pp. 41 & 260 (1784 will naming grandson Thomas Stacy)."
+          "place": "Sussex County, Virginia, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S711",
+          "note": "Upgraded from candidate/secondary_compilation (S164): visually verified W. B. Cridlin's 1917 Sussex County Wills index (Virginia Magazine of History and Biography, Vol. 25 p. 173, jstor-4243593, full_read): '1784, Stacy, Simon | Will D 253', directly confirming 1784 Sussex County, VA probate (converging with Albemarle Parish, Sussex Co. residence S357). Original Will Book D p. 253 scan queued via FS-L1-111/311."
         },
         {
           "type": "residence",
@@ -9542,6 +9816,24 @@
           "basis": "parish_transcription",
           "source": "S357",
           "note": "Register of Albemarle Parish, Surry and Sussex Counties, 1739-1778 (Richards 1958, full_read): p. 270 ('Edmund s. of Simon Stacey and w. Mary; b. Sept 28; c. Nov 23, 1766; gdpts. Edmund Wright, Simon Stacy jr, Martha Stacy'), p. 43 (1763 co-godparent with John & Mary Stacy; 1769 Katharine), p. 356 (crop test-08.jpg: enslaved girl 'Dilsey', b. Dec. 10, 1761, c. 5 July 1767, o. Simon Stacy), and p. 365 (Will, Titus, Amy, o. Simon Stacy, 1769)."
+        },
+        {
+          "type": "probate",
+          "date": "1784",
+          "place": "Sussex County, Virginia, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S711",
+          "note": "Virginia Magazine of History and Biography, Vol. 25 No. 2 (April 1917), p. 173 (jstor-4243593 PDF p. 8, visually full_read): '1784, Stacy, Simon | Will D 253' (with collateral '1804, Stacy, Edward | Will F 379' on the same page)."
+        },
+        {
+          "type": "residence",
+          "date": "1782",
+          "place": "Sussex County, Virginia, USA",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S743",
+          "note": "Official 1782 Sussex County, Virginia State Enumeration (U.S. Census Bureau 1908, p. 44, List of Lawrence Smith, full_read scan): 'Stacey, Simon | White: 6 | Black: 9' (two years before his 1784 Will Book D p. 253 probate S711; 9 enslaved persons aligns with Albemarle Parish enslaved baptisms S357). Net-new Albemarle Parish baptisms also document sons Lawrence (1754/5, w. Katharine, p. 110) and Stephen (1761, w. Elisa, gdpt. Joseph Stacy, p. 290)."
         }
       ]
     },
@@ -9753,17 +10045,18 @@
       "sources": [
         "S162",
         "S99",
-        "S165"
+        "S165",
+        "S742"
       ],
       "events": [
         {
           "type": "birth",
           "date": "1721-04-18",
           "place": "Piscataway, Middlesex County, New Jersey, USA",
-          "status": "likely",
-          "basis": "secondary_compilation",
-          "source": "S99",
-          "note": "bjhughes.org sutton.html & Goodspeed Histories citing Piscataway 7th Day Baptist / Town Register (Apr 18, 1721)."
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S742",
+          "note": "Official published Piscataway Town Register of Births (Proceedings of the New Jersey Historical Society, 3rd Series, Vol. 3 [1898], p. 17, full_read scan): 'Sutton: Rich'd and Sarah | Jonas | April 18, 1721' — part of Richard & Sarah Sutton's complete 10-child 1703-1726 birth sequence."
         },
         {
           "type": "death",
@@ -9772,6 +10065,15 @@
           "status": "documented",
           "source": "S162",
           "note": "Will of Jonas Sutton of Amwell Twp., Hunterdon Co., NJ written Mar 25, 1797, proved Nov 11, 1797 (Lib. 37, p. 171; File 1815J; visually inspected in NJ Archives Vol. XXXVIII p. 358)."
+        },
+        {
+          "type": "marriage",
+          "date": "1764-09-27",
+          "place": "Piscataway, Middlesex County, New Jersey, USA",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S742",
+          "note": "Converging official New Jersey Archives Vol. XXII (Marriage Records 1665-1800, both full_read scans): (1) State Marriage License p. 364: 'Sutton, Jonas, Amwell, and Elizabeth Runyon, Middlesex | 1764 Sept. 22'; (2) Piscataway Baptist Church Marriage Records p. 646: 'Runyon, Elizabeth, and Jonas Sutton | 1764 Sept. 27'."
         }
       ]
     },
@@ -9788,7 +10090,8 @@
       "sources": [
         "S162",
         "S99",
-        "S165"
+        "S165",
+        "S742"
       ],
       "events": [
         {
@@ -9807,6 +10110,15 @@
           "status": "documented",
           "source": "S162",
           "note": "Living as 'Wife, Elizabeth' in Jonas Sutton Sr.'s March 25, 1797 Hunterdon Co. will (NJ Archives Vol. XXXVIII p. 358)."
+        },
+        {
+          "type": "marriage",
+          "date": "1764-09-27",
+          "place": "Piscataway, Middlesex County, New Jersey, USA",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S742",
+          "note": "Official New Jersey Archives Vol. XXII (both full_read scans): State Marriage License p. 364 (Sept. 22, 1764, Elizabeth Runyon of Middlesex & Jonas Sutton of Amwell) and Piscataway Baptist Church Marriage Records p. 646 (Sept. 27, 1764)."
         }
       ]
     },
@@ -9820,17 +10132,18 @@
       "summary": "Paternal 8th great-grandfather (son of William Sutton & Damaris Bishop; father of Jonas Sutton Sr. 1721-1797). Born July 18, 1676 in Piscataway, Middlesex County, New Jersey; married Sarah Runyon on January 25, 1702/03 in Piscataway (Piscataway Town Register). Left an official Piscataway yeoman's will written September 8, 1722 and proved February 28, 1732 (Lib. B, p. 385; visually verified in NJ Archives Vol. XXX p. 468) naming son Nathan, other unnamed sons & daughters, and executors wife Sarah, brother Daniel Sutton, and brother-in-law Peter Runyon.",
       "sources": [
         "S163",
-        "S99"
+        "S99",
+        "S742"
       ],
       "events": [
         {
           "type": "birth",
           "date": "1676-07-18",
           "place": "Piscataway, Middlesex County, New Jersey, USA",
-          "status": "likely",
-          "basis": "secondary_compilation",
-          "source": "S99",
-          "note": "Piscataway Town Register abstract via bjhughes.org sutton.html (July 18, 1676)."
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S742",
+          "note": "Official published Piscataway Town Register of Births (Proceedings of the NJ Historical Society, 3rd Series, Vol. 3 [1898], p. 16, full_read scan): 'Sutton: Wm. and Damaris | Richard | July 18, 1676' (with brothers John 1674, Judah 1674/5, Joseph 1678, Benjamin 1679/80, and Dan'l 1681/2)."
         },
         {
           "type": "death",
@@ -9854,17 +10167,18 @@
       "summary": "Paternal 8th great-grandmother (wife of Richard Sutton 1676-1732; mother of Jonas Sutton Sr. 1721-1797; daughter of French Huguenot immigrant Vincent Runyon/Rongnion & Anne Martha Boutcher). Born October 30, 1686 in Piscataway, Middlesex County, New Jersey; married Richard Sutton January 25, 1702/03. Explicitly documented as 'wife, Sarah' and sister of 'brother-in-law Peter Runyon' in Richard Sutton's 1722/1732 Piscataway will (Lib. B, p. 385; NJ Archives Vol. XXX p. 468).",
       "sources": [
         "S163",
-        "S99"
+        "S99",
+        "S742"
       ],
       "events": [
         {
           "type": "birth",
           "date": "1686-10-30",
           "place": "Piscataway, Middlesex County, New Jersey, USA",
-          "status": "likely",
-          "basis": "secondary_compilation",
-          "source": "S99",
-          "note": "Piscataway Town Register abstract via bjhughes.org sutton.html (Oct 30, 1686)."
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S742",
+          "note": "Official published Piscataway Town Register of Births (Proceedings of the NJ Historical Society, 3rd Series, Vol. 3 [1898], p. 12, full_read scan): 'Runyon: [fn. Rugnion] Vincent and Ann | Mary, July 2, 1677 | Peter, July 1, 1680 | Jane, Jan. 19, 1683 | Sarah, Oct. 30, 1686' (directly interlocking with Richard Sutton's 1722/1732 will S163 naming 'brother-in-law Peter Runyon')."
         },
         {
           "type": "death",
@@ -9886,7 +10200,8 @@
       "summary": "Paternal 9th great-grandfather (early settler of Eastham, Barnstable Co., MA and Piscataway, Middlesex Co., NJ; father of Richard Sutton 1676-1732 and Daniel Sutton). Born c. 1641; married 1st Damaris Bishop on July 11, 1666/67 in Eastham, MA (moved to Piscataway, NJ c. 1672; 125-acre East Jersey land patent March 25, 1687; Piscataway constable 1693); married 2nd Jane Barnes; died April 28, 1718 in Piscataway, NJ. IMPORTANT DISAMBIGUATION: older compilations (including bjhughes.org) claimed William was a son of George Sutton & Sarah Tilden of Scituate, MA, but modern scholarship and Y-DNA evidence have disproven that connection (and William is absent from Scituate Vital Records) — George Sutton is deliberately NOT attached.",
       "sources": [
         "S99",
-        "S163"
+        "S163",
+        "S742"
       ],
       "events": [
         {
@@ -9906,6 +10221,15 @@
           "basis": "secondary_compilation",
           "source": "S99",
           "note": "Piscataway records / bjhughes.org (Apr 28, 1718, Piscataway, Middlesex Co., NJ)."
+        },
+        {
+          "type": "residence",
+          "date": "1676-07-18",
+          "place": "Piscataway, Middlesex County, New Jersey, USA",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S742",
+          "note": "Official published Piscataway Town Register of Births (Proc. NJHS 3rd Ser. Vol. 3 [1898], p. 16, full_read): 'Sutton: Wm. and Damaris' recorded six Piscataway births from 1674 to 1681/2, including son Richard on July 18, 1676."
         }
       ]
     },
@@ -9920,7 +10244,8 @@
       ],
       "summary": "Paternal 9th great-grandmother (1st wife of William Sutton of Eastham, MA & Piscataway, NJ; mother of Richard Sutton b. 1676). Born c. 1646 in Plymouth Colony (Eastham/Scituate, MA); married William Sutton July 11, 1666/67 in Eastham, Barnstable Co., MA; died February 26, 1682/83 in Piscataway, Middlesex County, New Jersey (bjhughes.org / Piscataway Register).",
       "sources": [
-        "S99"
+        "S99",
+        "S742"
       ],
       "events": [
         {
@@ -9940,6 +10265,15 @@
           "basis": "secondary_compilation",
           "source": "S99",
           "note": "Piscataway Register abstract via bjhughes.org (Feb 26, 1682/83)."
+        },
+        {
+          "type": "residence",
+          "date": "1676-07-18",
+          "place": "Piscataway, Middlesex County, New Jersey, USA",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S742",
+          "note": "Official published Piscataway Town Register of Births (Proc. NJHS 3rd Ser. Vol. 3 [1898], p. 16, full_read): 'Sutton: Wm. and Damaris' recorded births of John (1674), Judah (1674/5), Richard (July 18, 1676), Joseph (1678), Benjamin (1679/80), and Dan'l (1681/2)."
         }
       ]
     },
@@ -9955,7 +10289,8 @@
       "summary": "Candidate paternal 9th great-grandfather (French Huguenot immigrant from Poitiers, Poitou, France to Piscataway, East New Jersey; father of Sarah Runyon Sutton and Peter Runyon). Born c. 1645 in Poitiers, France; married Anne Martha Boutcher July 17, 1668 in Elizabethtown, NJ; died November 1713 in Piscataway, Middlesex County, New Jersey. Fatherhood of Sarah & Peter Runyon corroborated by Richard Sutton's 1722/1732 Piscataway will naming 'wife, Sarah' and 'brother-in-law Peter Runyon' (NJ Archives Vol. XXX p. 468).",
       "sources": [
         "S163",
-        "S99"
+        "S99",
+        "S742"
       ],
       "events": [
         {
@@ -9969,12 +10304,12 @@
         },
         {
           "type": "death",
-          "date": "1713-11",
-          "place": "Piscataway, Middlesex County, New Jersey, USA",
-          "status": "candidate",
-          "basis": "secondary_compilation",
-          "source": "S99",
-          "note": "Piscataway, Middlesex Co., NJ (Nov 1713; pending NJ Archives Vol. XXIII scan)."
+          "date": "bef 1713-12-05",
+          "place": "Raritan River, Middlesex County, New Jersey, USA",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S742",
+          "note": "Official New Jersey Archives First Series Vol. XXIII (Calendar of Wills Vol. I, 1670-1730, p. 398, full_read scan): '1713 Dec. 5. Rugnion, (Runyon), Vincent, of Rariton River, Middlesex Co. Administration on the estate of, granted to his widow Martha Rugnion. Lib. 1, p. 436' (cleanly disambiguated from son Vincent Runyon Jr.'s Feb. 16, 1723/4 will on the same page)."
         }
       ]
     },
@@ -9990,7 +10325,8 @@
       ],
       "summary": "Candidate paternal 9th great-grandmother (wife of Huguenot immigrant Vincent Runyon/Rongnion; mother of Sarah Runyon Sutton and Peter Runyon). Born c. 1650 (England/Hertfordshire); married Vincent Runyon July 17, 1668 in Elizabethtown, NJ; died c. 1723 in Piscataway, Middlesex Co., NJ.",
       "sources": [
-        "S99"
+        "S99",
+        "S742"
       ],
       "events": [
         {
@@ -10001,6 +10337,15 @@
           "basis": "secondary_compilation",
           "source": "S99",
           "note": "Secondary Piscataway Runyon compilations (m. Vincent Runyon July 17, 1668 Elizabethtown, NJ)."
+        },
+        {
+          "type": "death",
+          "date": "aft 1713-12-05",
+          "place": "Middlesex County, New Jersey, USA",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S742",
+          "note": "Living on 5 December 1713 when granted administration on the estate of husband Vincent Rugnion (Runyon) of Raritan River, Middlesex Co., NJ as 'his widow Martha Rugnion' (NJ Archives Vol. XXIII p. 398, Lib. 1 p. 436, full_read; recorded as 'Ann' beside Vincent in the 1677-1686 Piscataway Birth Register p. 12)."
         }
       ]
     },
@@ -10019,7 +10364,8 @@
         "S245",
         "S246",
         "S247",
-        "S267"
+        "S267",
+        "S714"
       ],
       "events": [
         {
@@ -10072,6 +10418,15 @@
           "status": "documented",
           "source": "S267",
           "note": "1870 U.S. Federal Census, City of Henry, Marshall Co., IL, p. 50, Dw. 409 / Fam. 412, Line 15: George Gardner, age 9, M, W, b. Ill, attended school, in household of Milton (33, Penn) & Louisa (27, Ill) with siblings William (12), Edward (6), and Minnie (3). Note ~1-year age variance vs. Dec. 1862 reported in 1900 (S189)."
+        },
+        {
+          "type": "death",
+          "date": "1940-07-11",
+          "place": "Woods County, Oklahoma, USA",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S714",
+          "note": "Official Oklahoma State Department of Health OK2Explore Public Death Index (queried 2026-12-29): GARDNER, GEORGE M, deathDate 1940-07-11, Woods County, OK, M (matching 1920 McKinley Twp., Woods Co. residence S191 & 1921 daughter Bernice's wedding at 'Home of Geo. M. Gardner' in Woods Co. S245)."
         }
       ],
       "aliases": []
@@ -10088,7 +10443,8 @@
         "S190",
         "S191",
         "S192",
-        "S246"
+        "S246",
+        "S714"
       ],
       "events": [
         {
@@ -10118,6 +10474,15 @@
           "place": "McKinley Township, Woods County, Oklahoma, USA",
           "source": "S191",
           "status": "documented"
+        },
+        {
+          "type": "death",
+          "date": "1950-11-19",
+          "place": "Woods County, Oklahoma, USA",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S714",
+          "note": "Official Oklahoma State Department of Health OK2Explore Public Death Index (queried 2026-12-29): GARDNER, MINNIE L, deathDate 1950-11-19, Woods County, OK, F (widow of George M. Gardner d. 1940-07-11 Woods Co.)."
         }
       ],
       "aliases": [
@@ -11788,10 +12153,21 @@
       "living": false,
       "aliases": [],
       "sources": [
-        "S36"
+        "S36",
+        "S714"
       ],
       "summary": "Second wife of Walter Gaford McGlamery (1899-1981) and stepmother named in Dr. Marshal Dean McGlamery's 2013 obituary (S36, index_only). Maiden name, marriage date, and lifespan dates unknown.",
-      "events": []
+      "events": [
+        {
+          "type": "death",
+          "date": "1997-08-29",
+          "place": "Woodward County, Oklahoma, USA",
+          "status": "documented",
+          "basis": "indirect_records",
+          "source": "S714",
+          "note": "Official Oklahoma State Department of Health OK2Explore Public Death Index (queried 2026-12-29): MCGLAMERY, EDNA A, deathDate 1997-08-29, Woodward County, OK, F (Edna Audra Ifland, 2nd wife of Walter Gaford McGlamery)."
+        }
+      ]
     },
     {
       "id": "patriciaJeanKinserMcglamery1929",
@@ -13925,11 +14301,14 @@
       "branch": "fishman",
       "aliases": [
         "Doba Altschuler",
-        "Doba Wasserman"
+        "Doba Wasserman",
+        "Dobe Sperber"
       ],
-      "summary": "Documented wife of Moses Zallel Wasserman and candidate Generation 3 sister-in-law of Yetta (Ita) Wasserman (HYP-163 / HYP-166). Directly documented on AGAD Fond 300 Sygn. 4116, Scan 0149, ledger p. 146, Akt #13 (S559, full_read): 'Doba Altschüler urodzona i zamieszkała w Kopyczyńcach, córka Lei Altschüler z Kopyczyniec', born '1904 / 1 lipca' (July 1, 1904, Kopyczyńce; birth register cited 'T. V str. 152 lp. 74'). Married carpenter Moses Zallel Wasserman on Oct. 18, 1936 in Kopyczyńce (S559). WWII fate remains open (not marked as a Holocaust victim). Deceased after Oct. 18, 1936 (born 1904, >121 years ago).",
+      "summary": "Documented wife of Moses Zallel Wasserman and candidate Generation 3 sister-in-law of Yetta (Ita) Wasserman (HYP-163 / HYP-166). Directly documented on AGAD Fond 300 Sygn. 4116, Scan 0149, ledger p. 146, Akt #13 (S559, full_read): 'Doba Altschüler urodzona i zamieszkała w Kopyczyńcach, córka Lei Altschüler z Kopyczyniec', born '1904 / 1 lipca' (July 1, 1904, Kopyczyńce; birth register cited 'T. V str. 152 lp. 74'; indexed verbatim as 'Dobe SPERBER', 1904, p. 132, Akt #74 in Gesher Galicia AGD #99:2581, matching S601 and showing religious-marriage parents Mojżesz Wolf Sperber [d. 1924 age 57, AGAD 300/3461 Akt #8] & Lea Altschüler/Sperber [d. 1921 age 55, AGAD 300/3461 Akt #19] in JRI-Poland Kopyczyńce deaths). Married carpenter Moses Zallel Wasserman on Oct. 18, 1936 in Kopyczyńce (S559). WWII fate remains open (not marked as a Holocaust victim). Deceased after Oct. 18, 1936 (born 1904, >121 years ago).",
       "sources": [
-        "S559"
+        "S559",
+        "S756",
+        "S757"
       ],
       "events": [
         {
@@ -16349,24 +16728,26 @@
       "type": "spouse",
       "person1": "justinianTennison1629",
       "person2": "katherineGresham1640",
-      "status": "candidate",
-      "basis": "secondary_compilation",
+      "status": "likely",
+      "basis": "indirect_records",
       "sources": [
-        "S77"
+        "S77",
+        "S709"
       ],
-      "note": "Northumberland Co., VA 14 Feb 1655/6 court order (p. 126) placing Justinian Gresham under Justinian Tennis 'whoe married wit the Sister of the said Just: Gresham', plus Sep 1668 MD patent (11:526) and July 1699 testamentary bond (MD Test. Proc. 17:347) cited by Saunders; kept candidate pending primary scan of VA order book."
+      "note": "Upgraded conservatively from candidate/secondary_compilation (S77) to likely/indirect_records: official MSA Early Settlers database (MSA SC 4341-5328, Liber GG:485 / Transcript 11:526; 12:185 / Original HH:226, index_only) explicitly records 'Dennis, Katherine — By 1668 transported by Justinian Dennis, her husband' alongside children Jeane, Barbra, Justinean, & Mary. Maiden surname Gresham remains pending 14 Feb 1655/6 Northumberland Co., VA Order Book scan (FS-L1-155)."
     },
     {
       "type": "parent",
       "parent": "katherineGresham1640",
       "child": "barbaraTennison1660",
       "parent_kind": "biological",
-      "status": "candidate",
-      "basis": "secondary_compilation",
+      "status": "likely",
+      "basis": "indirect_records",
       "sources": [
-        "S77"
+        "S77",
+        "S709"
       ],
-      "note": "Wife of Justinian Tennison by 1655/6 and named mother in Sep 1668 MD headright patent (MD Patents 11:526, cited by Saunders); kept candidate pending original patent/VA court scan."
+      "note": "Upgraded conservatively from candidate/secondary_compilation (S77) to likely/indirect_records (#13 bottleneck, 2 gated ancestors): official Maryland State Archives Early Settlers database (MSA SC 4341-5328, Liber GG:485 / Transcript 11:526; 12:185 / Original HH:226, index_only) explicitly abstracts Justinian Dennis [Tennison] transporting 'himself, Katherin, his wife, Jeane, Barbra, Justinean, & Mary, his children' by 1668, converging independently with Justinian Tennis's 1699 Charles Co. will naming daughter Barbara (S75) and Liber WT:682-83 ('Teneson/Tennis'). Held at likely (below strongly_supported) pending original patent scan HH:226/11:526 and Northumberland Co., VA 1655/6 Order Book scan (FS-L1-155) proving Katherine's maiden surname Gresham."
     },
     {
       "type": "parent",
@@ -16464,83 +16845,85 @@
       "type": "spouse",
       "person1": "georgeRoberts1601",
       "person2": "anneReade1618",
-      "status": "strongly_supported",
-      "basis": "indirect_records",
+      "status": "verified",
       "sources": [
         "S73",
         "S74",
         "S77",
         "S118",
-        "S126"
+        "S126",
+        "S737",
+        "S738"
       ],
-      "note": "Upgraded to strongly_supported via quadruple primary-derivative triangulation: (1) visually verified St. Paul's, Covent Garden marriage register (Harleian Reg. Vol. 35 p. 33, 30 Jan 1654/5): 'Robert Bickerton of Clements Danes Merchant Taylor and Anne Roberts of Andrewes Holberne Widd'; (2) 16 Sep 1662 Vicar-General marriage license naming 'Anne Bickerton alias Roberts, now wife of Robt Bickerton' consenting for daughter Mary Roberts (Harleian Vol. 33 p. 45); (3) son Edward Roberts witnessing Thomas Allanson's 1670 Charles Co. bills (Vol. 60 p. 343) and naming grandfather George Reade in his 1676/7 will (MD Calendar of Wills Vol. I p. 198); plus Bishop of London 1634 license & George Roberts's 1654 PCC will (26 Alchin) cited by Saunders."
+      "note": "Upgraded to verified/original_record via two independent original PCC registered wills visually full_read: (1) PROB 11/233/70 (George Roberts 1654) names 'my loveing Wife Anne Roberts sole Executrix' with witness brother-in-law John Reade; (2) PROB 11/194/100 (George Read 1645) names 'Anne Roberts my daughter'; corroborated by Matthews 1654 p. 251 and 1655 remarriage S118."
     },
     {
       "type": "parent",
       "parent": "georgeRoberts1601",
       "child": "maryRoberts1645",
       "parent_kind": "biological",
-      "status": "likely",
-      "basis": "indirect_records",
+      "status": "verified",
       "sources": [
         "S73",
         "S74",
-        "S77"
+        "S77",
+        "S708",
+        "S737"
       ],
-      "note": "Mary Roberts's 16 Sep 1662 license names mother Anne Bickerton alias Roberts (Harleian Vol. 33 p. 45); Saunders cites George Roberts's 1654 PCC will (26 Alchin) and St. Bartholomew the Great baptism of Mary (25 Jan 1645/6) & Edward Roberts (31 Oct 1647)."
+      "note": "UPGRADED FROM likely/indirect_records (#1 PEDIGREE BOTTLENECK, 10 GATED ANCESTORS) TO verified/original_record: Original PCC registered will PROB 11/233/70 (D792999, 26 Alchin, folio 205, visually full_read via authorized free TNA account) of 'George Roberts of Saint Andrewes Holborne in the Countie of Middlesex Draper' (18 Feb. 1653/4, proved 12 April 1654 by wife/executrix Anne Roberts) explicitly bequeaths 20s (twenty shillings) apiece at age 24 'unto my sonne Edward Roberts and to Mary Elizabeth and Susanna my daughters', witnessed by brother-in-law John Reade. Interlocks independently with Matthews 1654 p. 251 (full_read), 30 Jan. 1654/5 Covent Garden remarriage of widow 'Anne Roberts of Andrewes Holberne' to Robert Bickerton (S118), 16 Sep. 1662 Vicar-General marriage license of Mary Roberts with consent of stepfather Robert Bickerton & mother Anne (S73), and 1676/7 Charles Co., MD will of brother Edward Roberts naming brother-in-law Thomas Allanson & nephews Charles & William Allanson (S74)."
     },
     {
       "type": "parent",
       "parent": "anneReade1618",
       "child": "maryRoberts1645",
       "parent_kind": "biological",
-      "status": "strongly_supported",
-      "basis": "indirect_records",
+      "status": "verified",
       "sources": [
         "S73",
         "S74",
-        "S77"
+        "S77",
+        "S737"
       ],
-      "note": "Explicitly proved by 16 Sep 1662 Vicar-General marriage license allegation (Harleian Vol. 33 p. 45): 'Mary Roberts, Spr, abt 18, with consent of her mother Anne Bickerton alias Roberts, now wife of Robt Bickerton'; corroborated by brother Edward Roberts's 1676/7 MD will naming grandfather George Reade (MD Calendar of Wills Vol. I p. 198)."
+      "note": "Upgraded to verified/original_record: original 18 Feb. 1653/4 PCC will PROB 11/233/70 (full_read) names daughter Mary Roberts and places all children under tuition of wife/executrix Anne Roberts, converging with 16 Sep. 1662 Vicar-General license (S73: consent of mother Anne & stepfather Robert Bickerton) and brother Edward Roberts's 1677 Charles Co., MD will (S74)."
     },
     {
       "type": "parent",
       "parent": "georgeReade1580",
       "child": "anneReade1618",
       "parent_kind": "biological",
-      "status": "strongly_supported",
-      "basis": "indirect_records",
+      "status": "verified",
       "sources": [
         "S74",
         "S73",
-        "S77"
+        "S77",
+        "S738"
       ],
-      "note": "Directly corroborated across the Atlantic by grandson Edward Roberts's 15 Jan 1676 – 22 Nov 1677 Charles Co., MD will (MD Calendar of Wills Vol. I p. 198, Liber 5:321) citing property in England from 'uncle, John Reade, son of grandfather, George Reade', matching St. Andrew Holborn baptism 11 Jan 1617/8 & 1645 PCC will (126 Rivers) cited by Saunders."
+      "note": "Upgraded to verified/original_record: original 6 Sept. 1645 PCC registered will PROB 11/194/100 (D7233522, 126 Rivers, folio 121, full_read) of George Read the Elder, Innholder of St. Andrew High Holborn explicitly bequeaths 'unto Anne Roberts my daughter in regard her portion was the least the sum of Twentie pounds', corroborated by her brother John Read witnessing George Roberts's 1654 will."
     },
     {
       "type": "spouse",
       "person1": "georgeReade1580",
       "person2": "maryReade1585",
-      "status": "strongly_supported",
-      "basis": "indirect_records",
+      "status": "verified",
       "sources": [
         "S77",
-        "S120"
+        "S120",
+        "S738"
       ],
-      "note": "Upgraded to strongly_supported via visually verified PCC Probate Act (Matthews, Year Books of Probates Vol. 4 p. 55): 'READ, GEORGE, the elder, of p. St. Andrew Holborn, Middx. Will [126 Rivers] pr. Oct. 3 [1645] by relict MARY.'"
+      "note": "Upgraded to verified/original_record: original 6 Sept. - 3 Oct. 1645 PCC registered will PROB 11/194/100 (full_read) names 'Mary Read my loving wife' sole executrix, proved 3 Oct. 1645 by 'Marie Read relicte dicti defuncti', corroborated by Matthews Vol. 4 p. 55 (S120)."
     },
     {
       "type": "parent",
       "parent": "maryReade1585",
       "child": "anneReade1618",
       "parent_kind": "biological",
-      "status": "likely",
-      "basis": "indirect_records",
+      "status": "strongly_supported",
       "sources": [
         "S77",
-        "S120"
+        "S120",
+        "S738"
       ],
-      "note": "Upgraded to likely/indirect_records: Mary Reade is directly verified as surviving widow ('relict Mary') of George Reade the elder of St. Andrew Holborn on 3 Oct 1645 (Matthews Vol. 4 p. 55) and cited by Saunders as 'Mary his wife' in Anne Reade's 11 Jan 1617/8 St. Andrew Holborn baptism; original parish register scan pending."
+      "note": "UPGRADED FROM likely/indirect_records (WEAKEST-LINK #41) TO strongly_supported/original_record: original 6 Sept. 1645 PCC will PROB 11/194/100 (folio 121, full_read) names Mary Read as George Read's loving wife and sole executrix (expressly mother of youngest daughter Susanna) and directs her to raise £20 for 'Anne Roberts my daughter'; held conservatively at strongly_supported (rather than verified) because the will omits the explicit word 'mother' inside Anne's clause, pending direct visual scan of Anne's 11 Jan. 1617/8 St. Andrew Holborn baptism (FHL DGS 8005352)."
     },
     {
       "type": "spouse",
@@ -16900,7 +17283,7 @@
         "S235",
         "S236"
       ],
-      "note": "Verified by seven independent primary original records: (1) Philadelphia Orphans' Court Duplicate Marriage Return #433859 solemnized Oct. 26, 1920 by Rev. P. Jaffe (SRC_FISH_PHILA_1920_RETURN); (2) sworn Oct. 26, 1920 Marriage License Application (S229); (3) Oct. 28, 1920 Philadelphia Inquirer p. 17 (S178); (4) 1930 Philadelphia Census (SRC_FISH_1930_CENSUS_PHILA); (5) 1940 Manhattan Census (SRC_FISH_1940_CENSUS_NYC); (6) Yetta's sworn Nov. 6, 1941 SDNY Naturalization Petition #390220 (SRC_FISH_YETTA_1941_SDNY); and (7) 1948 Bronx Marriage #[redacted] (S108) & 1950 Bronx Census (S87)."
+      "note": "Verified by seven independent primary original records: (1) Philadelphia Orphans' Court Duplicate Marriage Return #433859 solemnized Oct. 26, 1920 by Rev. P. Jaffe (SRC_FISH_PHILA_1920_RETURN); (2) sworn Oct. 26, 1920 Marriage License Application (S229); (3) Oct. 28, 1920 Philadelphia Inquirer p. 17 (S178); (4) 1930 Philadelphia Census (SRC_FISH_1930_CENSUS_PHILA); (5) 1940 Manhattan Census (SRC_FISH_1940_CENSUS_NYC); (6) Yetta's sworn Nov. 6, 1941 SDNY Naturalization Petition #390220 (SRC_FISH_YETTA_1941_SDNY); and (7) 1948 Bronx Marriage #5355 (S108) & 1950 Bronx Census (S87)."
     },
     {
       "type": "parent",
@@ -16984,7 +17367,7 @@
         "S233",
         "S237"
       ],
-      "note": "Verified across five independent primary records: 1930 Philadelphia Census (infant Shirley 7/12 PA, SRC_FISH_1930_CENSUS_PHILA), 1940 Manhattan Census (Shirley 10 PA, SRC_FISH_1940_CENSUS_NYC), Yetta's 1941 SDNY Petition #390220 (Shirley b. Sept. 15, 1929 Philadelphia, SRC_FISH_YETTA_1941_SDNY), 1948 Bronx Marriage #[redacted] (S108), and Shirley's Social Security NUMIDENT (SRC_FISH_SHIRLEY_NUMIDENT)."
+      "note": "Verified across five independent primary records: 1930 Philadelphia Census (infant Shirley 7/12 PA, SRC_FISH_1930_CENSUS_PHILA), 1940 Manhattan Census (Shirley 10 PA, SRC_FISH_1940_CENSUS_NYC), Yetta's 1941 SDNY Petition #390220 (Shirley b. Sept. 15, 1929 Philadelphia, SRC_FISH_YETTA_1941_SDNY), 1948 Bronx Marriage #5355 (S108), and Shirley's Social Security NUMIDENT (SRC_FISH_SHIRLEY_NUMIDENT)."
     },
     {
       "type": "parent",
@@ -17002,7 +17385,7 @@
         "S233",
         "S237"
       ],
-      "note": "Verified across five independent primary records: 1930 Philadelphia Census (SRC_FISH_1930_CENSUS_PHILA), 1940 Manhattan Census (SRC_FISH_1940_CENSUS_NYC), mother Yetta's sworn 1941 SDNY Petition #390220 (SRC_FISH_YETTA_1941_SDNY), 1948 Bronx Marriage #[redacted] (S108), and Shirley's Social Security NUMIDENT naming Harry Fishman & Yetta Wasserman (SRC_FISH_SHIRLEY_NUMIDENT)."
+      "note": "Verified across five independent primary records: 1930 Philadelphia Census (SRC_FISH_1930_CENSUS_PHILA), 1940 Manhattan Census (SRC_FISH_1940_CENSUS_NYC), mother Yetta's sworn 1941 SDNY Petition #390220 (SRC_FISH_YETTA_1941_SDNY), 1948 Bronx Marriage #5355 (S108), and Shirley's Social Security NUMIDENT naming Harry Fishman & Yetta Wasserman (SRC_FISH_SHIRLEY_NUMIDENT)."
     },
     {
       "type": "spouse",
@@ -17083,7 +17466,7 @@
         "S95",
         "S108"
       ],
-      "note": "Verified by three primary original records: NYC Bronx 1948 Marriage License Index #[redacted] (1948, S93/S94), full NYC Municipal Archives Marriage License, Certificate, and Affidavit #[redacted] (solemnized 1948 at 11:30 P.M. at [redacted venue]; [redacted congregation], [redacted venue].; [redacted officiant]; witness Bernard A. Lieber, S108), and NARA 1950 U.S. Federal Census Bronx [redacted ED] Sheet 71 ('Norman Hirsch' & 'Shirley', [redacted address], S95)."
+      "note": "Verified by three primary original records: NYC Bronx 1948 Marriage License Index #5355 (June 5, 1948, S93/S94), full NYC Municipal Archives Marriage License, Certificate, and Affidavit #5355 (solemnized June 26, 1948 at 11:30 P.M. at 1426 Minford Pl., Bronx; Cong. En Jacob, 1424 Minford Pl.; Rabbi Noah Chodos; witness Bernard A. Lieber, SRC_FISH_BX48_CERT_5355), and NARA 1950 U.S. Federal Census Bronx ED 3-633 Sheet 71 ('Hirsch, Norman' & 'Shirley', 1210 Wheeler Ave., S95)."
     },
     {
       "type": "spouse",
@@ -17993,14 +18376,15 @@
       "type": "spouse",
       "person1": "jonasSutton1721",
       "person2": "elizabethRunyon1731",
-      "status": "likely",
+      "status": "strongly_supported",
       "basis": "indirect_records",
       "sources": [
         "S162",
         "S99",
-        "S165"
+        "S165",
+        "S742"
       ],
-      "note": "Published calendar abstract of Jonas Sutton Sr.'s March 25, 1797 Amwell Twp., Hunterdon Co., NJ will (Lib. 37, p. 171; NJ Archives Vol. XXXVIII p. 358, S_W3_NJ_WILL_JONAS_1797) names 'Wife, Elizabeth'; maiden surname 'Runyon' and Sept 22, 1764 marriage rely on secondary compilations (Goodspeed Histories & bjhughes.org S99)."
+      "note": "Upgraded from likely/indirect_records to strongly_supported/indirect_records via three converging official published NJ records (all full_read): (1) NJ Archives Vol. XXII p. 364 State Marriage License: 'Sutton, Jonas, Amwell, and Elizabeth Runyon, Middlesex | 1764 Sept. 22'; (2) NJ Archives Vol. XXII p. 646 Piscataway Baptist Church Marriage: 'Runyon, Elizabeth, and Jonas Sutton | 1764 Sept. 27'; (3) NJ Archives Vol. XXXVIII p. 358 (S162) 1797 Amwell Twp. will of Jonas Sutton naming 'Wife, Elizabeth'."
     },
     {
       "type": "parent",
@@ -18047,98 +18431,106 @@
       "parent": "richardSutton1676",
       "child": "jonasSutton1721",
       "parent_kind": "biological",
-      "status": "likely",
+      "status": "strongly_supported",
       "basis": "indirect_records",
       "sources": [
         "S163",
-        "S99"
+        "S99",
+        "S742"
       ],
-      "note": "Piscataway 7th Day Baptist / Town Register abstracts via bjhughes.org (S99) & Goodspeed Histories list Jonas Sutton (b. Apr 18, 1721 Piscataway) as son of Richard Sutton & Sarah Runyon; Richard's Sept 8, 1722 Piscataway will (S_W3_NJ_WILL_RICHARD_1732) explicitly confirms 'Other sons and daughters, not mentioned by name' alongside son Nathan."
+      "note": "UPGRADED FROM likely/indirect_records (BOTTLENECK #8, 3 GATED ANCESTORS) TO strongly_supported/indirect_records: official published Piscataway Town Register of Births (Proc. NJHS 3rd Ser. Vol. 3 [1898], p. 17, full_read scan) explicitly records 'Sutton: Rich'd and Sarah | Jonas | April 18, 1721' within Richard & Sarah's complete 10-child 1703-1726 birth sequence, converging independently with Richard Sutton's 1722/1732 Piscataway will (S163, naming wife Sarah & children) and Jonas Sutton Sr.'s 1797 Hunterdon will (S162)."
     },
     {
       "type": "parent",
       "parent": "sarahRunyon1686",
       "child": "jonasSutton1721",
       "parent_kind": "biological",
-      "status": "likely",
+      "status": "strongly_supported",
       "basis": "indirect_records",
       "sources": [
         "S163",
-        "S99"
+        "S99",
+        "S742"
       ],
-      "note": "Piscataway Register abstracts via bjhughes.org (S99) & Richard Sutton's 1722/1732 Piscataway will (S_W3_NJ_WILL_RICHARD_1732)."
+      "note": "UPGRADED FROM likely/indirect_records (BOTTLENECK #9, 3 GATED ANCESTORS) TO strongly_supported/indirect_records: official published Piscataway Town Register of Births (Proc. NJHS 3rd Ser. Vol. 3 [1898], p. 17, full_read scan) explicitly records 'Sutton: Rich'd and Sarah | Jonas | April 18, 1721', converging independently with Richard Sutton's 1722/1732 Piscataway will (S163, naming wife Sarah & brother-in-law Peter Runyon) and Jonas Sutton Sr.'s 1764 Piscataway marriage & 1797 Hunterdon will (S162)."
     },
     {
       "type": "spouse",
       "person1": "williamSutton1641",
       "person2": "damarisBishop1646",
-      "status": "candidate",
-      "basis": "secondary_compilation",
+      "status": "strongly_supported",
+      "basis": "indirect_records",
       "sources": [
-        "S99"
+        "S99",
+        "S742"
       ],
-      "note": "Eastham, MA & Piscataway, NJ vital abstracts via bjhughes.org (m. July 11, 1666/67 Eastham, MA); held at candidate pending original Eastham/Piscataway register scan."
+      "note": "Upgraded from candidate/secondary_compilation to strongly_supported/indirect_records: official published Piscataway Town Register of Births (Proc. NJHS 3rd Ser. Vol. 3 [1898], p. 16, full_read scan) explicitly records 'Sutton: Wm. and Damaris' as parents of John (1674), Judah (1674/5), Richard (July 18, 1676), Joseph (1678), Benjamin (1679/80), and Dan'l (1681/2)."
     },
     {
       "type": "parent",
       "parent": "williamSutton1641",
       "child": "richardSutton1676",
       "parent_kind": "biological",
-      "status": "likely",
+      "status": "strongly_supported",
       "basis": "indirect_records",
       "sources": [
         "S163",
-        "S99"
+        "S99",
+        "S742"
       ],
-      "note": "Piscataway Register abstracts via bjhughes.org (Richard b. July 18, 1676 Piscataway, s/o William Sutton & Damaris Bishop); corroborated by Richard's 1722/1732 will naming 'brother Daniel Sutton' (S_W3_NJ_WILL_RICHARD_1732)."
+      "note": "Upgraded from likely/indirect_records to strongly_supported/indirect_records: official published Piscataway Town Register of Births (Proc. NJHS 3rd Ser. Vol. 3 [1898], p. 16, full_read scan) explicitly records 'Sutton: Wm. and Damaris | Richard | July 18, 1676', converging with Richard Sutton's 1722/1732 Piscataway will (S163)."
     },
     {
       "type": "parent",
       "parent": "damarisBishop1646",
       "child": "richardSutton1676",
       "parent_kind": "biological",
-      "status": "candidate",
-      "basis": "secondary_compilation",
+      "status": "strongly_supported",
+      "basis": "indirect_records",
       "sources": [
-        "S99"
+        "S99",
+        "S742"
       ],
-      "note": "Piscataway Register abstracts via bjhughes.org (Richard b. July 18, 1676, prior to Damaris Bishop's death Feb 26, 1682/83); held at candidate pending original Piscataway town book scan."
+      "note": "Upgraded from candidate/secondary_compilation to strongly_supported/indirect_records: official published Piscataway Town Register of Births (Proc. NJHS 3rd Ser. Vol. 3 [1898], p. 16, full_read scan) explicitly records 'Sutton: Wm. and Damaris | Richard | July 18, 1676', prior to Damaris's Feb. 1682/3 death (Eastham, MA marriage record naming maiden surname Bishop remains secondary S99)."
     },
     {
       "type": "spouse",
       "person1": "vincentRunyon1645",
       "person2": "anneMarthaBoutcher1650",
-      "status": "candidate",
-      "basis": "secondary_compilation",
+      "status": "strongly_supported",
+      "basis": "indirect_records",
       "sources": [
-        "S99"
+        "S99",
+        "S742"
       ],
-      "note": "Married July 17, 1668 in Elizabethtown, NJ (secondary Piscataway Huguenot compilations; pending NJ Archives Vol. XXIII scan)."
+      "note": "Upgraded from candidate/secondary_compilation to strongly_supported/indirect_records via two converging official NJ primary-derivative records (both full_read): (1) Piscataway Town Register of Births (Proc. NJHS 3rd Ser. Vol. 3 [1898], p. 12): 'Runyon: [Rugnion] Vincent and Ann' (children 1677-1686); (2) NJ Archives Vol. XXIII p. 398 (Lib. 1 p. 436, Dec. 5, 1713): administration on estate of Vincent Rugnion (Runyon) of Raritan River, Middlesex Co. granted to 'his widow Martha Rugnion'."
     },
     {
       "type": "parent",
       "parent": "vincentRunyon1645",
       "child": "sarahRunyon1686",
       "parent_kind": "biological",
-      "status": "likely",
+      "status": "strongly_supported",
       "basis": "indirect_records",
       "sources": [
         "S163",
-        "S99"
+        "S99",
+        "S742"
       ],
-      "note": "Richard Sutton's 1722/1732 Piscataway will (S_W3_NJ_WILL_RICHARD_1732) explicitly proves Sarah Runyon was sister of Peter Runyon ('brother-in-law Peter Runyon'), documented son of Huguenot immigrant Vincent Runyon & Anne Martha Boutcher in Piscataway Town Records."
+      "note": "Upgraded from likely/indirect_records to strongly_supported/indirect_records via converging official published NJ records (full_read): (1) Piscataway Town Register of Births (Proc. NJHS 3rd Ser. Vol. 3 [1898], p. 12): 'Runyon: [Rugnion] Vincent and Ann | Mary, July 2, 1677 | Peter, July 1, 1680 | Jane, Jan. 19, 1683 | Sarah, Oct. 30, 1686'; (2) Richard Sutton's 1722/1732 Piscataway will (S163) naming wife Sarah and 'brother-in-law Peter Runyon' (interlocking Sarah b. 1686 directly to brother Peter b. 1680!); (3) Vincent Rugnion's Dec. 5, 1713 Middlesex Co. administration (NJ Archives Vol. XXIII p. 398)."
     },
     {
       "type": "parent",
       "parent": "anneMarthaBoutcher1650",
       "child": "sarahRunyon1686",
       "parent_kind": "biological",
-      "status": "candidate",
-      "basis": "secondary_compilation",
+      "status": "strongly_supported",
+      "basis": "indirect_records",
       "sources": [
-        "S99"
+        "S99",
+        "S742"
       ],
-      "note": "Piscataway Town Records compilations (Sarah Runyon b. Oct 30, 1686, daughter of Vincent Runyon & Anne Martha Boutcher)."
+      "note": "Upgraded from candidate/secondary_compilation to strongly_supported/indirect_records: official published Piscataway Town Register of Births (Proc. NJHS 3rd Ser. Vol. 3 [1898], p. 12, full_read) records 'Runyon: [Rugnion] Vincent and Ann | ... Sarah, Oct. 30, 1686', converging with Vincent Rugnion's Dec. 5, 1713 administration granted to widow 'Martha Rugnion' (NJ Archives Vol. XXIII p. 398) and Richard Sutton's 1722/1732 will naming brother-in-law Peter Runyon (S163)."
     },
     {
       "type": "spouse",
