@@ -4232,7 +4232,8 @@
         "S65",
         "S146",
         "S149",
-        "S152"
+        "S152",
+        "S694"
       ],
       "events": [
         {
@@ -4269,6 +4270,14 @@
           "basis": "indirect_records",
           "source": "S58",
           "note": "Buried 16 Jan 1941 at Rutherford, TN per J. W. Curry Funeral Home transcription; corroborated by Rutherford Cemetery transcription ('J. M. 1853-1941') alongside wife Mary (1854-1925), Clella D. (1898-1924), and infant grandson Charles J. (1916-01-23, son of C. D. & Lutie)."
+        },
+        {
+          "type": "residence",
+          "date": "1870-09-13",
+          "place": "Sandy Ridge Township, Union County, North Carolina, USA",
+          "status": "documented",
+          "source": "S694",
+          "note": "Primary original 1870 U.S. Federal Census, Sandy Ridge Township, Union County, North Carolina (Wolfsville P.O.), Page 15 (stamped 643), Dwelling 118 / Family 117, Line 35 (ARK 3:1:S3HY-67XS-KS1, full_read via 1:1 crop): 'Jefferson [McElwain]', age 17, M, W, works on farm, born N.C., attended school within the year, in household of parents William McElwain (52, Physician, S.C.) and Levice (45, N.C.). Age 17 on June 1, 1870 census day aligns cleanly with birth date April 7, 1853."
         }
       ]
     },
@@ -4345,7 +4354,9 @@
         "S65",
         "S146",
         "S149",
-        "S499"
+        "S499",
+        "S694",
+        "S695"
       ],
       "events": [
         {
@@ -4390,6 +4401,14 @@
           "status": "documented",
           "source": "S499",
           "note": "Primary original 1850 US Federal Census, Union Co., NC, Stamped p. 31 (31A), handwritten 61, M432 Roll 647 leaf 65, Dwelling 445, Family 445, Lines 1-4 (full_read, crop test-01.jpg): 'Wm McElwaine', 30, M, Physician, S Carolina, with wife Levicy (26, N Carolina) and sons C. W. (3, NC) & W. (2, NC) — 11 dwellings from father-in-law Wm Potts (Dw. 456, p. 31B). Note age 30 in 1850 aligns with age 40 in 1860 (S146, b. ~1819-1820 vs. Ordway June 18, 1818) and proves marriage occurred by ~1846-47 rather than 1848."
+        },
+        {
+          "type": "residence",
+          "date": "1870-09-13",
+          "place": "Sandy Ridge Township, Union County, North Carolina, USA",
+          "status": "documented",
+          "source": "S694",
+          "note": "Primary original 1870 U.S. Federal Census, Sandy Ridge Township, Union County, North Carolina (Wolfsville P.O.), Page 15 (stamped 643), enumerated Sept. 13, 1870 by Asst. Marshal J. C. Hasty, Dwelling 118 / Family 117, Line 31 (NARA M593 Roll 1161, DGS 004277637, ARK 3:1:S3HY-67XS-KS1, full_read via 1:1 crop): 'McElwain William', age 52, M, W, Physician, $2,500 real estate / $500 personal estate, born South Carolina, male citizen 21+ marked (Cols. 11-12 foreign-born parentage blank); enumerated with wife Levice (45, N.C.) and NC-born children Charles (23), William (22), Jefferson (17), Mary (13), Robert (10), and Margaret (6). Note: Son Charles C. McIlwain's 1924 Fort Mill SC death certificate (SRC_W16C_1924_SC_DEATH_CHARLES_C_MCILWAIN) records father's name as 'Dr. Wm. E. McIlwain' (S.C.) and mother as 'Levicy Potts'."
         }
       ]
     },
@@ -4415,7 +4434,9 @@
         "S66",
         "S146",
         "S149",
-        "S499"
+        "S499",
+        "S694",
+        "S695"
       ],
       "events": [
         {
@@ -4451,6 +4472,14 @@
           "status": "documented",
           "source": "S499",
           "note": "Primary original 1850 US Federal Census, Union Co., NC, Stamped p. 31 (31A), M432 Roll 647 leaf 65, Dwelling 445, Family 445, Line 2 (full_read, crop test-01.jpg): 'Levicy [McElwaine]', 26, F, b. N Carolina, with husband Dr. Wm McElwaine (30, SC) and sons C. W. (3, NC) & W. (2, NC), 11 dwellings from father Wm Potts (63, Dw. 456, p. 31B)."
+        },
+        {
+          "type": "residence",
+          "date": "1870-09-13",
+          "place": "Sandy Ridge Township, Union County, North Carolina, USA",
+          "status": "documented",
+          "source": "S694",
+          "note": "Primary original 1870 U.S. Federal Census, Sandy Ridge Township, Union County, North Carolina (Wolfsville P.O.), Page 15 (stamped 643), Dwelling 118 / Family 117, Line 32 (ARK 3:1:S3HY-67XS-KS1, full_read via 1:1 crop): 'Levice [McElwain]', age 45, F, W, Keeping House, born North Carolina, with husband William McElwain (52, Physician, S.C.) and six children. Maiden name 'Levicy Potts' independently confirmed on eldest son Charles C. McIlwain's 1924 Fort Mill SC death certificate (SRC_W16C_1924_SC_DEATH_CHARLES_C_MCILWAIN)."
         }
       ]
     },
@@ -4470,7 +4499,8 @@
         "S62",
         "S65",
         "S66",
-        "S145"
+        "S145",
+        "S693"
       ],
       "events": [
         {
@@ -4507,6 +4537,14 @@
           "status": "documented",
           "source": "S145",
           "note": "Original 1870 US Federal Census, Township 4 Range 7, Prentiss County, MS, Post Office Booneville, Page 14, Dwelling 108, Family 108, Line 33: McElwain, David, 50, M, W, Physician, $1,000 real estate, $600 personal estate, b. S.C., with wife Sarah (45, S.C.) and children Rachel (14), Mary (13), William L. (12), John A. (9), Sarah E. (4), and James W. (1)."
+        },
+        {
+          "type": "residence",
+          "date": "1850-09-07",
+          "place": "Northern Division, DeSoto County, Mississippi, USA",
+          "status": "documented",
+          "source": "S693",
+          "note": "Primary original 1850 U.S. Federal Census, Northern Division, DeSoto County, Mississippi, Stamped p. 376 (handwritten 751) Lines 41-42 & p. 376B (752) Lines 1-3, enumerated Sept. 7, 1850, Dwelling 131 / Family 131 (NARA M432 Roll 371, ARKs 3:1:S3HT-6QD8-3G & 3:1:S3HT-6QDD-J9, full_read via 1:1 crops): 'David McIlwain', age 28, M, Farmer, $1,000 real estate, born S.C., with wife Sarah (25, F, S.C.), Mississippi-born children Margaret (2, F) and Charles (6/12, M), and Robert Ardry (45, M, Blacksmith, born S.C. — high-ROI maternal Ardrey kinsman anchor). Documents David & Sarah in Mississippi 20 years earlier than 1870 Prentiss County (S145)."
         }
       ]
     },
@@ -4525,7 +4563,8 @@
         "S65",
         "S66",
         "S145",
-        "S148"
+        "S148",
+        "S693"
       ],
       "events": [
         {
@@ -4552,6 +4591,14 @@
           "basis": "secondary_compilation",
           "source": "S65",
           "note": "Ordway Ch. 35 p. 689 ('D 1901 Gibson Co TN, B Gibson Co TN')."
+        },
+        {
+          "type": "residence",
+          "date": "1850-09-07",
+          "place": "Northern Division, DeSoto County, Mississippi, USA",
+          "status": "documented",
+          "source": "S693",
+          "note": "Primary original 1850 U.S. Federal Census, Northern Division, DeSoto County, Mississippi, Stamped p. 376 (handwritten 751) Line 42, Dwelling 131 / Family 131 (ARK 3:1:S3HT-6QD8-3G, full_read): 'Sarah [McIlwain]', age 25, F, born S.C., enumerated with husband David McIlwain (28, Farmer, $1,000, S.C.), children Margaret (2, MS) & Charles (6/12, MS), and Robert Ardry (45, Blacksmith, S.C.) on p. 376B."
         }
       ]
     },
@@ -4579,7 +4626,8 @@
         "S292",
         "S468",
         "S501",
-        "S500"
+        "S500",
+        "S692"
       ],
       "events": [
         {
@@ -4649,6 +4697,14 @@
           "status": "documented",
           "source": "S500",
           "note": "Primary original 1850 US Federal Census, York District, SC, p. 170B (handwritten 340, M432 Roll 860 leaf 113, Dwelling 100, Family 100, Lines 39-42, enumerated Aug. 2, 1850; full_read, crop test-04.jpg): 'Charles McElwain', 67, M, Farmer, $2250, Ireland; 'Margaret', 62, F, York Dist; 'Letecia', 22, F, York Dist; 'Margaret', 20 [2x], F, York Dist."
+        },
+        {
+          "type": "residence",
+          "date": "1830",
+          "place": "York District, South Carolina, USA",
+          "status": "documented",
+          "source": "S692",
+          "note": "Primary original 1830 U.S. Federal Census, York District, South Carolina, Page 346, Line 23 (NARA M19 Roll 173, DGS 005156014, ARK 3:1:33SQ-GYTY-L3G, full_read via 1:1 crop): 'Charles McElwain' — Free White Males: 1 under 5, 2 ages 5-10, 1 age 10-15 (matching William Maurice b. 1818), 1 age 20-30, 1 age 40-50 (Charles b. ~1782); Free White Females: 1 under 5, 1 age 5-10, 1 age 10-15, 1 age 15-20, 1 age 40-50 (Margaret Ardrey), and 1 age 70-80 (b. 1750-1760, candidate match to johnMcilwain1750's surviving life-tenant widow Jane McElwaine per S280). Enumerated immediately beside brother David McElwain (Line 24), brother-in-law Robert Kerr (Line 18), William Carroll (Line 19), Elizabeth Sandifer (Line 15), and will witness James Johnston (Line 26)."
         }
       ]
     },
@@ -5294,7 +5350,7 @@
       ]
     },
     {
-      "id": "living_99",
+      "id": "living_98",
       "name": "Samantha McIlwain",
       "living": true,
       "sex": "F",
@@ -5369,7 +5425,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_91",
+      "id": "living_90",
       "name": "Phillip Fishman",
       "living": true,
       "sex": "M",
@@ -5391,7 +5447,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_98",
+      "id": "living_97",
       "name": "Sam Fishman",
       "living": true,
       "sex": "M",
@@ -7305,7 +7361,8 @@
         "S235",
         "S236",
         "S237",
-        "S348"
+        "S348",
+        "S699"
       ],
       "events": [
         {
@@ -7373,6 +7430,23 @@
           "basis": "indirect_records",
           "source": "S237",
           "note": "Exact death date September 27, 2006 and residence Whitestone, Queens, New York recorded in U.S. Social Security NUMIDENT for Shirley Fishman / Shirley Hirsch (parents Harry Fishman & Yetta Wasserman, DOB 15 Sept. 1929 Philadelphia, SRC_FISH_SHIRLEY_NUMIDENT), independently corroborated by sister Diane Lieber's July 2025 obituary confirming Shirley predeceased her (S89)."
+        },
+        {
+          "type": "residence",
+          "date": "bef 2006-09-27",
+          "place": "1762 166th Street, Whitestone, Queens County, New York, USA",
+          "status": "likely",
+          "basis": "family_memory",
+          "source": "S699",
+          "note": "Primary residence with husband Norman Hirsch recalled by David Kersh (Dec. 29, 2026 email: \"Primary address was 1762 166th st Whitestone NY 11357\", family_memory), corroborating her Whitestone, Queens, NY residence on Social Security NUMIDENT S237."
+        },
+        {
+          "type": "burial",
+          "place": "Cedar Park and Beth El Cemeteries, Paramus, Bergen County, New Jersey, USA",
+          "status": "likely",
+          "basis": "family_memory",
+          "source": "S699",
+          "note": "Burial with husband Norman Hirsch recalled by David Kersh (Dec. 29, 2026 email: \"Shirley died 2006 i believe\" and \"Both buried here… Cedar Park and Beth El Cemeteries In paramus nj\", family_memory), corroborating her 2006 death year on Social Security NUMIDENT S237; exact plot/section awaits cemetery verification."
         }
       ]
     },
@@ -7488,20 +7562,72 @@
       ]
     },
     {
-      "id": "living_84",
+      "id": "normanHHirsch1926",
       "name": "Norman Hirsch",
-      "living": true,
       "sex": "M",
+      "living": false,
       "branch": "fishman",
       "aliases": [],
+      "summary": "Husband of Samuel Fishman's sister Shirley Fishman (maternal great-uncle by marriage). Born abt 1926-1927 in New York (age 23 on April 5, 1950 U.S. Federal Census, S95). Married Shirley Fishman in the Bronx, New York on 1948 (NYC Municipal Clerk Marriage [redacted license], recording canonical name 'Norman Hirsch', S93/S94; solemnized 1948, S108; Benjamin recalled oral-history variant 'Norman Hirsch'/'Hirsch'). Resided with Shirley at [redacted address], Bronx on April 5, 1950, employed as a [redacted occupation] in a ladies specialty department store (S95), and later maintained his primary residence with Shirley at 1762 166th Street, Whitestone, Queens, New York (SRC_W16DK_EMAIL_20261229, corroborating Shirley's NUMIDENT S237). Passed away in 1993 and buried with Shirley at Cedar Park and Beth El Cemeteries, Paramus, New Jersey per David Kersh's Dec. 29, 2026 family-memory email (SRC_W16DK_EMAIL_20261229; exact death date/place and burial plot await SSDI/NUMIDENT and cemetery verification).",
+      "sources": [
+        "S94",
+        "S93",
+        "S95",
+        "S348",
+        "S699"
+      ],
       "events": [
         {
           "type": "birth",
-          "date": "c. 1926"
+          "date": "abt 1926",
+          "place": "New York, USA",
+          "status": "likely",
+          "basis": "estimated",
+          "source": "S95",
+          "note": "Age 23 on April 5, 1950 U.S. Federal Census (Bronx [redacted ED], Sheet 71, Line 28 -> born April 1926-April 1927), birthplace 'New York'."
+        },
+        {
+          "type": "marriage",
+          "date": "1948",
+          "place": "Bronx, Bronx County, New York, USA",
+          "status": "documented",
+          "source": "S94",
+          "note": "NYC Municipal Clerk Marriage License Index, Bronx 1948, [redacted license], 1948: Groom 'Norman Hirsch' ([redacted leaf]) matched to Bride 'Fishman, Shirley' ([redacted leaf], S93)."
+        },
+        {
+          "type": "residence",
+          "date": "1950-04-05",
+          "place": "[redacted address], Bronx, Bronx County, New York, USA",
+          "status": "documented",
+          "source": "S95",
+          "note": "Directly observed on primary NARA 1950 U.S. Federal Census (Bronx [redacted ED], Sheet 71, Line 28): Head, W, M, 23, Mar, b. New York, [redacted occupation]."
+        },
+        {
+          "type": "residence",
+          "date": "bef 1993",
+          "place": "1762 166th Street, Whitestone, Queens County, New York, USA",
+          "status": "likely",
+          "basis": "family_memory",
+          "source": "S699",
+          "note": "Primary address with wife Shirley (Fishman) Hirsch recalled by David Kersh (Dec. 29, 2026 email: \"Primary address was 1762 166th st Whitestone NY 11357\", family_memory), independently aligning with Shirley's Social Security NUMIDENT Whitestone, Queens, NY residence (S237)."
+        },
+        {
+          "type": "death",
+          "date": "1993",
+          "status": "likely",
+          "basis": "family_memory",
+          "source": "S699",
+          "note": "Death year 1993 recalled by David Kersh (Dec. 29, 2026 email: \"Norman Hirsch passed in 1993\", family_memory); exact death date and place await SSDI/NUMIDENT and Cedar Park & Beth El Cemeteries verification."
+        },
+        {
+          "type": "burial",
+          "place": "Cedar Park and Beth El Cemeteries, Paramus, Bergen County, New Jersey, USA",
+          "status": "likely",
+          "basis": "family_memory",
+          "source": "S699",
+          "note": "Shared burial with wife Shirley (Fishman) Hirsch recalled by David Kersh (Dec. 29, 2026 email: \"Both buried here… Cedar Park and Beth El Cemeteries In paramus nj\", family_memory); exact section/plot details await cemetery verification."
         }
-      ],
-      "sources": [],
-      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+      ]
     },
     {
       "id": "williamRootMurdock1860",
@@ -10516,12 +10642,21 @@
       "branch": "fishman",
       "aliases": [
         "Avraham HaKohen",
-        "ר׳ אברהם הכהן"
+        "ר׳ אברהם הכהן",
+        "Abraham Glaser",
+        "Avraham Glazer",
+        "אברהם גלצר"
       ],
-      "summary": "Generation 4 maternal great-great-grandfather of Benjamin McIlwain; biological father of Yetta ('Yedy') Wasserman (b. July 13, 1896, Russia/Poland) and husband of Bella Glacer [uncertain: Glaser/Glacew/Glacen]. Directly documented on Yetta Wasserman's sworn October 26, 1920 Philadelphia County Orphans' Court Marriage License Application ('Name and Surname of Father: Abraham', Occupation 'Carpenter', Birthplace 'Russia', Residence 'Russia' — confirming he was still living in Russia/Poland in October 1920 and worked in the exact same carpentry trade as his son-in-law Harry Fishman). Exact Russian/Polish shtetl, post-1920 fate (whether he emigrated, died before WWII, or perished in the Shoah), and Generation 5 parents remain open leads. Daughter Yetta Fishman's original Hebrew gravestone (full_read, crop test-01.jpg, SRC_W8HM_HEADSTONE_YETTA_HARRY) directly records paternal Kohen lineage: 'בת ר׳ אברהם הכהן' (daughter of Reb Avraham HaKohen; note 'ר׳' = Reb/Mr., not necessarily rabbi).",
+      "summary": "Generation 4 maternal great-great-grandfather of Benjamin McIlwain; biological father of Yetta ('Yedy') Wasserman (b. June 25, 1893 Husiatyn per S233; July 13, 1896 on S229) and husband of Bella Glacer [uncertain: Glaser/Glacew/Glacen]. Directly documented on Yetta Wasserman's sworn October 26, 1920 Philadelphia County Orphans' Court Marriage License Application ('Name and Surname of Father: Abraham', Occupation 'Carpenter', Birthplace 'Russia', Residence 'Russia' — confirming he was still living in Russia/Poland in October 1920 and worked in the exact same carpentry trade as his son-in-law Harry Fishman, S229). Daughter Yetta Fishman's original Hebrew gravestone (full_read, crop test-01.jpg, S345) directly records paternal Kohen lineage: 'בת ר׳ אברהם הכהן' (daughter of Reb Avraham HaKohen; note 'ר׳' = Reb/Mr., not necessarily rabbi). Candidate identification (HYP-163 / HYP-166, pending HaKohen proof vs. S345 and U.S. brother Jakób Glaser linkage) with carpenter ('נגר' / 'stolarz') Avraham Glazer (b. 1877, parents Yaakov ['יעקב'] & Feiga ['פיגה'] Glazer, wife Beila Wasserman who died before the war 1936–1941, 5 children, living with Beila in Kopyczyńce across 1929/1930/1936 marriage acts S557–S559, and murdered in Kopyczyńce in 1941 per surviving daughter Klara Stein's June 28, 1957 Yad Vashem Page of Testimony #585,530, Item 703615, S565).",
       "sources": [
         "S229",
-        "S345"
+        "S345",
+        "S557",
+        "S558",
+        "S559",
+        "S565",
+        "S567",
+        "S573"
       ],
       "events": [
         {
@@ -10531,7 +10666,7 @@
           "status": "likely",
           "basis": "estimated",
           "source": "S229",
-          "note": "Birthplace 'Russia' (consistent with Congress Poland / Russian Pale of Settlement; daughter Yetta later reported 'Poland' in 1948 & 1950) directly recorded on Yetta Wasserman's sworn Oct. 26, 1920 Philadelphia County Marriage License Application (SRC_FISH_PHILA_1920_APP). Pre-1880 birth bound estimated from Yetta's sworn July 13, 1896 DOB."
+          "note": "Birthplace 'Russia' (consistent with Congress Poland / Russian Pale of Settlement; daughter Yetta later proved Husiatyn, Galicia, Austria-Hungary / Poland on S233) directly recorded on Yetta Wasserman's sworn Oct. 26, 1920 Philadelphia County Marriage License Application (S229). Pre-1880 birth bound estimated from Yetta's sworn July 13, 1896 DOB. Note candidate identification (HYP-163 / HYP-166, pending HaKohen proof) with carpenter Avraham Glazer, reported born 1877 in Kopyczyńce ('קופוצינצה פולין / Kopucince') on Yad Vashem PoT #585,530 Item 703615 (S565), whose children were born in Husiatyn 1894–1904 (S557–S559) before relocating to Kopyczyńce by 1917 (S567)."
         },
         {
           "type": "residence",
@@ -10539,15 +10674,24 @@
           "place": "Russian Empire",
           "status": "documented",
           "source": "S229",
-          "note": "Directly recorded as living in 'Russia' (Residence of Father: 'Russia', Occupation: 'Carpenter') on daughter Yetta Wasserman's sworn October 26, 1920 Philadelphia County Orphans' Court Marriage License Application (SRC_FISH_PHILA_1920_APP)."
+          "note": "Directly recorded as living in 'Russia' (Residence of Father: 'Russia', Occupation: 'Carpenter') on daughter Yetta Wasserman's sworn October 26, 1920 Philadelphia County Orphans' Court Marriage License Application (S229)."
+        },
+        {
+          "type": "residence",
+          "date": "1936-10-18",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "candidate",
+          "source": "S559",
+          "note": "Candidate identification (HYP-163 / HYP-166, pending HaKohen proof): recorded alive with wife Beila Wasserman in Kopyczyńce across three original AGAD Fond 300 Sygn. 4116 civil marriage acts — Jan. 29, 1929 p. 93 Akt #4 (S557, 'Abrahama Glasera i Beily Waserman w Kopyczyńcach'), Jan. 8, 1930 p. 104 Akt #1 (S558, 'Abrahama Glasera i Beily Waserman z Kopyczyniec'), and Oct. 18, 1936 p. 146 Akt #13 (S559, 'Beili Wasserman i Abrahama Glasera w Kopyczyńcach zamieszkałych')."
         },
         {
           "type": "death",
-          "date": "aft 1920-10-26",
-          "status": "likely",
-          "basis": "indirect_records",
-          "source": "S229",
-          "note": "Alive in Russia/Poland on Oct. 26, 1920; born before 1880 (>146 years ago), deceased. Exact death date, place, and WWII/Holocaust survival status remain open leads."
+          "date": "1941",
+          "place": "Kopyczyńce, Galicia (modern Ternopil Oblast, Ukraine)",
+          "status": "candidate",
+          "source": "S565",
+          "cause": "holocaust",
+          "note": "Candidate Shoah victim (HYP-163 / HYP-166, pending HaKohen proof vs. S345): documented survival bound aft 1920-10-26 per S229 (alive in Russia/Poland on Oct. 26, 1920), and candidate murder in the Holocaust in Kopyczyńce in 1941 (Field 11 '〃 / 1941 / 〃') per original June 28, 1957 Yad Vashem Page of Testimony #585,530 (Item 703615, S565, full_read), filed in Ramat Gan by surviving daughter Klara Stein naming carpenter Avraham Glazer (b. 1877, parents Yaakov & Feiga, 5 children, wife Bila - Vaserman died before the war)."
         }
       ]
     },
@@ -10562,11 +10706,19 @@
         "Bella Glaser",
         "Bella Glazer",
         "Bella Glacew",
-        "Bella Glacen"
+        "Bella Glacen",
+        "Beila Wasserman",
+        "Bila Vaserman",
+        "בילה וסרמן"
       ],
-      "summary": "Generation 4 maternal great-great-grandmother of Benjamin McIlwain; biological mother of Yetta ('Yedy') Wasserman (b. July 13, 1896, Russia/Poland) and wife of carpenter Abraham Wasserman. Directly documented on Yetta Wasserman's sworn October 26, 1920 Philadelphia County Orphans' Court Marriage License Application ('of Mother: Bella', Occupation 'Home', Birthplace 'Russia', Residence 'Russia' — confirming she was still living in Russia/Poland in October 1920). Honest paleographic note on Maiden Name of Mother: 400 DPI stroke-by-stroke comparison against the clerk's hand yields 'Glacer' as the best reading (phonetic spelling of common Ashkenazi surname Glazer/Glaser; final '-er' mirrors 'Carpenter' two lines below), while alternative readings 'Glaser', 'Glacew', or 'Glacen' remain possible pending corroboration from Polish/Russian civil records or Yetta's naturalization/death records.",
+      "summary": "Generation 4 maternal great-great-grandmother of Benjamin McIlwain; biological mother of Yetta ('Yedy') Wasserman (b. June 25, 1893 Husiatyn per S233; July 13, 1896 on S229) and wife of carpenter Abraham Wasserman. Directly documented on Yetta Wasserman's sworn October 26, 1920 Philadelphia County Orphans' Court Marriage License Application ('of Mother: Bella', Occupation 'Home', Birthplace 'Russia', Residence 'Russia' — confirming she was still living in Russia/Poland in October 1920, S229). Honest paleographic note on Maiden Name of Mother: 400 DPI stroke-by-stroke comparison against the clerk's hand yields 'Glacer' as the best reading (phonetic spelling of common Ashkenazi surname Glazer/Glaser; final '-er' mirrors 'Carpenter' two lines below), while alternative readings 'Glaser', 'Glacew', or 'Glacen' remain possible. Candidate identification (HYP-163 / HYP-166, pending HaKohen proof vs. S345) with Beila Wasserman, reflecting Austrian Galician religious-only marriage surname reversal (children legally carried mother's surname Wasserman — 'recte Wasserman' / 'f. Glaser' — while using father's surname Glaser/Glazer, causing the 1920 U.S. clerk to attach Yetta's legal surname Wasserman to father Abraham and father's surname Glacer to mother Bella): recorded alive with Abraham Glaser in Kopyczyńce across 1929/1930/1936 marriage acts through Oct. 18, 1936 (S557–S559), and recorded verbatim as 'died before the war' ('בילה - וסרמן מת[ה] לפני המלחמה', placing her prewar death between 1936 and 1941) on daughter Klara Stein's June 28, 1957 Yad Vashem Page of Testimony #585,530 (Item 703615, S565).",
       "sources": [
-        "S229"
+        "S229",
+        "S557",
+        "S558",
+        "S559",
+        "S565",
+        "S567"
       ],
       "events": [
         {
@@ -10576,7 +10728,7 @@
           "status": "likely",
           "basis": "estimated",
           "source": "S229",
-          "note": "Birthplace 'Russia' directly recorded on daughter Yetta Wasserman's sworn Oct. 26, 1920 Philadelphia County Marriage License Application (SRC_FISH_PHILA_1920_APP). Pre-1882 birth bound estimated from Yetta's sworn July 13, 1896 DOB. Maiden Name of Mother best read 'Glacer' [uncertain: 'Glaser' / 'Glacew' / 'Glacen']."
+          "note": "Birthplace 'Russia' directly recorded on daughter Yetta Wasserman's sworn Oct. 26, 1920 Philadelphia County Marriage License Application (S229). Pre-1882 birth bound estimated from Yetta's sworn July 13, 1896 DOB. Maiden Name of Mother best read 'Glacer' [uncertain: 'Glaser' / 'Glacew' / 'Glacen']; candidate Galician surname reversal with Beila Wasserman tracked in HYP-163 / HYP-166."
         },
         {
           "type": "residence",
@@ -10584,15 +10736,23 @@
           "place": "Russian Empire",
           "status": "documented",
           "source": "S229",
-          "note": "Directly recorded as living in 'Russia' (Residence of Mother: 'Russia', Occupation: 'Home') on daughter Yetta Wasserman's sworn October 26, 1920 Philadelphia County Orphans' Court Marriage License Application (SRC_FISH_PHILA_1920_APP)."
+          "note": "Directly recorded as living in 'Russia' (Residence of Mother: 'Russia', Occupation: 'Home') on daughter Yetta Wasserman's sworn October 26, 1920 Philadelphia County Orphans' Court Marriage License Application (S229)."
+        },
+        {
+          "type": "residence",
+          "date": "1936-10-18",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "candidate",
+          "source": "S559",
+          "note": "Candidate identification (HYP-163 / HYP-166): recorded alive with husband Abraham Glaser in Kopyczyńce across three original AGAD Fond 300 Sygn. 4116 civil marriage acts — Jan. 29, 1929 p. 93 Akt #4 (S557), Jan. 8, 1930 p. 104 Akt #1 (S558), and Oct. 18, 1936 p. 146 Akt #13 (S559, 'Beili Wasserman i Abrahama Glasera w Kopyczyńcach zamieszkałych')."
         },
         {
           "type": "death",
-          "date": "aft 1920-10-26",
-          "status": "likely",
-          "basis": "indirect_records",
-          "source": "S229",
-          "note": "Alive in Russia/Poland on Oct. 26, 1920; born before 1882 (>144 years ago), deceased. Exact death date, place, and WWII/Holocaust survival status remain open leads."
+          "date": "bet 1936 and 1941",
+          "place": "Kopyczyńce, Galicia (modern Ternopil Oblast, Ukraine)",
+          "status": "candidate",
+          "source": "S565",
+          "note": "Candidate prewar death window (HYP-163 / HYP-166; NOT a Holocaust murder): documented alive on Oct. 26, 1920 (S229) and as Beila Wasserman in Kopyczyńce on Oct. 18, 1936 (S559), while Field 13 of husband Avraham Glazer's original June 28, 1957 Yad Vashem Page of Testimony #585,530 (Item 703615, S565, full_read, signed by daughter Klara Stein) states verbatim 'בילה - וסרמן מת[ה] לפני המלחמה' ('Bila - Vaserman died before the war')."
         }
       ]
     },
@@ -10783,7 +10943,7 @@
       ]
     },
     {
-      "id": "living_87",
+      "id": "living_86",
       "name": "Patricia McIlwain",
       "living": true,
       "sex": "F",
@@ -10832,7 +10992,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_114",
+      "id": "living_113",
       "name": "Teddy McIlwain",
       "living": true,
       "sex": "M",
@@ -10848,7 +11008,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_111",
+      "id": "living_110",
       "name": "Sue McIlwain",
       "living": true,
       "sex": "F",
@@ -10870,7 +11030,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_102",
+      "id": "living_101",
       "name": "Scarlet McIlwain",
       "living": true,
       "sex": "U",
@@ -10881,7 +11041,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_116",
+      "id": "living_115",
       "name": "Tracey McIlwain",
       "living": true,
       "sex": "U",
@@ -11171,7 +11331,7 @@
       ]
     },
     {
-      "id": "living_104",
+      "id": "living_103",
       "name": "Sharon Uptegraft",
       "living": true,
       "sex": "F",
@@ -11577,7 +11737,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_113",
+      "id": "living_112",
       "name": "Taylor Deaton",
       "living": true,
       "sex": "M",
@@ -11599,7 +11759,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_117",
+      "id": "living_116",
       "name": "Tucker Deaton",
       "living": true,
       "sex": "M",
@@ -11717,7 +11877,7 @@
       ]
     },
     {
-      "id": "living_95",
+      "id": "living_94",
       "name": "Richard McGlamery",
       "living": true,
       "sex": "M",
@@ -11739,7 +11899,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_96",
+      "id": "living_95",
       "name": "Robert Harper",
       "living": true,
       "sex": "M",
@@ -11772,7 +11932,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_88",
+      "id": "living_87",
       "name": "Patricia",
       "living": true,
       "sex": "F",
@@ -11860,7 +12020,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_118",
+      "id": "living_117",
       "name": "Living",
       "living": true,
       "sex": "F",
@@ -11937,7 +12097,7 @@
       ]
     },
     {
-      "id": "living_89",
+      "id": "living_88",
       "name": "Paul McGlamery",
       "living": true,
       "sex": "M",
@@ -11948,7 +12108,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_94",
+      "id": "living_93",
       "name": "Rebecca",
       "living": true,
       "sex": "F",
@@ -11959,7 +12119,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_108",
+      "id": "living_107",
       "name": "Steve McGlamery",
       "living": true,
       "sex": "M",
@@ -12003,7 +12163,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_92",
+      "id": "living_91",
       "name": "Rachel McGlamery",
       "living": true,
       "sex": "F",
@@ -12025,7 +12185,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_105",
+      "id": "living_104",
       "name": "Shawn McGlamery",
       "living": true,
       "sex": "M",
@@ -12036,7 +12196,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_85",
+      "id": "living_84",
       "name": "Norman Kersh",
       "living": true,
       "sex": "M",
@@ -12052,7 +12212,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_107",
+      "id": "living_106",
       "name": "Stefanie Kersh",
       "living": true,
       "sex": "F",
@@ -12063,7 +12223,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_93",
+      "id": "living_92",
       "name": "Ralph",
       "living": true,
       "sex": "M",
@@ -12233,7 +12393,7 @@
       ]
     },
     {
-      "id": "living_101",
+      "id": "living_100",
       "name": "Sarah Ziegler",
       "living": true,
       "sex": "F",
@@ -12244,7 +12404,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_119",
+      "id": "living_118",
       "name": "William Ziegler",
       "living": true,
       "sex": "M",
@@ -12255,7 +12415,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_86",
+      "id": "living_85",
       "name": "Oliver",
       "living": true,
       "sex": "M",
@@ -12277,7 +12437,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_90",
+      "id": "living_89",
       "name": "Peter Kohn",
       "living": true,
       "sex": "M",
@@ -12310,7 +12470,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_115",
+      "id": "living_114",
       "name": "Tomoko",
       "living": true,
       "sex": "F",
@@ -12483,7 +12643,7 @@
       ]
     },
     {
-      "id": "living_103",
+      "id": "living_102",
       "name": "Seth Faulk",
       "living": true,
       "sex": "M",
@@ -12753,22 +12913,26 @@
     },
     {
       "id": "annaLieber1883",
-      "name": "Anna [Unknown] Lieber",
+      "name": "Anna (Ames) Lieber",
       "sex": "F",
       "living": false,
       "branch": "fishman",
       "aliases": [
         "Annie Lieber",
-        "Mrs. Annie Lieber"
+        "Mrs. Annie Lieber",
+        "Anna [Unknown] Lieber",
+        "Ann Ames",
+        "Anna Ames"
       ],
-      "summary": "Mother of Bernard A. 'Ben' Lieber (1919-2006) and Jonas Hyman Lieber (1904-1969) and wife of Israel ('Isie') Lieber (1878-1943). Born abt 1883 in Galicia, Austria-Hungary (age 37 on Jan. 6, 1920 Census SRC_W8LE_1920_ED381_SH5A; b. 1883 on GGG SDNY Petition #427297 S411; d. June 28, 1955 age 70 on Montefiore DB S410). Immigrated to New York in 1904 with husband Israel; resided at 91 Willett Street, Manhattan (1920) and 108-10 East 4th Street, Manhattan (April 1942, contact on Israel's WWII Draft S408; relocated before April 1950 per Manhattan ED 31-539). Filed SDNY Petition #427297 on Feb. 1, 1943 (S411); died June 28, 1955 and buried in the Lutowisker Y.M.B.S. plot at Montefiore Cemetery, Springfield Gardens, Queens (S410). Maiden surname awaits Bronx 1942 Marriage #12638 / Richmond 1926 Marriage #2 / SDNY Petition #427297.",
+      "summary": "Mother of Bernard A. 'Ben' Lieber (1919-2006) and Jonas Hyman Lieber (1904-1969) and wife of Israel ('Isie') Lieber (1878-1943). Born abt 1883 in Galicia, Austria-Hungary (age 37 on Jan. 6, 1920 Census S428; b. 1883 on GGG SDNY Petition #427297 S411; d. June 28, 1955 age 70 on Montefiore DB S410). Immigrated to New York in 1904 with husband Israel; resided at 91 Willett Street, Manhattan (1920, S428) and 108-10 East 4th Street, Manhattan (April 1942, contact on Israel's WWII Draft S408; relocated before April 1950 per Manhattan ED 31-539). Filed SDNY Petition #427297 on Feb. 1, 1943 (S411); died June 28, 1955 and buried in the Lutowisker Y.M.B.S. plot at Montefiore Cemetery, Springfield Gardens, Queens (S410). Maiden surname 'Ames' independently converges across son Nathan Lieber's Social Security NUMIDENT (S592, 'Mother: Anna Ames', HYP-171) and cousin David Kersh's Dec. 29, 2026 family-memory email (SRC_W16DK_EMAIL_20261229, \"Ben's mother was Ann Ames\"), which also recalls her candidate mother as \"Esther or some variation of that\" (estherUnknownAmes, strictly Gen+2 capped with nothing above Esther); primary original scan confirmation awaits SDNY Petition #427297 (S411) or Bronx 1942 Marriage #12638 (or Richmond 1926 Marriage #2).",
       "sources": [
         "S428",
         "S429",
         "S408",
         "S410",
         "S411",
-        "S475"
+        "S475",
+        "S699"
       ],
       "events": [
         {
@@ -13164,9 +13328,9 @@
     },
     {
       "id": "living_29",
-      "name": "Danie Hirsch",
+      "name": "Daniel Hirsch",
       "living": true,
-      "sex": "U",
+      "sex": "M",
       "branch": "fishman",
       "aliases": [],
       "events": [],
@@ -13185,7 +13349,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_106",
+      "id": "living_105",
       "name": "Sid Lieber",
       "living": true,
       "sex": "M",
@@ -13196,7 +13360,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_112",
+      "id": "living_111",
       "name": "Suzanne Myers",
       "living": true,
       "sex": "F",
@@ -13207,7 +13371,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_110",
+      "id": "living_109",
       "name": "Steven Lieber",
       "living": true,
       "sex": "M",
@@ -13230,9 +13394,9 @@
     },
     {
       "id": "living_26",
-      "name": "Corie Myers",
+      "name": "Carie Myers",
       "living": true,
-      "sex": "U",
+      "sex": "F",
       "branch": "fishman",
       "aliases": [],
       "events": [],
@@ -13251,7 +13415,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_100",
+      "id": "living_99",
       "name": "Sammy Hochman",
       "living": true,
       "sex": "U",
@@ -13295,7 +13459,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_109",
+      "id": "living_108",
       "name": "Steven Lieber",
       "living": true,
       "sex": "M",
@@ -13339,7 +13503,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_97",
+      "id": "living_96",
       "name": "Roy Lieber",
       "living": true,
       "sex": "M",
@@ -13364,6 +13528,589 @@
       ],
       "sources": [],
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "yaakovGlazer",
+      "name": "Yaakov Glazer",
+      "sex": "M",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "יעקב גלצר",
+        "Jacob Glazer"
+      ],
+      "summary": "Candidate Generation 5 paternal ancestor in the Husiatyn/Kopyczyńce Glazer–Wasserman cluster (HYP-163 / HYP-166, pending HaKohen proof vs. S345). Documented husband of Feiga ('פיגה') and father of Sima Glazer Goldring (b. 1872 Kopyczyńce, S568) and carpenter Avraham Glazer (b. 1877, S565) per two original June 28, 1957 handwritten Hebrew Yad Vashem Pages of Testimony (#585,530 Item 703615 & #585,532 Item 708007) signed in Ramat Gan by granddaughter/niece Klara Stein (Keile Wasserman f. Glaser), both naming Father 'יעקב' (Yaakov). Exact birth and death dates remain unrecorded; pre-1854 birth bound estimated from daughter Sima's 1872 birth.",
+      "sources": [
+        "S565",
+        "S568"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "bef 1854",
+          "place": "Galicia, Austrian Empire (modern Ukraine)",
+          "status": "likely",
+          "basis": "estimated",
+          "source": "S568",
+          "note": "Pre-1854 birth bound estimated from daughter Sima Glazer Goldring's documented 1872 birth in Kopyczyńce (S568, Yad Vashem PoT #585,532 Item 708007, Field 3 Father 'יעקב'; independently corroborated by son Avraham Glazer's PoT #585,530 Item 703615, S565)."
+        }
+      ]
+    },
+    {
+      "id": "feigaUnknownGlazer",
+      "name": "Feiga (___) Glazer",
+      "sex": "F",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "פיגה גלצר",
+        "Feiga Glazer"
+      ],
+      "summary": "Candidate Generation 5 paternal ancestor in the Husiatyn/Kopyczyńce Glazer–Wasserman cluster (HYP-163 / HYP-166, pending HaKohen proof vs. S345). Documented wife of Yaakov Glazer ('יעקב') and mother of Sima Glazer Goldring (b. 1872 Kopyczyńce, S568) and carpenter Avraham Glazer (b. 1877, S565) per two original June 28, 1957 handwritten Hebrew Yad Vashem Pages of Testimony (#585,530 Item 703615 & #585,532 Item 708007) signed in Ramat Gan by granddaughter/niece Klara Stein (Keile Wasserman f. Glaser), both naming Mother 'פיגה' (Feiga). Maiden surname and exact vital dates remain unrecorded; pre-1856 birth bound estimated from daughter Sima's 1872 birth.",
+      "sources": [
+        "S565",
+        "S568"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "bef 1856",
+          "place": "Galicia, Austrian Empire (modern Ukraine)",
+          "status": "likely",
+          "basis": "estimated",
+          "source": "S568",
+          "note": "Pre-1856 birth bound estimated from daughter Sima Glazer Goldring's documented 1872 birth in Kopyczyńce (S568, Yad Vashem PoT #585,532 Item 708007, Field 4 Mother 'פיגה'; independently corroborated by son Avraham Glazer's PoT #585,530 Item 703615, S565)."
+        }
+      ]
+    },
+    {
+      "id": "simaGlazerGoldring1872",
+      "name": "Sima Glazer Goldring",
+      "sex": "F",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "Sima Goldring",
+        "סימה גולדרינג",
+        "סימה גלצר"
+      ],
+      "summary": "Candidate Generation 4 great-aunt (HYP-163 / HYP-166); documented older sister of carpenter Avraham Glazer (sharing parents Yaakov ['יעקב'] & Feiga ['פיגה'] Glazer per S565 & S568). Directly documented on original June 28, 1957 handwritten Hebrew Yad Vashem Page of Testimony #585,532 (Item 708007, S568, full_read, batch '26/ב', signed in Ramat Gan by niece Klara Stein ['אחיינית']): born 1872 in Kopyczyńce ('קופוצינצה פולין / Kopucince'), housewife ('עקרת-בית'), Polish citizenship, wife of Moshe Goldring ('משה מת לפני המלחמה' — died before the war), murdered in Kopyczyńce in 1941 ('〃 1941 〃'). Field 12 records verbatim 'מספר הילדים 1 באמריקה' ('1 [child] in America') with Field 14 (perished children) completely blank — proving one surviving child in America and directly refuting Yad Vashem's erroneous ghost-child record Item 8863824 ('Beurika Goldring', a data-entry misreading of Hebrew 'באמריקה' = 'in America').",
+      "sources": [
+        "S568"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1872",
+          "place": "Kopyczyńce, Galicia, Austria-Hungary",
+          "status": "documented",
+          "source": "S568",
+          "note": "Directly documented on original June 28, 1957 Yad Vashem Page of Testimony #585,532 (Item 708007, S568, full_read): Field 1-2 'גולדרינג סימה / Goldring Sima', Field 3 Father 'יעקב' (Yaakov), Field 4 Mother 'פיגה' (Feiga), Field 5 Birth Year '1872', Field 6 Birthplace 'קופוצינצה פולין / Kopucince', Field 13 Maiden Name 'גלצר' (Glazer)."
+        },
+        {
+          "type": "death",
+          "date": "1941",
+          "place": "Kopyczyńce, Galicia (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S568",
+          "cause": "holocaust",
+          "note": "Murdered in the Holocaust in Kopyczyńce in 1941 (Field 11 '〃 1941 〃', Polish citizenship) per original June 28, 1957 Yad Vashem Page of Testimony #585,532 (Item 708007, S568, full_read) submitted by niece Klara Stein in Ramat Gan."
+        }
+      ]
+    },
+    {
+      "id": "mosheGoldring",
+      "name": "Moshe Goldring",
+      "sex": "M",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "משה גולדרינג"
+      ],
+      "summary": "Documented husband of Sima Glazer Goldring (b. 1872, Kopyczyńce) and candidate Generation 4 great-uncle by marriage (HYP-163 / HYP-166). Directly documented on Field 13 of Sima Goldring's original June 28, 1957 Yad Vashem Page of Testimony #585,532 (Item 708007, S568, full_read, signed by niece Klara Stein): verbatim 'משה מת לפני המלחמה' ('Moshe died before the war' — prewar death, not a Holocaust victim). Father of one surviving child in America ('מספר הילדים 1 באמריקה', Field 12).",
+      "sources": [
+        "S568"
+      ],
+      "events": [
+        {
+          "type": "death",
+          "date": "bef 1941",
+          "place": "Kopyczyńce, Galicia (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S568",
+          "note": "Field 13 of wife Sima Goldring's original June 28, 1957 Yad Vashem Page of Testimony #585,532 (Item 708007, S568, full_read) records verbatim 'משה מת לפני המלחמה' ('Moshe died before the war' — prewar death, not a Holocaust victim)."
+        }
+      ]
+    },
+    {
+      "id": "keileWassermanStein1894",
+      "name": "Keile (Klara) Wasserman Stein",
+      "sex": "F",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "Klara Stein",
+        "Keile Wasserman f. Glaser",
+        "קלרה שטיין",
+        "Keile Glaser"
+      ],
+      "summary": "Candidate Generation 3 sister of Yetta (Ita) Wasserman (HYP-163 / HYP-166, pending HaKohen proof vs. S345); documented daughter of Abraham Glaser and Beila Wasserman of Husiatyn and Kopyczyńce. Directly documented on AGAD Fond 300 Sygn. 4116, Scan 0107, ledger p. 104, Akt #1 (S558, full_read): 'Keile Wasserman f[alse] Glaser urodzona w Husiatynie zamieszkała w Kopyczyńcach córka Abrahama Glasera i Beily Waserman z Kopyczyniec', born verbatim '1894 / 21 marca' (March 21, 1894 — correcting JRI-Poland's index error '21-Jun-1894'; 269-day sibling spacing from Yetta's June 25, 1893 SDNY Petition DOB S233). Married Buczacz-born carpenter Chaim Stein on Jan. 8, 1930 in Kopyczyńce (S558, Rabbi Abraham Rosenberg). Survived the Holocaust and lived in Ramat Gan, Israel, where on June 28, 1957 ('28.6.57', batch '26/ב', recorder 'ר. גולדין') she submitted four handwritten Hebrew Yad Vashem Pages of Testimony (#585,530–#585,532 & Item 700440; S565–S568, signed 'שטיין קלרה' / 'Stein') commemorating her father Avraham Glazer, sister Gitel Glazer, aunt Sima Goldring, and sister-in-law Elka Glazer with three children (1957 historical street address omitted). Deceased after June 28, 1957 (born 1894, >132 years ago).",
+      "sources": [
+        "S558",
+        "S565",
+        "S566",
+        "S567",
+        "S568"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1894-03-21",
+          "place": "Husiatyn, Galicia, Austria-Hungary (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S558",
+          "note": "Directly read verbatim '1894 / 21 marca' (March 21, 1894) in Husiatyn on AGAD Fond 300 Sygn. 4116, Scan 0107, ledger p. 104, Akt #1 (S558, full_read), correcting the JRI-Poland index error '21-Jun-1894'. Sibling spacing from Yetta Wasserman's 1893-06-25 SDNY Petition DOB (S233) is 269 days (>= 240 days)."
+        },
+        {
+          "type": "marriage",
+          "date": "1930-01-08",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S558",
+          "note": "Married Buczacz-born carpenter Chaim Stein on '1930 / 8 stycznia' (Jan. 8, 1930) in Kopyczyńce before Rabbi Abraham Rosenberg (witnesses Bension Grossberg & Chaim Katz), AGAD Fond 300 Sygn. 4116, Scan 0107, ledger p. 104, Akt #1 (S558, full_read)."
+        },
+        {
+          "type": "residence",
+          "date": "1957-06-28",
+          "place": "Ramat Gan, Israel",
+          "status": "documented",
+          "source": "S565",
+          "note": "Holocaust survivor residing in Ramat Gan ('ר\"ג'), Israel on June 28, 1957 ('28.6.57'), when she signed four handwritten Yad Vashem Pages of Testimony (S565–S568; batch '26/ב', recorder 'ר. גולדין'). Historical street address omitted."
+        },
+        {
+          "type": "death",
+          "date": "aft 1957-06-28",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S565",
+          "note": "Alive in Ramat Gan, Israel on June 28, 1957 (S565–S568); born March 21, 1894 (S558, >132 years ago), deceased. Exact death date and burial in Israel remain open."
+        }
+      ]
+    },
+    {
+      "id": "chaimStein1903",
+      "name": "Chaim Stein",
+      "sex": "M",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "Khaim Pik Shtein",
+        "חיים שטיין",
+        "Chaim Pick"
+      ],
+      "summary": "Documented husband of Keile (Klara) Wasserman Stein and candidate Generation 3 brother-in-law of Yetta (Ita) Wasserman (HYP-163 / HYP-166). Directly documented on AGAD Fond 300 Sygn. 4116, Scan 0107, ledger p. 104, Akt #1 (S558, full_read): 'Chaim Stein urodzony w Buczaczu zamieszkały w Kopyczyńcach stolarz [carpenter], syn Nuchima Picka i Perli Stein z Buczacza', born '1903 / 28 listopada' (Nov. 28, 1903, Buczacz; father furrier Nuchim Pick died Oct. 30, 1920 in Buczacz, age 69, S605). Married Keile Wasserman f. Glaser on Jan. 8, 1930 in Kopyczyńce (S558), sharing the exact carpentry ('stolarz') trade of Abraham Glaser, Jakób Glaser, and Moses Zallel Wasserman. Survived the Holocaust and lived with Klara in Ramat Gan, Israel, where on the exact same June 28, 1957 sitting ('28.6.57', batch '26/ב', circled '5' immediately consecutive with Klara's circled '4', recorder 'ר. גולדין') he signed Yad Vashem Pages of Testimony #588,281–#588,284 (S617, S650, S618, S651) for his Buczacz Pick/Braner relatives (Perel Pik nee Shtein, half-brother Jona Pik, sister-in-law Chance Pik, and half-sister Henia Braner nee Pik; Buczacz affinal relatives remain documented in sources.json and hypotheses.json rather than family/tree.json; 1957 historical street address omitted). Deceased after June 28, 1957 (born 1903, >122 years ago).",
+      "sources": [
+        "S558",
+        "S605",
+        "S617",
+        "S618",
+        "S650",
+        "S651"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1903-11-28",
+          "place": "Buczacz, Galicia, Austria-Hungary (modern Buchach, Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S558",
+          "note": "Directly documented verbatim '1903 / 28 listopada' (Nov. 28, 1903) in Buczacz ('urodzony w Buczaczu', son of Nuchim Pick & Perla Stein of Buczacz; father's 1920 Buczacz death in S605) on AGAD Fond 300 Sygn. 4116, Scan 0107, ledger p. 104, Akt #1 (S558, full_read)."
+        },
+        {
+          "type": "occupation",
+          "date": "1930-01-08",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S558",
+          "note": "Directly documented as 'stolarz' (carpenter) residing in Kopyczyńce on AGAD Fond 300 Sygn. 4116, Scan 0107, ledger p. 104, Akt #1 (S558, full_read)."
+        },
+        {
+          "type": "marriage",
+          "date": "1930-01-08",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S558",
+          "note": "Married Keile Wasserman f[alse] Glaser on '1930 / 8 stycznia' (Jan. 8, 1930) in Kopyczyńce before Rabbi Abraham Rosenberg (AGAD Fond 300 Sygn. 4116, Scan 0107, ledger p. 104, Akt #1, S558, full_read)."
+        },
+        {
+          "type": "residence",
+          "date": "1957-06-28",
+          "place": "Ramat Gan, Israel",
+          "status": "documented",
+          "source": "S617",
+          "note": "Holocaust survivor residing in Ramat Gan ('ר\"ג'), Israel on June 28, 1957 ('28.6.57'), when he filed Yad Vashem Pages of Testimony #588,281–#588,284 (S617, S650, S618, S651; batch '26/ב', recorder 'ר. גולדין') in a joint sitting with wife Klara Stein. Historical street address omitted."
+        },
+        {
+          "type": "death",
+          "date": "aft 1957-06-28",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S617",
+          "note": "Alive in Ramat Gan, Israel on June 28, 1957 (S617–S618, S650–S651); born Nov. 28, 1903 (S558, >122 years ago), deceased. Exact death date and burial in Israel remain open."
+        }
+      ]
+    },
+    {
+      "id": "jakobGlaserWasserman1901",
+      "name": "Jakób Glaser recte Wasserman",
+      "sex": "M",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "Yaakov Glazer",
+        "Jacob Glaser",
+        "Jakób Wasserman",
+        "יעקב גלצר"
+      ],
+      "summary": "Candidate Generation 3 brother of Yetta (Ita) Wasserman (HYP-163 / HYP-166, pending HaKohen proof vs. S345); documented son of Abraham Glaser and Beila Wasserman of Husiatyn and Kopyczyńce. Directly documented on AGAD Fond 300 Sygn. 4116, Scan 0096, ledger p. 93, Akt #4 (S557, full_read; corroborated in Gesher Galicia AGD #198:108, S573): 'Jakób Glaser recte Wasserman urodzony w Husiatynie i zamieszkały w Kopyczyńcach stolarz [carpenter], syn Abrahama Glasera i Beily Waserman w Kopyczyńcach', born '1901 / 19 sierpnia' (Aug. 19, 1901, Husiatyn). Married Elka Polońska (b. Oct. 6, 1902, Odessa) on Jan. 29, 1929 in Kopyczyńce (S557, Rabbi Abraham Rosenberg), and appeared as Witness #2 ('Jakób Glaser') on Kopyczyńce marriage Akt #14 on Oct. 19, 1936 (S559, p. 146, immediately after brother Moses Zallel Wasserman's Akt #13). Although his wife Elka and three young children (Rozia, Chava, Berl) were murdered at Auschwitz in 1941, Field 13 of sister Klara Stein's June 28, 1957 Yad Vashem Page of Testimony #585,531 (Item 730872, S566, full_read) states verbatim 'יעקב [בארץ struck out] באמריקה' ('Yaakov — in America'), proving he survived the Holocaust and relocated to the United States by June 28, 1957. Deceased after June 28, 1957 (born 1901, >124 years ago); locating his U.S. immigration, NUMIDENT, and headstone records is a decisive discriminating test for HYP-166.",
+      "sources": [
+        "S557",
+        "S559",
+        "S566",
+        "S573"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1901-08-19",
+          "place": "Husiatyn, Galicia, Austria-Hungary (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S557",
+          "note": "Directly documented verbatim '1901 / 19 sierpnia' (Aug. 19, 1901) in Husiatyn ('urodzony w Husiatynie') on AGAD Fond 300 Sygn. 4116, Scan 0096, ledger p. 93, Akt #4 (S557, full_read; corroborated by AGD #198:108, S573)."
+        },
+        {
+          "type": "occupation",
+          "date": "1929-01-29",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S557",
+          "note": "Directly documented as 'stolarz' (carpenter) residing in Kopyczyńce on AGAD Fond 300 Sygn. 4116, Scan 0096, ledger p. 93, Akt #4 (S557, full_read). Also served as Witness #2 ('Jakób Glaser') on Kopyczyńce Akt #14 on Oct. 19, 1936 (S559)."
+        },
+        {
+          "type": "marriage",
+          "date": "1929-01-29",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S557",
+          "note": "Married Elka Polońska (b. Oct. 6, 1902, Odessa) on '1929 / 29 stycznia' (Jan. 29, 1929) in Kopyczyńce before Rabbi Abraham Rosenberg (witnesses Bension Grossberg & Chaim Katz), AGAD Fond 300 Sygn. 4116, Scan 0096, ledger p. 93, Akt #4 (S557, full_read; corroborated by S566 & AGD #198:108, S573)."
+        },
+        {
+          "type": "residence",
+          "date": "1957-06-28",
+          "place": "United States",
+          "status": "documented",
+          "source": "S566",
+          "note": "Holocaust survivor in the United States by June 28, 1957: Field 13 of wife Elka Glazer's original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Item 730872, S566, full_read, signed by sister Klara Stein) states verbatim 'יעקב [בארץ struck out] באמריקה' ('Yaakov — in America')."
+        },
+        {
+          "type": "death",
+          "date": "aft 1957-06-28",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S566",
+          "note": "Alive in the United States on June 28, 1957 (S566); born Aug. 19, 1901 (S557, >124 years ago), deceased. Exact U.S. death date and burial remain open research targets under HYP-166."
+        }
+      ]
+    },
+    {
+      "id": "elkaPolonskaGlazer1902",
+      "name": "Elka Polońska Glazer",
+      "sex": "F",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "Elka Glazer",
+        "Elka Pilanski",
+        "אלקה גלצר",
+        "אלקה פילנסקי"
+      ],
+      "summary": "Verified wife of Jakób Glaser recte Wasserman and candidate Generation 3 sister-in-law of Yetta (Ita) Wasserman (HYP-163 / HYP-166). Directly documented on AGAD Fond 300 Sygn. 4116, Scan 0096, ledger p. 93, Akt #4 (S557, full_read): 'Elka Polońska urodzona w Odessie i zamieszkała w Kopyczyńcach córka Gerschona i Lei Poloński z Odessy', born '1902 / 6 października' (Oct. 6, 1902, Odessa, Kherson Governorate, Russian Empire; note later 1957 testimony recollection '1912' on S566). Married carpenter Jakób Glaser recte Wasserman on Jan. 29, 1929 in Kopyczyńce (S557). Housewife ('עקרת-בית') and mother of three young children — Rozia (age 10), Chava (age 8), and Berl (age 6) — all murdered with her at Auschwitz in 1941 ('אושביץ 1941 Aushvitz') per sister-in-law Klara Stein's original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Item 730872, S566, full_read, maiden name 'פילנסקי', parents 'גרשון' & 'לאה').",
+      "sources": [
+        "S557",
+        "S566"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1902-10-06",
+          "place": "Odessa, Kherson Governorate, Russian Empire",
+          "status": "documented",
+          "source": "S557",
+          "note": "Directly documented verbatim '1902 / 6 października' (Oct. 6, 1902) in Odessa ('urodzona w Odessie', daughter of Gerschon & Lea Poloński of Odessa; remarks cite 'Metryki urodzenia narzeczonych') on AGAD Fond 300 Sygn. 4116, Scan 0096, ledger p. 93, Akt #4 (S557, full_read). Note later 1957 recollection '1912' on Yad Vashem PoT #585,531 (S566)."
+        },
+        {
+          "type": "marriage",
+          "date": "1929-01-29",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S557",
+          "note": "Married Jakób Glaser recte Wasserman on '1929 / 29 stycznia' (Jan. 29, 1929) in Kopyczyńce before Rabbi Abraham Rosenberg (AGAD Fond 300 Sygn. 4116, Scan 0096, ledger p. 93, Akt #4, S557, full_read; corroborated by S566 PoT #585,531)."
+        },
+        {
+          "type": "death",
+          "date": "1941",
+          "place": "Auschwitz (Oświęcim), Occupied Poland",
+          "status": "documented",
+          "source": "S566",
+          "cause": "holocaust",
+          "note": "Murdered in the Holocaust at Auschwitz in 1941 (Field 11 verbatim 'אושביץ 1941 Aushvitz') alongside her three children Rozia (10), Chava (8), and Berl (6) per original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Item 730872, S566, full_read) submitted by sister-in-law Klara Stein."
+        }
+      ]
+    },
+    {
+      "id": "mosesZallelWasserman1904",
+      "name": "Moses Zallel Wasserman",
+      "sex": "M",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "Moses Zalel Wasserman",
+        "Moshe Zallel Glaser"
+      ],
+      "summary": "Candidate Generation 3 brother of Yetta (Ita) Wasserman (HYP-163 / HYP-166, pending HaKohen proof vs. S345); documented son of Abraham Glaser and Beila Wasserman of Husiatyn and Kopyczyńce. Directly documented on AGAD Fond 300 Sygn. 4116, Scan 0149, ledger p. 146, Akt #13 (S559, full_read; corroborated by Gesher Galicia AGD #198:395, S573): 'Moses Zallel Wasserman urodzony w Husiatynie zamieszkały w Kopyczyńcach stolarz [carpenter], syn Beili Wasserman i Abrahama Glasera w Kopyczyńcach zamieszkałych', born '1904 / 19 kwietnia' (Apr. 19, 1904, Husiatyn). Married Doba Altschüler (b. July 1, 1904, Kopyczyńce) on Oct. 18, 1936 in Kopyczyńce (S559, Rabbi Abraham Rosenberg), sharing the exact carpentry ('stolarz') trade of his father Abraham and brother Jakób. WWII/Holocaust fate remains open — no Yad Vashem Page of Testimony has been located for him to date (not marked as a Holocaust victim). Deceased after Oct. 18, 1936 (born 1904, >121 years ago).",
+      "sources": [
+        "S559",
+        "S573"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1904-04-19",
+          "place": "Husiatyn, Galicia, Austria-Hungary (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S559",
+          "note": "Directly documented verbatim '1904 / 19 kwietnia' (Apr. 19, 1904) in Husiatyn ('urodzony w Husiatynie') on AGAD Fond 300 Sygn. 4116, Scan 0149, ledger p. 146, Akt #13 (S559, full_read; corroborated by AGD #198:395, S573)."
+        },
+        {
+          "type": "occupation",
+          "date": "1936-10-18",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S559",
+          "note": "Directly documented as 'stolarz' (carpenter) residing in Kopyczyńce on AGAD Fond 300 Sygn. 4116, Scan 0149, ledger p. 146, Akt #13 (S559, full_read)."
+        },
+        {
+          "type": "marriage",
+          "date": "1936-10-18",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S559",
+          "note": "Married Doba Altschüler on '1936 / 18 października' (Oct. 18, 1936) in Kopyczyńce before Rabbi Abraham Rosenberg (witnesses Bension Grossberg & Josef Glücksman), AGAD Fond 300 Sygn. 4116, Scan 0149, ledger p. 146, Akt #13 (S559, full_read; corroborated by AGD #198:395, S573)."
+        },
+        {
+          "type": "death",
+          "date": "aft 1936-10-18",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S559",
+          "note": "Alive in Kopyczyńce at his marriage on Oct. 18, 1936 (S559); born Apr. 19, 1904 (>121 years ago), deceased. WWII fate remains open; no Yad Vashem Page of Testimony has been found to date."
+        }
+      ]
+    },
+    {
+      "id": "dobaAltschulerWasserman1904",
+      "name": "Doba Altschüler Wasserman",
+      "sex": "F",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "Doba Altschuler",
+        "Doba Wasserman"
+      ],
+      "summary": "Documented wife of Moses Zallel Wasserman and candidate Generation 3 sister-in-law of Yetta (Ita) Wasserman (HYP-163 / HYP-166). Directly documented on AGAD Fond 300 Sygn. 4116, Scan 0149, ledger p. 146, Akt #13 (S559, full_read): 'Doba Altschüler urodzona i zamieszkała w Kopyczyńcach, córka Lei Altschüler z Kopyczyniec', born '1904 / 1 lipca' (July 1, 1904, Kopyczyńce; birth register cited 'T. V str. 152 lp. 74'). Married carpenter Moses Zallel Wasserman on Oct. 18, 1936 in Kopyczyńce (S559). WWII fate remains open (not marked as a Holocaust victim). Deceased after Oct. 18, 1936 (born 1904, >121 years ago).",
+      "sources": [
+        "S559"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1904-07-01",
+          "place": "Kopyczyńce, Galicia, Austria-Hungary (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S559",
+          "note": "Directly documented verbatim '1904 / 1 lipca' (July 1, 1904) in Kopyczyńce ('urodzona i zamieszkała w Kopyczyńcach, córka Lei Altschüler z Kopyczyniec'; remarks cite 'metr. urodzenia T. V str. 152 lp. 74') on AGAD Fond 300 Sygn. 4116, Scan 0149, ledger p. 146, Akt #13 (S559, full_read)."
+        },
+        {
+          "type": "marriage",
+          "date": "1936-10-18",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S559",
+          "note": "Married Moses Zallel Wasserman on '1936 / 18 października' (Oct. 18, 1936) in Kopyczyńce before Rabbi Abraham Rosenberg (AGAD Fond 300 Sygn. 4116, Scan 0149, ledger p. 146, Akt #13, S559, full_read)."
+        },
+        {
+          "type": "death",
+          "date": "aft 1936-10-18",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S559",
+          "note": "Alive in Kopyczyńce at her marriage on Oct. 18, 1936 (S559); born July 1, 1904 (>121 years ago), deceased. WWII fate remains open."
+        }
+      ]
+    },
+    {
+      "id": "gitelGlazer1917",
+      "name": "Gitel Glazer",
+      "sex": "F",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "גיטל גלצר"
+      ],
+      "summary": "Candidate Generation 3 youngest sister of Yetta (Ita) Wasserman (HYP-163 / HYP-166, pending HaKohen proof vs. S345); documented youngest child of Avraham Glazer and Beila (Bila) Wasserman (dating the family's Husiatyn to Kopyczyńce move to between 1904 [S559] and 1917). Directly documented on original June 28, 1957 handwritten Hebrew Yad Vashem Page of Testimony (Item 700440, S567, full_read, batch '26/ב', signed in Ramat Gan by sister Klara Stein ['אחות'], recorder 'ר. גולדין'): 'גלצר גיטל / Glazer Gitel', Father 'אברהם' (Avraham), Mother 'בילה' (Bila), born 1917 in Kopyczyńce ('קופוצינצה פולין / Kopucince'), Polish citizenship, unmarried ('רווק'), murdered at Auschwitz in 1941 ('אושביץ 1941 Aushvitz').",
+      "sources": [
+        "S567"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1917",
+          "place": "Kopyczyńce, Galicia, Austria-Hungary (modern Ternopil Oblast, Ukraine)",
+          "status": "documented",
+          "source": "S567",
+          "note": "Directly documented on original June 28, 1957 Yad Vashem Page of Testimony (Item 700440, S567, full_read): Field 1-2 'גלצר גיטל / Glazer Gitel', Field 3 Father 'אברהם', Field 4 Mother 'בילה', Field 5 Birth Year '1917', Field 6 Birthplace 'קופוצינצה פולין / Kopucince' (dating the family's relocation from Husiatyn to Kopyczyńce to between 1904 and 1917)."
+        },
+        {
+          "type": "death",
+          "date": "1941",
+          "place": "Auschwitz (Oświęcim), Occupied Poland",
+          "status": "documented",
+          "source": "S567",
+          "cause": "holocaust",
+          "note": "Unmarried ('רווק'); murdered in the Holocaust at Auschwitz in 1941 (Field 11 verbatim 'אושביץ 1941 Aushvitz') per original June 28, 1957 Yad Vashem Page of Testimony (Item 700440, S567, full_read) submitted by sister Klara Stein in Ramat Gan."
+        }
+      ]
+    },
+    {
+      "id": "roziaGlazer1931",
+      "name": "Rozia Glazer",
+      "sex": "F",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "ריזיה גלצר",
+        "Rizia Glazer"
+      ],
+      "summary": "Candidate Generation 2 niece of Yetta (Ita) Wasserman (HYP-163 / HYP-166); documented eldest child of Jakób Glaser recte Wasserman and Elka Polońska Glazer of Kopyczyńce. Directly documented in Field 14 (perished children under 18) of mother Elka Glazer's original June 28, 1957 handwritten Hebrew Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841021, S566, full_read, signed by aunt Klara Stein): 'ריזיה' (Rozia), age '10' (estimated birth abt 1931), murdered at Auschwitz in 1941 ('אושביץ 1941').",
+      "sources": [
+        "S566"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "abt 1931",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "likely",
+          "basis": "estimated",
+          "source": "S566",
+          "note": "Estimated from age '10' at murder in 1941 recorded in Field 14 ('ריזיה', age '10') of mother Elka Glazer's original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841021, S566, full_read)."
+        },
+        {
+          "type": "death",
+          "date": "1941",
+          "place": "Auschwitz (Oświęcim), Occupied Poland",
+          "status": "documented",
+          "source": "S566",
+          "cause": "holocaust",
+          "note": "Murdered in the Holocaust at Auschwitz in 1941 at age 10 (Field 14 verbatim 'ריזיה', '10', 'אושביץ 1941') alongside mother Elka and siblings Chava and Berl per original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841021, S566, full_read)."
+        }
+      ]
+    },
+    {
+      "id": "chavaGlazer1933",
+      "name": "Chava (Chaja / Chana) Glazer",
+      "sex": "F",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "חוה גלצר",
+        "Khaia Glazer",
+        "Chana Glasser false Waserman"
+      ],
+      "summary": "Candidate Generation 2 niece of Yetta (Ita) Wasserman (HYP-163 / HYP-166); documented daughter of Jakób Glaser recte Wasserman and Elka Polońska Glazer of Kopyczyńce. Directly documented in Field 14 (perished children under 18) of mother Elka Glazer's original June 28, 1957 handwritten Hebrew Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841022, S566, full_read, signed by aunt Klara Stein): written 'חוה' (Chava; indexed by Yad Vashem as 'Khaia'), age '8' (estimated birth abt 1933), murdered at Auschwitz in 1941 ('אושביץ 1941'). Compare Gesher Galicia All Galicia Database #99:1046 (S573, Przemyśl Fond 154/70/26, Kopyczyńce 1931 Birth p. 44 #45 'Chana GLASSER false WASERMAN', pending original Scan 023).",
+      "sources": [
+        "S566",
+        "S573"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "abt 1933",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "likely",
+          "basis": "estimated",
+          "source": "S566",
+          "note": "Estimated from age '8' at murder in 1941 recorded in Field 14 (written 'חוה' [Chava], indexed by Yad Vashem as 'Khaia', age '8') of mother Elka Glazer's original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841022, S566, full_read). Compare Gesher Galicia AGD #99:1046 (S573, Kopyczyńce 1931 Birth p. 44 #45 'Chana GLASSER false WASERMAN', pending original Scan 023)."
+        },
+        {
+          "type": "death",
+          "date": "1941",
+          "place": "Auschwitz (Oświęcim), Occupied Poland",
+          "status": "documented",
+          "source": "S566",
+          "cause": "holocaust",
+          "note": "Murdered in the Holocaust at Auschwitz in 1941 at age 8 (Field 14 'חוה', '8', 'אושביץ 1941') alongside mother Elka and siblings Rozia and Berl per original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841022, S566, full_read)."
+        }
+      ]
+    },
+    {
+      "id": "berlGlazer1935",
+      "name": "Berl Glazer",
+      "sex": "M",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "ברל גלצר"
+      ],
+      "summary": "Candidate Generation 2 nephew of Yetta (Ita) Wasserman (HYP-163 / HYP-166); documented youngest child and son of Jakób Glaser recte Wasserman and Elka Polońska Glazer of Kopyczyńce. Directly documented in Field 14 (perished children under 18) of mother Elka Glazer's original June 28, 1957 handwritten Hebrew Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841023, S566, full_read, signed by aunt Klara Stein): 'ברל' (Berl), age '6' (estimated birth abt 1935), murdered at Auschwitz in 1941 ('אושביץ 1941').",
+      "sources": [
+        "S566"
+      ],
+      "events": [
+        {
+          "type": "birth",
+          "date": "abt 1935",
+          "place": "Kopyczyńce, Tarnopol Voivodeship, Poland (modern Ternopil Oblast, Ukraine)",
+          "status": "likely",
+          "basis": "estimated",
+          "source": "S566",
+          "note": "Estimated from age '6' at murder in 1941 recorded in Field 14 ('ברל', age '6') of mother Elka Glazer's original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841023, S566, full_read)."
+        },
+        {
+          "type": "death",
+          "date": "1941",
+          "place": "Auschwitz (Oświęcim), Occupied Poland",
+          "status": "documented",
+          "source": "S566",
+          "cause": "holocaust",
+          "note": "Murdered in the Holocaust at Auschwitz in 1941 at age 6 (Field 14 verbatim 'ברל', '6', 'אושביץ 1941') alongside mother Elka and sisters Rozia and Chava per original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841023, S566, full_read)."
+        }
+      ]
+    },
+    {
+      "id": "estherUnknownAmes",
+      "name": "Esther (___) Ames",
+      "sex": "F",
+      "living": false,
+      "branch": "fishman",
+      "aliases": [
+        "Esther (___)"
+      ],
+      "summary": "Candidate mother of Anna (Ames) Lieber (annaLieber1883, b. abt 1883 Galicia, d. June 28, 1955 Queens, NY) per cousin David Kersh's Dec. 29, 2026 family-memory email (SRC_W16DK_EMAIL_20261229: \"Ben's mother was Ann Ames, her mother may have been Esther or some variation of that, Doesnt seem like anyone knows the next up gen beyond that.\"). Maiden surname unknown and no dates inferred. Staged strictly as candidate/family_memory within the Lieber Gen+2 upward cap (immediate mother of annaLieber1883 only; zero expansion above Esther).",
+      "sources": [
+        "S699"
+      ],
+      "events": []
     }
   ],
   "relationships": [
@@ -15365,7 +16112,7 @@
     {
       "type": "parent",
       "parent": "living_33",
-      "child": "living_99",
+      "child": "living_98",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -15378,7 +16125,7 @@
     {
       "type": "parent",
       "parent": "living_09",
-      "child": "living_99",
+      "child": "living_98",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -15483,7 +16230,7 @@
     {
       "type": "parent",
       "parent": "samuelFishman",
-      "child": "living_91",
+      "child": "living_90",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "obituary",
@@ -15496,7 +16243,7 @@
     {
       "type": "parent",
       "parent": "dorisElkins",
-      "child": "living_91",
+      "child": "living_90",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "obituary",
@@ -15508,7 +16255,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_91",
+      "person1": "living_90",
       "person2": "living_76",
       "status": "likely",
       "basis": "obituary",
@@ -15520,8 +16267,8 @@
     },
     {
       "type": "parent",
-      "parent": "living_91",
-      "child": "living_98",
+      "parent": "living_90",
+      "child": "living_97",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -15532,7 +16279,7 @@
     },
     {
       "type": "parent",
-      "parent": "living_91",
+      "parent": "living_90",
       "child": "living_69",
       "parent_kind": "biological",
       "status": "likely",
@@ -16328,7 +17075,7 @@
     {
       "type": "spouse",
       "person1": "shirleyFishmanHirsch",
-      "person2": "living_84",
+      "person2": "normanHHirsch1926",
       "status": "verified",
       "sources": [
         "S93",
@@ -16336,7 +17083,7 @@
         "S95",
         "S108"
       ],
-      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+      "note": "Verified by three primary original records: NYC Bronx 1948 Marriage License Index #[redacted] (1948, S93/S94), full NYC Municipal Archives Marriage License, Certificate, and Affidavit #[redacted] (solemnized 1948 at 11:30 P.M. at [redacted venue]; [redacted congregation], [redacted venue].; [redacted officiant]; witness Bernard A. Lieber, S108), and NARA 1950 U.S. Federal Census Bronx [redacted ED] Sheet 71 ('Norman Hirsch' & 'Shirley', [redacted address], S95)."
     },
     {
       "type": "spouse",
@@ -17867,7 +18614,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "williamJMcilwain1910",
-      "child": "living_87",
+      "child": "living_86",
       "status": "documented",
       "sources": [
         "S52",
@@ -17879,7 +18626,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "euniceLDoverMcilwain1914",
-      "child": "living_87",
+      "child": "living_86",
       "status": "documented",
       "sources": [
         "S52",
@@ -17889,7 +18636,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_87",
+      "person1": "living_86",
       "person2": "living_52",
       "status": "likely",
       "sources": [
@@ -17901,7 +18648,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_87",
+      "parent": "living_86",
       "child": "living_28",
       "status": "likely",
       "sources": [
@@ -17925,7 +18672,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_87",
+      "parent": "living_86",
       "child": "living_71",
       "status": "likely",
       "sources": [
@@ -17950,7 +18697,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "williamJMcilwain1910",
-      "child": "living_114",
+      "child": "living_113",
       "status": "documented",
       "sources": [
         "S52",
@@ -17962,7 +18709,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "euniceLDoverMcilwain1914",
-      "child": "living_114",
+      "child": "living_113",
       "status": "documented",
       "sources": [
         "S52",
@@ -17972,8 +18719,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_114",
-      "person2": "living_111",
+      "person1": "living_113",
+      "person2": "living_110",
       "status": "likely",
       "sources": [
         "S65"
@@ -17983,7 +18730,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_114",
+      "person1": "living_113",
       "person2": "living_25",
       "status": "likely",
       "sources": [
@@ -17995,8 +18742,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_114",
-      "child": "living_102",
+      "parent": "living_113",
+      "child": "living_101",
       "status": "likely",
       "sources": [
         "S65"
@@ -18007,8 +18754,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_111",
-      "child": "living_102",
+      "parent": "living_110",
+      "child": "living_101",
       "status": "likely",
       "sources": [
         "S65"
@@ -18019,8 +18766,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_114",
-      "child": "living_116",
+      "parent": "living_113",
+      "child": "living_115",
       "status": "likely",
       "sources": [
         "S65"
@@ -18031,8 +18778,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_111",
-      "child": "living_116",
+      "parent": "living_110",
+      "child": "living_115",
       "status": "likely",
       "sources": [
         "S65"
@@ -18043,7 +18790,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_114",
+      "parent": "living_113",
       "child": "aubraMcilwain",
       "status": "likely",
       "sources": [
@@ -18055,7 +18802,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_111",
+      "parent": "living_110",
       "child": "aubraMcilwain",
       "status": "likely",
       "sources": [
@@ -18067,7 +18814,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_114",
+      "parent": "living_113",
       "child": "living_56",
       "status": "likely",
       "sources": [
@@ -18079,7 +18826,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_111",
+      "parent": "living_110",
       "child": "living_56",
       "status": "likely",
       "sources": [
@@ -18229,7 +18976,7 @@
     {
       "type": "spouse",
       "person1": "larryKentUptegraft1940",
-      "person2": "living_104",
+      "person2": "living_103",
       "status": "likely",
       "sources": [
         "S273"
@@ -18252,7 +18999,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_104",
+      "parent": "living_103",
       "child": "living_73",
       "status": "likely",
       "sources": [
@@ -18276,7 +19023,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_104",
+      "parent": "living_103",
       "child": "living_72",
       "status": "likely",
       "sources": [
@@ -18689,7 +19436,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "living_75",
-      "child": "living_113",
+      "child": "living_112",
       "status": "likely",
       "sources": [
         "S55",
@@ -18703,7 +19450,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "living_03",
-      "child": "living_113",
+      "child": "living_112",
       "status": "likely",
       "sources": [
         "S55",
@@ -18715,7 +19462,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_113",
+      "person1": "living_112",
       "person2": "living_60",
       "status": "likely",
       "sources": [
@@ -18728,8 +19475,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_113",
-      "child": "living_117",
+      "parent": "living_112",
+      "child": "living_116",
       "status": "likely",
       "sources": [
         "S55",
@@ -18742,7 +19489,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "living_60",
-      "child": "living_117",
+      "child": "living_116",
       "status": "likely",
       "sources": [
         "S55",
@@ -18754,7 +19501,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_113",
+      "parent": "living_112",
       "child": "living_12",
       "status": "likely",
       "sources": [
@@ -18841,7 +19588,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "robertGeneMcglamery1926",
-      "child": "living_95",
+      "child": "living_94",
       "status": "likely",
       "sources": [
         "S38",
@@ -18854,7 +19601,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "patriciaJeanKinserMcglamery1929",
-      "child": "living_95",
+      "child": "living_94",
       "status": "likely",
       "sources": [
         "S38",
@@ -18892,7 +19639,7 @@
     {
       "type": "spouse",
       "person1": "living_27",
-      "person2": "living_96",
+      "person2": "living_95",
       "status": "likely",
       "sources": [
         "S273"
@@ -18902,7 +19649,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_88",
+      "person1": "living_87",
       "person2": "living_37",
       "status": "likely",
       "sources": [
@@ -18939,7 +19686,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "rogerMarionMcglamery1930",
-      "child": "living_118",
+      "child": "living_117",
       "status": "candidate",
       "sources": [
         "S272"
@@ -18988,7 +19735,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "marshalDeanMcglamery1932",
-      "child": "living_89",
+      "child": "living_88",
       "status": "strongly_supported",
       "sources": [
         "S35",
@@ -19002,7 +19749,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "marilynHudsonMcglamery1934",
-      "child": "living_89",
+      "child": "living_88",
       "status": "strongly_supported",
       "sources": [
         "S35",
@@ -19014,8 +19761,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_89",
-      "person2": "living_94",
+      "person1": "living_88",
+      "person2": "living_93",
       "status": "likely",
       "sources": [
         "S36",
@@ -19028,7 +19775,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "marshalDeanMcglamery1932",
-      "child": "living_108",
+      "child": "living_107",
       "status": "strongly_supported",
       "sources": [
         "S35",
@@ -19042,7 +19789,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "marilynHudsonMcglamery1934",
-      "child": "living_108",
+      "child": "living_107",
       "status": "strongly_supported",
       "sources": [
         "S35",
@@ -19054,7 +19801,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_108",
+      "person1": "living_107",
       "person2": "living_62",
       "status": "likely",
       "sources": [
@@ -19067,7 +19814,7 @@
     {
       "type": "spouse",
       "person1": "ileneLieber1945",
-      "person2": "living_85",
+      "person2": "living_84",
       "status": "likely",
       "sources": [
         "S90"
@@ -19079,7 +19826,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "ileneLieber1945",
-      "child": "living_107",
+      "child": "living_106",
       "status": "likely",
       "sources": [
         "S90"
@@ -19090,8 +19837,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_85",
-      "child": "living_107",
+      "parent": "living_84",
+      "child": "living_106",
       "status": "likely",
       "sources": [
         "S90"
@@ -19101,8 +19848,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_107",
-      "person2": "living_93",
+      "person1": "living_106",
+      "person2": "living_92",
       "status": "likely",
       "sources": [
         "S90"
@@ -19126,7 +19873,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_85",
+      "parent": "living_84",
       "child": "living_02",
       "status": "likely",
       "sources": [
@@ -19152,7 +19899,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_85",
+      "parent": "living_84",
       "child": "living_32",
       "status": "likely",
       "sources": [
@@ -19218,7 +19965,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "sashaBialock1955",
-      "child": "living_101",
+      "child": "living_100",
       "status": "likely",
       "sources": [
         "S20",
@@ -19229,8 +19976,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_101",
-      "person2": "living_119",
+      "person1": "living_100",
+      "person2": "living_118",
       "status": "likely",
       "sources": [
         "S273"
@@ -19241,8 +19988,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_101",
-      "child": "living_86",
+      "parent": "living_100",
+      "child": "living_85",
       "status": "candidate",
       "sources": [
         "S20",
@@ -19254,8 +20001,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_119",
-      "child": "living_86",
+      "parent": "living_118",
+      "child": "living_85",
       "status": "candidate",
       "sources": [
         "S20",
@@ -19293,7 +20040,7 @@
     {
       "type": "spouse",
       "person1": "living_65",
-      "person2": "living_90",
+      "person2": "living_89",
       "status": "likely",
       "sources": [
         "S20",
@@ -19318,7 +20065,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_90",
+      "parent": "living_89",
       "child": "living_79",
       "status": "likely",
       "sources": [
@@ -19357,7 +20104,7 @@
     {
       "type": "spouse",
       "person1": "living_31",
-      "person2": "living_115",
+      "person2": "living_114",
       "status": "likely",
       "sources": [
         "S20",
@@ -19382,7 +20129,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_115",
+      "parent": "living_114",
       "child": "living_40",
       "status": "likely",
       "sources": [
@@ -19407,7 +20154,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "oscarKersh1914",
-      "child": "living_85",
+      "child": "living_84",
       "status": "documented",
       "sources": [
         "S336",
@@ -19419,7 +20166,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "ednaBloomKersh1919",
-      "child": "living_85",
+      "child": "living_84",
       "status": "documented",
       "sources": [
         "S336",
@@ -19466,7 +20213,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "robertaKershFaulk1942",
-      "child": "living_103",
+      "child": "living_102",
       "status": "likely",
       "basis": "obituary",
       "sources": [
@@ -19479,7 +20226,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "charlieFaulk",
-      "child": "living_103",
+      "child": "living_102",
       "status": "candidate",
       "basis": "obituary",
       "sources": [
@@ -19502,7 +20249,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_84",
+      "parent": "normanHHirsch1926",
       "child": "living_48",
       "status": "likely",
       "basis": "obituary",
@@ -19526,7 +20273,7 @@
     },
     {
       "type": "parent",
-      "parent": "living_84",
+      "parent": "normanHHirsch1926",
       "child": "living_81",
       "parent_kind": "biological",
       "status": "likely",
@@ -19652,7 +20399,7 @@
     {
       "type": "parent",
       "parent": "living_76",
-      "child": "living_98",
+      "child": "living_97",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "obituary",
@@ -19908,10 +20655,11 @@
       "type": "spouse",
       "person1": "living_81",
       "person2": "living_57",
-      "status": "candidate",
+      "status": "likely",
       "basis": "family_memory",
       "sources": [
-        "S474"
+        "S474",
+        "S699"
       ],
       "note": "Relationship recorded in private family archive (details redacted for living privacy)."
     },
@@ -19932,10 +20680,11 @@
       "parent": "living_57",
       "child": "living_29",
       "parent_kind": "biological",
-      "status": "candidate",
+      "status": "likely",
       "basis": "family_memory",
       "sources": [
-        "S474"
+        "S474",
+        "S699"
       ],
       "note": "Relationship recorded in private family archive (details redacted for living privacy)."
     },
@@ -19956,17 +20705,18 @@
       "parent": "living_57",
       "child": "living_38",
       "parent_kind": "biological",
-      "status": "candidate",
+      "status": "likely",
       "basis": "family_memory",
       "sources": [
-        "S474"
+        "S474",
+        "S699"
       ],
       "note": "Relationship recorded in private family archive (details redacted for living privacy)."
     },
     {
       "type": "parent",
       "parent": "israelLieber1878",
-      "child": "living_106",
+      "child": "living_105",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -19978,7 +20728,7 @@
     {
       "type": "parent",
       "parent": "annaLieber1883",
-      "child": "living_106",
+      "child": "living_105",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -19989,8 +20739,8 @@
     },
     {
       "type": "parent",
-      "parent": "living_106",
-      "child": "living_112",
+      "parent": "living_105",
+      "child": "living_111",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -20001,8 +20751,8 @@
     },
     {
       "type": "parent",
-      "parent": "living_106",
-      "child": "living_110",
+      "parent": "living_105",
+      "child": "living_109",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -20013,7 +20763,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_112",
+      "person1": "living_111",
       "person2": "living_74",
       "status": "likely",
       "basis": "family_memory",
@@ -20024,7 +20774,7 @@
     },
     {
       "type": "parent",
-      "parent": "living_112",
+      "parent": "living_111",
       "child": "living_26",
       "parent_kind": "biological",
       "status": "likely",
@@ -20048,7 +20798,7 @@
     },
     {
       "type": "parent",
-      "parent": "living_112",
+      "parent": "living_111",
       "child": "living_77",
       "parent_kind": "biological",
       "status": "likely",
@@ -20073,7 +20823,7 @@
     {
       "type": "parent",
       "parent": "jennyLieber1912",
-      "child": "living_100",
+      "child": "living_99",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -20121,7 +20871,7 @@
     {
       "type": "parent",
       "parent": "living_58",
-      "child": "living_109",
+      "child": "living_108",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -20169,7 +20919,7 @@
     {
       "type": "parent",
       "parent": "josephLieber1908",
-      "child": "living_97",
+      "child": "living_96",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -20201,6 +20951,279 @@
         "S475"
       ],
       "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "spouse",
+      "person1": "yaakovGlazer",
+      "person2": "feigaUnknownGlazer",
+      "status": "documented",
+      "sources": [
+        "S565",
+        "S568"
+      ],
+      "note": "Directly documented as married parents ('יעקב' & 'פיגה') of Avraham Glazer (S565, PoT #585,530 Item 703615) and Sima Glazer Goldring (S568, PoT #585,532 Item 708007) on two original June 28, 1957 Yad Vashem Pages of Testimony signed in Ramat Gan by granddaughter/niece Klara Stein."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "yaakovGlazer",
+      "child": "abrahamWasserman",
+      "status": "candidate",
+      "sources": [
+        "S565",
+        "S568"
+      ],
+      "note": "Candidate Gen 5 paternal link under HYP-163 / HYP-166 (pending HaKohen proof vs. S345 and U.S. brother Jakób Glaser linkage): Field 3 of Avraham Glazer's June 28, 1957 Yad Vashem PoT #585,530 (Item 703615, S565, full_read) names Father 'יעקב' (Yaakov), corroborated by sister Sima Glazer Goldring's PoT #585,532 (Item 708007, S568)."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "feigaUnknownGlazer",
+      "child": "abrahamWasserman",
+      "status": "candidate",
+      "sources": [
+        "S565",
+        "S568"
+      ],
+      "note": "Candidate Gen 5 maternal link under HYP-163 / HYP-166 (pending HaKohen proof vs. S345 and U.S. brother Jakób Glaser linkage): Field 4 of Avraham Glazer's June 28, 1957 Yad Vashem PoT #585,530 (Item 703615, S565, full_read) names Mother 'פיגה' (Feiga), corroborated by sister Sima Glazer Goldring's PoT #585,532 (Item 708007, S568)."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "yaakovGlazer",
+      "child": "simaGlazerGoldring1872",
+      "status": "documented",
+      "sources": [
+        "S568"
+      ],
+      "note": "Directly documented on original June 28, 1957 Yad Vashem Page of Testimony #585,532 (Item 708007, S568, full_read): Field 3 Father 'יעקב' (Yaakov) for Sima Goldring nee Glazer (b. 1872, Kopyczyńce)."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "feigaUnknownGlazer",
+      "child": "simaGlazerGoldring1872",
+      "status": "documented",
+      "sources": [
+        "S568"
+      ],
+      "note": "Directly documented on original June 28, 1957 Yad Vashem Page of Testimony #585,532 (Item 708007, S568, full_read): Field 4 Mother 'פיגה' (Feiga) for Sima Goldring nee Glazer (b. 1872, Kopyczyńce)."
+    },
+    {
+      "type": "spouse",
+      "person1": "simaGlazerGoldring1872",
+      "person2": "mosheGoldring",
+      "status": "documented",
+      "sources": [
+        "S568"
+      ],
+      "note": "Directly documented on Field 13 of original June 28, 1957 Yad Vashem Page of Testimony #585,532 (Item 708007, S568, full_read) for Sima Goldring nee Glazer: Husband 'משה מת לפני המלחמה' ('Moshe died before the war')."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "abrahamWasserman",
+      "child": "keileWassermanStein1894",
+      "status": "candidate",
+      "sources": [
+        "S558",
+        "S565"
+      ],
+      "note": "Candidate link to direct ancestor abrahamWasserman under HYP-163 / HYP-166 (pending HaKohen proof vs. S345): Keile (Klara) Wasserman f[alse] Glaser is directly documented as daughter of Abraham Glaser on AGAD Fond 300 Sygn. 4116, p. 104, Akt #1 (S558, full_read, 'córka Abrahama Glasera i Beily Waserman z Kopyczyniec') and signed Yad Vashem PoT #585,530 (Item 703615, S565, full_read) as daughter ('בת') of Avraham Glazer."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "bellaGlacerWasserman",
+      "child": "keileWassermanStein1894",
+      "status": "candidate",
+      "sources": [
+        "S558",
+        "S565"
+      ],
+      "note": "Candidate link to direct ancestor bellaGlacerWasserman under HYP-163 / HYP-166 (pending HaKohen proof vs. S345): Keile (Klara) Wasserman f[alse] Glaser is directly documented as daughter of Beila Wasserman on AGAD Fond 300 Sygn. 4116, p. 104, Akt #1 (S558, full_read, 'córka Abrahama Glasera i Beily Waserman z Kopyczyniec') and named mother 'בילה - וסרמן' on Yad Vashem PoT #585,530 (S565, full_read)."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "abrahamWasserman",
+      "child": "jakobGlaserWasserman1901",
+      "status": "candidate",
+      "sources": [
+        "S557",
+        "S565"
+      ],
+      "note": "Candidate link to direct ancestor abrahamWasserman under HYP-163 / HYP-166 (pending HaKohen proof vs. S345): Jakób Glaser recte Wasserman (b. Aug. 19, 1901, Husiatyn) is directly documented as son of Abraham Glaser on AGAD Fond 300 Sygn. 4116, p. 93, Akt #4 (S557, full_read, 'syn Abrahama Glasera i Beily Waserman w Kopyczyńcach'), consistent with Avraham Glazer's 5-child household on S565."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "bellaGlacerWasserman",
+      "child": "jakobGlaserWasserman1901",
+      "status": "candidate",
+      "sources": [
+        "S557",
+        "S565"
+      ],
+      "note": "Candidate link to direct ancestor bellaGlacerWasserman under HYP-163 / HYP-166 (pending HaKohen proof vs. S345): Jakób Glaser recte Wasserman (b. Aug. 19, 1901, Husiatyn) is directly documented as son of Beila Wasserman on AGAD Fond 300 Sygn. 4116, p. 93, Akt #4 (S557, full_read, 'syn Abrahama Glasera i Beily Waserman w Kopyczyńcach'), consistent with S565."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "abrahamWasserman",
+      "child": "mosesZallelWasserman1904",
+      "status": "candidate",
+      "sources": [
+        "S559",
+        "S565"
+      ],
+      "note": "Candidate link to direct ancestor abrahamWasserman under HYP-163 / HYP-166 (pending HaKohen proof vs. S345): Moses Zallel Wasserman (b. Apr. 19, 1904, Husiatyn) is directly documented as son of Abraham Glaser on AGAD Fond 300 Sygn. 4116, p. 146, Akt #13 (S559, full_read, 'syn Beili Wasserman i Abrahama Glasera w Kopyczyńcach zamieszkałych'), consistent with Avraham Glazer's 5-child household on S565."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "bellaGlacerWasserman",
+      "child": "mosesZallelWasserman1904",
+      "status": "candidate",
+      "sources": [
+        "S559",
+        "S565"
+      ],
+      "note": "Candidate link to direct ancestor bellaGlacerWasserman under HYP-163 / HYP-166 (pending HaKohen proof vs. S345): Moses Zallel Wasserman (b. Apr. 19, 1904, Husiatyn) is directly documented as son of Beila Wasserman on AGAD Fond 300 Sygn. 4116, p. 146, Akt #13 (S559, full_read, 'syn Beili Wasserman i Abrahama Glasera w Kopyczyńcach zamieszkałych'), consistent with S565."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "abrahamWasserman",
+      "child": "gitelGlazer1917",
+      "status": "candidate",
+      "sources": [
+        "S567",
+        "S565"
+      ],
+      "note": "Candidate link to direct ancestor abrahamWasserman under HYP-163 / HYP-166 (pending HaKohen proof vs. S345): Gitel Glazer (b. 1917, Kopyczyńce) is directly documented as daughter of Father 'אברהם' (Avraham) on sister Klara Stein's original June 28, 1957 Yad Vashem PoT Item 700440 (S567, full_read), matching Avraham Glazer's 5-child household on S565."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "bellaGlacerWasserman",
+      "child": "gitelGlazer1917",
+      "status": "candidate",
+      "sources": [
+        "S567",
+        "S565"
+      ],
+      "note": "Candidate link to direct ancestor bellaGlacerWasserman under HYP-163 / HYP-166 (pending HaKohen proof vs. S345): Gitel Glazer (b. 1917, Kopyczyńce) is directly documented as daughter of Mother 'בילה' (Bila) on sister Klara Stein's original June 28, 1957 Yad Vashem PoT Item 700440 (S567, full_read), matching S565."
+    },
+    {
+      "type": "spouse",
+      "person1": "keileWassermanStein1894",
+      "person2": "chaimStein1903",
+      "status": "documented",
+      "sources": [
+        "S558",
+        "S617"
+      ],
+      "note": "Directly documented on AGAD Fond 300 Sygn. 4116, Scan 0107, ledger p. 104, Akt #1 (Jan. 8, 1930 Kopyczyńce marriage of Chaim Stein & Keile Wasserman f. Glaser, S558, full_read), corroborated by their joint June 28, 1957 Ramat Gan Yad Vashem sitting (batch '26/ב', recorder 'ר. גולדין', S565–S568 & S617)."
+    },
+    {
+      "type": "spouse",
+      "person1": "jakobGlaserWasserman1901",
+      "person2": "elkaPolonskaGlazer1902",
+      "status": "verified",
+      "sources": [
+        "S557",
+        "S566"
+      ],
+      "note": "Verified across two independent primary original records: (1) AGAD Fond 300 Sygn. 4116, Scan 0096, ledger p. 93, Akt #4 (Jan. 29, 1929 Kopyczyńce civil marriage of Jakób Glaser recte Wasserman & Elka Polońska, S557, full_read); and (2) original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Item 730872, S566, full_read) naming Elka Glazer nee Pilanski and surviving husband 'יעקב באמריקה' ('Yaakov in America')."
+    },
+    {
+      "type": "spouse",
+      "person1": "mosesZallelWasserman1904",
+      "person2": "dobaAltschulerWasserman1904",
+      "status": "documented",
+      "sources": [
+        "S559"
+      ],
+      "note": "Directly documented on AGAD Fond 300 Sygn. 4116, Scan 0149, ledger p. 146, Akt #13 (Oct. 18, 1936 Kopyczyńce civil marriage of Moses Zallel Wasserman & Doba Altschüler, S559, full_read)."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "jakobGlaserWasserman1901",
+      "child": "roziaGlazer1931",
+      "status": "documented",
+      "sources": [
+        "S566"
+      ],
+      "note": "Directly documented on original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841021, S566, full_read, signed by aunt Klara Stein): Field 13 names husband 'יעקב באמריקה' (Yaakov) and Field 14 names perished child 'ריזיה' (Rozia, age 10, Auschwitz 1941)."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "elkaPolonskaGlazer1902",
+      "child": "roziaGlazer1931",
+      "status": "documented",
+      "sources": [
+        "S566"
+      ],
+      "note": "Directly documented on original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841021, S566, full_read, signed by sister-in-law Klara Stein): Field 14 lists 'ריזיה' (Rozia, age 10, Auschwitz 1941) among the 3 perished children of Elka Glazer nee Pilanski."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "jakobGlaserWasserman1901",
+      "child": "chavaGlazer1933",
+      "status": "documented",
+      "sources": [
+        "S566"
+      ],
+      "note": "Directly documented on original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841022, S566, full_read, signed by aunt Klara Stein): Field 13 names husband 'יעקב באמריקה' (Yaakov) and Field 14 names perished child 'חוה' (Chava / indexed 'Khaia', age 8, Auschwitz 1941)."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "elkaPolonskaGlazer1902",
+      "child": "chavaGlazer1933",
+      "status": "documented",
+      "sources": [
+        "S566"
+      ],
+      "note": "Directly documented on original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841022, S566, full_read, signed by sister-in-law Klara Stein): Field 14 lists 'חוה' (Chava / indexed 'Khaia', age 8, Auschwitz 1941) among the 3 perished children of Elka Glazer nee Pilanski."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "jakobGlaserWasserman1901",
+      "child": "berlGlazer1935",
+      "status": "documented",
+      "sources": [
+        "S566"
+      ],
+      "note": "Directly documented on original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841023, S566, full_read, signed by aunt Klara Stein): Field 13 names husband 'יעקב באמריקה' (Yaakov) and Field 14 names perished child 'ברל' (Berl, age 6, Auschwitz 1941)."
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "elkaPolonskaGlazer1902",
+      "child": "berlGlazer1935",
+      "status": "documented",
+      "sources": [
+        "S566"
+      ],
+      "note": "Directly documented on original June 28, 1957 Yad Vashem Page of Testimony #585,531 (Items 730872 / 8841023, S566, full_read, signed by sister-in-law Klara Stein): Field 14 lists 'ברל' (Berl, age 6, Auschwitz 1941) among the 3 perished children of Elka Glazer nee Pilanski."
+    },
+    {
+      "type": "parent",
+      "parent": "estherUnknownAmes",
+      "child": "annaLieber1883",
+      "parent_kind": "biological",
+      "status": "candidate",
+      "basis": "family_memory",
+      "sources": [
+        "S699"
+      ],
+      "note": "Candidate biological mother of Anna (Ames) Lieber recalled with explicit hedging by cousin David Kersh (Dec. 29, 2026 email: \"Ben's mother was Ann Ames, her mother may have been Esther or some variation of that, Doesnt seem like anyone knows the next up gen beyond that.\", family_memory). Strictly within the Lieber Gen+2 upward cap (immediate mother of annaLieber1883 only; zero expansion above Esther). Held at candidate pending primary original confirmation (e.g., Anna Lieber's 1955 NYC death certificate or Galician civil/vital record). What would prove this wrong: a primary NYC death certificate or Galician birth/marriage record naming a different mother for Anna (Ames) Lieber."
     }
   ]
 }

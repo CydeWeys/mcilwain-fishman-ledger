@@ -1375,7 +1375,7 @@
       "scope": "Visually read Bronx 1948 Bride Fi leaves (n239, [redacted leaf], n262) and Groom He/Hi leaves (n327-n330); located exact matching [redacted license] dated 1948 for Bride 'Fishman, Shirley' ([redacted leaf]) and Groom 'Norman Hirsch' ([redacted leaf]).",
       "person_ids": [
         "shirleyFishmanHirsch",
-        "living_84"
+        "normanHHirsch1926"
       ],
       "source_ids": [
         "S93",
@@ -1404,7 +1404,7 @@
       "scope": "Scanned OCR-indexed Hirsch/Hersch/Hirsch/Hirsch sheets across all 8 NY metro counties + NJ and queried 10 open NYC/LI Jewish cemetery portals plus GGG 1950-1960 marriage licenses; confirmed Bronx [redacted ED] Sh 71 ([redacted address], visually read at full resolution) is the sole Norman & Shirley Hirsch/Hirsch couple in NY/NJ in 1950, and visually excluded Manhattan ED 31-759 Shirley Hersch (age 51, b. Russia); no matching Norman/Shirley burial pair found in the 10 open cemetery portals.",
       "person_ids": [
         "shirleyFishmanHirsch",
-        "living_84"
+        "normanHHirsch1926"
       ],
       "source_ids": [
         "S95"
@@ -4781,7 +4781,7 @@
         "harryFishman1895",
         "yettaUnknownFishman1902",
         "shirleyFishmanHirsch",
-        "living_84"
+        "normanHHirsch1926"
       ],
       "source_ids": [
         "S341"
@@ -4811,7 +4811,7 @@
         "oscarKersh1914",
         "ednaBloomKersh1919",
         "robertaKershFaulk1942",
-        "living_85",
+        "living_84",
         "yettaUnknownFishman1902",
         "sadieElkins"
       ],
@@ -8438,7 +8438,7 @@
         "josephLieber1908",
         "louisLieber1906",
         "jennyLieber1912",
-        "living_106"
+        "living_105"
       ],
       "source_ids": []
     },
@@ -8477,7 +8477,7 @@
         "josephLieber1908",
         "jennyLieber1912",
         "nathanLieber1915",
-        "living_106",
+        "living_105",
         "yettaUnknownFishman1902"
       ],
       "source_ids": [
@@ -8517,7 +8517,7 @@
         "louisLieber1906",
         "jennyLieber1912",
         "nathanLieber1915",
-        "living_106",
+        "living_105",
         "ileneLieber1945"
       ],
       "source_ids": [
@@ -8551,7 +8551,7 @@
         "Marochnick",
         "Sadie Morochnick"
       ],
-      "scope": "PARTIAL BAND API sweep + FULL-READ visual transcription of 4 archived original sheets: (1) Bronx ED 3-282 Sheet 16 (1505 Shakespeare Ave., Apt 3A — Joe Lieber 42 NY, Rose 40 NY, Barbara 19 NY, Roy 12 NY: 4-point candidate for josephLieber1908); (2) Kings ED 24-211 Sheet 1 (1926 E. 21st St. — Sidney L. Lieber 28 NY & Phyllis E. 27 NY: post-Jan. 1920 candidate for living_106); (3) Bronx ED 3-1115 Sheet 16 (2000 Daly Ave., Apt 7B — Louis 41 [alt. 44] Poland & Adele 35 Poland, Herbert [Sample Line 23: Father/Mother Poland]/Fred/Paul: disambiguates Bronx 1937 #9616); (4) Kings ED 24-3475 Sheet 22 (1731 Sterling Pl., Apt 4 — Sadie Morochnick 56 Austria [125], Solomon 26, Martin 12: disambiguates EDNY 1953 #504148). Countywide OCR search across Manhattan/Bronx/Kings/Queens yielded zero 1950 households matching NY-born Louis Lieber with Jerry & Harvey, Nathan Lieber, or Jean/Jenny Hochman/Hockman with Sammy & Howie (OCR handwriting gaps remain possible; logged honestly as partial_band).",
+      "scope": "PARTIAL BAND API sweep + FULL-READ visual transcription of 4 archived original sheets: (1) Bronx ED 3-282 Sheet 16 (1505 Shakespeare Ave., Apt 3A — Joe Lieber 42 NY, Rose 40 NY, Barbara 19 NY, Roy 12 NY: 4-point candidate for josephLieber1908); (2) Kings ED 24-211 Sheet 1 (1926 E. 21st St. — Sidney L. Lieber 28 NY & Phyllis E. 27 NY: post-Jan. 1920 candidate for living_105); (3) Bronx ED 3-1115 Sheet 16 (2000 Daly Ave., Apt 7B — Louis 41 [alt. 44] Poland & Adele 35 Poland, Herbert [Sample Line 23: Father/Mother Poland]/Fred/Paul: disambiguates Bronx 1937 #9616); (4) Kings ED 24-3475 Sheet 22 (1731 Sterling Pl., Apt 4 — Sadie Morochnick 56 Austria [125], Solomon 26, Martin 12: disambiguates EDNY 1953 #504148). Countywide OCR search across Manhattan/Bronx/Kings/Queens yielded zero 1950 households matching NY-born Louis Lieber with Jerry & Harvey, Nathan Lieber, or Jean/Jenny Hochman/Hockman with Sammy & Howie (OCR handwriting gaps remain possible; logged honestly as partial_band).",
       "status": "partial_band",
       "evidence_level": "full_read",
       "person_ids": [
@@ -8559,7 +8559,7 @@
         "louisLieber1906",
         "jennyLieber1912",
         "nathanLieber1915",
-        "living_106",
+        "living_105",
         "yettaUnknownFishman1902"
       ],
       "source_ids": [
@@ -11785,6 +11785,618 @@
         "maryHutton1755"
       ],
       "source_ids": []
+    },
+    {
+      "id": "COV-427",
+      "run_id": "wave16b-irish-deeds-330",
+      "checked_date": "2026-12-29",
+      "repository": "Registry of Deeds (Ireland), Dublin via FamilySearch DGS 008093696 (Catalog 185720)",
+      "series": "Transcripts of Memorials of Deeds, Conveyances and Wills — Vol. 330, pp. 524-527, Memorial 224722 (29 Aug 1778 / 8 Jan 1780 / 7 Aug 1780)",
+      "locality": "Ballymulligan, Ballyriff, & Lismoney, Artrea / Lissan Parishes, Salters' Proportion, County Londonderry; Cookstown, County Tyrone, Ireland",
+      "years": "1752-1780",
+      "names_checked": [
+        "James McElwain",
+        "Robert McElwain",
+        "William McElwain",
+        "John McElwain",
+        "Thomas McElwain",
+        "Thomas Beatson",
+        "George Agnew",
+        "Andrew Reynolds",
+        "William Oliver",
+        "Wm Stewart",
+        "D. Richardson"
+      ],
+      "scope": "EXHAUSTED 100% 1:1 VISUAL FULL-READ OF BOTH ARCHIVED SPREADS (pp. 524-525 & pp. 526-527; 34 lines on p. 525 + 5 lines on p. 526 transcribed verbatim from deterministic 1:1 crops): Reconciled every date cleanly (18 May 1752 41-yr Salters' lease of 104a 28p -> expires 18 May 1793; William McElwain d. intestate ~19 July 1778; deed 29 August 1778 ['Seventy eight']; Cookstown affidavit sworn 8 January 1780; registered 7 August 1780 at 3 PM), documented clerk signature conflation 'George Reynolds' (for deponent George Agnew + witness Andrew Reynolds), and established the exact 5-brother 1752 generation (adult trustees James, William, John; minors Thomas & Robert).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "source_ids": [
+        "S669"
+      ]
+    },
+    {
+      "id": "COV-428",
+      "run_id": "wave16b-irish-deeds-330",
+      "checked_date": "2026-12-29",
+      "repository": "Registry of Deeds Index Project Ireland (https://irishdeedsindex.net/ — User Human-Browser Exports, Zero Bot Access)",
+      "series": "Volunteer Main Index (Family = McIlwain [25 rows], McElwain [3 rows], Full Memorial Extract 212640) & Townland Index (Party1/Party2 contains mcelwain & mcilwain, 128 total rows)",
+      "locality": "Ireland (Counties Londonderry, Tyrone, Down, Antrim, Donegal, Monaghan, Cavan, Dublin)",
+      "years": "1677-1897",
+      "names_checked": [
+        "McElwain",
+        "McIlwain",
+        "McElwaine",
+        "McIlwaine",
+        "William McIlwain",
+        "Alexander McElwain"
+      ],
+      "scope": "PARTIAL BAND — COMPLETE REVIEW OF USER HUMAN-BROWSER VOLUNTEER INDEX EXPORTS (strictly primary_derivative / sheet_triage; irishdeedsindex.net covers 661,772 main & 703,835 townland entries as of Dec 2026, a volunteer subset of the complete 1708-1929 Dublin Registry): Confirmed 330/525/224722 is the sole pre-1810 Artrea/Ballymulligan McElwain/McIlwain memorial indexed in both Party1 & Party2 Townland Index tables; extracted full Memorial 212640 (Vol. 326 p. 11, 13 Mar 1777, William McILWAIN of Ballymullegan LDY Land Surveyor, Commissioner William Oliver) and Vol. 101 p. 321 Mem. 71395 (1741/1677 Alexander McElwain, Magher. LDY); captured Cluster B Mid-Down Dunbeg memorials 489/334/309971 & 723/540/494275, Heyland -> McIlwain 498/513/321221 (17 townlands), & Rash Omagh 284/331/184669. Unindexed Dublin Registry volumes remain unchecked.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "source_ids": [
+        "S670"
+      ]
+    },
+    {
+      "id": "COV-429",
+      "run_id": "wave16b-irish-deeds-330",
+      "checked_date": "2026-12-29",
+      "repository": "Registry of Deeds Index Project Ireland (https://irishdeedsindex.net/ — User Human-Browser Export, Zero Bot Access)",
+      "series": "Volunteer Main Index Search — Family = Hutton (121 Rows, 1700-2000)",
+      "locality": "Ireland (Counties Down, Dublin, Kildare, Cavan, Waterford; 0 Tyrone/Londonderry rows in volunteer subset)",
+      "years": "1700-2000",
+      "names_checked": [
+        "Hutton",
+        "John Hutton",
+        "Robert Hutton",
+        "William Hutton"
+      ],
+      "scope": "PARTIAL BAND — COMPLETE REVIEW OF ALL 121 VOLUNTEER MAIN INDEX ROWS FOR FAMILY=HUTTON (strictly primary_derivative / sheet_triage; volunteer subset only, NOT exhaustive of unindexed Tyrone/Londonderry Registry books): Zero Co. Tyrone or Co. Londonderry Hutton rows returned, while Cluster B Mid-County Down (Crossgar ['Crossgan'], Kilmore, Magheracranmony, Annacloy, Lisduff) is richly documented across 127/350/87046 (1746), 217/603/147766 (1763), 315/188/209487 (1757/1776 — 4 Crossgar farmers Robert, John ~40, William ~30, Robert ~19), 812/369/547504 (1825), and 183919/292/183919292 (reciting 7 Nov 1770 Annacloy lease to Robert Hutton & life John aged 75 as at 1833 [b. ~1758]).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "source_ids": [
+        "S671"
+      ]
+    },
+    {
+      "id": "COV-430",
+      "run_id": "wave16a-ulster-winthrop",
+      "checked_date": "2026-12-29",
+      "repository": "Public Record Office of Northern Ireland (PRONI) — eCatalogue Digital Record FIN/5/A/22",
+      "series": "Tithe Applotment Book for the Parish of Artrea, Counties Londonderry & Tyrone (Certified 26 February 1825, 61 Pages — Target Townlands Ballimilligan, Balliriff, Ballineal more, & Ballineal beg)",
+      "locality": "Artrea Parish (Ballymulligan, Ballyriff, Ballyneill More, Ballyneill Beg, & Moneymore), Counties Londonderry & Tyrone, Ireland",
+      "years": "1825",
+      "names_checked": [
+        "McIlwain",
+        "McElwain",
+        "McIlwaine",
+        "McElwaine",
+        "Hutton"
+      ],
+      "scope": "EXHAUSTED TARGET TOWNLANDS FULL-READ AT NATIVE 240-DPI RESOLUTION (3184x3703 px; full 61-page 64.5 MB PDF inspected; 3 native JPEGs archived): Certified 26 Feb 1825 by Commissioners Wm Smith & John George (deposited Armagh Registry 28 Feb 1825, Irish measure & currency). Ballimilligan [Ballymulligan] (ms pp. 18-19, #508-#548): #534 Alexr. McElwaine (18a 3r 20p, £1 13s 4d) & #535 Robert McElwaine (7a 2r 0p, 12s 0d); 0 Huttons. Ballineal beg [Ballyneill Beg] (ms p. 26, #774-#800): #800 William McElwaine (42a 3r 30p Irish measure ~69.5 statute acres, £2 16s 8d); 0 Huttons. Balliriff (ms pp. 19-20, #549-#591) & Ballineal more (ms pp. 24-25, #733-#773): 0 McIlwain/McElwain & 0 Huttons (plus Moneymore, Ballindrum, Balligruby, Mawillian, Balligurk triaged 0 hits). Zero 'John' McElwain/McIlwain remained in any of the 4 core Artrea townlands by Feb 1825.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "source_ids": [
+        "S672"
+      ]
+    },
+    {
+      "id": "COV-431",
+      "run_id": "wave16a-ulster-winthrop",
+      "checked_date": "2026-12-29",
+      "repository": "Public Record Office of Northern Ireland (PRONI) — Will Calendars (apps.proni.gov.uk/WillsCalendar_IE/WillsSearchImage.aspx)",
+      "series": "PRONI Pre-1920 Registered Will Copybooks — 6 Full-Read Wills (id=186875 Ballyneal 1885; id=172359 Dunbeg 1877; id=241610 Drumgavelin 1904; id=173788 Drumagullion 1877; id=224407 Tullylig 1899; id=256177 Allegheny PA 1908)",
+      "locality": "Ballyneill (Co. Londonderry), Stewartstown / Drumagullion / Tullylig (Co. Tyrone), Dunbeg & Drumgavelin (Co. Down), & Allegheny, Pennsylvania",
+      "years": "1874-1908",
+      "names_checked": [
+        "John McIlwaine (Ballyneal)",
+        "John McIlwain (Dunbeg)",
+        "James McIlwain (Drumgavelin)",
+        "John McIlwaine (Drumagullion)",
+        "Henry McIlwaine (Tullylig)",
+        "Thomas McIlwaine (Allegheny PA)"
+      ],
+      "scope": "EXHAUSTED FULL-READ OF 6 TARGET PRE-1920 REGISTERED WILL COPYBOOKS (11 original 1250x1875 px PNG scans archived & read verbatim): Documents Cluster A stay-behind Ballyneal farmstead (1880/1885 John McIlwaine, assets £595-5-0, son Henry, executor John Archer of Ballyriff), Cluster A-adjacent Stewartstown Episcopal branch (1877 John Drumagullion & 1896/1899 Henry Tullylig naming niece Mary Fullerton of Tubberhead/Curran), competing Cluster B Mid-Down branches (1874/1877 John Dunbeg citing John Senior & deceased Robert + Crossgar executor Andrew Thomas Clarke; 1904 James Drumgavelin), and disambiguates 1908 US-address Thomas McIlwaine (303 Charles St., Allegheny/Pittsburgh, PA). Zero of the 6 wills mention South Carolina relatives.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "source_ids": [
+        "S673",
+        "S674",
+        "S675",
+        "S676"
+      ]
+    },
+    {
+      "id": "COV-432",
+      "run_id": "wave16a-ulster-winthrop",
+      "checked_date": "2026-12-29",
+      "repository": "Public Record Office of Northern Ireland (PRONI) — Will Calendars (apps.proni.gov.uk/WillsCalendar_IE/WillsSearch.aspx)",
+      "series": "PRONI Will Calendars Index Sweep (1858-1965): Exhaustive McIlwain/McIlwaine (259) & McElwain/McElwaine (19) + Targeted Hutton Registry Sweeps (Armagh 6, Londonderry 33, Crossgar 18, Co. Down 68)",
+      "locality": "Ulster (Armagh, Londonderry, & Belfast District Probate Registries — Tyrone, Londonderry, Down, Antrim, Armagh), Northern Ireland",
+      "years": "1858-1965",
+      "names_checked": [
+        "McIlwain",
+        "McIlwaine",
+        "McElwain",
+        "McElwaine",
+        "Hutton"
+      ],
+      "scope": "EXHAUSTED SURNAME CALENDAR INDEX SWEEP & TARGETED HUTTON REGISTRY SWEEP (403 calendar abstract rows archived in wave16a_portal_extracts.json; sheet_triage / primary_derivative): 100% of PRONI's McIlwain/McIlwaine (259 rows across 6 pages) and McElwain/McElwaine (19 rows) calendar entries captured, plus 100% of Armagh Registry Huttons (6), Londonderry Registry Huttons (33), Belfast-Crossgar Huttons (18), and Belfast-Down Huttons (68). Zero calendar abstracts link Artrea/Ballymulligan/Ballyneill or Mid-Down testators to South Carolina. Note: broader non-Down Belfast Registry Hutton entries (Belfast/Antrim urban) were outside our Cluster A/B geographic filter.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "source_ids": [
+        "S676"
+      ]
+    },
+    {
+      "id": "COV-433",
+      "run_id": "wave16a-ulster-winthrop",
+      "checked_date": "2026-12-29",
+      "repository": "Virtual Record Treasury of Ireland (virtualtreasury.ie)",
+      "series": "1766 Religious Census Gold Seam & Reconstructed Armagh/Ulster Archival Substitutes (Search & Knowledge Graph Backend Outage)",
+      "locality": "Ireland (Artrea, Derryloran, Moneymore, Counties Tyrone, Londonderry, & Down)",
+      "years": "1700-1870",
+      "names_checked": [
+        "McIlwain",
+        "Dublin (positive control)"
+      ],
+      "scope": "ACCESS BLOCKED / UNREAD (NEVER logged as negative; full diagnostic receipt archived as vrti_access_blocked_wave16a.txt): Homepage displayed active site-wide red banner '17 December 2026. Due to a recent cyber incident related to the TCD network, some pages are not currently accessible. We are working to restore access as soon as possible.' While static CMS pages returned HTTP 200, searching 'McIlwain' via /advanced-search returned a blank search-results shell, and positive-control verification with broad query 'Dublin' (1200-1870) likewise returned an empty search-results container (failing positive control per Rule 14). Stopped immediately without logging any negative result; queued for re-query after TCD restores VRTI search.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-434",
+      "run_id": "wave16a-ulster-winthrop",
+      "checked_date": "2026-12-29",
+      "repository": "Winthrop University Digital Commons — Louise Pettus Archives and Special Collections (digitalcommons.winthrop.edu)",
+      "series": "7-Term Repository Sweep (McIlwain, McElwain, Ardrey, Hutton, Tools Fork, Bethesda, William Boyce White) & 6 Manuscript Collection Finding Aids (2 Full Finding-Aid PDFs Archived)",
+      "locality": "York County (Rock Hill, Bethesda, Tools Fork Creek) & Lancaster County, South Carolina, USA",
+      "years": "1744-2024",
+      "names_checked": [
+        "McIlwain",
+        "McElwain",
+        "Ardrey",
+        "Hutton",
+        "Tools Fork",
+        "Bethesda",
+        "William Boyce White"
+      ],
+      "scope": "EXHAUSTED ONLINE REPOSITORY SWEEP & FINDING-AID TRIAGE (sheet_triage — underlying physical manuscript boxes remain onsite at Winthrop Archives): All 7 queries returned HTTP 200 cleanly (McIlwain 74, McElwain 2, Ardrey 97, Hutton 27, 'Tools Fork' 1, Bethesda 77, 'William Boyce White' 23). Located two flagship local York SC archival holdings and archived their full finding-aid PDFs: (1) William Boyce White, Jr. Papers Acc. 1488 — Box 37 Folder 365 'Ardrey & McIlwain(e) Family Records' plus Box 25 Folder 253 'Bethesda Presbyterian Church' and Box 90 Folder 703 'Sandifer Family Records'; (2) White Family Papers Acc. 1805 — Jan. 1908 blueprint copied from 'Original Plat Made by James D. McIlwaine (Jan. 20, 1843)', Sept. 1913 W.L. Plexico to John W. McElwain 119-acre plat, Aug. 1914 Tools Fork Creek plat, and 1916 J.W. Ardrey NC/SC line plat; plus Sandifer-Moore Papers Acc. 364, Bethesda Binder Acc. 1699, and Bethesda Cemetery Directory Acc. 885.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782",
+        "margaretArdrey1785"
+      ],
+      "source_ids": [
+        "S677"
+      ]
+    },
+    {
+      "id": "COV-435",
+      "run_id": "wave16c-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "repository": "Jewish Records Indexing - Poland (legacy.jri-poland.org)",
+      "series": "Wave 16c Cluster 1 Net-New Hrubieszow/Tomaszow/Zamosc/Volhynia/Lwow Elkis Affinal Sweep: Fajl, Gardian, Amper, Ester Rubinstein, Elkis AnyField, & Feiwel/Sura (13 Queries W16_01-W16_13)",
+      "locality": "Hrubieszow, Krylow, Tomaszow Lubelski, & Zamosc, Lublin Voivodeship, Poland; Volhynia & Lwow Voivodeship, Ukraine",
+      "years": "1816-1938",
+      "names_checked": [
+        "Fajl",
+        "Gardian",
+        "Elkis",
+        "Amper",
+        "Ester Rubinstein",
+        "Feiwel",
+        "Sura"
+      ],
+      "scope": "Exhausted all 13 net-new Cluster 1 Legacy JRI-Poland queries (W16_01-W16_13; 13/13 HTTP 200 on port 9224 at >= 11.2s spacing, 0 blocks, 0 overlap with COV-355/COV-392/COV-412): Step-1 nationwide Fajl (14,700) & Gardian (4,287), Tomaszow/Zamosc/VO/LW Fajl & VO/LW Gardian, Lublin AnyField 'Elkis' (0), Hrubieszow Amper (46 -> 35 true Amper rows 1826-1893 anchoring Sheindul Amper x Shlomo Elkis!), Hrubieszow Ester Rubinstein (2 unrelated), Hrubieszow Feiwel 1870-1915 (86 -> 0 Elkis), & Lublin Sura+Feiwel 1880-1915 (324 -> 0 Elkis). Logged partial_band due to unindexed Krylow 1881-1910 years & unindexed post-1904 Hrubieszow vital registers.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "chReisel",
+        "leibElkins"
+      ],
+      "source_ids": [
+        "S685"
+      ]
+    },
+    {
+      "id": "COV-436",
+      "run_id": "wave16c-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "repository": "Jewish Records Indexing - Poland (legacy.jri-poland.org)",
+      "series": "Wave 16c Cluster 2 Net-New Tarnopol & Horodenka Stolarz/Affinal Sweep: Kaniuk, Lieblein, Ekstein, Braner (incl. Horodenka ST), Pick, & Stein (14 Queries W16_14-W16_27)",
+      "locality": "Husiatyn, Kopychyntsi (Kopyczynce), Buchach (Buczacz), Chortkiv (Czortkow), & Ternopil, Ternopil Oblast; Horodenka, Ivano-Frankivsk Oblast, Ukraine",
+      "years": "1826-1938",
+      "names_checked": [
+        "Kaniuk",
+        "Jonas Wallach",
+        "Freide Kaniuk",
+        "Lieblein",
+        "Ettie Pick",
+        "Ekstein",
+        "Eckstein",
+        "Braner",
+        "Mordko Izik Braner",
+        "Pick",
+        "Stein"
+      ],
+      "scope": "Exhausted all 14 net-new Cluster 2 Legacy JRI-Poland queries (W16_14-W16_27; 14/14 HTTP 200 on port 9224 at >= 11.2s spacing, 0 blocks, 0 overlap with COV-356/COV-389/COV-409): surfaced Kopyczynce AGAD 300/4116 p. 144 1936 M #6 Cipre Kaniuk (d/o Jonas Wallach & Freide Kaniuk, naming Jakob Kaniuk's ritual father!), Buczacz 1936 M #1 Regina Lieblein x Rachmiel Lichtenthal, Kopyczynce 1923 M #8 Josef Dressler x Henie Bruche Eckstein & 1928 M #22 Moses Aron Eckstein (matching YV #141370!), Horodenka AGAD 300/2845 p. 117 1897 D #112 Mordko Izik Braner (s/o Jakob Moses Braner), and Buczacz 1920 D #169 Tauba Stein vel Willig. Logged partial_band due to lost post-1876 Husiatyn & 1900-1910 Buczacz birth books and deferred AGAD scan downloads (agadd2 TCP timeout).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S686"
+      ]
+    },
+    {
+      "id": "COV-437",
+      "run_id": "wave16c-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "repository": "Jewish Records Indexing - Poland (legacy.jri-poland.org)",
+      "series": "Wave 16c Cluster 3 Net-New Zbruch Border & Cross-Border Podolia Sweep: Powerstein/Povershteyn, Grossmann (Kopyczynce/Czortkow/Borszczow/Tarnopol/VO/Meier), Fishman (VO/Czortkow/Trembowla), Woloczysk AnyField, Mirocznik (ST/LW), & Gerringer (16 Queries W16_28-W16_43)",
+      "locality": "Kopychyntsi, Chortkiv, Borshchiv, Ternopil, Terebovlia, Volochysk, Volhynia, Ivano-Frankivsk (Stanislawow), & Lviv, Ukraine",
+      "years": "1811-1938",
+      "names_checked": [
+        "Powerstein",
+        "Povershteyn",
+        "Grossmann",
+        "Groysman",
+        "Fishman",
+        "Woloczysk",
+        "Mirocznik",
+        "Morochnick",
+        "Gerringer"
+      ],
+      "scope": "Exhausted all 16 net-new Cluster 3 Legacy JRI-Poland queries (W16_28-W16_43; 16/16 HTTP 200 on port 9224 at >= 11.2s spacing, 0 blocks, 0 overlap with COV-358/COV-410): proved 0 true Powerstein/Povershteyn in Tarnopol or Volhynia JRI-Poland; audited Grossmann across remaining Tarnopol towns + Volhynia (0 Meier & Mala); audited Fishman in Volhynia (1,061 -> 0 Starokonstantinov/Ozhigovtsy match), Czortkow, & Trembowla plus Woloczysk AnyField (14 -> 0 Fishman/Grossman); surfaced Lwow AGAD 300/2141 1901 M #184 Dawid Szloma Mirocznik (Pieszczanka, Podolia, Russia) x Grune Wasserman (Tarnopol); and logged nationwide Gerringer Step-1 (992). Logged partial_band because Russian-side Sataniv/Ozhyhivtsi vital books reside outside JRI-Poland.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "samuelFishmanSr",
+        "dianaUnknownFishman",
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S687"
+      ]
+    },
+    {
+      "id": "COV-438",
+      "run_id": "wave16c-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "repository": "Jewish Records Indexing - Poland (legacy.jri-poland.org)",
+      "series": "Wave 16c Cluster 4 Bieszczady Stark recte Ames Sweep (STRICTLY Gen+2 Lieber Capped, 1875-1935): Chmiel, Bystre, Polana, & Lesko (6 Queries W16_44-W16_49)",
+      "locality": "Chmiel, Bystre, Polana, Lutowiska, & Lesko, Subcarpathian Voivodeship, Poland; Sambor, Lviv Oblast, Ukraine",
+      "years": "1875-1935",
+      "names_checked": [
+        "Stark",
+        "Ames",
+        "Manner",
+        "Chmiel",
+        "Bystre",
+        "Polana"
+      ],
+      "scope": "Exhausted all 6 net-new Cluster 4 Bieszczady Legacy JRI-Poland queries (W16_44-W16_49; 6/6 HTTP 200 on port 9224 at >= 11.2s spacing, 0 blocks, 0 overlap with COV-359/COV-391/COV-411; strictly year-filtered 1875-1935 to honor the Lieber Gen+2 upward cap!): surfaced Sambor AGAD 300/1235 1879 B #19 [STARK] Chaje Gittel (Bystre/Lutowiska, mother Sura STARK — matching S641 Samuel Stark false Ames's mother Sara Stark of Bystre!), proved S641 Stary Sambor 1915 M #3 is the sole Stark+Chmiel village and sole Manner+Stark entry in Lwow JRI-Poland, confirmed 0 Stark+Polana, and audited 64 Lesko Stark entries 1875-1935. Logged partial_band because Lutowiska/Polana books reside in Przemysl Fond 154/70/188.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "source_ids": [
+        "S688"
+      ]
+    },
+    {
+      "id": "COV-439",
+      "run_id": "wave16c-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "repository": "Yad Vashem Central Database of Shoah Victims' Names (collections.yadvashem.org/en/names)",
+      "series": "Wave 16c Net-New Cross-Portal Feedback Sweep (Victims, Submitters, & Other — 33 Queries After Positive Control 32V + 15 Cluster Details + 7 Archived 1955-1957 Original Pages of Testimony)",
+      "locality": "Buczacz, Husiatyn, Kopyczynce, Podwoloczyska, Horodenka, Sataniv, Starokonstantinov, Proskurov, Bukovina, & Bessarabia (Ukraine); Hrubieszow & Wlodzimierz Wolynski (Poland/Ukraine)",
+      "years": "1865-2010",
+      "names_checked": [
+        "Kaniuk",
+        "Lieblein",
+        "Braner",
+        "Branner",
+        "Ekstein",
+        "Eckstein",
+        "Gardian",
+        "Fajl",
+        "Amper",
+        "Grossmann",
+        "Povershteyn",
+        "Powerstein",
+        "Morochnick",
+        "Gerringer"
+      ],
+      "scope": "Positive control passed 100% (Glaser+Kopyczynce = 32V); 33/33 search queries + 15/15 GetClusterDetails HTTP 200 on isolated CDP port 9223 (>= 10.5s spacing, 0 blocks, 0 overlap with COV-362/363/398/416, port 9223 parked cleanly back on about:blank). Archived & visually full-read 7 verified pre-1958 (1955-1957) handwritten original Pages of Testimony (2020107 Moshe Braner, 489482 Sheindul Elkis, 1334540 Shara Elkis, 857850 Natan Lieblein, 1506330 Riwka Lichtental nee Liblein, 1990658 Eva Yokheved Grosman nee Kesten, 646910 Berka Berta Dresler nee Eckstein — 0 dupes vs. 1,634 existing files); post-1990 scan 9147678 (Shlomo Fajl, 2010) intentionally withheld from git for living-submitter privacy.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "samuelFishmanSr",
+        "harryFishman1895",
+        "phillipElkins",
+        "sarahUnknownElkins"
+      ],
+      "source_ids": [
+        "S678",
+        "S679",
+        "S680",
+        "S681",
+        "S682",
+        "S683",
+        "S684",
+        "S689"
+      ]
+    },
+    {
+      "id": "COV-440",
+      "run_id": "wave16c-jewish-bigfour",
+      "checked_date": "2026-12-29",
+      "repository": "Arolsen Archives (collections.arolsen-archives.org), Gesher Galicia AGD (app.geshergalicia.org/agd/), & AGAD Warsaw Open Scan Server (agadd2.home.net.pl)",
+      "series": "Wave 16c Access-Blocked Targets: Arolsen HTTP 503 on DocID 119085862 (After 100522889 Consent Shell), Gesher Galicia AGD HTTP 429 on Initial Load, & AGAD IPv4 TCP Timeout on 7 Newly Surfaced Fond 300 Scans (Honored Strictly — NEVER Negative)",
+      "locality": "Bad Arolsen Online Archive; Buczacz, Husiatyn, Kopyczynce, Horodenka, Lwow, & Sambor/Bystre",
+      "years": "1879-1955",
+      "names_checked": [
+        "Jack Glaser",
+        "Chaja Elkis",
+        "Pick",
+        "Glaser",
+        "Goldring",
+        "Cipre Kaniuk",
+        "Mordko Izik Braner",
+        "Regina Pick",
+        "Henie Bruche Eckstein",
+        "Dawid Szloma Mirocznik",
+        "Chaje Gittel Stark"
+      ],
+      "scope": "NOT COMPLETED (access_blocked / unread — NEVER logged as negative evidence; strictly zero bypasses!). (1) AROLSEN ARCHIVES (refusal_kind: error [HTTP 503]): collections.arolsen-archives.org/en/document/100522889 (GLASER Jack, T/D 483554) returned HTTP 200 consent interstitial shell (while ITS-WS.asmx backend API calls responded HTTP 200), then /en/document/119085862 (Chaja Elkis nee Fajl, T/D 1444792) returned HTTP 503 ('The service is unavailable.'); stopped immediately! (2) GESHER GALICIA AGD (refusal_kind: too-many [HTTP 429]): app.geshergalicia.org/agd/ returned HTTP 429 on initial page load; stopped immediately with 0 API calls (deferring buczacz_pick_p1, husiatyn_glaser_p1, kopyczynce_goldring_p1, all_galicia_goldring_p1). (3) AGAD WARSAW OPEN SCAN SERVER (refusal_kind: error [TCP timeout]): agadd2.home.net.pl (46.242.128.106:80) timed out over IPv4 (curl exit 28 after 20s) when downloading the 7 newly surfaced AGAD Fond 300 scans (4116 p.144/p.27/p.88, 2845 p.117, 4050 1908 B #20, 2141 1901 M #184, 1235 1879 B #19); stopped immediately without hammering and deferred cleanly.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902",
+        "phillipElkins",
+        "harryFishman1895",
+        "annaLieber1883"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-441",
+      "run_id": "wave16c-sc-patrilineal",
+      "checked_date": "2026-12-29",
+      "repository": "U.S. National Archives (NARA Catalog v3 / RG 21 Series NAID 103403967, File Unit NAID 118734217)",
+      "series": "Microfilm Publication M1183 Vol. 1 — Record of Admissions to Citizenship, District of South Carolina, 1790-1860 (Letters A, H, & M + Front Summary & Letter L Positive Control)",
+      "locality": "Charleston & Statewide (incl. York, Lancaster, Chester Districts), South Carolina, USA",
+      "years": "1790-1860",
+      "names_checked": [
+        "McIlwain",
+        "McElwain",
+        "McIlwaine",
+        "McElwaine",
+        "McIlvain",
+        "McIlvane",
+        "Hutton",
+        "John Hutton",
+        "Ardrey",
+        "Ardry"
+      ],
+      "scope": "EXHAUSTED 100% VISUAL FULL-READ OF ALL 17 SPREADS COVERING LETTERS A (f011-012, 1792-1860), H (f037-041, 1791-1860), & M (f051-060, 1792-1860), PLUS SUMMARY f010 & LETTER L POSITIVE CONTROL f048 (Robert Latta, Ireland (near Londonderry) -> York District, 7 Feb. 1814): Proves ZERO McIlwain/McElwain/McIlwaine/McElwaine/Ardrey/Irish Hutton admissions in the U.S. Federal District or Circuit Courts of South Carolina 1790-1860. Sole Hutton entry is f037 Line 9 James Hutton (age 49, Fifeshire North Britain, Factor, 20 Apr. 1796 — disambiguated Scottish factor). Four anchor scans archived.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782",
+        "margaretArdrey1785"
+      ],
+      "source_ids": [
+        "S690"
+      ]
+    },
+    {
+      "id": "COV-442",
+      "run_id": "wave16c-sc-patrilineal",
+      "checked_date": "2026-12-29",
+      "repository": "Internet Archive (archive.org) — South Carolina Published Statutes & Presbyterian Church Histories",
+      "series": "Cooper & McCord, Statutes at Large of South Carolina Vols. 5 (1786-1814), 6 (1814-1838), & 10 (Index); Rev. George Howe, History of the Presbyterian Church in SC Vols. 1-2; & 1849 Bethesda Synod Minutes",
+      "locality": "South Carolina (Statewide & York District / Bethesda Church), USA",
+      "years": "1786-1883",
+      "names_checked": [
+        "McIlwain",
+        "McElwain",
+        "McIlwaine",
+        "McElwaine",
+        "Hutton",
+        "Ardrey",
+        "denizen",
+        "naturalization"
+      ],
+      "scope": "EXHAUSTED FULL-TEXT REGEX SWEEP ACROSS ALL 6 VOLUMES (13.72M chars) + VISUAL FULL-READ OF VOL. 5 p. 355 ACT NO. 1720 (21 DEC. 1799 GENERAL DENIZENSHIP ACT): Zero McIlwain/McElwain/Hutton/Ardrey names in any SC private naturalization/alien statute (1786-1838) or Howe/1849 Synod text. Visually archived Act No. 1720 (Vol. 5 p. 355) proving SC's 1799 statutory workflow required Denization Certificates stating family names, ages, place of nativity, and former residence to be sworn before a Common Pleas Judge and recorded in the SC Secretary of State's Office within 60 days.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "source_ids": [
+        "S691",
+        "S698"
+      ]
+    },
+    {
+      "id": "COV-443",
+      "run_id": "wave16c-sc-patrilineal",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Historical Records & Catalog (fs_trickle Receipts FS-L1-126, FS-L1-241, & FS-L2-051..058)",
+      "series": "Charles McIlwain SC (FS-L1-126), Alexander McIlwain SC (FS-L1-241), Direct Irish ROD Catalog 185720 (FS-L2-054), & 7 Visually Full-Read Original Scans (1830 York SC, 1850 DeSoto MS x2, 1870 Union NC, 1924/1934 SC & 1945 NC Death Certificates)",
+      "locality": "York District/County, South Carolina; Union & Mecklenburg Counties, North Carolina; DeSoto County, Mississippi; Dublin Registry of Deeds, Ireland",
+      "years": "1708-1945",
+      "names_checked": [
+        "Charles McIlwain",
+        "Charles McElwain",
+        "Alexander McIlwain",
+        "David McIlwain",
+        "William McElwain",
+        "Charles C. McIlwain",
+        "John M. McIlwain",
+        "Sallie McIlwain Simpson",
+        "Robert Ardry",
+        "Thomas Bateson"
+      ],
+      "scope": "PARTIAL BAND FOR L1 SEARCH PAGES & CATALOG 185720 (p. 1 of 100/82/269) + 100% 1:1 VISUAL FULL-READ FOR ALL 7 ARCHIVED ORIGINAL L2 SCANS (FS-L2-051..053, 055..058): Upgraded 1830 York SC (p. 346), 1850 DeSoto MS (pp. 376A-376B with Robert Ardry ae 45 SC), 1870 Union NC (p. 15/643), 1924 SC Death Cert #17376, 1934 SC Death Cert #13492, and 1945 NC Death Cert #212 to primary_original full_read; extracted Catalog 185720 page 1 films (DGS 007763688 Grantor B 1730-1768 & DGS 007763685 Grantor H 1708-1785 + companion Catalog 1060637); enqueued 10 zero-wildcard Mission 4 L1 follow-ups (FS-L1-291..300 @ 4354d8f).",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "johnMcilwain1750",
+        "charlesMcilwain1782",
+        "margaretArdrey1785",
+        "davidMcilwain1820",
+        "sarahAPresley1825",
+        "williamMauriceMcilwain1818",
+        "levicaCrockettPotts1825",
+        "jeffersonMarlboroMcilwain1853"
+      ],
+      "source_ids": [
+        "S692",
+        "S693",
+        "S694",
+        "S695",
+        "S696",
+        "S697",
+        "S698"
+      ]
+    },
+    {
+      "id": "COV-444",
+      "run_id": "wave16c-sc-patrilineal",
+      "checked_date": "2026-12-29",
+      "repository": "SCGenWeb — York County, South Carolina (https://www.scgenweb.org/york/)",
+      "series": "York County Will Abstracts (Wills/1..7.htm), Yorkville Enquirer Death Notices (Deaths.html), Marriages 1856-1865, & Louise Pettus Articles",
+      "locality": "York District / York County, South Carolina, USA",
+      "years": "1789-1865",
+      "names_checked": [
+        "McIlwain",
+        "McElwain",
+        "Hutton",
+        "Ardrey",
+        "Susannah Hutton"
+      ],
+      "scope": "EXHAUSTED WEB TRANSCRIPTION SWEEP (strictly index_only / sheet_triage pending original scans): Recovered Yorkville Enquirer death notices for Mrs. Margaret McIlwain (d. Feb. 2, 1862 in 76th yr — strong candidate for margaretArdrey1785), David McIlwain (d. Oct. 18, 1856 in 78th yr), James s/o Charles & Violet McIlwain (d. Mar. 29, 1862 ae ~7), & Dr. W. A. Ardrey (d. May 22, 1861 ae 63), plus Jan. 31, 1802 York County will of John Miller naming daughter Susannah Hutton.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782",
+        "margaretArdrey1785"
+      ],
+      "source_ids": [
+        "S698"
+      ]
+    },
+    {
+      "id": "COV-445",
+      "run_id": "wave16c-sc-patrilineal",
+      "checked_date": "2026-12-29",
+      "repository": "South Carolina Department of Archives and History — Online Records Index (https://archivesindex.sc.gov/)",
+      "series": "State Plats, Land Grants, Equity Rolls, Legislative Petitions, Secretary of State Miscellaneous Records / Denizations, & York/Camden/Pinckney Court Records (1785-1860)",
+      "locality": "York, Camden, & Pinckney Districts / Statewide, South Carolina, USA",
+      "years": "1785-1860",
+      "names_checked": [
+        "McIlwain",
+        "McElwain",
+        "McIlwaine",
+        "McElwaine",
+        "Hutton",
+        "Ardrey"
+      ],
+      "scope": "ACCESS_BLOCKED / PERSON-ONLY (NEVER NEGATIVE): Live GET https://archivesindex.sc.gov/robots.txt (HTTP 200) explicitly disallows '/' for 120+ AI crawlers and user-triggered AI agents including Google-Agent, Google-Gemini-CLI, Gemini-Deep-Research, GoogleAgent-Mariner, GoogleAgent-URLContext, ChatGPT-User, Claude-User, Operator, and Perplexity-User. Strictly honored per Core Rules 5/7/8/14 & docs/archive-directory.md with ZERO queries executed (neither HTTP nor Chrome CDP port 9223; port 9223 verified on about:blank and released immediately). Full human-browser lookup checklist staged in report.md and add_leads.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782",
+        "margaretArdrey1785"
+      ],
+      "source_ids": [
+        "S698"
+      ]
+    },
+    {
+      "id": "COV-446",
+      "run_id": "wave16c-sc-patrilineal",
+      "checked_date": "2026-12-29",
+      "repository": "Internet Archive CDL (southcarolinanat0000bren — Brent H. Holcomb, South Carolina Naturalizations 1783-1850) & Robots-Restricted SC Portals (historicnewspapers.sc.edu, lcdl.library.cofc.edu, digital.tcl.sc.edu, genealogytrails.com)",
+      "series": "Brent Holcomb South Carolina Naturalizations 1783-1850 (CDL Borrow-Only HTTP 403), Corrupted IA 1830 SC Roll 173 (44 intro frames), & Robots-Restricted SC Digital Portals",
+      "locality": "South Carolina (Statewide & York District), USA",
+      "years": "1783-1865",
+      "names_checked": [
+        "McIlwain",
+        "McElwain",
+        "McIlwaine",
+        "McElwaine",
+        "Hutton",
+        "Ardrey"
+      ],
+      "scope": "ACCESS_BLOCKED / UNREAD (NEVER NEGATIVE): (1) IA southcarolinanat0000bren (Holcomb, South Carolina Naturalizations 1783-1850) is access-restricted-item=true (CDL borrow-only) and returned HTTP 403 on fulltext/inside.php including positive controls ('Ireland', 'York') — logged strictly unread per Rule 14; (2) IA populationsc18300173unit (1830 SC Roll 173) is truncated at 44 microfilm introduction frames (superseded cleanly by FamilySearch FS-L2-055); (3) historicnewspapers.sc.edu, lcdl.library.cofc.edu, digital.tcl.sc.edu (/digital/search/), and genealogytrails.com disallow automated/AI crawling in robots.txt and were strictly honored with zero scrapes; files.usgwarchives.net timed out.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782",
+        "margaretArdrey1785"
+      ],
+      "source_ids": [
+        "S698"
+      ]
     }
   ]
 }

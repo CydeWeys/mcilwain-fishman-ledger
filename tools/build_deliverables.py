@@ -176,6 +176,9 @@ DARK_PALETTE = {
     "warn": "#e8a538",
     "cand": "#8e94f2",
     "collapse": "#f0c36d",
+    "holocaust": "#e04848",
+    "holocaust_fill": "#2d1418",
+    "holocaust_badge_bg": "rgba(224,72,72,0.22)",
 }
 
 # Print-safe darker variants for light archival paper (#fcfbf7)
@@ -190,6 +193,9 @@ LIGHT_PALETTE = {
     "warn": "#b56908",
     "cand": "#5a55b8",
     "collapse": "#9a630b",
+    "holocaust": "#b81d24",
+    "holocaust_fill": "#fdeaea",
+    "holocaust_badge_bg": "#fad4d4",
 }
 
 
@@ -299,6 +305,33 @@ def person_grade(person: dict[str, Any], incoming_rel_statuses: list[str] | None
 
 def has_disputed_event(person: dict[str, Any]) -> bool:
     return any((e.get("status") or "") == "disputed" for e in person.get("events", []) or [])
+
+
+HOLOCAUST_CAUSES = {"holocaust", "shoah", "murdered_in_holocaust"}
+
+
+def holocaust_victim_status(person: dict[str, Any]) -> str:
+    """Return 'confirmed', 'candidate', or '' strictly from structured death/tag fields."""
+    events = person.get("events") or []
+    death_events = [ev for ev in events if (ev.get("type") or "").lower() == "death"]
+    matched_statuses: list[str] = []
+    for ev in death_events:
+        cause = (ev.get("cause") or "").strip().lower()
+        if cause in HOLOCAUST_CAUSES or ev.get("holocaust_victim") is True:
+            st = (ev.get("status") or "").strip().lower()
+            matched_statuses.append("candidate" if st == "candidate" else "confirmed")
+    if matched_statuses:
+        return "confirmed" if "confirmed" in matched_statuses else "candidate"
+    tags = {str(t).strip().lower() for t in (person.get("tags") or [])}
+    if person.get("holocaust_victim") is True or "holocaust_victim" in tags:
+        if death_events and all((ev.get("status") or "").strip().lower() == "candidate" for ev in death_events):
+            return "candidate"
+        return "confirmed"
+    return ""
+
+
+def is_holocaust_victim(person: dict[str, Any]) -> bool:
+    return bool(holocaust_victim_status(person))
 
 
 def is_living_person(person: dict[str, Any], cutoff_years: int = 110) -> bool:
@@ -981,6 +1014,7 @@ def build_graph(data: dict[str, Any]) -> dict[str, Any]:
                 continue
             child_slots.append(build_slot(par, gen + 1, path + (par,), r))
         grade = person_grade(p, [edge_status] if edge_status else None)
+        h_status = holocaust_victim_status(p)
         return {
             "slot_id": sid,
             "person_id": pid,
@@ -992,6 +1026,8 @@ def build_graph(data: dict[str, Any]) -> dict[str, Any]:
             "grade": grade,
             "is_candidate": edge_status == "candidate",
             "has_disputed": has_disputed_event(p),
+            "holocaust_victim": bool(h_status),
+            "holocaust_status": h_status,
             "parents": child_slots,
         }
 
@@ -1156,6 +1192,7 @@ def build_pedigree_dag(g: dict[str, Any]) -> dict[str, Any]:
     def ensure_node(pid: str) -> dict[str, Any]:
         if pid not in seen_nodes:
             p = pby[pid]
+            h_status = holocaust_victim_status(p)
             seen_nodes[pid] = {
                 "slot_id": f"d-{pid}",
                 "person_id": pid,
@@ -1163,6 +1200,8 @@ def build_pedigree_dag(g: dict[str, Any]) -> dict[str, Any]:
                 "world": g["world_of_person"].get(pid, "self"),
                 "grade": "",
                 "has_disputed": has_disputed_event(p),
+                "holocaust_victim": bool(h_status),
+                "holocaust_status": h_status,
                 "is_candidate": False,
                 "on_candidate_path": False,
                 "parents": [],
@@ -1704,12 +1743,21 @@ def render_pedigree_print_svg(data: dict[str, Any], g: dict[str, Any], redacted:
         wcol = g["world_color"](node["world"], light=True)
         is_cand = node["on_candidate_path"] or node["grade"] == "candidate"
         is_col = node["path_count"] > 1
-        fill = P["card_muted"] if is_cand else P["card"]
-        stroke = P["collapse"] if is_col else (P["cand"] if is_cand else P["border"])
-        dash = ' stroke-dasharray="4,3"' if is_cand else ""
-        sw = "2.1" if is_col else ("1.5" if is_cand else "1.1")
+        is_hol = bool(node.get("holocaust_victim"))
+        is_hol_cand = node.get("holocaust_status") == "candidate"
+        if is_hol:
+            fill = P["holocaust_fill"]
+            stroke = P["collapse"] if is_col else P["holocaust"]
+            sw = "2.1" if is_col else "1.8"
+            dash = ' stroke-dasharray="4,3"' if (is_cand or is_hol_cand) else ""
+        else:
+            fill = P["card_muted"] if is_cand else P["card"]
+            stroke = P["collapse"] if is_col else (P["cand"] if is_cand else P["border"])
+            dash = ' stroke-dasharray="4,3"' if is_cand else ""
+            sw = "2.1" if is_col else ("1.5" if is_cand else "1.1")
+        hol_title = (" — Candidate Shoah Victim" if is_hol_cand else " — Murdered in the Holocaust") if is_hol else ""
         node_parts.append(f'<g id="ped-{esc(node["person_id"])}" data-pid="{esc(node["person_id"])}">')
-        node_parts.append(f"<title>{esc(p['name'])} ({esc(lifespan_label(p, False))}) — Gen {node['gen']} — {esc(STATUS_LABELS.get(node['grade'], node['grade']))}</title>")
+        node_parts.append(f"<title>{esc(p['name'])} ({esc(lifespan_label(p, False))}) — Gen {node['gen']} — {esc(STATUS_LABELS.get(node['grade'], node['grade']))}{esc(hol_title)}</title>")
         node_parts.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{NW}" height="{NH}" rx="6" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{dash}/>')
         # Left world color accent stripe
         node_parts.append(f'<rect x="{x:.1f}" y="{y + 1:.1f}" width="5" height="{NH - 2}" rx="2" fill="{wcol}" opacity="{"0.68" if is_cand else "1"}"/>')
@@ -1739,6 +1787,11 @@ def render_pedigree_print_svg(data: dict[str, Any], g: dict[str, Any], redacted:
             bw = 54
             node_parts.append(f'<rect x="{bx - bw:.1f}" y="{y + 4:.1f}" width="{bw}" height="13" rx="3" fill="#fdf2d8" stroke="{P["collapse"]}" stroke-width="0.9"/>')
             node_parts.append(f'<text class="node-badge" x="{bx - bw / 2:.1f}" y="{y + 13.3:.1f}" text-anchor="middle" fill="{P["collapse"]}">{esc(lbl)}</text>')
+            bx -= bw + 4
+        if is_hol:
+            bw = 38
+            node_parts.append(f'<rect x="{bx - bw:.1f}" y="{y + 4:.1f}" width="{bw}" height="13" rx="3" fill="{P["holocaust_badge_bg"]}" stroke="{P["holocaust"]}" stroke-width="0.9"/>')
+            node_parts.append(f'<text class="node-badge" x="{bx - bw / 2:.1f}" y="{y + 13.3:.1f}" text-anchor="middle" fill="{P["holocaust"]}">SHOAH</text>')
             bx -= bw + 4
         if node["has_disputed"]:
             node_parts.append(f'<rect x="{bx - 16:.1f}" y="{y + 4:.1f}" width="16" height="13" rx="3" fill="#fff0cc" stroke="{P["warn"]}" stroke-width="0.9"/>')
@@ -1776,6 +1829,10 @@ def render_pedigree_print_svg(data: dict[str, Any], g: dict[str, Any], redacted:
     parts.append(f'<rect x="{lx2}" y="{ly + 34}" width="54" height="13" rx="3" fill="#fdf2d8" stroke="{P["collapse"]}" stroke-width="0.9"/>')
     parts.append(f'<text class="node-badge" x="{lx2 + 27}" y="{ly + 43.3}" text-anchor="middle" fill="{P["collapse"]}">2× PATHS</text>')
     parts.append(f'<text class="legend-lbl" x="{lx2 + 62}" y="{ly + 44}">Shared ancestor (merged node; pedigree collapse via multiple paths)</text>')
+    lx2 += 485
+    parts.append(f'<rect x="{lx2}" y="{ly + 34}" width="38" height="13" rx="3" fill="{P["holocaust_badge_bg"]}" stroke="{P["holocaust"]}" stroke-width="0.9"/>')
+    parts.append(f'<text class="node-badge" x="{lx2 + 19}" y="{ly + 43.3}" text-anchor="middle" fill="{P["holocaust"]}">SHOAH</text>')
+    parts.append(f'<text class="legend-lbl" x="{lx2 + 45}" y="{ly + 44}">Murdered in the Holocaust (Shoah)</text>')
 
     parts.append("</svg>")
     return "\n".join(parts)
@@ -1912,26 +1969,35 @@ def render_fan_print_svg(data: dict[str, Any], g: dict[str, Any], redacted: bool
         wstroke = g["world_color"](node["world"], light=True)
         is_cand = node["on_candidate_path"] or node["grade"] == "candidate"
         is_col = node["collapse_total"] > 1
-        # Mix color with white according to confidence grade (richer = higher confidence)
-        mix_t = {
-            "verified": 0.52,
-            "documented": 0.56,
-            "strongly_supported": 0.65,
-            "likely": 0.75,
-            "probable": 0.75,
-            "family_reported": 0.80,
-            "candidate": 0.89,
-            "disputed": 0.74,
-            "": 0.86,
-        }.get(node["grade"], 0.84)
-        fill = mix_hex(wcol, "#ffffff", mix_t)
-        stroke = P["collapse"] if is_col else (P["cand"] if is_cand else wstroke)
-        sw = "2.1" if is_col else ("1.2" if is_cand else "1.0")
-        dash = ' stroke-dasharray="4,2.5"' if is_cand else ""
+        is_hol = bool(node.get("holocaust_victim"))
+        is_hol_cand = node.get("holocaust_status") == "candidate"
+        if is_hol:
+            fill = mix_hex(P["holocaust"], "#ffffff", 0.74 if is_hol_cand else 0.62)
+            stroke = P["collapse"] if is_col else P["holocaust"]
+            sw = "2.1" if is_col else "1.6"
+            dash = ' stroke-dasharray="4,2.5"' if (is_cand or is_hol_cand) else ""
+        else:
+            # Mix color with white according to confidence grade (richer = higher confidence)
+            mix_t = {
+                "verified": 0.52,
+                "documented": 0.56,
+                "strongly_supported": 0.65,
+                "likely": 0.75,
+                "probable": 0.75,
+                "family_reported": 0.80,
+                "candidate": 0.89,
+                "disputed": 0.74,
+                "": 0.86,
+            }.get(node["grade"], 0.84)
+            fill = mix_hex(wcol, "#ffffff", mix_t)
+            stroke = P["collapse"] if is_col else (P["cand"] if is_cand else wstroke)
+            sw = "2.1" if is_col else ("1.2" if is_cand else "1.0")
+            dash = ' stroke-dasharray="4,2.5"' if is_cand else ""
 
+        hol_title = (" — Candidate Shoah Victim" if is_hol_cand else " — Murdered in the Holocaust") if is_hol else ""
         d_path = _wedge_path(cx, cy, r_in, r_out, a0, a1)
         parts.append(f'<g id="fan-{esc(node["slot_id"])}">')
-        parts.append(f"<title>{esc(p['name'])} ({esc(lifespan_label(p, False))}) — Gen {node['gen']} — {esc(STATUS_LABELS.get(node['grade'], node['grade']))}</title>")
+        parts.append(f"<title>{esc(p['name'])} ({esc(lifespan_label(p, False))}) — Gen {node['gen']} — {esc(STATUS_LABELS.get(node['grade'], node['grade']))}{esc(hol_title)}</title>")
         parts.append(f'<path d="{d_path}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{dash}/>')
 
         # Decide tangential vs radial text orientation to guarantee zero label collisions
@@ -1987,10 +2053,19 @@ def render_fan_print_svg(data: dict[str, Any], g: dict[str, Any], redacted: bool
                     f'transform="rotate({rot:.2f} {tx:.1f} {ty:.1f})" font-family="Georgia,serif" font-weight="700" font-size="{fs:.1f}" fill="{P["ink"]}">{esc(nm_lbl)}</text>'
                 )
 
-        # Disputed dot & Shared diamond marker near outer corner
+        # Disputed dot, Holocaust crimson dot & Shared diamond marker near outer corner
         if node["has_disputed"] and arc_px >= 16:
             dx, dy = _polar(cx, cy, r_out - 7.5, a0 + min(3.0, (a1 - a0) * 0.2))
             parts.append(f'<circle cx="{dx:.1f}" cy="{dy:.1f}" r="3.4" fill="{P["warn"]}" stroke="#fff" stroke-width="0.8"/>')
+        if is_hol and arc_px >= 16:
+            if node["has_disputed"]:
+                if arc_px >= 32:
+                    hx, hy = _polar(cx, cy, r_out - 7.5, a0 + min(6.2, (a1 - a0) * 0.35))
+                else:
+                    hx, hy = _polar(cx, cy, r_out - 15.5, a0 + min(3.0, (a1 - a0) * 0.2))
+            else:
+                hx, hy = _polar(cx, cy, r_out - 7.5, a0 + min(3.0, (a1 - a0) * 0.2))
+            parts.append(f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="3.4" fill="{P["holocaust"]}" stroke="#fff" stroke-width="0.8"/>')
         if is_col and arc_px >= 16:
             sx, sy = _polar(cx, cy, r_out - 7.5, a1 - min(3.0, (a1 - a0) * 0.2))
             parts.append(
@@ -2025,6 +2100,9 @@ def render_fan_print_svg(data: dict[str, Any], g: dict[str, Any], redacted: bool
         lx += 116
     parts.append(f'<line x1="{lx}" y1="{ly + 19}" x2="{lx + 28}" y2="{ly + 19}" stroke="{P["cand"]}" stroke-width="1.8" stroke-dasharray="4,2.5"/>')
     parts.append(f'<text class="legend-lbl" x="{lx + 34}" y="{ly + 23}">Candidate frontier (dashed, lighter tint)</text>')
+    lx += 276
+    parts.append(f'<rect x="{lx}" y="{ly + 13}" width="14" height="12" rx="2" fill="{mix_hex(P["holocaust"], "#ffffff", 0.62)}" stroke="{P["holocaust"]}" stroke-width="1.2"/>')
+    parts.append(f'<text class="legend-lbl" x="{lx + 20}" y="{ly + 23}">Murdered in the Holocaust (Shoah)</text>')
     lx2 = 86
     parts.append(f'<circle cx="{lx2 + 6}" cy="{ly + 41}" r="4.2" fill="{P["warn"]}" stroke="#fff" stroke-width="0.9"/>')
     parts.append(f'<text class="legend-lbl" x="{lx2 + 16}" y="{ly + 45}">Disputed event</text>')
@@ -2070,6 +2148,7 @@ def build_client_payload(data: dict[str, Any], g: dict[str, Any], redacted: bool
     people_out = []
     for p in data["tree"].get("people", []):
         pid = p["id"]
+        h_status = holocaust_victim_status(p)
         people_out.append(
             {
                 "id": pid,
@@ -2087,6 +2166,8 @@ def build_client_payload(data: dict[str, Any], g: dict[str, Any], redacted: bool
                 "birthYear": next((extract_year(e.get("date")) for e in p.get("events", []) if e.get("type") == "birth" and extract_year(e.get("date"))), None),
                 "grade": person_grade(p),
                 "hasDisputed": has_disputed_event(p),
+                "holocaustVictim": bool(h_status),
+                "holocaustStatus": h_status,
                 "gen": g["min_gen"].get(pid),
                 "collapseCount": len(g["occ_by_pid"].get(pid, [])),
             }
@@ -2140,6 +2221,7 @@ def render_family_tree_html(data: dict[str, Any], g: dict[str, Any], redacted: b
   --border:{D['border']}; --text:{D['text']}; --muted:{D['muted']};
   --accent:{D['accent']}; --ok:{D['ok']}; --info:{D['info']};
   --warn:{D['warn']}; --cand:{D['cand']}; --collapse:{D['collapse']};
+  --holocaust:{D['holocaust']};
   --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
@@ -2254,6 +2336,10 @@ html,body{{margin:0;height:100%;background:var(--bg);color:var(--text);font:14px
   border-radius:999px;padding:.12rem .48rem;font-size:.71rem;cursor:pointer;
 }}
 .fc-chip:hover{{border-color:var(--accent);}}
+.fc-chip.holocaust{{
+  background:{D['holocaust_fill']};border-color:var(--holocaust);color:#ffe2e2;
+}}
+.fc-chip.holocaust:hover{{border-color:#ff8080;}}
 
 .drawer{{
   position:fixed;top:0;right:0;bottom:0;width:min(440px,94vw);
@@ -2285,6 +2371,7 @@ html,body{{margin:0;height:100%;background:var(--bg);color:var(--text);font:14px
 .pill.candidate{{color:var(--cand);border-color:rgba(142,148,242,.6);background:rgba(142,148,242,.08);border-style:dashed;}}
 .pill.disputed{{color:var(--warn);border-color:var(--warn);background:rgba(232,165,56,.14);}}
 .pill.collapse{{color:var(--collapse);border-color:var(--collapse);background:rgba(240,195,109,.12);cursor:pointer;}}
+.pill.holocaust{{color:#ff9c9c;border-color:rgba(224,72,72,.8);background:{D['holocaust_badge_bg']};}}
 .pill.living{{color:#e5e7eb;border-color:#6b7280;background:rgba(156,163,175,.15);}}
 
 .d-sec{{margin-top:1.1rem;}}
@@ -2328,6 +2415,11 @@ html,body{{margin:0;height:100%;background:var(--bg);color:var(--text);font:14px
   margin-top:.5rem;padding:.42rem .6rem;border-radius:7px;
   border:1px solid rgba(232,165,56,.6);background:rgba(232,165,56,.1);
   font-size:.75rem;color:#f4c16a;
+}}
+.holocaust-banner{{
+  margin-top:.5rem;padding:.45rem .62rem;border-radius:7px;
+  border:1px solid rgba(224,72,72,.75);background:rgba(224,72,72,.14);
+  font-size:.76rem;color:#ffd0d0;
 }}
 
 /* SVG interaction & pulse animations */
@@ -2631,6 +2723,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         slotId: sid, personId: pid, gen, edgeStatus: eStatus,
         isCandidate: isCand, onCandPath: ancCand || isCand,
         world: p.world, grade: p.grade, hasDisputed: p.hasDisputed,
+        holocaustVictim: p.holocaustVictim, holocaustStatus: p.holocaustStatus,
         parents, collapseTotal: 1, collapseIdx: 0,
       }};
     }}
@@ -2683,6 +2776,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
     `<span class="lg-item"><span class="lg-solid"></span>Verified / Doc / Strongly Supp / Likely</span>` +
     `<span class="lg-item"><span class="lg-dash"></span>Candidate frontier</span>` +
     `<span class="lg-item"><span class="lg-badge" style="color:var(--warn)">!</span>Disputed</span>` +
+    `<span class="lg-item"><span class="lg-sw" style="background:var(--holocaust);border:1px solid #ff9c9c"></span>Murdered in the Holocaust (Shoah)</span>` +
     extra;
   }}
 
@@ -2786,6 +2880,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         byId[pid] = {{
           slotId: "d-" + pid, personId: pid, gen: 0,
           world: p.world, grade: p.grade, hasDisputed: p.hasDisputed,
+          holocaustVictim: p.holocaustVictim, holocaustStatus: p.holocaustStatus,
           isCandidate: false, onCandPath: false,
           parents: [], children: [],
           pathCount: 0, collapseTotal: 1, collapseIdx: 0,
@@ -3217,6 +3312,8 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       const wcol = worldColor(node.world);
       const isCand = node.onCandPath || node.grade === "candidate";
       const isCol = node.pathCount > 1;
+      const isHol = Boolean(node.holocaustVictim || p.holocaustVictim);
+      const isHolCand = (node.holocaustStatus || p.holocaustStatus) === "candidate";
       const g = el("g", {{
         class: "node-g",
         "data-pid": node.personId,
@@ -3225,20 +3322,21 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       node._cx = node._x + NW/2;
       node._cy = node._y + NH/2;
 
-      g.appendChild(el("title", {{}}, `${{p.name}} (${{p.lifespanFull}}) — Gen ${{node.gen}} — ${{STATUS_LABEL[node.grade]||node.grade}}`));
+      const holTitle = isHol ? (isHolCand ? " — Candidate Shoah Victim" : " — Murdered in the Holocaust") : "";
+      g.appendChild(el("title", {{}}, `${{p.name}} (${{p.lifespanFull}}) — Gen ${{node.gen}} — ${{STATUS_LABEL[node.grade]||node.grade}}${{holTitle}}`));
       g.appendChild(el("rect", {{
         class:"card-bg", x:node._x, y:node._y, width:NW, height:NH, rx:7,
-        fill: isCand ? "#141824" : "#181d27",
-        stroke: isCol ? "#f0c36d" : (isCand ? "#8e94f2" : "#2f3747"),
-        "stroke-width": isCol ? 1.9 : 1.2,
-        "stroke-dasharray": isCand ? "4,3" : null
+        fill: isHol ? "#2d1418" : (isCand ? "#141824" : "#181d27"),
+        stroke: isCol ? "#f0c36d" : (isHol ? "#e04848" : (isCand ? "#8e94f2" : "#2f3747")),
+        "stroke-width": isCol ? 1.9 : (isHol ? 1.75 : 1.2),
+        "stroke-dasharray": (isCand || (isHol && isHolCand)) ? "4,3" : null
       }}));
       g.appendChild(el("rect", {{
         x:node._x, y:node._y+1, width:5, height:NH-2, rx:2,
         fill:wcol, opacity: isCand ? 0.65 : 1
       }}));
       g.appendChild(el("text", {{
-        x:node._x+12, y:node._y+21, fill: isCand ? "#d5d8ea" : "#f0eadf",
+        x:node._x+12, y:node._y+21, fill: isHol ? "#ffe2e2" : (isCand ? "#d5d8ea" : "#f0eadf"),
         "font-family":"Georgia,'Palatino Linotype',serif", "font-size":12.1, "font-weight":700
       }}, trunc(p.name, 29)));
       g.appendChild(el("text", {{
@@ -3274,6 +3372,12 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         g.appendChild(badgeG);
         bx -= bw + 4;
       }}
+      if (isHol) {{
+        const bw = 36;
+        g.appendChild(el("rect", {{x:bx-bw, y:node._y+4, width:bw, height:13, rx:3, fill:"rgba(224,72,72,0.22)", stroke:"#e04848", "stroke-width":0.9}}));
+        g.appendChild(el("text", {{x:bx-bw/2, y:node._y+13.3, "text-anchor":"middle", fill:"#e04848", "font-size":7.3, "font-weight":700}}, "SHOAH"));
+        bx -= bw + 4;
+      }}
       if (node.hasDisputed) {{
         g.appendChild(el("rect", {{x:bx-15, y:node._y+4, width:15, height:13, rx:3, fill:"rgba(232,165,56,0.2)", stroke:"#e8a538", "stroke-width":0.9}}));
         g.appendChild(el("text", {{x:bx-7.5, y:node._y+13.3, "text-anchor":"middle", fill:"#e8a538", "font-size":8.5, "font-weight":700}}, "!"));
@@ -3292,6 +3396,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         node.collateral.forEach(fam => {{
           const sib = pby[fam.id];
           const sCol = worldColor(sib.world);
+          const sibHol = Boolean(sib.holocaustVictim);
           connG.appendChild(el("path", {{
             d: `M ${{railX}} ${{node._y + NH}} V ${{cy + COL_NH/2}} H ${{cx}}`,
             fill:"none", stroke:sCol, "stroke-width":1.1, "stroke-opacity":0.55, "stroke-dasharray":"3,2.5"
@@ -3299,10 +3404,13 @@ const ARCHIVE = {_safe_json_for_script(payload)};
           const sg = el("g", {{class:"node-g", "data-pid":fam.id}});
           sg.appendChild(el("rect", {{
             class:"card-bg", x:cx, y:cy, width:COL_NW, height:COL_NH, rx:5,
-            fill:"#141922", stroke:"#2b3343", "stroke-width":1
+            fill: sibHol ? "#2d1418" : "#141922",
+            stroke: sibHol ? "#e04848" : "#2b3343",
+            "stroke-width": sibHol ? 1.3 : 1,
+            "stroke-dasharray": (sibHol && sib.holocaustStatus === "candidate") ? "3,2.5" : null
           }}));
           sg.appendChild(el("rect", {{x:cx, y:cy+1, width:3.5, height:COL_NH-2, rx:1.5, fill:sCol, opacity:0.8}}));
-          sg.appendChild(el("text", {{x:cx+9, y:cy+14, fill:"#dfd8cc", "font-family":"Georgia,serif", "font-size":10.2, "font-weight":700}}, trunc(sib.name, 26)));
+          sg.appendChild(el("text", {{x:cx+9, y:cy+14, fill: sibHol ? "#ffd6d6" : "#dfd8cc", "font-family":"Georgia,serif", "font-size":10.2, "font-weight":700}}, trunc(sib.name, 26)));
           sg.appendChild(el("text", {{x:cx+9, y:cy+26, fill:"#8c96a7", "font-size":8.8}}, sib.lifespan + " · sibling"));
           sg.addEventListener("click", () => openDrawer(fam.id));
           sg.addEventListener("mouseenter", () => highlightImmediateFamily(fam.id));
@@ -3312,13 +3420,20 @@ const ARCHIVE = {_safe_json_for_script(payload)};
 
           fam.spouses.forEach(spId => {{
             const sp = pby[spId];
+            const spHol = Boolean(sp.holocaustVictim);
             connG.appendChild(el("path", {{
               d: `M ${{cx+8}} ${{cy-4}} V ${{cy+12}} H ${{cx+KID_INDENT}}`,
               fill:"none", stroke:"#d6b277", "stroke-width":1.0, "stroke-opacity":0.6
             }}));
             const ppg = el("g", {{class:"node-g", "data-pid":spId}});
-            ppg.appendChild(el("rect", {{class:"card-bg", x:cx+KID_INDENT, y:cy, width:COL_NW-KID_INDENT, height:24, rx:4, fill:"#131720", stroke:"#353e50", "stroke-width":0.9}}));
-            ppg.appendChild(el("text", {{x:cx+KID_INDENT+7, y:cy+15, fill:"#c8c1b5", "font-size":9.1}}, "× " + trunc(sp.name, 22) + (sp.living?" (Living)":"")));
+            ppg.appendChild(el("rect", {{
+              class:"card-bg", x:cx+KID_INDENT, y:cy, width:COL_NW-KID_INDENT, height:24, rx:4,
+              fill: spHol ? "#2d1418" : "#131720",
+              stroke: spHol ? "#e04848" : "#353e50",
+              "stroke-width": spHol ? 1.3 : 0.9,
+              "stroke-dasharray": (spHol && sp.holocaustStatus === "candidate") ? "3,2.5" : null
+            }}));
+            ppg.appendChild(el("text", {{x:cx+KID_INDENT+7, y:cy+15, fill: spHol ? "#ffd6d6" : "#c8c1b5", "font-size":9.1}}, "× " + trunc(sp.name, 22) + (sp.living?" (Living)":"")));
             ppg.addEventListener("click", () => openDrawer(spId));
             ppg.addEventListener("mouseenter", () => highlightImmediateFamily(spId));
             ppg.addEventListener("mouseleave", () => clearHoverClasses());
@@ -3328,13 +3443,20 @@ const ARCHIVE = {_safe_json_for_script(payload)};
 
           fam.children.forEach(kidId => {{
             const kid = pby[kidId];
+            const kidHol = Boolean(kid.holocaustVictim);
             connG.appendChild(el("path", {{
               d: `M ${{cx+8}} ${{cy-4}} V ${{cy+12}} H ${{cx+KID_INDENT}}`,
               fill:"none", stroke:sCol, "stroke-width":1.0, "stroke-opacity":0.5
             }}));
             const kg = el("g", {{class:"node-g", "data-pid":kidId}});
-            kg.appendChild(el("rect", {{class:"card-bg", x:cx+KID_INDENT, y:cy, width:COL_NW-KID_INDENT, height:24, rx:4, fill:"#12161f", stroke:"#2b3343", "stroke-width":0.9}}));
-            kg.appendChild(el("text", {{x:cx+KID_INDENT+7, y:cy+15, fill:"#bfc6d2", "font-size":9.0}}, "↳ " + trunc(kid.name, 22) + (kid.living?" (Living)":"")));
+            kg.appendChild(el("rect", {{
+              class:"card-bg", x:cx+KID_INDENT, y:cy, width:COL_NW-KID_INDENT, height:24, rx:4,
+              fill: kidHol ? "#2d1418" : "#12161f",
+              stroke: kidHol ? "#e04848" : "#2b3343",
+              "stroke-width": kidHol ? 1.3 : 0.9,
+              "stroke-dasharray": (kidHol && kid.holocaustStatus === "candidate") ? "3,2.5" : null
+            }}));
+            kg.appendChild(el("text", {{x:cx+KID_INDENT+7, y:cy+15, fill: kidHol ? "#ffd6d6" : "#bfc6d2", "font-size":9.0}}, "↳ " + trunc(kid.name, 22) + (kid.living?" (Living)":"")));
             kg.addEventListener("click", () => openDrawer(kidId));
             kg.addEventListener("mouseenter", () => highlightImmediateFamily(kidId));
             kg.addEventListener("mouseleave", () => clearHoverClasses());
@@ -3442,6 +3564,8 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       const wcol = worldColor(node.world);
       const isCand = node.onCandPath || node.grade === "candidate";
       const isCol = node.collapseTotal > 1;
+      const isHol = Boolean(node.holocaustVictim || p.holocaustVictim);
+      const isHolCand = (node.holocaustStatus || p.holocaustStatus) === "candidate";
       const fillOp = opacityByGrade[node.grade] ?? 0.18;
       const mid = (node._a0 + node._a1)/2;
       const normMid = ((mid % 360) + 360) % 360;
@@ -3449,14 +3573,16 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       const [tx, ty] = polar(cx, cy, rm, mid);
       node._cx = tx; node._cy = ty;
 
+      const holTitle = isHol ? (isHolCand ? " — Candidate Shoah Victim" : " — Murdered in the Holocaust") : "";
       const wg = el("g", {{class:"wedge-g", "data-pid":node.personId, "data-sid":node.slotId}});
-      wg.appendChild(el("title", {{}}, `${{p.name}} (${{p.lifespanFull}}) — Gen ${{node.gen}} — ${{STATUS_LABEL[node.grade]||node.grade}}`));
+      wg.appendChild(el("title", {{}}, `${{p.name}} (${{p.lifespanFull}}) — Gen ${{node.gen}} — ${{STATUS_LABEL[node.grade]||node.grade}}${{holTitle}}`));
       wg.appendChild(el("path", {{
         class:"wedge-bg", d:wedgeD(cx, cy, ri, ro, node._a0, node._a1),
-        fill:wcol, "fill-opacity":fillOp,
-        stroke: isCol ? "#f0c36d" : (isCand ? "#8e94f2" : "#0f1116"),
-        "stroke-width": isCol ? 2.0 : (isCand ? 1.1 : 1.0),
-        "stroke-dasharray": isCand ? "4,2.5" : null
+        fill: isHol ? "#e04848" : wcol,
+        "fill-opacity": isHol ? (isHolCand ? 0.34 : 0.48) : fillOp,
+        stroke: isCol ? "#f0c36d" : (isHol ? "#e04848" : (isCand ? "#8e94f2" : "#0f1116")),
+        "stroke-width": isCol ? 2.0 : (isHol ? 1.65 : (isCand ? 1.1 : 1.0)),
+        "stroke-dasharray": (isCand || (isHol && isHolCand)) ? "4,2.5" : null
       }}));
 
       const th = ro - ri;
@@ -3543,7 +3669,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       fanCollateralBox.innerHTML = `<h4>Siblings, Spouses &amp; Cousins (${{collPeople.length}})</h4>` +
         Object.entries(groups).map(([grp, list]) =>
           `<div class="fc-group"><div class="fc-lbl">${{escHtml(grp)}}</div><div class="fc-chips">` +
-          list.map(p => `<button class="fc-chip" data-pid="${{escHtml(p.id)}}">${{escHtml(p.name)}}${{p.living?" · Living":""}}</button>`).join("") +
+          list.map(p => `<button class="fc-chip${{p.holocaustVictim ? " holocaust" : ""}}" data-pid="${{escHtml(p.id)}}">${{escHtml(p.name)}}${{p.living?" · Living":""}}</button>`).join("") +
           `</div></div>`
         ).join("");
       fanCollateralBox.querySelectorAll(".fc-chip").forEach(b => b.addEventListener("click", () => openDrawer(b.dataset.pid)));
@@ -3784,6 +3910,8 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         world: p.world,
         grade: p.grade,
         hasDisputed: p.hasDisputed,
+        holocaustVictim: p.holocaustVictim,
+        holocaustStatus: p.holocaustStatus,
         collapseCount: p.collapseCount || 1,
         children: (fgChildren[pid] || []).filter(c => included.has(c)),
         _seed: seedOf[pid],
@@ -4514,25 +4642,28 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       const isCand = node.grade === "candidate";
       const isCol = node.collapseCount > 1;
       const isRoot = node.personId === rootId;
+      const isHol = Boolean(node.holocaustVictim || p.holocaustVictim);
+      const isHolCand = (node.holocaustStatus || p.holocaustStatus) === "candidate";
       const g = el("g", {{
         class: "node-g" + (isRoot ? " is-root" : ""),
         "data-pid": node.personId,
         "data-sid": node.slotId,
       }});
-      g.appendChild(el("title", {{}}, `${{p.name}} (${{p.lifespanFull}}) — Row Gen ${{node.row}} — ${{STATUS_LABEL[node.grade]||node.grade}}`));
+      const holTitle = isHol ? (isHolCand ? " — Candidate Shoah Victim" : " — Murdered in the Holocaust") : "";
+      g.appendChild(el("title", {{}}, `${{p.name}} (${{p.lifespanFull}}) — Row Gen ${{node.row}} — ${{STATUS_LABEL[node.grade]||node.grade}}${{holTitle}}`));
       g.appendChild(el("rect", {{
         class: "card-bg", x: node._x, y: node._y, width: NW, height: NH, rx: 7,
-        fill: isCand ? "#141824" : "#181d27",
-        stroke: isCol ? "#f0c36d" : (isCand ? "#8e94f2" : "#2f3747"),
-        "stroke-width": isCol ? 1.8 : 1.15,
-        "stroke-dasharray": isCand ? "4,3" : null
+        fill: isHol ? "#2d1418" : (isCand ? "#141824" : "#181d27"),
+        stroke: isCol ? "#f0c36d" : (isHol ? "#e04848" : (isCand ? "#8e94f2" : "#2f3747")),
+        "stroke-width": isCol ? 1.8 : (isHol ? 1.75 : 1.15),
+        "stroke-dasharray": (isCand || (isHol && isHolCand)) ? "4,3" : null
       }}));
       g.appendChild(el("rect", {{
         x: node._x, y: node._y + 1, width: 5, height: NH - 2, rx: 2,
         fill: wcol, opacity: isCand ? 0.65 : 1
       }}));
       g.appendChild(el("text", {{
-        x: node._x + 11, y: node._y + 21, fill: isCand ? "#d5d8ea" : "#f0eadf",
+        x: node._x + 11, y: node._y + 21, fill: isHol ? "#ffe2e2" : (isCand ? "#d5d8ea" : "#f0eadf"),
         "font-family": "Georgia,'Palatino Linotype',serif", "font-size": 11.4, "font-weight": 700
       }}, trunc(p.name, 23)));
       g.appendChild(el("text", {{
@@ -4572,6 +4703,12 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         badgeG.addEventListener("mouseenter", ev => {{ ev.stopPropagation(); clearHoverClasses(); pulseTemp(node.personId, true); }});
         badgeG.addEventListener("mouseleave", ev => {{ ev.stopPropagation(); if (state.sharedPid !== node.personId && state.tracePid !== node.personId) pulseTemp(node.personId, false); }});
         g.appendChild(badgeG);
+        bx -= bw + 4;
+      }}
+      if (isHol) {{
+        const bw = 34;
+        g.appendChild(el("rect", {{x: bx - bw, y: node._y + 4, width: bw, height: 12.5, rx: 3, fill: "rgba(224,72,72,0.22)", stroke: "#e04848", "stroke-width": 0.9}}));
+        g.appendChild(el("text", {{x: bx - bw/2, y: node._y + 13, "text-anchor": "middle", fill: "#e04848", "font-size": 7.0, "font-weight": 700}}, "SHOAH"));
         bx -= bw + 4;
       }}
       if (node.hasDisputed) {{
@@ -5069,6 +5206,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
     if (p.living) pills.push(`<span class="pill living">Living</span>`);
     else if (p.grade) pills.push(`<span class="pill ${{escHtml(p.grade)}}">${{escHtml(STATUS_LABEL[p.grade]||p.grade)}}</span>`);
     if (p.hasDisputed) pills.push(`<span class="pill disputed">! Disputed</span>`);
+    if (p.holocaustVictim) pills.push(`<span class="pill holocaust">${{p.holocaustStatus === "candidate" ? "Shoah Victim (Candidate)" : "Shoah Victim"}}</span>`);
     const occs = state.occByPid[pid] || [];
     if (occs.length > 1) pills.push(`<button id="pill-shared-btn" class="pill collapse">⇄ Shared ×${{occs.length}}</button>`);
     document.getElementById("dr-pills").innerHTML = pills.join("");
@@ -5081,6 +5219,11 @@ const ARCHIVE = {_safe_json_for_script(payload)};
     }}
     if (p.hasDisputed) {{
       parts.push(`<div class="disputed-banner"><strong>Disputed Record:</strong> conflicting sources exist on at least one event below.</div>`);
+    }}
+    if (p.holocaustVictim) {{
+      parts.push(p.holocaustStatus === "candidate"
+        ? `<div class="holocaust-banner"><strong>Holocaust (Shoah) Victim — Candidate:</strong> death event is currently staged as a candidate record indicating murder in the Holocaust; awaiting corroborating primary documentation.</div>`
+        : `<div class="holocaust-banner"><strong>Murdered in the Holocaust (Shoah):</strong> recorded as a victim murdered during the Holocaust.</div>`);
     }}
     const dossierLink = !ARCHIVE.meta.redacted
       ? `<a class="d-link-btn" href="${{escHtml(ARCHIVE.meta.dossierHref)}}#person-${{encodeURIComponent(pid)}}">${{escHtml(ARCHIVE.meta.dossierLabel)}}</a>`
@@ -5490,6 +5633,7 @@ def render_evidence_dossier_html(data: dict[str, Any], g: dict[str, Any], bottle
         gen = g["min_gen"].get(pid)
         grade = person_grade(p)
         disputed = has_disputed_event(p)
+        hol_status = holocaust_victim_status(p)
         coll = len(g["occ_by_pid"].get(pid, []))
         search_blob = " ".join([
             p.get("name", ""), pid, " ".join(p.get("aliases") or []), p.get("summary", ""),
@@ -5535,10 +5679,11 @@ def render_evidence_dossier_html(data: dict[str, Any], g: dict[str, Any], bottle
             + (f"<span class='pill'>Gen {gen}</span>" if gen is not None else "")
             + ("<span class='pill living'>Living</span>" if p.get("living") else f"<span class='pill {esc(grade)}'>{esc(STATUS_LABELS.get(grade, grade))}</span>")
             + (f"<span class='pill collapse'>⇄ Shared ×{coll}</span>" if coll > 1 else "")
+            + (f"<span class='pill holocaust'>{'Candidate Shoah Victim' if hol_status == 'candidate' else 'Shoah Victim'}</span>" if hol_status else "")
             + ("<span class='pill disputed'>! Disputed</span>" if disputed else "")
         )
         person_cards.append(
-            f"""<article id="person-{esc(pid)}" class="person-card" data-branch="{esc(wid)}" data-gen="{esc('' if gen is None else gen)}" data-grade="{esc('disputed' if disputed else ('living' if p.get('living') else grade))}" data-search="{esc(search_blob)}">
+            f"""<article id="person-{esc(pid)}" class="person-card{' holocaust' if hol_status else ''}" data-branch="{esc(wid)}" data-gen="{esc('' if gen is None else gen)}" data-grade="{esc('disputed' if disputed else ('living' if p.get('living') else grade))}" data-search="{esc(search_blob)}">
   <div class="pc-hdr">
     <div>
       <h3>{esc(p['name'])} <span class="pc-life">{esc(lifespan_label(p, False))}</span></h3>
@@ -5664,6 +5809,7 @@ def render_evidence_dossier_html(data: dict[str, Any], g: dict[str, Any], bottle
   --border:{D['border']}; --text:{D['text']}; --muted:{D['muted']};
   --accent:{D['accent']}; --ok:{D['ok']}; --info:{D['info']};
   --warn:{D['warn']}; --cand:{D['cand']}; --collapse:{D['collapse']};
+  --holocaust:{D['holocaust']};
   --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
@@ -5725,11 +5871,16 @@ section.block > h2{{
 .pill.candidate{{color:var(--cand);border-color:rgba(142,148,242,.6);border-style:dashed;background:rgba(142,148,242,.08);}}
 .pill.disputed{{color:var(--warn);border-color:var(--warn);background:rgba(232,165,56,.12);}}
 .pill.collapse{{color:var(--collapse);border-color:var(--collapse);background:rgba(240,195,109,.12);}}
+.pill.holocaust{{color:#ff9c9c;border-color:rgba(224,72,72,.8);background:{D['holocaust_badge_bg']};}}
 .pill.living{{color:#e5e7eb;border-color:#6b7280;}}
 
 .person-card,.hyp-card,.lead-card{{
   background:var(--surface);border:1px solid var(--border);border-radius:11px;
   padding:1rem 1.15rem;margin-bottom:.85rem;scroll-margin-top:132px;
+}}
+.person-card.holocaust{{
+  border-color:rgba(224,72,72,.75);
+  background:linear-gradient(180deg, rgba(45,20,24,.88) 0%, var(--surface) 140px);
 }}
 .pc-hdr{{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:.6rem;}}
 .pc-hdr h3{{margin:0;font:700 1.08rem var(--serif);}}
@@ -5982,7 +6133,9 @@ def render_evidence_dossier_md(data: dict[str, Any], g: dict[str, Any], redacted
                 flags.append("DISPUTED")
             if len(g["occ_by_pid"].get(pid, [])) > 1:
                 flags.append(f"SHARED ×{len(g['occ_by_pid'][pid])}")
-            lines.append(f"#### {p['name']} ({lifespan_label(p, False)}) — {' · '.join(flags)}")
+            hol_status = holocaust_victim_status(p)
+            hol_tag = " [Candidate Shoah Victim]" if hol_status == "candidate" else (" [Murdered in the Holocaust]" if hol_status else "")
+            lines.append(f"#### {p['name']} ({lifespan_label(p, False)}){hol_tag} — {' · '.join(flags)}")
             lines.append("")
             if p.get("aliases"):
                 lines.append(f"- **Aliases:** {', '.join(p['aliases'])}")

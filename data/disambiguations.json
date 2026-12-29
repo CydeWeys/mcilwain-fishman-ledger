@@ -612,6 +612,40 @@
       "checked_date": "2026-12-25"
     },
     {
+      "id": "DIS-040",
+      "namesake_name": "Norman Hirsch (c. 1938-2014) & Shirley Scarlott-Hirsch",
+      "locality": "Illinois / New York / Auburndale, Florida / Metter, Georgia",
+      "years": "c. 1938-2014",
+      "distinct_from_person_ids": [
+        "normanHHirsch1926",
+        "shirleyFishmanHirsch"
+      ],
+      "proven_identity": "Norman Hirsch, born c. 1938 in Illinois, retired New York Times newspaper printer and chef, died July 23, 2014 age 76 at Ogeechee Hospice (Metter, GA; formerly Auburndale, FL), survived by wife Shirley Scarlott-Hirsch (Kennedy Funeral Home obituary).",
+      "reason_excluded": "High-risk trap namesake sharing exact name 'Norman Hirsch' and wife's first name 'Shirley', but born ~1938 in Illinois (~11-12 years younger than our Norman Hirsch, age 23 in April 1950, born New York) and married to Shirley Scarlott rather than Shirley Fishman.",
+      "source_ids": [
+        "S94",
+        "S95"
+      ],
+      "run_id": "wave3-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
+      "id": "DIS-041",
+      "namesake_name": "Dr. Norman Hirsch (d. 2022) & 1950 Bronx/Brooklyn/Queens Norman Hirsch Men",
+      "locality": "Bronx, Brooklyn, Queens, & Long Island, New York",
+      "years": "1920s-2022",
+      "distinct_from_person_ids": [
+        "normanHHirsch1926"
+      ],
+      "proven_identity": "Dr. Norman Hirsch (Long Island pediatric dentist, d. Jan 12, 2022); 1950 Census Bronx ED 3-1141 (Norman & Rhoda Hirsch), Bronx ED 3-975 (Norman & Irene Hirsch), Brooklyn ED 24-3615 (Norman & Sylvia Hirsch), Queens ED 41-1106 (Norman & Barbara Hirschl); Mount Ararat Cemetery Norman Hirsch (d. 10/2/1965) and United Hebrew Cemetery Norman Hirsch (d. 3/12/2009, Braila Camp #29, no matching Shirley).",
+      "reason_excluded": "The 1950 census couples have different wives (Rhoda, Irene, Sylvia, Barbara); Dr. Norman Hirsch and cemetery entries lack any link to Shirley Fishman.",
+      "source_ids": [
+        "S95"
+      ],
+      "run_id": "wave3-fishman",
+      "checked_date": "2026-12-25"
+    },
+    {
       "id": "DIS-042",
       "namesake_name": "Shirley Hersch (Manhattan ED 31-759) & Shirley Claire (Walode) Hirsch (c. 1925-2024)",
       "locality": "Manhattan, Bronx, Queens & New Jersey",
@@ -3760,6 +3794,214 @@
         "S667",
         "S147",
         "S287"
+      ]
+    },
+    {
+      "id": "DIS-215",
+      "run_id": "wave16b-irish-deeds-330",
+      "checked_date": "2026-12-29",
+      "namesake_name": "William McElwain / William McIlwain / William McIlwaine (Land Surveyor & Farmer of Ballymulligan, Artrea, Co. Londonderry, b. <= ~1731, d. intestate ~19 July 1778, Armagh Diocesan Administration Bond 1780 — Effectively Ruled Out as Father of johnMcilwain1750)",
+      "locality": "Ballymulligan & Ballyriff, Artrea Parish, Co. Londonderry; Cookstown / Aughlish / Desertcreat / Clonoe / Stewartstown, Co. Tyrone, Ireland",
+      "years": "1752-1780",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "Original Memorial 224722 (Vol. 330 pp. 525-526, full_read), volunteer extract Memorial 212640 (Vol. 326 p. 11, 13 Mar 1777, index_only), PRONI eCatNI D847/24/17 (1762 Aughlish/Cookstown) & DIO/4/22/4/35 (June 1776 Clonoe/Desertcreat, S665), 1766 Artrea #2683 Wm M'Elwain (S361), and 1780 Armagh Diocesan Administration Bond for William McIlwaine, Farmer, Ballymulligan (S664) unify onto ONE adult man: one of five McElwain brothers on the 18 May 1752 41-year Salters' lease (adult co-lessee/trustee with brothers James & John for minor brothers Thomas & Robert), professional land surveyor across Cookstown/Stewartstown/Dungannon 1762-1777, who held his 1/4 Ballymulligan share (26a 7p) in partnership with brother Robert (52a 14p combined) and died intestate about 19 July 1778.",
+      "reason_excluded": "Not only is he distinct from johnMcilwain1750 (who emigrated 1791-1799 and died bef. Mar 1828 in York County SC, S287), Memorial 224722 effectively rules William out as father of johnMcilwain1750: upon William's ~19 July 1778 intestate death, NO widow or children are named, and adult brother James sold and forever quit-claimed both the joint 52a 14p lease share AND 'all the Goods and Chattles of the said William McElwain deceased' directly to partner-brother Robert (with Armagh Admon granted in 1780) — strongly indicating William died unmarried/childless. He remains a key Cluster A collateral uncle candidate if one of his four surviving brothers (John, James, Thomas, or Robert) fathered johnMcilwain1750.",
+      "source_ids": [
+        "S669",
+        "S670",
+        "S361",
+        "S664",
+        "S665",
+        "S287"
+      ]
+    },
+    {
+      "id": "DIS-216",
+      "run_id": "wave16b-irish-deeds-330",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Non-Artrea Irish Registry of Deeds McIlwain/McElwain Branches (1738-1897, Volunteer Index): Dublin/Derry Attorneys Andrew & Nicholas McIlwaine; Castleshane & Tedavnet Monaghan; Bailieborough Cavan; Ards/Comber/Ballymacarrett Down; Belfast/Antrim; Lisfannan/Kilmacrenan Donegal; North Londonderry Heyland -> McIlwain (17 Townlands) & Coleraine; & Rash Omagh West Tyrone",
+      "locality": "Counties Dublin, Monaghan, Cavan, Down (Ards/Comber), Antrim (Belfast/Rashee/Ballycor/Rocavan), Donegal (Lisfannan/Kilmacrenan), Londonderry (Aghadowey/Coleraine/Liberties), & Tyrone (Omagh), Ireland",
+      "years": "1738-1897",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "User human-browser irishdeedsindex.net Main Index (28 McIlwain/McElwain rows) & Party1/Party2 Townland Index (128 rows) document non-Artrea Registry of Deeds branches: (1) Dublin & Derry City gentlemen/attorneys Andrew & Nicholas McIlwaine (1738-1766, 10 memorials); (2) Castleshane Co. Monaghan Robert McIlwain/McIlwaine (1745-1753, 4 memorials) & Tedavnet farmer Owen McElwaine (809/323/545658, 1825); (3) Bailieborough Co. Cavan gent Samuel McElwain (870/27/578527, 1831); (4) Ards Peninsula Co. Down Bustard -> McIlwaine (252/224/162693 & 264/287/169063, 36 townland rows), Comber (296/2/193617, 350/296/236155, 723/359/494094), & Ballymacarrett (430/448/279936); (5) Belfast & Co. Antrim (Thomas McIlwain will 311/535/212507; Gilbert 1759; Dunemoy/Rashee 280/361/181901 & 391/200/260006; Belfast Quay/Cross Lane 401/236/268336; Antrim/Ballycor/Rocavan/Aughnafattan); (6) Donegal Lisfannan/Ruskey/Ballybegly/Fairn/Tully (1750-1810); (7) North Londonderry Heyland -> McIlwain 498/513/321221 (17 townland rows around Bovagh/Aghadowey/Coleraine), Dr. James McIlwaine of Coleraine (475/409/306026, 1793), & Liberties Culmore/Steelstown/Sheriffs Mountain; and (8) West Tyrone Rash, Omagh McCausland -> McIlwaine (284/331/184669).",
+      "reason_excluded": "Each branch belongs to a geographically, chronologically, or occupationally distinct non-Artrea Irish family (extending beyond johnMcilwain1750's 1791-1799 York SC emigration or anchored outside both Cluster A East Tyrone/Artrea and Cluster B Mid-Down Dunbeg/Crossgar). Note: Cluster B Mid-Down Dunbeg memorials (489/334/309971 & 723/540/494275) and 1741/1677 Magher. LDY Alexander McElwain (101/321/71395) are NOT excluded here and remain active investigative targets.",
+      "source_ids": [
+        "S670"
+      ]
+    },
+    {
+      "id": "DIS-217",
+      "run_id": "wave16a-ulster-winthrop",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Post-1800 Resident Artrea & Stewartstown McElwaine/McIlwaine Holders (1825 Ballimilligan Alexr. & Robert McElwaine; 1825 Ballineal beg William McElwaine; 1880/1885 Ballyneal John McIlwaine & Son Henry; 1877-1899 Drumagullion/Tullylig Episcopal John & Henry McIlwaine)",
+      "locality": "Ballymulligan, Ballyneill Beg, & Ballyneill (Artrea Parish, Co. Londonderry) and Drumagullion & Tullylig (Stewartstown, Co. Tyrone), Northern Ireland",
+      "years": "1825-1899",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "PRONI FIN/5/A/22 (certified 26 Feb 1825, full_read) documents Alexr. McElwaine (#534, 18a 3r 20p) & Robert McElwaine (#535, 7a 2r 0p) in Ballimilligan and William McElwaine (#800, 42a 3r 30p) in Ballineal beg; PRONI Will Copybooks (full_read) document John McIlwaine of Ballyneal (d. 23 Sep 1885, id=186875, son Henry, executor John Archer of Ballyriff) and the adjacent Church of Ireland Stewartstown branch of John McIlwaine of Drumagullion (d. 3 Dec 1877, id=173788) & brother Henry McIlwaine of Tullylig (d. 10 Apr 1899, id=224407, buried Stewartstown Episcopal Church, niece Mary Fullerton of Tubberhead/Curran).",
+      "reason_excluded": "These 1825-1899 resident Artrea and Stewartstown individuals remained in Ireland decades after johnMcilwain1750 settled in York District, SC (1800 S147; d. bef. Mar 17, 1828 S287), and the Stewartstown branch was explicitly Church of Ireland (Episcopal). Retained strictly unlinked as stay-behind Cluster A collateral kin / local neighborhood context.",
+      "source_ids": [
+        "S672",
+        "S673",
+        "S675",
+        "S147",
+        "S287"
+      ]
+    },
+    {
+      "id": "DIS-218",
+      "run_id": "wave16a-ulster-winthrop",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Late-19th/Early-20th-Century Mid-County Down Resident McIlwain Wills (1874/1877 Dunbeg John McIlwain x Ellen [Citing John Senior & Deceased Robert]; 1904 Drumgavelin James McIlwain & Sons James/Robert)",
+      "locality": "Dunbeg (p. Dromara), Drumgavelin (Ballynahinch), & Crossgar, County Down, Northern Ireland",
+      "years": "1874-1904",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "PRONI Belfast District Registry Will Copybooks id=172359 (dated 30 May 1874, d. 19 Apr 1877, proved 11 Jul 1877) and id=241610 (dated 17 May 1904, d. 24 May 1904, proved 15 Aug 1904) — both visually full_read — document multi-generation stay-behind Mid-County Down McIlwain farmsteads in Dunbeg (John Senior -> John d. 1877 x Ellen -> son Robert & daughters Mary Ann Reid, Sarah Jane, Nancy; Crossgar executor Andrew Thomas Clarke) and Drumgavelin (James d. 1904 -> sons James & Robert, daughters Mary, Eliza Jane, Susan).",
+      "reason_excluded": "These 1874-1904 Co. Down testators lived and died in Ireland generations after johnMcilwain1750's emigration to SC and named zero American/SC heirs; retained strictly unlinked as stay-behind Cluster B collateral context.",
+      "source_ids": [
+        "S674",
+        "S147",
+        "S287"
+      ]
+    },
+    {
+      "id": "DIS-219",
+      "run_id": "wave16a-ulster-winthrop",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Non-SC US-Linked & Lancaster SC McIlwain(e) Lines (1908 Allegheny/Pittsburgh PA Thomas McIlwaine id=256177; 1934 Richmond VA Henry R. McIlwaine; Winthrop Caston Acc. 715 no. 60 Lancaster Co. SC McIlwains)",
+      "locality": "Allegheny / Pittsburgh, Pennsylvania; Richmond, Virginia; & Lancaster County, South Carolina, USA",
+      "years": "1858-1972",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "PRONI Armagh Dist. Reg. Will Copybook id=256177 (p. 416, proved 10 Jul 1908, full_read) documents Thomas McIlwaine of 303 Charles St., Allegheny [Pittsburgh], PA (brother William; children Mrs Anna Barr, Thomas & James McIlwaine of Ross Township, Pittsburgh; Belfast Bank & Pittsburg Bank accounts); PRONI Will Calendar entry #107 documents Richmond, VA state librarian Henry R. McIlwaine (d. 16 Mar 1934); Winthrop Digital Commons Acc. 715 no. 60 (Viola Caston Floyd, Caston and Related Families, 1972) treats the Lancaster County, SC Waxhaws McIlwain line (FTDNA Group 4 I-M223).",
+      "reason_excluded": "Each belongs to a distinct US migration stream or distinct Y-DNA lineage (Lancaster Co. I-M223 vs. our York District R-L21 S468), with zero documentary overlap with johnMcilwain1750's Tools Fork, York County, SC family.",
+      "source_ids": [
+        "S676",
+        "S677",
+        "S468"
+      ]
+    },
+    {
+      "id": "DIS-220",
+      "namesake_name": "Grzymalow Jakow Kaniuk (b. 1890, YV 411527) & Husiatyn/Chlopowka Josel Branner x Cipre Gross (1877-1893) vs. Buczacz-Husiatyn Carpenter Network (Jakob Kaniuk b. 1905 s/o Jonas Wallach & Freide Kaniuk; Izrael Abraham Branner b. ~1875 Horodenka)",
+      "locality": "Grzymalow, Husiatyn, Chlopowka, Kopyczynce, Buczacz, & Horodenka (Galicia/Ukraine)",
+      "years": "1875-1942",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Wave 16c JRI-Poland Kopyczynce AGAD 300/4116 p. 144 1936 M #6 (Cipre Kaniuk, b. Sept. 22, 1902 Husiatyn, d/o Jonas Wallach & Freide Kaniuk) identifies the Husiatyn parental household of carpenter's journeyman Jakob Kaniuk (b. Oct. 6, 1905 Husiatyn, S634), cleanly separating him from Yad Vashem Item 411527 Jakow Kaniuk (b. 1890 Grzymalow). Likewise, Horodenka AGAD 300/2845 p. 117 1897 D #112 (Mordko Izik Braner, age 63, s/o Jakob Moses Braner) anchors Buczacz carpenter Izrael Abraham Branner (S635, b. ~1875 Horodenka, father of carpenter Moshe Braner YV #588,285) cleanly apart from Husiatyn/Chlopowka Josel Branner x Cipre Gross (1877-1893 births).",
+      "reason_excluded": "Prevents conflating Grzymalow Kaniuks or Chlopowka Branners with the Buczacz-Husiatyn carpenter marriage circle.",
+      "source_ids": [
+        "S678",
+        "S686",
+        "S689"
+      ],
+      "run_id": "wave16c-jewish-bigfour",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-221",
+      "namesake_name": "Podwoloczyska Eva/Yokheved Grosman nee Kesten (b. 1885/1886, YV #238546; Wife of Eljukim Grossmann b. 1882 Starokonstantinov, S639) & Proskurov Sheindlia Perelman nee Grosman (b. 1888, YV 1811372)",
+      "locality": "Podwoloczyska (Ternopil Oblast) & Starokonstantinov/Proskurov (Khmelnytskyi Oblast), Ukraine",
+      "years": "1882-1955",
+      "distinct_from_person_ids": [
+        "samuelFishmanSr",
+        "harryFishman1895"
+      ],
+      "proven_identity": "Full-read visual verification of Dec. 10, 1955 Yad Vashem Page of Testimony #238546 (Item 1990658, submitted in Kfar Vitkin by sister Roza Mendel) confirms Eva/Yokheved Grosman nee Kesten (b. Dec. 10, 1886, d/o Yaakov & Sara, res. Podwoloczyska, 2 children incl. son Yaakov age 16) is the wife of Starokonstantinov-born merchant Eljukim Grossmann (b. 1882, s/o Meier & Mala Grossmann, S639), while YV 1811372 identifies Sheindlia Perelman nee Grosman (b. 1888 Proskurov). Both document Starokonstantinov-corridor Grossmann families distinct from Sataniv's Morris Grossman (Mount Hebron Satanover Ben Society, S661) and samuelFishmanSr unless primary linkage emerges.",
+      "reason_excluded": "Prevents prematurely merging Starokonstantinov/Podwoloczyska Grossmann households with Sataniv's Morris Grossman (S613/S661) or Fishman direct ancestors.",
+      "source_ids": [
+        "S683",
+        "S689",
+        "S687"
+      ],
+      "run_id": "wave16c-jewish-bigfour",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-222",
+      "namesake_name": "Lwow 1901 M #184 Dawid Szloma Mirocznik (b. ~1873 Pieszczanka, Podolia, Russia) x Grune Wasserman (Tarnopol) & Bystre 1879 B #19 Chaje Gittel [Stark] (d/o Sura Stark)",
+      "locality": "Lviv & Sambor (Lviv Oblast); Ternopil & Pishchanka (Ukraine); Bystre/Lutowiska (Poland)",
+      "years": "1873-1915",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "annaLieber1883"
+      ],
+      "proven_identity": "Wave 16c JRI-Poland index sweeps surfaced two unlinked collateral candidates requiring primary scan verification before any tree linkage: (1) Lwow AGAD 300/2141 1901 M #184 Dawid Szloma Mirocznik (b. Pieszczanka/Pishchanka, Podolia, Russia, s/o Manie & Chana Rachel Mirocznik) x Grune Wasserman (Tarnopol; daughters Albina 1898 & Serafina Adela 1900) — geographically distinct from Husiatyn/Kopyczynce Abraham Glaser x Beila Wasserman (S557-S559) yet documenting a Podolia-Tarnopol Mirocznik x Wasserman marriage; and (2) Sambor AGAD 300/1235 1879 B #19 Chaje Gittel [Stark] (Bystre/Lutowiska, mother Sura Stark) — an 1879 peer of annaLieber1883 (strictly Gen+2 capped) likely sibling to Samuel Stark false Ames (S641) rather than Anna herself.",
+      "reason_excluded": "Index-only records must remain strictly disambiguated and unlinked until underlying AGAD scans (2141 & 1235) and U.S. primary records are visually read.",
+      "source_ids": [
+        "S687",
+        "S688"
+      ],
+      "run_id": "wave16c-jewish-bigfour",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-223",
+      "run_id": "wave16c-sc-patrilineal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "James Hutton (age 49, Factor, Fifeshire, North Britain — Admitted U.S. Citizen Charleston Federal Court April 20, 1796, NARA M1183 Vol. 1 f037 Line 9)",
+      "locality": "Charleston, South Carolina, USA / Fifeshire, Scotland",
+      "years": "1747-1796",
+      "distinct_from_person_ids": [
+        "maryHutton1755"
+      ],
+      "proven_identity": "Original NARA RG 21 M1183 Vol. 1 (NAID 118734217), Image 00037 (Letter H, 1791-1803), Line 9 (full_read): 'Hutton James | Forty nine years | Fifeshire North Britain | [Residence blank] | Factor | 20th April 1796' — Scottish commercial factor born ~1747 in Fife, Scotland, naturalized in Charleston.",
+      "reason_excluded": "Sole Hutton in 1790-1860 SC Federal Court admissions; Scottish birthplace (Fifeshire) and Charleston commercial occupation distinguish him cleanly from Ireland-born maryHutton1755 and 1790 York District frontier settler John Hutton (S662 p. 189).",
+      "source_ids": [
+        "S690",
+        "S662"
+      ]
+    },
+    {
+      "id": "DIS-224",
+      "run_id": "wave16c-sc-patrilineal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Charles McIlwain Jr. (b. ~1831 York District, SC, s/o David McIlwain [b. ~1781 Ireland, d. 1856], m. Violet Jane McCollum of Chester Co., father of John M. McIlwain [1858-1934] & James [d. 1862]) & Charles C. McIlwain (1846/48-1924 Fort Mill SC, s/o Dr. Wm. E. McIlwain & Levicy Potts)",
+      "locality": "York District / Ebenezer / Fort Mill, York County, South Carolina & Union County, North Carolina, USA",
+      "years": "1831-1934",
+      "distinct_from_person_ids": [
+        "charlesMcilwain1782"
+      ],
+      "proven_identity": "Original 1934 SC Death Certificate #13492 (FS-L2-052, full_read) for unmarried farmer John M. McIlwain (b. Nov. 22, 1858 York Co., d. July 21, 1934 Ebenezer, York Co.) names parents 'Charles McIlwain' (b. York Co.) and 'Violet Jane McCollum' (b. Chester Co.), matching 1850 York SC Dw. 77 (S500: David 69 Ireland & Charles 19 York District), Ordway 1993 Ch. 44 p. 741 (June 2, 1853 marriage), and Yorkville Enquirer Apr. 10, 1862 death notice for 7-yr-old eldest son James — explaining the 'McIlwain / McAllum Family Graveyard' name (S63). Separately, original 1924 SC Death Certificate #17376 (FS-L2-051, full_read) for Fort Mill retired farmer Charles C. McIlwain (d. Sept. 22, 1924) names parents 'Dr. Wm. E. McIlwain' (S.C.) and 'Levicy Potts' (S.C.), matching eldest son Charles in 1860/1870 Union NC (S146 / FS-L2-058).",
+      "reason_excluded": "Prevents conflation across three generations of York/Union 'Charles McIlwain' men (Ireland-born 1782-1854 charlesMcilwain1782 vs. his York-born nephew/son Charles Jr. b. ~1831 m. Violet Jane McCollum vs. his NC-born grandson Charles C. McIlwain b. ~1846-1848 d. 1924 Fort Mill SC) and resolves the 1860 Yorkville Slave Schedule (FS-L1-126 #12) as belonging to the younger surviving Charles McElwain after charlesMcilwain1782's 1854 death (S281).",
+      "source_ids": [
+        "S695",
+        "S696",
+        "S694",
+        "S698",
+        "S281",
+        "S500"
+      ]
+    },
+    {
+      "id": "DIS-225",
+      "run_id": "wave16c-sc-patrilineal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "FS-L1-126 & FS-L1-241 Non-Target SC/NC/TN McIlwain & McElveen Households (Lancaster/York Black McIlwain/McElwaine Families, Abbeville Arthur Alexander McIlwain [s/o A. T. & Jane Brice], McElveen [R-M222], & 1850 Benton Co. TN Henry/Alexander McIlwain)",
+      "locality": "Lancaster, Abbeville, Richland, Williamsburg, & York (Catawba Twp) Counties, South Carolina; Benton County, Tennessee, USA",
+      "years": "1850-2024",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "charlesMcilwain1782",
+        "williamMauriceMcilwain1818",
+        "davidMcilwain1820"
+      ],
+      "proven_identity": "Structured mining of FS-L1-126 (20 hits) and FS-L1-241 (20 hits) identifies distinct non-target lines: (1) Post-emancipation Black McIlwain/McElwaine households in Pleasant Hill / Cedar Creek / Cane Creek, Lancaster Co. SC (Simon, Lewis, Chas/Rose, Charles/Hettie, Roosevelt) and Catawba Twp., York Co. SC (Alex b. ~1873 & Annie/Caldonia); (2) Abbeville SC white branch (1929 SC Death Cert Arthur Alexander McIlwain b. 1882 SC, s/o A. T. McIlwain & Ireland-born Jane Brice; 1958 Claudie Ashley McIlwain m. James Alexander McIlwain); (3) Clarendon/Williamsburg McElveen lines (Joseph Alexander & Charles L. McElveen, R-M222); (4) 1850 Benton Co. TN Henry (b. 1822 TN) & Alexander McIlwain (b. SC); and (5) 1892 Kings NY Chas R McIlwain (b. 1856).",
+      "reason_excluded": "Belong to distinct genetic, geographic, or post-emancipation families outside the York SC johnMcilwain1750 (R-L21) patrilineal descent; logged so future FamilySearch receipt sweeps skip them immediately.",
+      "source_ids": [
+        "S698"
       ]
     }
   ]
