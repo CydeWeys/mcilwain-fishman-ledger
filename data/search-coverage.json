@@ -1375,7 +1375,7 @@
       "scope": "Visually read Bronx 1948 Bride Fi leaves (n239, [redacted leaf], n262) and Groom He/Hi leaves (n327-n330); located exact matching [redacted license] dated 1948 for Bride 'Fishman, Shirley' ([redacted leaf]) and Groom 'Norman Hirsch' ([redacted leaf]).",
       "person_ids": [
         "shirleyFishmanHirsch",
-        "living_68"
+        "living_84"
       ],
       "source_ids": [
         "S93",
@@ -1404,7 +1404,7 @@
       "scope": "Scanned OCR-indexed Hirsch/Hersch/Hirsch/Hirsch sheets across all 8 NY metro counties + NJ and queried 10 open NYC/LI Jewish cemetery portals plus GGG 1950-1960 marriage licenses; confirmed Bronx [redacted ED] Sh 71 ([redacted address], visually read at full resolution) is the sole Norman & Shirley Hirsch/Hirsch couple in NY/NJ in 1950, and visually excluded Manhattan ED 31-759 Shirley Hersch (age 51, b. Russia); no matching Norman/Shirley burial pair found in the 10 open cemetery portals.",
       "person_ids": [
         "shirleyFishmanHirsch",
-        "living_68"
+        "living_84"
       ],
       "source_ids": [
         "S95"
@@ -4781,7 +4781,7 @@
         "harryFishman1895",
         "yettaUnknownFishman1902",
         "shirleyFishmanHirsch",
-        "living_68"
+        "living_84"
       ],
       "source_ids": [
         "S341"
@@ -4811,7 +4811,7 @@
         "oscarKersh1914",
         "ednaBloomKersh1919",
         "robertaKershFaulk1942",
-        "living_69",
+        "living_85",
         "yettaUnknownFishman1902",
         "sadieElkins"
       ],
@@ -7855,6 +7855,3110 @@
         "S234",
         "S454"
       ]
+    },
+    {
+      "id": "COV-299",
+      "run_id": "wave8-dna-haplogroups",
+      "checked_date": "2026-12-28",
+      "repository": "Private owner-local 23andMe v4 microarray export (strictly gitignored)",
+      "series": "23andMe v4 Y-DNA (chr Y: 2,128 positions) and mtDNA (chr MT: 3,281 positions) phylogenetic haplogroup arrays",
+      "locality": "Direct patrilineal McIlwain line (Ulster/Scotland test) & direct matrilineal Elkins/Reisel line (Krylow, Poland test)",
+      "years": "Deep ancestry / pre-1800 to present",
+      "names_checked": [
+        "Direct patrilineal McIlwain Y-DNA haplogroup call (R-L21 / M222- / I-M223-)",
+        "Direct matrilineal Elkins/Reisel mtDNA haplogroup call (J1c7a)"
+      ],
+      "scope": "Complete offline scan of all called chr Y and chr MT phylogenetic markers against 23andMe/yhaplo ISOGG 2016, YBrowse GRCh37, NCBI rCRS NC_012920.1, and PhyloTree Build 17.FU1a. Y-DNA: R-L21 confirmed, M222- and I-M223- definitively ruled out, FGC12056 excluded as v4 artifact; downstream R-L21 targets (DF13, Z253, Z2185, S885, S900, BY76372) absent from v4 chip. mtDNA: J1c7a confirmed (25/25 tested defining markers derived, 0 missing).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "johnMcilwain1750",
+        "charlesMcilwain1782",
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S468"
+      ]
+    },
+    {
+      "id": "COV-300",
+      "run_id": "wave8-fs-receipts-batch6",
+      "checked_date": "2026-12-28",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-177)",
+      "series": "Global New York Search 1915-1942: J* Mirocznik (Page 1 of 15, 20 of 300 hits; Collection 1999177 Bullseyes QPKR-X786, QPKR-X788, KFXN-TYT)",
+      "locality": "New York, USA",
+      "years": "1915-1942",
+      "names_checked": [
+        "J* Mirocznik",
+        "Joseph Mirocznik",
+        "Jozef Mirocznik",
+        "Sadie Wasserman"
+      ],
+      "scope": "PARTIAL BAND WITH MAJOR BULLSEYES (index_only / sheet_triage): Page 1 (20 of 300 hits, HTTP 200) inspected completely. Entries #1 (1:1:QPKR-X786 / 3:1:3QSQ-G9M8-26PQ, DGS 005411334), #2 (1:1:QPKR-X788 & spouse Sadie Wasserman 1:1:QPKR-X78D / 3:1:3QSQ-G9M8-261T, b. 26 Jan 1881 Podolsk, Russia & b. 15 Mar 1883, DGS 005411334), and #5 (1:1:KFXN-TYT / 3:1:3QS7-L9MC-CS81-4, Film 001522490 / DGS 005395100) locate the 1918 New York County naturalization packet of Joseph Mirocznik — direct FAN match to Ita Wasserman's Aug. 29, 1920 S.S. Zeeland Page 2 sponsor Jozef Mirocznik (S459/HYP-138) and queued for Lane 2 full_read as FS-L2-038..040. Entries #3-#4 are non-Joseph passenger book index rows; #6-#20 are 15 unrelated phonetic namesakes disambiguated. 280 hits on Pages 2-15 unsearched.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S469",
+        "S254",
+        "S459"
+      ]
+    },
+    {
+      "id": "COV-301",
+      "run_id": "wave8-fs-receipts-batch6",
+      "checked_date": "2026-12-28",
+      "repository": "FamilySearch Collection 1368704 (fs_trickle Receipt FS-L1-178)",
+      "series": "New York, Passenger Arrival Lists (Ellis Island), 1892-1925: Mirocznik, 1900-1925 (Page 1 of 13, 20 of 244 filtered hits in personas-03.json)",
+      "locality": "Ellis Island, Port of New York, New York, USA",
+      "years": "1900-1925",
+      "names_checked": [
+        "Mirocznik",
+        "Joseph Mirocznik",
+        "Jozef Mirocznik"
+      ],
+      "scope": "PARTIAL BAND (index_only / sheet_triage): personas-03.json returned Page 1 = 20 of 244 filtered Collection 1368704 hits (HTTP 200; personas.json, personas-02.json, and personas-04.json are count=0 global facet calls showing 20,507 unfiltered hits and 0 entries; meta.json result_count=1909 is a DOM artifact). Zero Joseph Mirocznik arrivals appear on Page 1 (224 hits on Pages 2-13 unsearched). Notes regional Volochysk entry #19 (David Mirocznik, 1:1:JNBR-W28, 1913) without enqueueing unrelated manifests.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S470",
+        "S459"
+      ]
+    },
+    {
+      "id": "COV-302",
+      "run_id": "wave8-fs-receipts-batch6",
+      "checked_date": "2026-12-28",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-179)",
+      "series": "Global Search: Gersh Milman (Page 1 of 245, 20 of 12,841 hits)",
+      "locality": "United States / Global",
+      "years": "1870-2009",
+      "names_checked": [
+        "Gersh Milman",
+        "Gershon Milman",
+        "Gershen Mellman"
+      ],
+      "scope": "PARTIAL BAND (index_only / sheet_triage): Page 1 (20 of 12,841 hits, HTTP 200; meta.json result_count=1950 is a DOM artifact) inspected completely. Entry #1 confirms Udya Milman NUMIDENT 1:1:6K4W-CSVB (S458/HYP-135, parents Gersh Milman & Edith Fishman); zero additional Sataniv Gersh Milman records appear on Page 1. Disambiguates #2 Odessa Gersh Milman x Sonya Sandik (6K97-ZC5P), #7-#10/#15 Baltimore Gershen Mellman (b. 1870 Kamenetz x Sarah), #3-#5 Mogilev teen Gershon Milman, and US Mailman/Mehlman/Millman namesakes.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "source_ids": [
+        "S471",
+        "S458"
+      ]
+    },
+    {
+      "id": "COV-303",
+      "run_id": "wave8-fs-receipts-batch6",
+      "checked_date": "2026-12-28",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-180)",
+      "series": "Global Search: Udya Milman (Page 1 of 245, 20 of 9,787 hits; 5 Converging Database Hits: SSDI, Residence DB, NUMIDENT, CA Death Index, & Alien Case File Index)",
+      "locality": "United States (San Francisco, California / Soviet Union)",
+      "years": "1913-1990",
+      "names_checked": [
+        "Udya Milman",
+        "Uyda Milman",
+        "Udya G Milman"
+      ],
+      "scope": "PARTIAL BAND WITH MAJOR INDEX HITS (index_only / sheet_triage): Page 1 (20 of 9,787 hits, HTTP 200) inspected completely. Entries #1-#5 (all database-only, 0 images) build a 5-record profile for Sataniv-born Udya Milman (b. 11 Jun 1913 Sata Nov, immigrated 17 Jul 1979 per Alien Case File Index 1:1:6FY4-DMX3 with parents Gersh & Etya, died 19 Jul 1990 San Francisco CA per CA Death Index 1:1:VGT6-3X3 indexing mother surname Gershgorin vs. NUMIDENT 1:1:6K4W-CSVB Edith Fishman; corroborated by SSDI JG3B-WTY & Residence DB 6YHK-M53T). Entries #6-#20 (incl. #6 Werba Poland Anna/Enia Udia Millman 65QR-5VRN) disambiguated. Kept strictly unlinked to family/tree.json.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "source_ids": [
+        "S472",
+        "S458"
+      ]
+    },
+    {
+      "id": "COV-304",
+      "run_id": "wave8-fs-receipts-batch6",
+      "checked_date": "2026-12-28",
+      "repository": "FamilySearch Collection 1368704 (fs_trickle Receipt FS-L1-181)",
+      "series": "New York, Passenger Arrival Lists (Ellis Island), 1892-1925: E* Milman, 1913-1930 (Page 1 of 8, 20 of 145 filtered hits in personas-02.json)",
+      "locality": "Ellis Island, Port of New York, New York, USA",
+      "years": "1913-1930",
+      "names_checked": [
+        "E* Milman",
+        "Edith Milman",
+        "Etya Milman",
+        "Etla Milman"
+      ],
+      "scope": "PARTIAL BAND (index_only / sheet_triage): personas-02.json returned Page 1 = 20 of 145 filtered Collection 1368704 hits (HTTP 200; personas.json, personas-03.json, and personas-04.json are count=0 global facet calls showing 32,387 unfiltered hits and 0 entries; meta.json result_count=1867 is a DOM year-scraping artifact). Zero Sataniv Edith/Etya (Fishman) Milman arrivals appear on Page 1 (125 hits on Pages 2-8 unsearched), consistent with Udya Milman's July 17, 1979 emigration in FS-L1-180 #5. Disambiguates #8 Etla Milman (Ostrog, Poland, 1920, J6H4-ZWL) and #15 Ester Milman (Kamienice, Russia, b. 1909, JNL3-ZJZ) plus 18 other unrelated arrivals.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "source_ids": [
+        "S473",
+        "S458"
+      ]
+    },
+    {
+      "id": "COV-305",
+      "run_id": "wave8-fs-receipts-batch6",
+      "checked_date": "2026-12-28",
+      "repository": "FamilySearch Collection 1368704 (fs_trickle Receipt FS-L1-175)",
+      "series": "New York, Passenger Arrival Lists (Ellis Island), 1892-1925: G* F*shman, 1912-1916, Russia (Re-Queue of FS-L1-041)",
+      "locality": "Ellis Island, Port of New York, New York, USA",
+      "years": "1912-1916",
+      "names_checked": [
+        "G* F*shman",
+        "Gersh Fishman",
+        "Gersh Fischman"
+      ],
+      "scope": "ACCESS BLOCKED / RATE LIMITED (unread — NEVER logged as negative or exhausted_no_hits): meta.json outcome='rate_limit' (HTTP 429 on personas endpoint; primary_payload_saved=false; DOM skeleton table with 0 record ARKs). Prior FS-L1-041 facet control proved 2 actual hits exist in Collection 1368704. Strictly pending retry via fs_trickle.py resume --retry-rate-limited.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "harryFishman1895"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-306",
+      "run_id": "wave8-fs-receipts-batch6",
+      "checked_date": "2026-12-28",
+      "repository": "FamilySearch Collection 1921481 (fs_trickle Receipt FS-L1-176)",
+      "series": "Pennsylvania, Philadelphia, Passenger Lists, 1883-1945: G* F*shman, 1912-1916 (Re-Queue of FS-L1-041)",
+      "locality": "Philadelphia, Pennsylvania, USA",
+      "years": "1912-1916",
+      "names_checked": [
+        "G* F*shman",
+        "Gersh Fishman",
+        "Gersh Fischman"
+      ],
+      "scope": "ACCESS BLOCKED / RATE LIMITED (unread — NEVER logged as negative or exhausted_no_hits): meta.json outcome='rate_limit' (HTTP 429 on personas endpoint; primary_payload_saved=false; DOM skeleton table with 0 record ARKs). Prior FS-L1-041 facet control proved 1 actual hit exists in Collection 1921481. Strictly pending retry via fs_trickle.py resume --retry-rate-limited.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "harryFishman1895"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-307",
+      "run_id": "wave8-fs-receipts-batch6",
+      "checked_date": "2026-12-28",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-182)",
+      "series": "Pennsylvania 1917-1920 WWI Military Search: Harry Fishman, b. 1891-1894",
+      "locality": "Pennsylvania, USA",
+      "years": "1917-1920",
+      "names_checked": [
+        "Harry Fishman"
+      ],
+      "scope": "ACCESS BLOCKED / PAUSED AUTH (unread — NEVER logged as negative or exhausted_no_hits): meta.json outcome='paused_auth_or_captcha' (reason: DOM matched auth/CAPTCHA marker 'sign in'; unauthenticated page displayed 'Create a free account or sign in to see all available results' and returned only 1 unrelated 1950 York PA census record 1:1:6X14-XND5 for Marguarite H Fishman). Strictly pending retry after FamilySearch re-authentication in Chrome.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "harryFishman1895"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-308",
+      "run_id": "wave8-fs-receipts-batch6b",
+      "checked_date": "2026-12-28",
+      "repository": "FamilySearch Collection 1999177 / DGS 005411334 (fs_trickle Direct-ARK Receipt FS-L2-038)",
+      "series": "New York County Supreme Court Naturalization Petitions — Petition #75853 (p. 53, April 20, 1918), Certificate of Arrival #1295922, & Declaration #55647: Joseph Mirocznik & Sadie (Wasserman) (Image 140, ARK 3:1:3QSQ-G9M8-261T)",
+      "locality": "Manhattan, New York County, New York, USA",
+      "years": "1911-1918",
+      "names_checked": [
+        "Joseph Mirocznik",
+        "Josef Miracznik",
+        "Joseph Marotznik",
+        "Sadie Wasserman",
+        "Max Schneiderman",
+        "Annie Schneiderman"
+      ],
+      "scope": "Full-resolution archival download and line-by-line visual transcription (full_read, 4563x3318 px, sha256 28e58efc7b40e3f98a24836e2a0ea68d7d4a650cbf5a43dc42d4be9f63767ca4). Recovers Certificate of Arrival #1295922 (verbatim 'Miracznik, Josef', left stamped #1295923, Feb. 3, 1911 S.S. Ryndam from Rotterdam), Declaration #55647 (Oct. 26, 1912), Lower East Side addresses (191 & 320 East 3d St.), wife Sadie (Wasserman) b. March 15, 1883 Podolsk, Russia, 5 children (handwritten 5 over typed 4: Charles 1903, Frieda 1907, William 1911 Russia; Mary 1914, Dora 1917 NY), three surname variants (Mirocznik / Miracznik / 1918 signature Marotznik), and witnesses Max & Annie Schneiderman (635 East 9th St.). Does not name Sadie's parents; kept strictly unlinked to family/tree.json.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S476"
+      ]
+    },
+    {
+      "id": "COV-309",
+      "run_id": "wave8-fs-receipts-batch6b",
+      "checked_date": "2026-12-28",
+      "repository": "FamilySearch Collection 1999177 / DGS 005411334 (fs_trickle Direct-ARK Receipt FS-L2-039)",
+      "series": "New York County Supreme Court Naturalization Petitions — Reverse of Petition #75853: Oath of Allegiance, Admission Order, & Certificate #918198 (July 23, 1918): Joseph Mirocznik [signed Joseph Marotznik] (Image 141, ARK 3:1:3QSQ-G9M8-26PQ)",
+      "locality": "Manhattan, New York County, New York, USA",
+      "years": "1918",
+      "names_checked": [
+        "Joseph Mirocznik",
+        "Joseph Marotznik"
+      ],
+      "scope": "Full-resolution archival download and line-by-line visual transcription (full_read, 4456x3284 px, sha256 a0133408bf108edcf96e882bf364a27155bbc65b7432aa24542d0d36f00d70bc) completing the 2-page original Petition #75853 paired with FS-L2-038. Verifies Oath of Allegiance signed 'Joseph Marotznik', open-court admission July 23, 1918 before William T. [or J.] Hyde, no name change, and Certificate of Naturalization No. 918198 issued July 23, 1918.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S477"
+      ]
+    },
+    {
+      "id": "COV-310",
+      "run_id": "wave8-fs-receipts-batch6b",
+      "checked_date": "2026-12-28",
+      "repository": "FamilySearch Collection 1999177 / Film 001522490 / DGS 005395100 (fs_trickle Direct-ARK Receipt FS-L2-040)",
+      "series": "New York County Naturalization Records 1791-1980 — Companion Index/Record for Joseph Mirocznik, 1918 (Index 1:1:KFXN-TYT, Image ARK 3:1:3QS7-L9MC-CS81-4)",
+      "locality": "Manhattan, New York County, New York, USA",
+      "years": "1918",
+      "names_checked": [
+        "Joseph Mirocznik"
+      ],
+      "scope": "ACCESS BLOCKED / FHC-LOCKED (unread — NEVER logged as negative): meta.json outcome='fhc_locked' (HTTP 403 on https://www.familysearch.org/search/filmdatainfo/image-data; FamilySearch Affiliate Library / FamilySearch Center restriction on Film 001522490 / DGS 005395100). Operationally superseded in substance because FS-L2-038 and FS-L2-039 openly recovered the complete 2-page original Petition #75853, Declaration #55647, Certificate of Arrival #1295922, Oath, Admission Order, and Naturalization Certificate #918198.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-311",
+      "run_id": "wave9-maternal-open",
+      "checked_date": "2026-12-28",
+      "repository": "U.S. National Archives (NARA T715 Roll 2823) via Internet Archive (passengercrewlis2823unit)",
+      "series": "New York Passenger Arrival Lists, S.S. Zeeland (Sailed Antwerp Aug. 18, 1920; Arrived NY Aug. 29, 1920), List 31, Line 29, Page 2 (Sheet 254, Leaf n505; verified against Page 1 n504 / S254)",
+      "locality": "Ellis Island, Port of New York, New York, USA",
+      "years": "1920",
+      "names_checked": [
+        "Ita Wasserman",
+        "Yetta Wasserman",
+        "Jozef Mirocznik",
+        "Joseph Mirocznik"
+      ],
+      "scope": "Microfilm binary search across NARA T715 Rolls 2823-2824 located S.S. Zeeland (Aug. 29, 1920) List 31 on Roll 2823 leaves n504 (Page 1, confirming S254 verbatim) and n505 (Page 2, Sheet 254). Downloaded and visually verified full native-resolution scan (7336x7696 px, 4,060,421 bytes, sha256 73f24c3925510c0896e16853ef56412c0742346ac2f92a3c008523fe7d07fbd5) plus tight Line 29 vips crops. Proves Col. 19 U.S. sponsor verbatim 'Cousin. JOZEF MIROCZNIK 77th [C.] AV. N.Y.' (77 Avenue C, Lower East Side — NOT 'brother-in-law') and Col. 33 birthplace verbatim 'do [Poland] — Husiatyn' (2nd independent primary original alongside S233). Closes LEAD-122 and LEAD-131 at zero FamilySearch quota.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S478"
+      ]
+    },
+    {
+      "id": "COV-312",
+      "run_id": "wave9-maternal-open",
+      "checked_date": "2026-12-28",
+      "repository": "U.S. National Archives (NARA T715 Roll 1624) via Internet Archive (passengercrewlis1624unit)",
+      "series": "New York Passenger Arrival Lists, S.S. Rijndam [Ryndam] (Sailed Rotterdam Jan. 21, 1911; Arrived NY Feb. 3, 1911), Second-Cabin List H, Line 6 (Sheets 65 & 138, Leaves n269-n270) & Crossed-Out Steerage List 2, Line 24 (Leaves n281-n282)",
+      "locality": "Ellis Island, Port of New York, New York, USA",
+      "years": "1911",
+      "names_checked": [
+        "Josef Miracznik",
+        "Joseph Mirocznik",
+        "Sosche Mirocznik",
+        "Sadie Wasserman",
+        "David Birnbaum"
+      ],
+      "scope": "Microfilm binary search across NARA T715 Rolls 1624-1625 located S.S. Rijndam (Feb. 3, 1911) on Roll 1624, sweeping all 7 Second-Cabin lists (n249-n274) and all 7 Steerage lists (n277-n301). Located Josef Miracznik twice: lined through on Steerage List 2 Line 24 (n281-n282) and actively admitted on Second-Cabin List H Line 6 (n269-n270, Sheets 65/138). Downloaded and visually verified full native-resolution scans of n269 (7192x7472 px) and n270 (7208x7520 px) plus zoomed Line 6 crops. Proves verbatim 'Miracznik, Josef' (age 31, laundryman, matching Cert. of Arrival #1295922 on S476), last residence 'Russia — Husiatyn', Col. 11 'wife: Sosche Mirocznik, Husiatyn — Pod.' (Russian Podolia east bank of the Zbruch River), Col. 17 prior U.S. stay 'yes, 1906-10, Milwaukee Wisc.', Col. 18 sponsor 'b-i-l: David Birnbaum, 330 Seckmanstr [Sackman St.] Brooklyn', and Col. 29 birthplace 'Russia — Husiatyn'. Resolves LEAD-130 and operationally supersedes FS-L1-223 at zero FamilySearch quota; kept strictly unlinked to family/tree.json.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S479",
+        "S480"
+      ]
+    },
+    {
+      "id": "COV-313",
+      "run_id": "wave9-maternal-open",
+      "checked_date": "2026-12-28",
+      "repository": "NYC Municipal Archives Historical Vital Records (a860-historicalvitalrecords.nyc.gov)",
+      "series": "NYC Historical Vital Records Open Scan Portal (Births through 1909; Deaths through 1948; Marriages through 1949)",
+      "locality": "New York City, New York, USA",
+      "years": "1911-1948",
+      "names_checked": [
+        "Mary Mirocznik",
+        "Dora Mirocznik",
+        "Sadie Mirocznik",
+        "Joseph Mirocznik",
+        "Sadie Marotznik",
+        "Joseph Marotznik"
+      ],
+      "scope": "ACCESS BLOCKED (unread — NEVER logged as negative; never bypassed): Direct polite HTTP GET requests to https://a860-historicalvitalrecords.nyc.gov/ and /search returned HTTP 403 Forbidden (WAF/bot protection). Also notes statutory jurisdictional cutoff: NYC Municipal Archives open historical birth scans stop at 1909 (post-1909 births — including Mary b. Mar. 19, 1914 and Dora b. Feb. 23, 1917 — remain restricted under NYC DOH). Interactive browser lookups for GGG-surfaced pre-1949 death/marriage certificates (Marotznik Isaac 1923 #19316, Marotznik Jean 1931 #13346, Morochnick Mary 1932 #24455, Morochnick Dorothy 1936 #22158) require a normal human browser session.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-314",
+      "run_id": "wave9-maternal-open",
+      "checked_date": "2026-12-28",
+      "repository": "Internet Archive — Reclaim The Records (collection:nycgeobirthindex)",
+      "series": "NYC Geographical Birth Index — Manhattan — 1910-1914 Roll 'a' (NYC_Geographical_Birth_Index_-_Manhattan_-_1910-1914_a, Leaf n1462 '77 Ave. C')",
+      "locality": "Manhattan, New York City, New York, USA",
+      "years": "1910-1914",
+      "names_checked": [
+        "Mary Mirocznik",
+        "Mary Miracznik",
+        "Mary Marotznik",
+        "77 Avenue C"
+      ],
+      "scope": "PARTIAL BAND (full_read on available Roll 'a' street range): Confirmed Reclaim The Records holds ONLY Roll 'a' for Manhattan 1910-1914 (covering Abingdon Sq. through C-streets, stopping around Cannon St. — excluding East 3rd Street 191/320) and zero 1915-1919 Manhattan rolls (excluding Dora b. Feb. 23, 1917). Binary-searched Roll 'a' directly to 77 Avenue C (Leaf n1462, matching Jozef Mirocznik's Aug. 1920 S.S. Zeeland address) and visually verified all 4 births at 77 Ave. C (1910-1914: Auerbach 1911, Shussheim 1911, Stares 1914, Schiller 1914) — confirming zero Mirocznik/Marotznik birth at 77 Ave. C on March 19, 1914 (consistent with the family moving to 77 Ave. C between April 1918 and August 1920).",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-315",
+      "run_id": "wave9-maternal-open",
+      "checked_date": "2026-12-28",
+      "repository": "German Genealogy Group (germangenealogygroup.com)",
+      "series": "NYC Municipal Archives Death Index (1862-1948) & NYC Health Dept. Grooms/Brides Marriage Index (1866-1937) — Mirocznik/Miracznik/Marotznik/Morochnick/Merochnick Phonetic & Soundex Sweep",
+      "locality": "New York City (all 5 boroughs), New York, USA",
+      "years": "1911-1948",
+      "names_checked": [
+        "Sadie Mirocznik",
+        "Joseph Mirocznik",
+        "Sadie Marotznik",
+        "Joseph Marotznik",
+        "Sadie Miracznik",
+        "Joseph Miracznik",
+        "Morochnick",
+        "Merochnick"
+      ],
+      "scope": "INDEX_ONLY SWEEP (sheet_triage across all 5 NYC boroughs): Executed comprehensive wildcard (Mir*nik, Mar*nik, M*r*znik, M*r*cznik, M*r*chnick, M*r*znick, M*r*chnik, M*r*tnik, M*r*nick, M*r*n*k, Marotz*, Miroc*, Mirac*, Marac*, Maroz*, Meroch*, Miroch*, Maroch*, Moroch*) and Soundex (M625/M632 for Sadie/Sarah/Sura/Joseph/Josef/Joe) queries on GGG NYC Deaths (1911-1948) and Grooms/Brides (1911-1937). Confirmed zero pre-1949 NYC death record matching Sadie (b. 1883) or Joseph (b. 1881) (Merochnick Sadie 1924 age 65, Moroknik Sadie 1929 age 34, and Maruchnick Joseph 1934 age 42 are age-disqualified), indicating likely post-1948 survival or death outside NYC. Surfaced unlinked NYC FAN index leads: Deaths Marotznik Isaac (1923 Kings #19316, 71 y), Marotznik Jean (1931 Manhattan #13346, 23 y), Marotznick Anna (1927 Kings #6133, 30 y); Brides Morochnick Mary (1932 Manhattan #24455) & Morochnick Dorothy (1936 Manhattan #22158); Grooms Marotznik Louis (1911 & 1928 Kings) & Edwin (1936 Kings). GGG Births stops at 1909 (excluding Mary 1914 & Dora 1917).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S481"
+      ]
+    },
+    {
+      "id": "COV-316",
+      "run_id": "wave9-maternal-open",
+      "checked_date": "2026-12-28",
+      "repository": "AGAD Warsaw Open Scan Gallery (http://agadd2.home.net.pl/metrykalia/300_new/album/253/) & Official Inventory (https://www.agad.gov.pl/inwentarze/Mojz300x.xml)",
+      "series": "AGAD Fond 300, Sygn. 253 — Jewish Births of Husiatyn, Galicia (Vol. I, 1815-1876.07; Newly Shifted 1848-1858 Window: all 16 ledger pages p. 29-44 across scans PL_1_300_253_0018..0045) & Full Fond 300 Husiatyn Inventory Check",
+      "locality": "Husiatyn, Ternopil Oblast, Ukraine (Austrian Galicia, west bank of Zbruch)",
+      "years": "1848-1858",
+      "names_checked": [
+        "Abraham Wasserman",
+        "Wasserman",
+        "Waserman",
+        "Bella Glacer",
+        "Glacer",
+        "Glazer",
+        "Glaser",
+        "Sadie Wasserman"
+      ],
+      "scope": "PARTIAL BAND FULL_READ EXTENSION OF COV-172 (avoiding zero repetition of COV-170 Sygn. 255 [1820-1876], COV-171 Sygn. 254 [1876.08-12], and COV-172 Sygn. 253 [1859-1876.07]): (1) Verified via live AGAD Fond 300 XML inventory (Mojz300x.xml, HTTP 200) that AGAD holds ZERO post-1876 Jewish metrical books for gm. Husiatyn (Sygn. 253-255 terminate Dec. 1876; post-1876 books in pow. Husiatyn are only for neighboring towns Chorostkow and Kopyczynce — so Sadie Wasserman b. Mar. 15, 1883 cannot appear in AGAD Fond 300 Sygn. 253-255; szukajwarchiwach.gov.pl returned Incapsula JS challenge and was not bypassed); (2) Downloaded Sygn. 253 scans 0016-0045 over open HTTP to local scratch and visually read 100% of all 16 ledger pages p. 29-44 covering 1848-1858 (extending COV-172 seamlessly to 1848-1876 to test the earlier 1850s parental birth window implied if Sadie b. 1883 were a sibling/cousin). Four native-resolution look-alikes cropped via vips proved to be Abram Mones / Abram Gelbart / Hersch Weitman (p. 39), Abrahm Weisler (p. 41), Israel Weitman / Beile Mejman (p. 43), and Scholem Gelbard (p. 44). Confirmed ZERO Wasserman and ZERO Glacer/Glazer/Glaser births in Austrian-Galician Husiatyn across 1848-1858 (pre-1848 ledger p. 1-28 remains unread outside target window). Combined with S.S. Ryndam n269-n270 proving 'Husiatyn — Pod.' (Russian Podolia east bank of Zbruch), this explains the Austrian-Galician absence and pivots archival targeting to DAKhO (Khmelnytskyi Oblast State Archive).",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-317",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "repository": "U.S. National Archives Catalog v3 Open JSON API (RG 566 Records of USCIS)",
+      "series": "Alien Case Files (A-Files) — Series NAID 6105565 (NARA San Francisco) & Series NAID 4488912 (NARA Kansas City)",
+      "locality": "United States (National Archives at San Francisco, CA & National Archives at Kansas City, MO)",
+      "years": "1868-2003",
+      "names_checked": [
+        "Uyda Milman",
+        "Udya Milman",
+        "Uda Milman",
+        "Gersh Milman",
+        "Etya Milman",
+        "Edith Milman",
+        "Joseph Mirocznik",
+        "Josef Miracznik",
+        "Joseph Marotznik",
+        "Sadie Mirocznik",
+        "Sadie Marotznik",
+        "Sadie Miracznik",
+        "Max Shupak",
+        "Max Shupake",
+        "Abraham Shupak",
+        "Isadore Elkiss",
+        "Goldie Elkiss",
+        "Harry Elkiss",
+        "Phillip Elkins",
+        "Philip Elkins",
+        "Feivel Elkis",
+        "Louis Fishman",
+        "Israel Lieber",
+        "Anna Lieber",
+        "Annie Lieber",
+        "Max Schneiderman",
+        "Annie Schneiderman"
+      ],
+      "scope": "EXHAUSTED WITH MAJOR HIT (index_only / sheet_triage; separate clean API queries avoiding raw OR operators): Located >100-year-old open A-File for Uyda Milman (NAID 201654424, A-Number A24464252, Accession LTI-0566-2020-0073 [14-0041], Box 26, National Archives at San Francisco / San Bruno CA, DOB 6/11/1913, Entry 7/17/1979, USSR, Father Gersh, Mother Etya; physical file offline pending user-approved copy request). Also swept all 11 assigned names plus 8 surname queries (Milman 46, Mirocznik 1 [Berta NAID 495527016], Miracznik 0, Marotznik 1 [Louis NAID 608614977], Shupak 6, Shupake 0, Elkiss 0, Elkis 1 [Molly NAID 40065214]): zero RG 566 A-Files exist for Joseph/Sadie Mirocznik/Marotznik, Max Shupak, Isadore Elkiss, Feivel Elkis, or Israel Lieber; disambiguated Phillip Elkins (NAID 217754185/146831757 b. 1868), 3 Anna Lieber A-Files (NAIDs 40146696, 626260783, 7138278), and 6 Louis Fishman A-Files.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902",
+        "phillipElkins",
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "source_ids": [
+        "S482",
+        "S483"
+      ]
+    },
+    {
+      "id": "COV-318",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "repository": "U.S. National Archives Catalog v3 (RG 407 Adjutant General's Office & RG 92 Quartermaster General)",
+      "series": "RG 407 Series NAID 1726747 File Unit NAID 34391651 (Tennessee World War I Dead, A.E.F., 64 pp.), RG 407 NAID 266406358 (81st Div. Casualties), RG 92 Series NAID 595318 (WWI Burial Case Files, digitized A-G only), & RG 92 Series NAID 5833879 (ANC Interment Control Forms)",
+      "locality": "Tennessee / American Expeditionary Forces (NARA DC Metro & NARA St. Louis, MO)",
+      "years": "1917-1962",
+      "names_checked": [
+        "Robert A. McIlwain",
+        "Robert McIlwain",
+        "McIlwain, Robert",
+        "McIlwaine",
+        "McElwain",
+        "McIllwain",
+        "4,000,935"
+      ],
+      "scope": "EXHAUSTED WITH MAJOR HIT (full_read on original RG 407 scans NAID 34391651 Images 035 [Page 32] & 052 [Page 49], plus KIA Page 18 negative verification): Recovered Pvt. Robert A. McIlwain (Serial No. 4,000,935, Inf Camp Gordon Sept Repl Draft Co 17, Died Oct. 4, 1918 under 'DIED OF DISEASE OR OTHER CAUSES'; absent from KIA list). Confirmed RG 92 Series NAID 595318 (WWI Burial Case Files at NARA St. Louis) is currently digitized online only through letter G (8,892-9,067 files, Adams-Gullett), so letter M remains offline for physical St. Louis request; RG 92 Series 5833879 (ANC Interment Control Forms) catalog search returned zero indexed Robert A. McIlwain entries.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "robertAMcilwain1895"
+      ],
+      "source_ids": [
+        "S484",
+        "S485"
+      ]
+    },
+    {
+      "id": "COV-319",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "repository": "California Digital Newspaper Collection (cdnc.ucr.edu), National Library of Israel Historical Jewish Press (nli.org.il), J. Weekly (jweekly.com), Library of Congress Chronicling America (loc.gov/newspapers/), & VA Veterans Legacy Memorial (vlm.cem.va.gov)",
+      "series": "Open California/SF Jewish Newspaper Archives (July 1990 Udya Milman, LEAD-126) & VA Veterans Legacy Memorial API (Robert A. McIlwain, LEAD-017)",
+      "locality": "San Francisco, California & United States",
+      "years": "1918-1990",
+      "names_checked": [
+        "Udya Milman",
+        "Uyda Milman",
+        "Milman",
+        "Israel Lieber",
+        "Robert A. McIlwain"
+      ],
+      "scope": "ACCESS BLOCKED / UNREAD (NEVER logged as negative; zero WAF bypass attempted): cdnc.ucr.edu returned HTTP 403 Forbidden; nli.org.il/en/newspapers/ returned HTTP 403 Forbidden; jweekly.com returned HTTP 403 Forbidden; www.loc.gov/newspapers/ timed out (legacy chroniclingamerica.loc.gov API returned HTTP 404); vlm.cem.va.gov API returned HTTP 403 Forbidden; emanuelsf.org returned HTTP 520; eternalhomecemetery.org DNS failed. Open web search & Internet Archive returned zero open-web obituary hits for Udya/Uyda Milman (July 1990 SF).",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "harryFishman1895",
+        "robertAMcilwain1895"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-320",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "repository": "NYC Municipal Archives Historical Vital Records Portal (a860-historicalvitalrecords.nyc.gov)",
+      "series": "Digitized NYC Birth, Marriage, & Death Certificates (Re-Verification for Israel Lieber Manhattan 1943 Death #11688 & Downward/Sideways Lieber Marriage Certificates)",
+      "locality": "New York City (Manhattan, Bronx, Brooklyn, Queens, Richmond), New York, USA",
+      "years": "1920-1948",
+      "names_checked": [
+        "Israel Lieber",
+        "Joseph Lieber",
+        "Rose Pohoriles",
+        "Louis Lieber",
+        "Jenny Lieber",
+        "Sidney Lieber"
+      ],
+      "scope": "ACCESS BLOCKED / UNREAD (NEVER logged as negative; zero WAF bypass attempted): Polite single read-only probes of a860-historicalvitalrecords.nyc.gov/ and /search both returned HTTP 403 Forbidden (Akamai WAF, consistent with COV-246). Exact certificate numbers (incl. newly verified Manhattan Feb. 16, 1930 Marriage #4193 / License #2863 Joe Lieber x Rose Pohoriles) are queued for Tier-1 interactive user browser download.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "israelLieber1878",
+        "josephLieber1908",
+        "louisLieber1906",
+        "jennyLieber1912",
+        "living_106"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-321",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "repository": "German Genealogy Group (germangenealogygroup.com) — NYC Brides, Grooms, Deaths, Births, & Naturalizations",
+      "series": "NYC Health Dept Marriage Indexes (1923-1937), NYC Death Index (1935-1948), NYC Birth Index (1904-1909 coverage limit confirmed), & NY/NJ Federal & County Naturalization Indexes",
+      "locality": "New York City (all 5 boroughs), New York, USA",
+      "years": "1904-1956",
+      "names_checked": [
+        "Lieber",
+        "Jenny Lieber",
+        "Jean Lieber",
+        "Hochman",
+        "Hockman",
+        "Louis Lieber",
+        "Joseph Lieber",
+        "Joe Lieber",
+        "Nathan Lieber",
+        "Sidney Lieber",
+        "Israel Lieber",
+        "Mirocznik",
+        "Marotznik",
+        "Miracznik",
+        "Marochnick",
+        "Max Schneiderman"
+      ],
+      "scope": "EXHAUSTED WITH HITS (index_only / sheet_triage; strictly downward/sideways on Lieber, zero upward searches): Cross-matched all 49 Lieber brides (1925-1937) against all 126 Hochman + 6 Hockman grooms (0 exact matches; surfaced near-spelling Jeanne Lieber x Philip Hochberg Mar. 14, 1934 Manhattan #5738); located Joe Lieber x Rose Pohoriles (Feb. 16, 1930 Manhattan #4193), 4 other Joseph Lieber marriages, 3 Louis Lieber marriages (incl. Bronx 1937 #9616 Adele Meister, disambiguated below, and Kings 1935 #7503), 0 Nathan/Sidney Lieber marriages through 1937; independently confirmed Israel Lieber Manhattan May 16, 1943 Death #11688 (already in S411); verified GGG NYC Birth Index stops at 1909 (cannot cover post-1920 Sid Lieber); logged Marotznik deaths (Isaac 1923 Kings, Jean 1931 Manhattan), Sadie Marochnick (EDNY 1953 #504148), Sarah Marochnik (SDNY 1936 #381967), and 9 Max Schneiderman NY naturalizations.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "israelLieber1878",
+        "louisLieber1906",
+        "josephLieber1908",
+        "jennyLieber1912",
+        "nathanLieber1915",
+        "living_106",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S495"
+      ]
+    },
+    {
+      "id": "COV-322",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "repository": "Internet Archive (Reclaim The Records — NYC Marriage License Indexes)",
+      "series": "NYC_Marriage_Index_Manhattan_1930 (Leaves n921 Groom Li & n1223 Bride Po), NYC_Marriage_Index_Brooklyn_1935 (Leaf n651), NYC_Marriage_Index_Brooklyn_1948 (Leaf n772), & Complete 5-Borough nycmarriageindex_1950-1995_data_csv",
+      "locality": "New York City (Manhattan, Bronx, Brooklyn, Queens, Staten Island), New York, USA",
+      "years": "1930-1995",
+      "names_checked": [
+        "Joseph Lieber",
+        "Rose Pohoriles",
+        "Louis Lieber",
+        "Sidney Lieber",
+        "Nathan Lieber",
+        "Jenny Lieber",
+        "Jean Lieber",
+        "Louise Lieber",
+        "Ilene Barbara Lieber",
+        "Norman Leslie Kersh",
+        "Steven Israel Lieber",
+        "Hochman",
+        "Hockman",
+        "Mirocznik",
+        "Marotznik"
+      ],
+      "scope": "EXHAUSTED WITH HITS on archived Manhattan 1930 Leaves n921 & n1223 (full_read: exact cross-match License #2863, Feb. 5, 1930, Joseph Lieber x Rose Pohoriles) and complete 1950-1995 CSV (231 exact LIEBER rows across all 5 boroughs: confirms Ilene Barbara Lieber x Norman Leslie Kersh Queens 1970 #2085, Jonas Lieber x Alma O'Donnell Queens 1959 #2041, Steven Israel Lieber x Susan Ritter Manhattan 1970 #20457; 0 Sid/Jenny/Nathan Lieber matches 1950-1995). Partial bands checked on Brooklyn 1935 Leaf n651 (Louis Lieber #9370 Jun. 3, 1935) and Brooklyn 1948 Jan-Mar Leaf n772 (0 Sidney Lieber). Confirmed Reclaim The Records on Internet Archive has NO NYC Death Index or post-1909 NYC Birth Index (only NYS outside NYC + 1924 NYC Registered Voters).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "josephLieber1908",
+        "louisLieber1906",
+        "jennyLieber1912",
+        "nathanLieber1915",
+        "living_106",
+        "ileneLieber1945"
+      ],
+      "source_ids": [
+        "S487",
+        "S488",
+        "S496"
+      ]
+    },
+    {
+      "id": "COV-323",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "repository": "U.S. National Archives (1950census.archives.gov Open Search API & IIIF)",
+      "series": "1950 United States Federal Census Population Schedules — New York (Manhattan), Bronx, Kings (Brooklyn), Queens, & Nassau Counties: Lieber/Leiber, Hochman/Hockman/Hochberg, & Mirocznik/Marotznik/Marochnick Sweeps + 4 Full-Read Archived Sheets",
+      "locality": "New York City & Nassau County, New York, USA",
+      "years": "1950",
+      "names_checked": [
+        "Joe Lieber",
+        "Joseph Lieber",
+        "Louis Lieber",
+        "Nathan Lieber",
+        "Sidney Lieber",
+        "Anna Lieber",
+        "Jean Hochman",
+        "Jenny Hochman",
+        "Hockman",
+        "Hochberg",
+        "Mirocznik",
+        "Marotznik",
+        "Miracznik",
+        "Marochnick",
+        "Sadie Morochnick"
+      ],
+      "scope": "PARTIAL BAND API sweep + FULL-READ visual transcription of 4 archived original sheets: (1) Bronx ED 3-282 Sheet 16 (1505 Shakespeare Ave., Apt 3A — Joe Lieber 42 NY, Rose 40 NY, Barbara 19 NY, Roy 12 NY: 4-point candidate for josephLieber1908); (2) Kings ED 24-211 Sheet 1 (1926 E. 21st St. — Sidney L. Lieber 28 NY & Phyllis E. 27 NY: post-Jan. 1920 candidate for living_106); (3) Bronx ED 3-1115 Sheet 16 (2000 Daly Ave., Apt 7B — Louis 41 [alt. 44] Poland & Adele 35 Poland, Herbert [Sample Line 23: Father/Mother Poland]/Fred/Paul: disambiguates Bronx 1937 #9616); (4) Kings ED 24-3475 Sheet 22 (1731 Sterling Pl., Apt 4 — Sadie Morochnick 56 Austria [125], Solomon 26, Martin 12: disambiguates EDNY 1953 #504148). Countywide OCR search across Manhattan/Bronx/Kings/Queens yielded zero 1950 households matching NY-born Louis Lieber with Jerry & Harvey, Nathan Lieber, or Jean/Jenny Hochman/Hockman with Sammy & Howie (OCR handwriting gaps remain possible; logged honestly as partial_band).",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "josephLieber1908",
+        "louisLieber1906",
+        "jennyLieber1912",
+        "nathanLieber1915",
+        "living_106",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S489",
+        "S490",
+        "S491",
+        "S494"
+      ]
+    },
+    {
+      "id": "COV-324",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "repository": "U.S. National Archives Catalog v3 (RG 147 WWII Fourth Registration & RG 21 Naturalizations)",
+      "series": "RG 147 NAID 500748255 (Kings County WWII 4th Reg. #0848-#0849 Louis Marotznik, full_read) + RG 147 & RG 21 Surname Sweeps (Mirocznik, Marotznik, Miracznik, Marochnik, Shupak, Elkiss, Max Schneiderman, Anna/Annie Lieber)",
+      "locality": "New York City, New York & United States",
+      "years": "1911-1956",
+      "names_checked": [
+        "Louis Marotznik",
+        "Joseph Mirocznik",
+        "Joseph Marotznik",
+        "Josef Miracznik",
+        "Sarah Marochnik",
+        "Wolf Marochnick",
+        "Max Shupak",
+        "Isadore Elkiss",
+        "Max Schneiderman",
+        "Anna Lieber",
+        "Annie Lieber"
+      ],
+      "scope": "EXHAUSTED WITH HITS (full_read on NAID 500748255 #0848-#0849 Louis Marotznik; sheet_triage on remaining RG 147/RG 21 queries): Binary-searched Kings County WWII 4th Reg. roll NAID 500748255 to isolate Serial U 2407 Louis Marotznik (2742 Pitkin Ave., b. Oct. 1, 1885, Kovna, Russia; contact Meyer Marotznik), proving RG 566 A-File NAID 608614977 is Lithuanian rather than Podolian. Visually checked RG 21 SDNY index cards NAID 62633987 (Marochnik, Sarah #381967) & NAID 60352268 (Marochnick, Wolf #2931); zero RG 147 WWII 4th Reg. hits returned for Joseph Mirocznik/Marotznik/Miracznik or NY Max Schneiderman.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "phillipElkins",
+        "annaLieber1883"
+      ],
+      "source_ids": [
+        "S492",
+        "S493"
+      ]
+    },
+    {
+      "id": "COV-325",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "repository": "Internet Archive (NYC City/Telephone Directories & 1924 Manhattan Registered Voters) & FultonHistory (fultonhistory.com)",
+      "series": "Trow's Manhattan & Bronx Directories (1915, 1922-23 p1/p2 _djvu.txt; 1917 returned IA HTTP 500), Brooklyn Telephone Directories (1937, 1938, 1940, 1942, 1944 [p. 417 full_read], 1946, 1947), 1924 Manhattan Registered Voters (AD 02, 04, 06, 08), & FultonHistory Reverse-Address/Name Sweeps",
+      "locality": "Manhattan & Brooklyn, New York City, New York, USA",
+      "years": "1915-1947",
+      "names_checked": [
+        "Israel Lieber",
+        "Jonas H. Lieber",
+        "Sidney Lieber",
+        "Joseph Lieber",
+        "Louis Lieber",
+        "Nathan Lieber",
+        "Jenny Lieber",
+        "Hochman",
+        "Hockman",
+        "Joseph Mirocznik",
+        "Joseph Marotznik",
+        "Max Schneiderman",
+        "108 E. 4th St.",
+        "592 Greene Ave.",
+        "117 Van Buren St.",
+        "191 E. 3rd St.",
+        "320 E. 3rd St.",
+        "635 E. 9th St."
+      ],
+      "scope": "PARTIAL BAND + FULL-READ on Winter-Spring 1944 Brooklyn Telephone Directory p. 417 (leaf n211: 'Lieber Jonas H 117 VanBuren ST ering 3-6084', plus Aug. 1942 p. 392 negative check pinning relocation to late 1942-early 1944). Trow 1915 & 1922-23 Manhattan directories (_djvu.txt) and 1924 Manhattan Registered Voters (AD 02/04/06/08) yielded zero personal listings for Israel Lieber (91 Willett / 108-110 E. 4th), Joseph Mirocznik/Marotznik (191/320 E. 3rd), or Max Schneiderman (635 E. 9th) — Trow 1915 surfaced Lower East Side namesake Wolf Marochnick (h 325 E. 8th St.) and Max Marotznik (Kaye & Marotznik, furs, 110 W. 28th St.); Trow 1917 _djvu.txt returned IA HTTP 500 (not searched). FultonHistory sweeps for target names & reverse addresses (108 E. 4th timed out; 592 Greene, 117 Van Buren, 191/320 E. 3rd, 635 E. 9th, Lieber w/5 Hochman/Hockman) yielded zero family-matching NY articles (verified Freeport 1940 'Lieber ... Hockman' hit was unrelated wedding clip).",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "israelLieber1878",
+        "jonasHymanLieber1904",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S486"
+      ]
+    },
+    {
+      "id": "COV-326",
+      "run_id": "wave9-paternal-open",
+      "checked_date": "2026-12-29",
+      "repository": "Internet Archive Open NARA Microfilm (populationschedu0890unix) & Marshall County TNGenWeb",
+      "series": "1850 US Federal Census, Marshall County, Tennessee (NARA M432 Roll 890, Subdivision 53 & District 15 leaves 3-231 visually swept via Name+Age contact sheets; leaf 213 p. 108A Dw. 186 full-read) & Marshall County Marriage Bonds Vol. 2 (1850)",
+      "locality": "Marshall County, Tennessee, USA",
+      "years": "1850",
+      "names_checked": [
+        "William A. Stephens",
+        "Elizabeth J. Manire",
+        "Louisa C. Stephens",
+        "Hardin Stephens",
+        "Monroe Stephens",
+        "James P. Stephens",
+        "George S. Stephens",
+        "John A. Manire"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "scope": "Visually swept 229 Marshall County leaves (lf0003-lf0231) via Name+Age contact sheets and visually full-read original leaf 213 (District No. 15, Stamped p. 108A, handwritten 215, Sept. 12, 1850, Dwelling 186, Lines 9-19; crop test-06.jpg): William A. Stephens (48, Carpenter, $400, Va), 2nd wife Elizabeth (32, Tenn), Hardin (20 Va), Monroe (18 Va), Julia A. (16 Va), William F. (14 Va), John R. (12 Va), Sarah E. (10 Va), Louisa C. (8 Tenn — resolving HYP-089!), James P. (6 Tenn), George S. (4 Tenn). Also archived Marshall County Marriage Bonds Vol. 2 (TNGenWeb: William A. Stephens m. Elizabeth J. Manire Aug. 31 / Sept. 1, 1850 by John A. Manire) and disambiguated older SC-born William Stephens (72 SC, District 14 lf0235 Dw. 351) & younger TN-born Wm Stephens (24 TN Cabinet Maker, District 8 lf0130). Note: 1850 Perry Co., TN p. 187A / leaf 373 (Joshua Sutton) was NOT repeated because COV-119/S209 already exhausted & full-read it in Wave 4.",
+      "person_ids": [
+        "williamAndersonStephens1802",
+        "louizaCarolineStephens1850",
+        "sarahStacy1804",
+        "hardinStephens1830",
+        "georgeSStephens1825"
+      ],
+      "source_ids": [
+        "S497",
+        "S498"
+      ]
+    },
+    {
+      "id": "COV-327",
+      "run_id": "wave9-paternal-open",
+      "checked_date": "2026-12-29",
+      "repository": "Internet Archive Open NARA Microfilm (populationschedu0647unix) & Wayback USGenWeb Locator (unio1850.txt)",
+      "series": "1850 US Federal Census, Union County, North Carolina (NARA M432 Roll 647, leaves 65-66, Stamped p. 31A & p. 31B, Aug. 30-31, 1850)",
+      "locality": "Union County, North Carolina, USA",
+      "years": "1850",
+      "names_checked": [
+        "Wm McElwaine",
+        "Levicy McElwaine",
+        "Wm Potts",
+        "Potts",
+        "McIlwain",
+        "Houston"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "scope": "Located exact Union County pages via Wayback archived USGenWeb index (unio1850.txt: sole McELWAINE p. 31A, sole POTTS p. 31B) and visually full-read both original M432 Roll 647 scans (lf0065 p. 31A Dw. 445 Wm McElwaine 30 Physician SC, Levicy 26 NC, C. W. 3 NC, W. 2 NC; lf0066 p. 31B Dw. 456 Wm Potts 63 Farmer $3000 NC, Leander Kerr 14, Wm M. Potts 5; crops test-01.jpg & test-02.jpg). Confirmed Union Co. enumerator R. Rogers entered state names rather than counties in Col. 9.",
+      "person_ids": [
+        "williamMauriceMcilwain1818",
+        "levicaCrockettPotts1825",
+        "williamErskinePotts1788"
+      ],
+      "source_ids": [
+        "S499"
+      ]
+    },
+    {
+      "id": "COV-328",
+      "run_id": "wave9-paternal-open",
+      "checked_date": "2026-12-29",
+      "repository": "Internet Archive Open NARA Microfilms (populationsch1840516unit & populationschedu0860unix) & Wayback USGenWeb York SC Locators",
+      "series": "1840 US Federal Census, York District, SC (M704 Roll 516, 100% of odd leaves 201-317 swept; leaves 219-220 p. 280 full-read) & 1850 US Federal Census, York District, SC (M432 Roll 860, leaves 110, 111, 113, 114, 126, pp. 169A-177A full-read)",
+      "locality": "York District, South Carolina, USA",
+      "years": "1840-1850",
+      "names_checked": [
+        "Charles McElwain",
+        "Margaret McElwain",
+        "David McElwain",
+        "Alexander McIlwaine",
+        "James M. McIlwaine",
+        "John Ardrey",
+        "A. C. Ardrey",
+        "David Presly"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "scope": "100% visual contact-sheet sweep of 1840 York District, SC (M704 Roll 516 odd leaves 201-317) + full-read of Charles McElwain (leaves 219-220 p. 280 Line 22, crop test-07.jpg; also noting John Ardrey lf0255, Phil Sandefer & Elizh Douglass lf0269, Peter Albright & David Presly lf0305, A. C. Ardrey lf0315); plus full-read of all three 1850 York District, SC McIlwain/McElwain households on M432 Roll 860 (p. 169A lf0110 Dw. 77 Charles 19 York Dist & David 69 Ireland; p. 170B lf0113 Dw. 100 Charles 67 Ireland & Margaret 62 York Dist; p. 177A lf0126 Dw. 205 Alexander 27 & James M. 25; crops test-03..05.jpg; continuation pages lf0111 & lf0114 checked). Note: 1820 York District, SC (M33 Roll 121 leaves 286-320) was NOT repeated because COV-123/S223 already 100% exhausted & full-read it in Wave 4.",
+      "person_ids": [
+        "charlesMcilwain1782",
+        "margaretArdrey1785",
+        "johnMcilwain1750",
+        "williamMauriceMcilwain1818",
+        "davidMcilwain1820"
+      ],
+      "source_ids": [
+        "S501",
+        "S500"
+      ]
+    },
+    {
+      "id": "COV-329",
+      "run_id": "wave9-paternal-open",
+      "checked_date": "2026-12-29",
+      "repository": "Internet Archive Open NARA Microfilm (populationschedu0377unix) & Wayback USGenWeb Mississippi 1850 Indexes",
+      "series": "1850 US Federal Census, Marshall County, Mississippi (M432 Roll 377, p. 285B lf0156 Rachael Presley & p. 374B lf0334 Samuel J. McElwe) + Wayback 1850 Tishomingo (mstish50.txt) & Tippah (mstipp50.txt, ndx-m-mo.txt) MS Indexes",
+      "locality": "Marshall, Tippah, and Tishomingo Counties, Mississippi, USA",
+      "years": "1850",
+      "names_checked": [
+        "David McIlwain",
+        "David McElwain",
+        "McElwe",
+        "Presley",
+        "Rachael Presley"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "scope": "Checked Wayback 1850 USGenWeb indexes for Marshall (msmars50.txt), Tippah (mstipp50.txt, ndx-m-mo.txt), and Tishomingo (mstish50.txt) Counties, MS (0 David McIlwain/McElwain hits across all three; confirmed 1850 Marshall Co. p. 374B lf0334 is unrelated TN-born carpenter Samuel J. McElwe age 30). Visually full-read sole 1850 Marshall County Presley household on M432 Roll 377 p. 285B lf0156 (Dw. 118, Lines 5-9: Rachael Presley 40 SC, Jane 21 SC, Alexander 16 SC, Margaret 12 SC, William Henderson 20 Tenn) — preserved strictly as an unlinked candidate mother/older-kinswoman hypothesis for sarahAPresley1825.",
+      "person_ids": [
+        "davidMcilwain1820",
+        "sarahAPresley1825"
+      ],
+      "source_ids": [
+        "S502"
+      ]
+    },
+    {
+      "id": "COV-330",
+      "run_id": "wave9-paternal-open",
+      "checked_date": "2026-12-29",
+      "repository": "Maryland State Archives (Archives of Maryland Online), Coaley.net (1608 Glos), British History Online (direct non-/search pages), & Internet Archive Open English Calendars",
+      "series": "Archives of Maryland Vols. 49, 53, 57, 60, 65, 66, 67, 70 indexes (Vol. 49 p. 21 & Vol. 57 p. 128 PDFs full-read); 1608 Smyth Men & Armour Woolstone/Deerhurst (coaley.net/glos1608/); BHO 1638 London Inhabitants (pp. 187-200), Jeaffreson Middlesex Records Vols. 3-4 (1625-1688), London/Middx Feet of Fines Vol. 2, & Husting Wills Vol. 2; IA BRS Vol. 34 (Glos Wills 1660-1800), BRS Vols. 18/25/77, Harleian Vols. 24/25/34, Webb St. Bartholomew Vols. 1-2, Waters Gleanings Vols. 1-2, Johnson Drapers Vols. 3-4, & PCC Wootton/Soame",
+      "locality": "London (St. Andrew Holborn, St. Bartholomew the Great, Clerkenwell), Woolstone & Deerhurst (Gloucestershire), & Charles County, Maryland",
+      "years": "1550-1800",
+      "names_checked": [
+        "George Roberts",
+        "Mary Roberts",
+        "Edward Roberts",
+        "John Roberts",
+        "Anne Reade",
+        "George Reade",
+        "Thomas Allanson",
+        "Thomas Allenson",
+        "Robert Bickerton"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "scope": "Multi-repository open sweep targeting Bottleneck #1 (zero overlap with Waves 2-4 & 8): (1) MSA Archives of Maryland Vol. 49 p. 21 (official PDF full_read) discovered Thomas Allenson in London on Oct. 7, 1662 (19 days after marrying Mary Roberts at Clerkenwell) before Capt. Miles Cooke of ship 'Maryland Merchant', plus Vol. 57 p. 128 (Oct. 1666) — while sweeping R-indexes of Vols. 49, 53, 57, 60, 65, 66; (2) Coaley.net 1608 Gloucestershire Muster (Crawl-delay: 10s honored) recovered full Woolstone (John Roberts A40, Edward Roberts A40, John Roberts son of Edward A20 confirming DIS-054, Richard Robarts A20, William Mylton A20) & Deerhurst Walton (John Smyth A40) returns; (3) BHO 1638 London Inhabitants (St. Andrew Holborn Middlesex pp. 192-197: Mr. Roberts £14, Mr Baldwine £8, Mr Reade £14; St. Bartholomew p. 198: 0 hits) & Jeaffreson Vols. 3-4 disambiguated 5 Middlesex namesakes; (4) IA full-text sweeps across BRS Vol. 34 (later 1716/1728 Woolstone Roberts only), Harleian Vols. 24/25/34 (collateral George Bickerton Covent Garden), Webb St. Bartholomew Vols. 1-2, Waters Vols. 1-2, Drapers Vols. 3-4, and PCC Wootton/Soame confirmed no open print transcript of George Roberts's 1654 PCC will (26 Alchin) exists in those volumes.",
+      "person_ids": [
+        "maryRoberts1645",
+        "georgeRoberts1601",
+        "johnRoberts1559",
+        "anneReade1618",
+        "georgeReade1580",
+        "thomasAllanson1638"
+      ],
+      "source_ids": [
+        "S503",
+        "S504",
+        "S505"
+      ]
+    },
+    {
+      "id": "COV-331",
+      "run_id": "wave9-paternal-open",
+      "checked_date": "2026-12-29",
+      "repository": "The National Archives (UK) Discovery Open JSON API (discovery.nationalarchives.gov.uk) & WikiTree Public API",
+      "series": "TNA Discovery API (/robots.txt, /API/search/v1/records for PROB 11/238 George Roberts & PROB 11/194 George Reade, /API/records/v1/children/C452354, /API/records/v1/details/D847524 & D857690 — diagnostic receipt tna-discovery-api-probe-2026-12-29.txt) & WikiTree API (HTTP 429)",
+      "locality": "Prerogative Court of Canterbury, London, England",
+      "years": "1617-1673",
+      "names_checked": [
+        "George Roberts",
+        "George Reade",
+        "Edward Roberts",
+        "John Allisson"
+      ],
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "scope": "NOT SEARCHED (strictly access_blocked / unread, NEVER negative evidence; zero WAF/CAPTCHA/borrow bypasses): live polite probe on 2026-12-29T01:28:09Z proved UK TNA Discovery API remains down with HTTP 503 Service Temporarily Unavailable (Server: AmazonS3, CloudFront cached error Age: 63931) across all six endpoints; diagnostic receipt archived in [archived locally] WikiTree public JSON API returned HTTP 429 Too Many Requests (not retried). IA borrow-restricted items (1850censustennes* Sistler, menarmourforglou0000smyt 1980 reprint) were not bypassed.",
+      "person_ids": [
+        "maryRoberts1645",
+        "georgeRoberts1601",
+        "georgeReade1580",
+        "anneReade1618"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-332",
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28",
+      "repository": "State Archive of Khmelnytskyi Oblast (DAKhO / ДАХмО) via Wikimedia Commons & Ukrainian Wikisource (Архів:ДАХмО/226/79)",
+      "series": "DAKhO Fond 226, Opis 79, Delo 3881 — 6th Revision List (Dec. 23, 1811, Males Only) of Jews of Russian-Side Husiatyn (м. Гусятин, Kamianets-Podilskyi Uyezd, Podolia Governorate; all 11 pages)",
+      "locality": "Husiatyn (Russian-side east bank of Zbruch), Kamianets-Podilskyi Uyezd, Podolia Governorate (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1811",
+      "names_checked": [
+        "Васерманъ",
+        "Wasserman",
+        "Глацеръ",
+        "Глазеръ",
+        "Мирочникъ",
+        "Бирнбаумъ",
+        "Фишманъ"
+      ],
+      "scope": "Downloaded full 3.93 MB PDF to out-of-repo scratch and visually read 100% of all 11 pages (full_read). Note statutory trap: the 1811 6th Revision records MALES ONLY. Located Artisan Guild (Цыховые) Entry #2 (p. 2): Файбишъ Лейзеръ Хаимовичъ Васерманъ (age 30->35, b. ca. 1776, present in 1811; native embedded JPEG 1491x2000 px archived). Visually verified Meshchane Entries #16 & #22 (p. 8) are Соферъ (Sofer, scribe), NOT Васеръ/Васерманъ. Confirmed zero Glacer/Glazer, zero Mirocznik, zero Birnbaum, and zero Fishman in 1811 Husiatyn.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S506"
+      ]
+    },
+    {
+      "id": "COV-333",
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28",
+      "repository": "State Archive of Khmelnytskyi Oblast (DAKhO / ДАХмО) via Wikimedia Commons & Ukrainian Wikisource (Архів:ДАХмО/227/1)",
+      "series": "DAKhO Fond 227, Opis 1, Dela 8824 (1850 Births, 7 pp.), 8825 (1850 Divorces, 3 pp., zero divorces), 8826 (1850 Marriages, 4 pp.), and 8827 (1850 Deaths, 5 pp.) — Jewish Metrical Books of Russian-Side Husiatyn (all 19 pages)",
+      "locality": "Husiatyn (Russian-side east bank of Zbruch), Kamianets-Podilskyi Uyezd, Podolia Governorate (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1850",
+      "names_checked": [
+        "Васерманъ",
+        "Wasserman",
+        "Глацеръ",
+        "Глазеръ",
+        "Мирочникъ",
+        "Бирнбаумъ",
+        "Фишманъ"
+      ],
+      "scope": "Downloaded all 4 digitized 1850 Husiatyn Jewish metrical books to out-of-repo scratch and visually read 100% of all 19 pages (full_read). Confirmed ZERO Wasserman, Glacer/Glazer, Mirocznik, Birnbaum, or Fishman entries in 1850 (note 8825 had zero divorces recorded). Documented multiple Sataniv (м. Сатановъ) families residing in Russian-side Husiatyn in 1850 (Births #8 & #9; Deaths #2, #3, #5, #7), confirming a tight Husiatyn-Sataniv migration corridor.",
+      "status": "exhausted_negative",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-334",
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28",
+      "repository": "State Archive of Khmelnytskyi Oblast (DAKhO / ДАХмО) via Wikimedia Commons & Ukrainian Wikisource (Архів:ДАХмО/227/1д)",
+      "series": "DAKhO Fond 227, Opis 1д, Delo 453 — 1854 Jewish Birth Register of Russian-Side Husiatyn (м. Гусятин; all 13 pages, bilingual Russian/Hebrew)",
+      "locality": "Husiatyn (Russian-side east bank of Zbruch), Kamianets-Podilskyi Uyezd, Podolia Governorate (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1854",
+      "names_checked": [
+        "Васерманъ",
+        "Wasserman",
+        "Глацеръ",
+        "Глазеръ",
+        "Мирочникъ",
+        "Бирнбаумъ",
+        "Фишманъ"
+      ],
+      "scope": "Downloaded 17.76 MB PDF to out-of-repo scratch and visually read 100% of all 13 pages (full_read; native embedded JPEGs archived for pp. 5-6 and pp. 11-12). Located Male Birth #4 (May 1 / 15 Iyar 1854): Horodok-registered Шмуль Мееръ Васерманъ (שמואל מאיר וואסערמאן מהרודיק) & wife Сура (שרה) -> son Гершко (הירש), born in Husiatyn; PLUS official monthly/annual synagogue elder signature 'Молитвен. Школы Іось Васерманъ' (משמש יוסף וואסערמאן) alongside Crown Rabbi Шліома Гойхеръ. Zero Glacer, Mirocznik, Birnbaum, or Fishman.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S507",
+        "S508",
+        "S509",
+        "S510"
+      ]
+    },
+    {
+      "id": "COV-335",
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28",
+      "repository": "State Archive of Khmelnytskyi Oblast (DAKhO / ДАХмО) via Wikimedia Commons & Ukrainian Wikisource (Архів:ДАХмО/227/1д)",
+      "series": "DAKhO Fond 227, Opis 1д, Dela 543 (1859, 10 pp.), 562 (1860, 6 pp.), 584 (1861, 7 pp.), 604 (1862, 6 pp.), and 619 (1863, 8 pp.) — Jewish Marriage Registers of Russian-Side Husiatyn (all 37 pages, bilingual Russian/Hebrew)",
+      "locality": "Husiatyn (Russian-side east bank of Zbruch), Kamianets-Podilskyi Uyezd, Podolia Governorate (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1859-1863",
+      "names_checked": [
+        "Васерманъ",
+        "Wasserman",
+        "Глацеръ",
+        "Глазеръ",
+        "Мирочникъ",
+        "Бирнбаумъ",
+        "Фишманъ"
+      ],
+      "scope": "Downloaded all 5 digitized 1859-1863 Husiatyn Jewish marriage books to out-of-repo scratch and visually read 100% of all 37 pages (full_read). Key findings: (1) Official Synagogue Gabbai 'Габай Іось Васерманъ' (גבאי יוסף וואסערמאן) co-signs EVERY book across 1859-1863; (2) 1862 Delo 604 pp. 2-3 Marriage #3 (Feb. 7 / 19 Adar I 1862): Gabbai Yosef Vaserman's 19-yr-old daughter Малка Лея дочь Іося Васермана (מלכה לאה בת יוסף וואסערמאן, b. ~1843) married Симха Іона сынъ Вольва Куз[я] (שמחה יונה בן וואלף קוץ מסאטאנאוו) of Sataniv (м. Сатановъ); (3) 1863 Delo 619 pp. 4-5 Marriage #2 bilingual Hebrew check proved Sataniv bride Марьямъ дочь Гершка was Tishman (טישמאן), NOT Fishman; (4) Additional Sataniv intermarriages observed in 1861 #5 (Broitman) & 1862 #4 (Podradchik x Dimat). Zero Glacer, Mirocznik, Birnbaum, or Fishman. Confirmed via uk.wikisource.org that no post-1863 Husiatyn Jewish metrical books are digitized on Commons (noting the April 2003 Kamianets-Podilskyi archive fire loss warning on Архів:ДАХмО/226).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902",
+        "harryFishman1895"
+      ],
+      "source_ids": [
+        "S511",
+        "S512",
+        "S513",
+        "S514"
+      ]
+    },
+    {
+      "id": "COV-336",
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28",
+      "repository": "State Archive of Khmelnytskyi Oblast (DAKhO / ДАХмО) via Wikimedia Commons (Архів:ДАХмО/226/80)",
+      "series": "DAKhO Fond 226, Opis 80, Dela 2046 (1910 Kamianets Uyezd 4th Stan Merchants, 19 pp.) & 2077 (1910 Kamianets 2nd Draft Precinct Military Tax Fragment #3154-3203, 22 pp.) — all 41 pages",
+      "locality": "Kamianets-Podilskyi Uyezd, Podolia Governorate (Khmelnytskyi Oblast, Ukraine)",
+      "years": "1910",
+      "names_checked": [
+        "Васерманъ",
+        "Глацеръ",
+        "Мирочникъ",
+        "Бирнбаумъ",
+        "Фишманъ",
+        "Гусятин"
+      ],
+      "scope": "PARTIAL BAND (full_read of all 41 pages across both short 1910 Kamianets uyezd PDFs in out-of-repo scratch): Confirmed neither file covers Husiatyn (Delo 2046 covers 4th Stan villages Smotrych/Balyn/Bila/etc.; Delo 2077 is a fragment #3154-3203 covering Lantskorun/Kupin/Horodok). Cataloged four larger multi-town Kamianets uyezd PDFs on Commons (227-1-4075 [1842, 789 MB], 226-79-4958 t.1-4 [1843 recruit lists, 241-343 MB each], 227-1-8011 [1849, 223 MB]) as unread for future targeted offload.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-337",
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28",
+      "repository": "JRI-Poland Legacy Database (legacy.jri-poland.org)",
+      "series": "JRI-Poland Step-1 Town Aggregate DM-Soundex Query (jriplform.php) & Step-2 Detail Endpoint (jridetail_2.php) for Exact Town 'Husiatyn' (Tarnopol, Austrian Galicia)",
+      "locality": "Husiatyn, Ternopil Oblast, Ukraine (Austrian Galicia, west bank of Zbruch)",
+      "years": "1815-1939",
+      "names_checked": [
+        "Wasserman",
+        "Glacer",
+        "Birnbaum",
+        "Fishman",
+        "Mirocznik"
+      ],
+      "scope": "ACCESS BLOCKED ON STEP-2 DETAIL VIEW (unread — NEVER logged as negative; never bypassed): Step-1 open HTTP 200 query (jriplform.php) returned exact DM-Soundex hit counts for Town='Husiatyn' (Tarnopol gub=TA): Wasserman=11, Glacer=43, Birnbaum=7, Fishman=24, Mirocznik=0 (logged index_only in SRC_W10M_JRI_POLAND_HUSIATYN_STEP1_COUNTS). Step-2 detail requests to jridetail_2.php returned HTTP 500 Internal Server Error across all surnames; left unbypassed as access_blocked.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902",
+        "harryFishman1895"
+      ],
+      "source_ids": [
+        "S527"
+      ]
+    },
+    {
+      "id": "COV-338",
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28",
+      "repository": "U.S. National Archives (NARA M1578 1920 NY Soundex & NARA T625 1920 U.S. Federal Census) via Internet Archive (soundex1920ny095, soundex1920ny557, soundex1920ny559, 14thcensusofpopu1178unit, 14thcensusofpopu1195unit)",
+      "series": "1920 NY Soundex Rolls 095 (B-651 David: all 36 leaves n2046-n2081), 557 (M-625 Joseph: n694-n695), & 559 (M-632 Joseph: all 39 leaves n716-n754) + Original 1920 T625 Schedules Manhattan ED 491 Sh 10A/10B/11A (Roll 1195 n0893-n0895), Manhattan ED 470 Sh 12A (Roll 1195 n0306), & Kings ED 1333 Sh 1B (Roll 1178 n0004)",
+      "locality": "Manhattan (New York County) & Brooklyn (Kings County), New York City, New York, USA",
+      "years": "1920",
+      "names_checked": [
+        "Joseph Morochnack",
+        "Joseph Mirocznik",
+        "Joseph Marotznik",
+        "Sadie Morochnack",
+        "David Birnbaum",
+        "Davis Birnbaum"
+      ],
+      "scope": "Exhausted 100% of 1920 NY Soundex B-651 David (all 36 leaves n2046-n2081; zero Davis cards between David and Della), 100% of M-632 Joseph (all 39 leaves n716-n754; zero Marotznik), and located Joseph & Sadie Morochnack on M-625 Roll 557 Leaves n0694-n0695 (Vol. 230, ED 491, Sh 11, Line 6, 77 Ave C). Followed citation directly into NARA T625 Roll 1195 (n0893-n0895) and visually verified full native resolution (full_read) of Manhattan ED 491 Sheet 11A Lines 6-12 (Joseph 39 imm. 1909 Na 1918 Padola Rus; Sadie 36, Charles 16, Freda 13, William 8 all imm. 1912 Na 1918 Padola Rus; Mary 7 NY; Dora 3 2/12 NY) and Sheet 10A confirming Dwelling 20 = 77 Avenue C. For David Birnbaum, confirmed zero 1920 NY Soundex card at 330 Sackman St.; visually verified full native T625 schedules for Brooklyn Russian-born candidate David & Ethel Birnbaum (1072 Rogers Ave, Kings ED 1333 Sh 1B) and Lower East Side neighbor David & Anna Birnbaum (66-70 Ave D, Manh ED 470 Sh 12A, Austrian-born).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S515",
+        "S516",
+        "S517",
+        "S518",
+        "S520",
+        "S521"
+      ]
+    },
+    {
+      "id": "COV-339",
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28",
+      "repository": "U.S. National Archives 1950 Census Open API & IIIF (1950census.archives.gov)",
+      "series": "1950 U.S. Federal Census — New York City (Manhattan, Brooklyn, Bronx, Queens) Open Name-Index Sweep + 15 Visually Read Population Schedules (avoiding COV-323 Kings ED 24-3475 Sh 22)",
+      "locality": "New York City (Bronx, Kings, New York, Queens Counties), New York, USA",
+      "years": "1950",
+      "names_checked": [
+        "Mirocznik",
+        "Miracznik",
+        "Marotznik",
+        "Morochnick",
+        "Morochnik",
+        "Morochnack",
+        "Merochnick",
+        "Merochnik",
+        "David Birnbaum",
+        "Aaron Geringer",
+        "Samuel Rifkin"
+      ],
+      "scope": "PARTIAL BAND (OCR-indexed open API sweep across 15 Mirocznik/Morochnick spelling variants, Birnbaum with adjacent David/Dave, and GGG 1932/1936 candidate grooms Aaron Geringer & Samuel Rifkin; 15 full sheets downloaded to scratch and visually read at high resolution, skipping already-disambiguated COV-323 Kings ED 24-3475 Sh 22). Zero 1950 OCR match for Joseph (b. 1881) or Sadie (b. 1883). Surfaced prime unlinked candidate Bronx ED 3-276 Sheet 71 (1422 Nelson Ave Apt 2A, archived): Charles Morochnik, age 45 (exact match to S476 DOB June 15, 1904), Russia, Manager Retail Cleaning Store, wife Ray (40 Poland), sons Sidney (21 NY) & Harold (17 NY). Disambiguated 10 other 1950 NYC Mirocznik/Morochnick sheets (incl. Queens ED 41-2127 Sh 2 Kovna-born Louis L. Marotznik corroborating COV-324) and 4 non-matching 1950 NYC David Birnbaum sheets (Kings 24-2925, Kings 24-3723, NY 31-523, Bronx 3-1426). OCR-bound API sweep cannot exclude mis-OCR'd 1950 entries.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S519"
+      ]
+    },
+    {
+      "id": "COV-340",
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28",
+      "repository": "U.S. National Archives Catalog v3 (RG 147 Selective Service WWII Fourth Registration & RG 566 Alien Case Files)",
+      "series": "Kings County, NY 1942 WWII Fourth Registration Cards (NAID 500375337, 'Bernstein, Morris - Blaier, David', 2,501 images: all 6 Dave/David Birnbaum cards idx 1980-1990) & RG 566 A-Files for David Birnbaum",
+      "locality": "Brooklyn, Kings County, New York, USA",
+      "years": "1942",
+      "names_checked": [
+        "David Birnbaum",
+        "Dave Birnbaum"
+      ],
+      "scope": "Binary-searched NAID 500375337 (bounded by Charles Birnbaum idx 1978 and Felix Birnbaum idx 1992) and visually inspected 100% of all 6 Dave/David Birnbaum Kings County 1942 WWII 4th Registration cards (full_read): (1) idx 1980 Dave Birnbaum, 369 Vernon Ave, b. Apr. 1888 Russia; (2) idx 1982 David Birnbaum, 147 Remsen Ave, b. Oct. 3, 1892 Austria; (3) idx 1984 David Birnbaum, 2319 E. 18 St., b. Mar. 15, 1891 Monasterzyska, Poland; (4) idx 1986-1987 (archived) David Birnbaum U 58, 1022 Rogers Ave -> 29 Clinton St., b. Apr. 1, 1878 Koppl, Russia, wife Ethel, business 171 Rivington St. NYC; (5) idx 1988 David Isador Birnbaum, 2112-20 64th St., b. Jun. 9, 1895 Hungary/Austria; (6) idx 1990 David Nathan Birnbaum, 8002 21 Ave, b. Jan. 14, 1884 Zaleszczyki, Austria. Zero card resided at 330 Sackman St. or listed Husiatyn birthplace (note Max Birnbaum idx 2080 at 557 Sackman St. was b. Apr. 15, 1888 Romania). RG 566 A-Files yielded 3 excluded David Birnbaum files (NAID 701362409 b. 1859 Austria; 626308227 b. 1909 Poland arr. 1949; 608758072 b. 1922 Canada).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S522",
+        "S523"
+      ]
+    },
+    {
+      "id": "COV-341",
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28",
+      "repository": "Internet Archive Digitized Brooklyn City & Telephone Directories (1908-1925)",
+      "series": "Brooklyn City Directories (1908 p1, 1909 p1, 1910 p1, 1912 p1-p3, 1913 business) & Brooklyn Telephone Directories (1924-1925) — _djvu.txt Regex Sweep",
+      "locality": "Brooklyn, Kings County, New York, USA",
+      "years": "1908-1925",
+      "names_checked": [
+        "David Birnbaum",
+        "Mirocznik",
+        "Marotznik",
+        "Morochnick",
+        "330 Sackman"
+      ],
+      "scope": "PARTIAL BAND (OCR _djvu.txt sheet_triage across 9 available IA Brooklyn directories; missing 1911 & 1914-1923 volumes): Located the SOLE Brooklyn 'David Birnbaum' in both 1909 and 1910: 'Birnbaum, David, tailor, h 1904 Park pl' (Brownsville, ~4 blocks from 330 Sackman St.), absent in 1908 and gone from 1904 Park pl by 1912 (consistent with relocating to 330 Sackman St. before Josef Miracznik's Feb. 3, 1911 S.S. Ryndam arrival). Confirmed 'Marotznik, Louis, meat, 944 Glenmore av' (1912/1925, Kovna Louis Marotznik) and zero Mirocznik/Morochnack entries.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S525"
+      ]
+    },
+    {
+      "id": "COV-342",
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28",
+      "repository": "German Genealogy Group (germangenealogygroup.com)",
+      "series": "NYC Municipal Archives Marriages (1866-1937), Deaths (1862-1948), & SDNY/EDNY Naturalizations — David Birnbaum, Birnbaum x Wasserman Cross-Match, & Morochnick 1932/1936 Groom Lookups",
+      "locality": "New York City (all 5 boroughs), New York, USA",
+      "years": "1885-1948",
+      "names_checked": [
+        "David Birnbaum",
+        "Davis Birnbaum",
+        "Birnbaum x Wasserman",
+        "Mary Morochnick",
+        "Dorothy Morochnick"
+      ],
+      "scope": "INDEX_ONLY SWEEP (sheet_triage across all 5 NYC boroughs): Confirmed zero pre-1915 Kings County David Birnbaum marriages (only 2 pre-1915 Manhattan marriages: 1903 #6713 x Dine Sibner, 1906 #7601 x Flora Markovitz), consistent with marrying in Europe. Full cross-match of all 234 Birnbaum grooms x 436 Wasserman/Waserman brides (1890-1925) found 1 hit (Morris Birnbaum x Anna Wasserman, May 1, 1918 Manh #31272; reverse = 0). Captured 7 NYC David/Davis Birnbaum deaths (1911-1948) and 12 naturalization rows, plus exact grooms for Wave 9 candidate Morochnick brides (Mary 1932 Manh #24455 x Aaron Geringer; Dorothy 1936 Manh #22158 x Samuel Rifkin).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S526"
+      ]
+    },
+    {
+      "id": "COV-343",
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28",
+      "repository": "FamilySearch Trickle Inbox ([owner-local inbox] & FS-L1-176/)",
+      "series": "Ellis Island 1368704 (FS-L1-175: G* F*shman 1912-1916 Russia) & Philadelphia Passenger Lists 1921481 (FS-L1-176: G* F*shman 1912-1916)",
+      "locality": "Port of New York, NY & Port of Philadelphia, PA, USA",
+      "years": "1912-1916",
+      "names_checked": [
+        "G* F*shman",
+        "Gersh Fishman",
+        "Harry Fishman",
+        "Golde Frishman"
+      ],
+      "scope": "Inspected all saved inbox payloads for FS-L1-175 (meta.json + dom-summary.json: HTTP 429 rate-limited, primary_payload_saved=false, 0 records captured — remains unread/access_blocked due to double wildcard G* + F*shman; rewrite recommended to q.givenName=G*&q.surname=Fishman) and FS-L1-176 (5 files: while unfiltered count=0 facet calls hit HTTP 429 from the same double wildcard, the collection-filtered personas-02.json call for f.collectionId=1921481 succeeded with HTTP 200 and captured the COMPLETE 1/1 hit: Golde Frishman, Female, age 18, b. 1896 Russia, S.S. Haverford Aug.-Oct. 1914, ARK 1:1:237S-85Z — definitively excluded for Harry/Gersh Fishman; disable FS-L1-176 recommended).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895"
+      ],
+      "source_ids": [
+        "S524"
+      ]
+    },
+    {
+      "id": "COV-344",
+      "run_id": "wave10-paternal",
+      "checked_date": "2026-12-29",
+      "repository": "Maryland State Archives Online (Archives of Maryland Vols. 53, 60, 66, 70 & SE4 Colonial Probate Index S1393) & Internet Archive (Maryland Calendar of Wills Vols. I, IV, V)",
+      "series": "Charles County Court Proceedings Vols. 53 & 60 (11 net-new PDFs), Provincial Court Vols. 66 & 70 (3 PDFs), MSA SE4 Colonial Probate Cards (9 original GIF cards visually read), & MD Calendar of Wills Vols. I (pp. 124-125), IV (p. 80), & V (p. 184) (4 IA page scans); plus FS-L2-031/catalog.json audit (koha:427744)",
+      "locality": "Charles County & St. Mary's County, Maryland, USA",
+      "years": "1659-1730",
+      "names_checked": [
+        "Francis Posey",
+        "John Posey",
+        "Susannah Austin",
+        "Elizabeth Belaine",
+        "Mary Posey",
+        "Bolaine Posey",
+        "Oliver Burch",
+        "Oliver Birch",
+        "Barbara Birch",
+        "Robert Birtch",
+        "Justinian Tennison",
+        "John Tennison",
+        "Absolon Tennison",
+        "Thomas Allanson",
+        "Mary Allanson",
+        "Charles Allison"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "scope": "Swept net-new pages across Archives of Maryland Vols. 53, 60, 66, & 70 (zero overlap with S69/S126/S171/S503), MSA SE4 S1393 probate index cards (A/B/P/T cabinets; visually verified all 9 archived GIF cards), MD Calendar of Wills Vols. I/IV/V (4 high-res IA scans proving 1717 John Posey & 1724/5 Mary Posey 'St. John's'/'Burlains Hill'/Bolaine cousin chain and 1682/3 John Tennison Sr. will), and audited [owner-local inbox] (confirmed 10 open Charles Co. DGS viewer links with 0 direct 3:1: ARKs; proposed deduplicated FS-L1-246..248 instead). Bottlenecks #10/#11/#13/#37/#38 honestly held pending original probate Liber scans.",
+      "person_ids": [
+        "johnPosey1649",
+        "susannaPosey1650",
+        "elizabethPosey1675",
+        "francisPosey1619",
+        "elizabethPosey1625",
+        "oliverBurch1647",
+        "barbaraTennison1660",
+        "justinianTennison1629",
+        "katherineGresham1640",
+        "thomasAllanson1638",
+        "maryRoberts1645",
+        "charlesAllison1666",
+        "thomasAllison1696"
+      ],
+      "source_ids": [
+        "S528",
+        "S529",
+        "S530",
+        "S531"
+      ]
+    },
+    {
+      "id": "COV-345",
+      "run_id": "wave10-paternal",
+      "checked_date": "2026-12-29",
+      "repository": "National Archives and Records Administration (NARA Catalog v3 Open JSON API, RG 15 / M804 Revolutionary War Pension Files)",
+      "series": "NARA Catalog v3 /proxy/v3/records/search clean single-phrase sweeps (NO raw OR) across 20+ RG 15 / M804 files for Potts, Houston, Crockett, McIlwain, Stacy, McKee, & Curtis; 8 original manuscript scans visually full-read",
+      "locality": "North Carolina, South Carolina, Virginia, Pennsylvania, Georgia, & Tennessee, USA",
+      "years": "1775-1853",
+      "names_checked": [
+        "Moses Curtis",
+        "Thomas Curtis",
+        "Russel Curtis",
+        "John Potts",
+        "James Potts",
+        "William Potts",
+        "Robert Crockett",
+        "Andrew Crockett",
+        "Elijah Crockett",
+        "James Houston",
+        "Hugh Houston",
+        "John Houston",
+        "John McIlwain",
+        "John McElwain",
+        "Thomas Stacy",
+        "John Stacy",
+        "Simon Stacy",
+        "Aaron Stacy",
+        "James McKee",
+        "William McKee"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "scope": "Queried NARA Catalog v3 Open JSON API cleanly (robots.txt HTTP 200; single phrases only). Archived & visually full-read 8 original scans: R. 4599 (naId=54789516, 2 original 1853 affidavits of Moses Curtis + clerk cert, upgrading 1798 & 1853 to documented/original_record & discovering Feb. 11, 1853 affidavit), W. 6748 (naId=54354782, Thomas Curtis b. 1742 PA / m. Mary Allison / Burke NC disamb.), S. 12664 (naId=54354763, Lt. Moses Curtis 1779 Montgomery NC disamb.), R. 8,383 (naId=196427992, John Potts Laurens SC & Mecklenburg sister Letty disamb.), S. 31913 (naId=196427955, William Potts b. 1759 PA Rowan NC matching Salley Lib M No. 192). Triaged 15 additional files (S. 3707, R. 8,386, S. 3708, W. 4767, W. 13500, S. 21,288, S. 8717, W. 3,817, W. 8928, S. 30,353, S. 3,310, W. 18,500, W. 19118, W. 6192) and confirmed zero SC/NC John McIlwain or VA/TN Thomas/John/Simon Stacy M804 files exist.",
+      "person_ids": [
+        "mosesCurtis1777",
+        "thomasCurtis1740",
+        "johnPotts1756",
+        "jamesPotts1719",
+        "robertCrockett1739",
+        "jamesHouston1729",
+        "johnMcilwain1750",
+        "thomasStacy1769",
+        "johnStacy1740"
+      ],
+      "source_ids": [
+        "S532",
+        "S533",
+        "S534",
+        "S540"
+      ]
+    },
+    {
+      "id": "COV-346",
+      "run_id": "wave10-paternal",
+      "checked_date": "2026-12-29",
+      "repository": "Internet Archive Open NARA Microfilms (M32 Rolls 29, 33, 50 & M252 Roll 39)",
+      "series": "1800 US Federal Censuses of Lancaster Dist. SC (pp. 11-12), Mecklenburg Co. NC (pp. 578, 600-603), & Burke Co. NC (pp. 721-722, 732-733, 777) + 1810 US Federal Census of Burke Co. NC (headers lf0189/190 & Sheets 34-36 / pp. 333-335)",
+      "locality": "Lancaster District, South Carolina; Mecklenburg County & Burke County, North Carolina, USA",
+      "years": "1800-1810",
+      "names_checked": [
+        "Robert Crocket",
+        "Isaac Crocket",
+        "John Crocket",
+        "Charles McIlwain",
+        "James Houston",
+        "John Potts",
+        "William Potts",
+        "Archibald Crocket",
+        "John McCulloh",
+        "William McKee",
+        "Thomas Allison",
+        "Benjamin Allison",
+        "Burch Allison",
+        "Posey Allison",
+        "Thomas Curtis",
+        "Moses Curtis",
+        "Benj: Curtis",
+        "John Moffet",
+        "John Moffitt",
+        "Benjamin Bird"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "scope": "Archived and visually full-read 15 original 1800/1810 NARA census scans across Lancaster SC, Mecklenburg NC, and Burke NC (plus 1810 Burke header leaves lf0189/lf0190 & zoomed scratch crops for slanted rows on 1800 p. 777 John Moffet & 1810 p. 119 Moses Curtis / John Moffitt). Zero overlap with COV-058/COV-113/COV-123.",
+      "person_ids": [
+        "robertCrockett1739",
+        "jennetMcculloh1742",
+        "levicaJaneCrockett1786",
+        "johnPotts1756",
+        "agnesHouston1760",
+        "jamesHouston1729",
+        "grizeldaNewell1739",
+        "charlesMcilwain1782",
+        "benjaminAllison1726",
+        "thomasAllison1755",
+        "thomasCurtis1740",
+        "mosesCurtis1777",
+        "maryAllison1782",
+        "johnMoffitt1767",
+        "sarahWhitaker1767",
+        "benjaminBird1725"
+      ],
+      "source_ids": [
+        "S535",
+        "S536",
+        "S537",
+        "S538"
+      ]
+    },
+    {
+      "id": "COV-347",
+      "run_id": "wave10-paternal",
+      "checked_date": "2026-12-29",
+      "repository": "Internet Archive (Olds NC Wills, NC State Records Indexes, Salley SC Stub Entries 9 vols.) & Wayback Machine (USGenWeb 1810 Brunswick Co., VA Census)",
+      "series": "Olds 1925 Abstract of NC Wills p. 188 (Mecklenburg); Colonial & State Records of NC Indexes Vols. 1-3; Salley SC Stub Entries to Indents (9 open IA vols.); 1810 Brunswick Co., VA USGenWeb Meherrin & St. Andrews Parishes (0 Stacy hits; 1810 Henry Co. VA census lost in War of 1812)",
+      "locality": "Mecklenburg & Burke Counties, NC; South Carolina; Brunswick & Henry Counties, Virginia, USA",
+      "years": "1760-1810",
+      "names_checked": [
+        "James Potts",
+        "John Potts",
+        "William Potts",
+        "James Houston",
+        "Robert Crockett",
+        "Moses Curtis",
+        "Thomas Curtis",
+        "Thomas Stacy",
+        "John Stacy"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "scope": "Visually read Olds (1925) p. 188 (confirming truncated 1781 James Potts abstract & 1783 John Potts); swept NC State Records indexes Vols. 1-3 & Salley SC Stub Entries (9 IA vols., confirming Lib M No. 192 matches NARA S. 31913 & pre-Aug. 1784 Est. of John Potts dec'd is distinct); swept complete Wayback 1810 Brunswick VA USGenWeb parish transcriptions (meherrin.txt 75 KB & standrews.txt 103 KB: 0 Stacy/Stacey households, confirming post-1807 departure toward Henry Co., VA whose 1810 federal census was destroyed).",
+      "person_ids": [
+        "jamesPotts1719",
+        "johnPotts1756",
+        "jamesHouston1729",
+        "robertCrockett1739",
+        "mosesCurtis1777",
+        "thomasCurtis1740",
+        "thomasStacy1769",
+        "johnStacy1740"
+      ],
+      "source_ids": [
+        "S539",
+        "S540"
+      ]
+    },
+    {
+      "id": "COV-348",
+      "run_id": "wave10-paternal",
+      "checked_date": "2026-12-29",
+      "repository": "Internet Archive Borrow-Restricted & Offline Colonial Compilations (Penrith Parish Registers Haswell 1939; Northumberland Co., VA Order Book Abstracts Fleet; CDX Wayback 503 on 1800 Mecklenburg/Lancaster)",
+      "series": "Penrith, Cumberland Parish Registers (Haswell 1939); Northumberland County, VA 1655/6 Order Book Abstracts; Wayback CDX API HTTP 503 on 1800 Mecklenburg NC / Lancaster SC",
+      "locality": "Penrith, Cumberland, England; Northumberland County, Virginia, USA",
+      "years": "1645-1668",
+      "names_checked": [
+        "Oliver Burch",
+        "Thomas Britch",
+        "Justinian Tennison",
+        "John Gresham",
+        "Katherine Gresham"
+      ],
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "scope": "NOT SEARCHED (strictly access_blocked / unread, NEVER negative evidence; zero borrow/WAF bypasses): Penrith parish registers (Haswell 1939) & Northumberland Co., VA 1655/6 Order Book originals/abstracts remain offline/borrow-restricted (Northumberland VA stays queued via FS-L1-155). Wayback CDX HTTP 503 on 1800 Mecklenburg/Lancaster was bypassed cleanly by reading the actual original NARA IA microfilms directly.",
+      "person_ids": [
+        "oliverBurch1647",
+        "barbaraTennison1660",
+        "justinianTennison1629",
+        "katherineGresham1640"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-349",
+      "run_id": "wave11-ustyluh-1874",
+      "checked_date": "2026-12-28",
+      "repository": "State Archives of Zhytomyr Oblast (DAZhO) via FamilySearch Explore Historical Images (DGS 126685696)",
+      "series": "DAZhO Fond 118, Opis 14, Spr. 331 (DGS 126685696) — April 30, 1874 O.S. Supplementary Revision List of Ustyluh Jewish Townsmen (Frames 377-378 / Folios 371-372, ARKs 3:1:3QHV-FW9T-KSS6 & 3:1:3QHV-SW9T-WWD4-9)",
+      "locality": "Ustyluh (Uscilug), Vladimir-Volynsk Uyezd, Volhynia Governorate, Russian Empire (Volyn Oblast, Ukraine)",
+      "years": "1874-1876",
+      "names_checked": [
+        "Elkis",
+        "Elkes",
+        "Leib Elkis",
+        "Leznitsa",
+        "Fraivish Leznitsa",
+        "Bluma",
+        "Reisel",
+        "Russ",
+        "Елькис",
+        "Лезница",
+        "Рейзель",
+        "Русс"
+      ],
+      "status": "exhausted_negative",
+      "evidence_level": "full_read",
+      "scope": "Resolves COV-216 access_blocked status for the uk.wikisource.org-indexed 1874 Ustyluh section of DAZhO 118/14/331 (DGS 126685696, confirmed publicly viewable ThemisPrmAnyone). Visually read 100% of Frames 377-378 (Folios 371-372) at native 6351x4928 & 6363x4905 resolution plus 1:1 zoom crops. Proved this indexed Ustyluh document is strictly a 2-folio supplementary revision list enrolling only 6 previously omitted male townsmen (#37 Dratva, #106 Rokhner/Rolner, #116 Khusyd, #231 Rozmarin, #287 Frishman, #326 Kulshtein; female side blank; 0 Elkis, 0 Leznitsa, 0 Reisel, 0 Russ), bounded by Luboml on Frame 375 (f. 369) and Opalin immediately on Frame 379 (f. 373).",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "blumaUnknownElkins",
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S541",
+        "S542"
+      ]
+    },
+    {
+      "id": "COV-350",
+      "run_id": "wave11-ustyluh-1874",
+      "checked_date": "2026-12-28",
+      "repository": "State Archives of Zhytomyr Oblast (DAZhO) via FamilySearch Explore Historical Images (DGS 126685696)",
+      "series": "DAZhO Fond 118, Opis 14, Spr. 331 (DGS 126685696, 939 frames) — Structural Audit of Frames 375-480 (16 Sampled Frames Mapping Vladimir-Volynsk to Starokonstantinov Uyezd Boundary)",
+      "locality": "Vladimir-Volynsk Uyezd (Luboml, Ustyluh, Opalin, Kiselin, Vladimir, Milyatyn, Poryck) & Starokonstantinov Uyezd (Krasilov), Volhynia Governorate, Russian Empire",
+      "years": "1868-1879",
+      "names_checked": [
+        "Ustyluh",
+        "Устилуг",
+        "Elkis",
+        "Елькис",
+        "Leznitsa",
+        "Лезница"
+      ],
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "scope": "Visually read 16 paced frames across Frames 375-480 (375, 377, 378, 379, 381, 385, 390, 395, 400, 405, 410, 422, 434, 439, 445, 480) to determine the exact structure of DAZhO 118/14/331. Proved it is a bound compilation of tiny 2-to-4-folio supplementary revision lists (omitted souls, discharged soldiers, estate transfers — never a full town census): Frame 375 Luboml Apr. 1874; Frames 377-378 Ustyluh Apr. 1874 (6 omitted males); Frame 379 Opalin May 1874; Frames 381 & 385 Kiselin June-July 1874; Frame 390 Vladimir city Feb. 1874; Frame 395 Milyatyn Jan. 1874; Frames 400 & 405 Luboml Feb.-Mar. 1875; Frames 410, 422, 434, 439 Poryck Feb. 1875-Sept. 1879; Frames 445 & 480 Krasilov, Starokonstantinov Uyezd Mar. 1868 & July 1870. Unsampled 2-folio booklets inside Frames 1-374 and 382-444 remain unread and could theoretically hold another minor Ustyluh supplementary enrollment or soldier return, though no full 1874 Ustyluh household census exists in this volume.",
+      "person_ids": [
+        "leibElkins",
+        "blumaUnknownElkins",
+        "phillipElkins"
+      ],
+      "source_ids": [
+        "S541",
+        "S542"
+      ]
+    },
+    {
+      "id": "COV-351",
+      "run_id": "wave11-jewishgen",
+      "checked_date": "2026-12-29",
+      "repository": "JewishGen Online Worldwide Burial Registry (JOWBR, jewishgen.org/databases/Cemetery/)",
+      "series": "Multi-Field U.S. Burial Registry Sweep: Elkins (MI), Fishman (Paramus NJ / Adelphi MD / DC / MI), Mirocznik/Marotznik/Morochnick (NY/NJ/FL/USA), and Israel & Anna Lieber + Downward Paramus Siblings ONLY (Strict Gen+2 Upward Cap)",
+      "locality": "Mount Clemens (MI), Paramus (NJ), Adelphi (MD), Washington (DC), New York, New Jersey, & Florida, USA",
+      "years": "1870-2026",
+      "names_checked": [
+        "Phillip Elkins",
+        "Sarah Elkins",
+        "Harry Fishman",
+        "Yetta Fishman",
+        "Samuel Fishman",
+        "Joseph Mirocznik",
+        "Sadie Mirocznik",
+        "Israel Lieber",
+        "Anna Lieber",
+        "Paramus Lieber"
+      ],
+      "scope": "Exhausted all 10 multi-field JOWBR queries plus full 41-row NY/NJ/FL Mirocznik DM-Soundex tables (zero HTTP 429/blocks; strict >= 10.5s pacing; zero upward Lieber queries). Breakthrough: located Phillip Elkins (J_MI_0010754) & Sarah Elkins (J_MI_0010755) at Beth Tephilath Moses Cemetery, Mt. Clemens, MI (USA-12632, Sec. B Tier 4 Graves 8-9), resolved JewishGen's broken .jpeg URL typo to ELKINS_Philip.jpg, and visually read (full_read) both engraved Hebrew patronymics: 'שראגא פייוויל בר אריה ליב' (Shraga Feivel bar Aryeh Leib) & 'שרה בת ר' חיים' (Sarah bat R' Chaim). Confirmed JOWBR does NOT index the Paramus NJ LIEBER/FISHMAN plot, Adelphi MD Mount Lebanon Cemetery, Queens Montefiore Lutowisker Y.M.B.S. section, or Joseph & Sadie Mirocznik/Morochnack.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "leibElkins",
+        "chReisel",
+        "harryFishman1895",
+        "yettaUnknownFishman1902",
+        "samuelFishman",
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "source_ids": [
+        "S543",
+        "S556"
+      ]
+    },
+    {
+      "id": "COV-352",
+      "run_id": "wave11-jewishgen",
+      "checked_date": "2026-12-29",
+      "repository": "JewishGen Unified & Ukraine Databases (jewishgen.org/databases/all/ & /Ukraine/)",
+      "series": "Husiatyn/Gusyatin Town Sweep (100% of Ukraine Births G3 [102], Deaths G2 [41], Marriages G2 [15], Revision Lists G2 [137], UKRBIRTHS6 [4], Galicia 1891 [67], JOWBR Tarnopol [2], RG59 [14], Yizkor Necrology Tarnopol [212]) + Wasserman/Glacer/Mirocznik/Birnbaum Podolia/Tarnopol/Galicia Surname Tables",
+      "locality": "Husiatyn (м. Гусятин) & Kamianets-Podilskyi, Podolia Governorate / Tarnopol, Galicia, Ukraine",
+      "years": "1835-1945",
+      "names_checked": [
+        "Husiatyn",
+        "Gusyatin",
+        "Wasserman",
+        "Vaserman",
+        "Glacer",
+        "Gleyzer",
+        "Mirocznik",
+        "Mirachnik",
+        "Mirochnik",
+        "Birnbaum",
+        "Barenboym"
+      ],
+      "scope": "Exhausted 100% of all indexed JewishGen Husiatyn/Gusyatin Ukraine, Galicia, JOWBR, RG59, and Yizkor Necrology records (594 rows) plus compact Podolia/Tarnopol/Galicia surname tables for Wasserman, Glacer, Mirocznik, and Birnbaum (noting large multi-gubernia Ukraine Births/Revisions surname tables remain partial_band on free-tier Row 1). Archived & visually read 5 direct DAKhO primary scans (full_read): 1843 Ios Faibishovich Vaserman (226/79/4958/T3 p. 223, Artisan Guild #1 — connecting Gabbai Yosef to 1811 Faibish Leizer!), 1850 Mikhel s/o Ios Vaserman death (227/1/8827 p. 4 — correcting Wave 10 COV-333!), and 1835-1849 Husiatyn Mirachnik/Mirochnik 4-generation cluster (227/1/199/T2 p. 498 [correcting 1836 -> 1835], 226/79/4958/T3 p. 149, 227/1/8011 p. 403). Documented index_only 1875-1885 Kamianets-Podilskyi Vasserman x Gleyzer (1879 #5), Morochnik, and Barenboym hits (DAHMO 277/1/14, 19, 21) and proved JewishGen holds ZERO post-1850 indexed Russian-side Husiatyn civil registers.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S544",
+        "S545",
+        "S546",
+        "S547",
+        "S548",
+        "S553"
+      ]
+    },
+    {
+      "id": "COV-353",
+      "run_id": "wave11-jewishgen",
+      "checked_date": "2026-12-29",
+      "repository": "JewishGen Unified & Ukraine Databases (jewishgen.org/databases/all/ & /Ukraine/)",
+      "series": "Satanov (5,818 catalog + 100% of Marriages G2 [65], UKRMARRS5 [2], UKRDEATHS5 [7], UKRBIRTHS6 [27], VSIA2 [6], JCA [9] + Births G3 & Deaths G2 start/end span probes), Kuzmin (1,006 catalog + 100% of Births G3 [165], Deaths G2 [39], Marriages G2 [21], UKRDEATHS5 [9], UKRBIRTHS6 p1 [50]), Proskurov (22,404 catalog), & Fishman/Milman Ukraine/Podolia Sweeps",
+      "locality": "Sataniv, Kuzmin, Chornyi Ostriv, & Proskurov (Khmelnytskyi), Proskurov Uyezd, Podolia Governorate, Ukraine",
+      "years": "1816-1922",
+      "names_checked": [
+        "Satanov",
+        "Kuzmin",
+        "Proskurov",
+        "Fishman",
+        "Fish",
+        "Milman",
+        "Melman",
+        "Gershgorin"
+      ],
+      "scope": "PARTIAL BAND on multi-thousand-row Satanov Revision Lists (4,641 — already read in Wave 8 1875 census) & Births G3 (646, start/end probed: 1838-1851 ONLY — proving zero post-1851 indexed Sataniv vital books on JewishGen!); EXHAUSTED WITH HITS on Kuzmin Births G3 (165), Deaths G2 (39), Marriages G2 (21), and Sataniv Marriages G2 (65). Archived & visually read 4 DAKhO primary scans (full_read): Jan. 13, 1851 Kuzmin Birth M2 ('Ицко Фишъ Обывтъ Сатановскій' -> 'Виль Ицковичъ') & Feb. 10, 1851 Birth M5 ('Зусь Фишманъ & Песя' -> 'Фроимъ Гершко', 227/2/489 p. 101), June 17, 1851 Kuzmin Marriage #4 ('Зусь Фишманъ' x 'Суре', 227/2/489 p. 109), Jan. 3, 1852 Kuzmin Marriage #1 ('Гершко Іоиновичъ Мильманъ' x 'Бейла' of Chornyi Ostriv, 227/2/1365 p. 111), and Feb. 11, 1838 Sataniv Birth F7 ('Шліома Мехеловичъ Мильманъ & Зисль' -> 'Сура', 227/1/3083 p. 314). Also recorded index_only 1841-1904 Sataniv/Kuzmin Fish/Fishman/Milman/Gershgorin hits & Khmelnytskyy JOWBR 'MELMAN, Gersh' (J_PODOLIA_0017099).",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "source_ids": [
+        "S549",
+        "S550",
+        "S551",
+        "S552",
+        "S554"
+      ]
+    },
+    {
+      "id": "COV-354",
+      "run_id": "wave11-jewishgen",
+      "checked_date": "2026-12-29",
+      "repository": "JewishGen Unified & Ukraine Databases (jewishgen.org/databases/all/ & /Ukraine/)",
+      "series": "Exhaustive Elkis (533 Ukraine/Poland rows) & Cyrillic 'Елькисъ' -> Yelkis (146 Ukraine rows) Sweeps + Elkin (1,731), Reisel (24,499), & Russ (11,757) Catalog/Volhynia Sweeps + Ustilug (1,531) & Krylow (1,127) Town Sweeps",
+      "locality": "Ustyluh (Volodymyr-Volynskyi Uyezd, Volhynia, Ukraine) & Kryłów (Hrubieszów County, Lublin, Poland)",
+      "years": "1834-1941",
+      "names_checked": [
+        "Elkis",
+        "Yelkis",
+        "Elkin",
+        "Reisel",
+        "Russ",
+        "Ustilug",
+        "Krylow"
+      ],
+      "scope": "INDEX_ONLY SWEEP (sheet_triage): Exhausted 100% of all Elkis (533 rows across 18 Ukraine/Poland/Volhynia tables) and Yelkis (132 rows across Ukraine Revision Lists G2, Births G3, Deaths G2, Marriages G2), proving DM-Soundex split between E- ('Elkis' 085400) and Ye- ('Yelkis' 185400): Yelkis independently recovered BOTH May 27, 1858 Ustyluh households in DAZhO 118/14/300 (p. 761 Leyb Moshko Yelkis 24; p. 770 Mordko Moshko Yelkis 45 + nephew Itska Moshko + elder Moshko Yankel — already archived in S371/S372). Proved JewishGen holds ZERO post-1858 Ustyluh Elkis/Reisel/Russ vital records and ZERO Lublin Kryłów vital records (confirming JewishGen Ukraine 'Krilov' records belong to Chigirin/Cherkassy, Kiev Gubernia, not Lublin Kryłów).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "leibElkins",
+        "blumaUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S555"
+      ]
+    },
+    {
+      "id": "COV-355",
+      "run_id": "wave11-jripoland",
+      "checked_date": "2026-12-29",
+      "repository": "Jewish Records Indexing - Poland (legacy.jri-poland.org & jri-poland.org/search/)",
+      "series": "Kryłów (AP Lublin 35/1749/0 & AP Zamość 88/778/0), Hrubieszów (AP Zamość 88/772/0), Horodło (88/771/0), Grabowiec (88/770/0), Sokal, Lublin Gubernia, & Volhynia — Authenticated DM-Soundex, Beider-Morse, & Given-Name Index Sweep",
+      "locality": "Kryłów, Hrubieszów, Horodło, & Grabowiec, Lublin Voivodeship, Poland; Sokal, Lviv Oblast, Ukraine",
+      "years": "1814-1904",
+      "names_checked": [
+        "Elkis",
+        "Elkin",
+        "Elkins",
+        "Fejwel",
+        "Reisel",
+        "Rajzel",
+        "Rayz",
+        "Rajs",
+        "Sura",
+        "Russ",
+        "Rus",
+        "Jossel Russ"
+      ],
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "scope": "Exhausted all currently indexed JRI-Poland rows across Legacy (L01-L07, L14-L17, L38-L42, L44) and NextGen (q02-q08) for Elkis/Elkin, Reisel/Rayz, Russ/Rus, plus 1884-1888 Kryłów 'Fejwel' births (0 hits), 1885-1890 Kryłów 'Sura' births (4 unrelated), and 1900-1903 Kryłów 'Sura' marriages (4 unrelated). Logged as partial_band because Kryłów AP Zamość 88/778/0 years 1881, 1884, 1891, 1895, 1899, 1901-02, and 1904-1910 (covering the ~1905 Elkis x Reisel marriage window!) are NOT YET INDEXED in JRI-Poland, and Polish State Archives scan links on szukajwarchiwach.gov.pl (zespol/83363, zespol/84134, zespol/84061, zespol/84060) remain WAF-blocked for headless fetches.",
+      "person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "leibElkins",
+        "blumaUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S560"
+      ]
+    },
+    {
+      "id": "COV-356",
+      "run_id": "wave11-jripoland",
+      "checked_date": "2026-12-29",
+      "repository": "Jewish Records Indexing - Poland (legacy.jri-poland.org & jri-poland.org/search/) & AGAD Warsaw Open Scan Gallery (agadd2.home.net.pl/metrykalia/300_new/album/4116/)",
+      "series": "Husiatyn, Kopyczyńce, Tarnopol, & Czortków Authenticated Step-2 JRI-Poland Sweep (Resolving Wave 10 COV-337) + AGAD Fond 300 Sygn. 4116 (Kopyczyńce Marriages 1921-1938) Targeted Full-Read Verification",
+      "locality": "Husiatyn & Kopychyntsi (Kopyczyńce), Ternopil Oblast, Ukraine (Austrian Galicia)",
+      "years": "1815-1938",
+      "names_checked": [
+        "Wasserman",
+        "Waserman",
+        "Glacer",
+        "Glaser",
+        "Glazer",
+        "Abraham Glaser",
+        "Beila Wasserman",
+        "Abraham Wasserman",
+        "Bella Glacer",
+        "Ita Wasserman",
+        "Birnbaum"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "scope": "Fully resolved Wave 10 COV-337 (S527) HTTP 500 block via authenticated Legacy JRI-Poland Step-2 queries (L08-L10, L12-L13, L18-L22, L34-L36) and NextGen (q09-q10, q12): inspected 100% of Husiatyn Wasserman (11 rows), Glacer (41 rows: 36 DM false-friends, 5 true Glaser), and Birnbaum (7 rows) hits, plus regional Abraham/Beile/Ita sweeps across Tarnopol Wojewodztwo. Upgraded all 3 Kopyczyńce AGAD Fond 300 Sygn. 4116 bullseye marriages (p. 93 1929 M #4 Jakób Glaser recte Wasserman, p. 104 1930 M #1 Keile Wasserman f. Glaser [correcting index DOB 21-Jun-1894 -> 21 marca 1894], p. 146 1936 M #13 Moses Zallel Wasserman + Akt #14 witness Jakób Glaser) to full_read original scans; cross-referenced existing Sygn. 253 full_read scans S328-S330 (flagging JRI-Poland index vs. S328 parent discrepancy on 1871 B #118).",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S557",
+        "S558",
+        "S559",
+        "S561",
+        "S328",
+        "S329",
+        "S330",
+        "S527"
+      ]
+    },
+    {
+      "id": "COV-357",
+      "run_id": "wave11-jripoland",
+      "checked_date": "2026-12-29",
+      "repository": "Jewish Records Indexing - Poland (legacy.jri-poland.org & jri-poland.org/search/)",
+      "series": "Tarnopol Wojewodztwo (Legacy L11) & Nationwide Poland/Galicia (NextGen q11) Mirocznik / Miracznik / Marotznik / Morochnick Index Sweep",
+      "locality": "Tarnopol Wojewodztwo (Husiatyn, Kopyczyńce, Skała-Podilska, Jagielnica, Czortków, Chorostków, Skałat, Podhajce, Kamionka Strumiłowa) & Poland/Galicia",
+      "years": "1827-1935",
+      "names_checked": [
+        "Mirocznik",
+        "Miracznik",
+        "Marotznik",
+        "Morochnick",
+        "Mirochnik"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "scope": "Exhausted all 70 Tarnopol Wojewodztwo rows (L11) and 98 NextGen nationwide rows (q11) for Mirocznik and spelling variants. Confirmed ZERO hits in Austrian-side Husiatyn or Kopyczyńce, reinforcing HYP-147 / S479-S480 that cousin Joseph Mirocznik's patrilineal line originated on the Russian-side Podolia bank of Husiatyn.",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S562"
+      ]
+    },
+    {
+      "id": "COV-358",
+      "run_id": "wave11-jripoland",
+      "checked_date": "2026-12-29",
+      "repository": "Jewish Records Indexing - Poland (legacy.jri-poland.org)",
+      "series": "Cross-Border Tarnopol Wojewodztwo Fishman / Fiszman / Fischman Index Sweep (Husiatyn, Skałat, Borszczów, Kopyczyńce, & Tarnopol)",
+      "locality": "Husiatyn, Skałat, Borszczów, Kopychyntsi, & Ternopil, Ternopil Oblast, Ukraine (Austrian Galicia opposite Sataniv)",
+      "years": "1850-1939",
+      "names_checked": [
+        "Fishman",
+        "Fiszman",
+        "Fischman",
+        "Samuel Fishman",
+        "Diana",
+        "Harry Fishman",
+        "Hersz Fishman",
+        "Leib Fishman"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "scope": "Exhausted all 1,009 DM-Soundex rows across Husiatyn (L23: 23 rows -> 1 true Fischman), Skałat (L24: 56 -> 0 true), Borszczów (L25: 303 -> 11 true), Kopyczyńce (L26: 148 -> 9 true), and Tarnopol (L27: 479 -> 15 true). Confirmed zero matches to Samuel Fishman x Diana, Harry/Hersz (b. ~1892), or Louis/Leib (b. ~1883) in indexed Galician border districts opposite Sataniv.",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "source_ids": [
+        "S563"
+      ]
+    },
+    {
+      "id": "COV-359",
+      "run_id": "wave11-jripoland",
+      "checked_date": "2026-12-29",
+      "repository": "Jewish Records Indexing - Poland (legacy.jri-poland.org)",
+      "series": "Polana, Lesko (Lisko — AP Sanok Fond 448), Lutowiska, Sanok, Ustrzyki Dolne, & Lwów Wojewodztwo Lieber / Liber + Lesko 1877-1880 All-Surname 'Israel' Sweep (STRICTLY Gen+2 Capped)",
+      "locality": "Polana, Lesko, Lutowiska, Sanok, & Ustrzyki Dolne, Subcarpathian Voivodeship, Poland (Galicia)",
+      "years": "1877-1938",
+      "names_checked": [
+        "Israel Lieber",
+        "Israel Liber",
+        "Lieber",
+        "Liber",
+        "Anna Lieber"
+      ],
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "scope": "Exhausted all indexed JRI-Poland rows across Lesko (L28: 59 rows; L43: all 15 'Israel' births 1877-1880 regardless of surname), Lisko (L29: 4 rows), Lutowiska (L30: 13 rows via neighboring books), Polana (L31: 1 unrelated row), Sanok (L32: 152 rows -> 26 exact Lieber), Ustrzyki Dolne (L37: 0 rows), and Lwów Wojewodztwo 'Israel Lieber' (L33: 235 rows). Logged as partial_band because NO surviving Lutowiska, Polana, or Ustrzyki Dolne Jewish vital registers are indexed in JRI-Poland. Strictly honored the 2-generation upward cap for israelLieber1878 & annaLieber1883.",
+      "person_ids": [
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "source_ids": [
+        "S564"
+      ]
+    },
+    {
+      "id": "COV-360",
+      "run_id": "wave12-galicia-holocaust",
+      "checked_date": "2026-12-29",
+      "repository": "Gesher Galicia All Galicia Database (app.geshergalicia.org/agd) & Cadastral Map Room (maps.geshergalicia.org)",
+      "series": "Husiatyn (32), Kopyczyńce (145), Skałat (230), Tarnopol (124), & All-Galicia Mirocznik AGD Sweeps + Open Cadastral Map Room Inventories (Husiatyn 1827/1862, Kopyczyńce 1828/ca. 1859)",
+      "locality": "Husiatyn, Kopyczyńce, Skałat, Tarnopol, & All Galicia (Ternopil/Lviv Oblasts, Ukraine & Subcarpathian/Lesser Poland)",
+      "years": "1787-1942",
+      "names_checked": [
+        "Wasserman",
+        "Glacer",
+        "Glaser",
+        "Mirocznik",
+        "Birnbaum",
+        "Fishman",
+        "Goldring",
+        "Chaim Stein"
+      ],
+      "scope": "INDEX_ONLY SWEEP (sheet_triage; resolved retired search.geshergalicia.org TCP timeout to live app.geshergalicia.org/agd; after initial HTTP 429 on req #3, applied >25-min cooldown + >= 34s spacing with 0 further 429s). Exhausted 100% of Husiatyn Wasserman (6), Glacer (2 Gloger / 0 true), Birnbaum (2), Fishman (0); Kopyczyńce Wasserman (5 — incl. 1936 M #13 Moses Zalel Wasserman & 1931 B #45 Chana Glasser false Waserman!), Glaser (3 — incl. 1929 M #4 Jakob Gläser!), Goldring (1), Fishman (1), Chaim Stein (0); Skałat Fishman (0); and 100% of All-Galicia Mirocznik (18/18 — 0 in Husiatyn/Kopyczyńce!). Partial band on Tarnopol Fishman (page 1 of 3: 15/41 rows triaged). Cadastral Map Room owners-only caveat recorded.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902",
+        "harryFishman1895",
+        "samuelFishmanSr"
+      ],
+      "source_ids": [
+        "S573"
+      ]
+    },
+    {
+      "id": "COV-361",
+      "run_id": "wave12-galicia-holocaust",
+      "checked_date": "2026-12-29",
+      "repository": "Gesher Galicia All Galicia Database (app.geshergalicia.org/agd) & Cadastral Map Room (maps.geshergalicia.org)",
+      "series": "Exhaustive Lutowiska (467: Przemyśl 154/70/188 Births 1850-1940 & 154/70/360 Deaths 1877-1911) & Lesko (157) Lieber/Liber Extraction (STRICTLY Gen+2 Upward Capped) + Lutowiska/Lisko 1852 Cadastral Map Room",
+      "locality": "Lutowiska, Polana, & Lesko (Lisko), Bieszczady/Lesko Counties, Subcarpathian Voivodeship, Poland (formerly Galicia)",
+      "years": "1850-1940",
+      "names_checked": [
+        "Lieber",
+        "Liber",
+        "Israel Lieber",
+        "Anna Lieber"
+      ],
+      "scope": "INDEX_ONLY EXHAUSTIVE SWEEP (sheet_triage; 4/4 pages = 58/58 Lutowiska Lieber/Liber rows + 0/0 Lesko Lieber rows; strictly honoring Gen+2 upward cap — zero ancestors older than Israel & Anna's immediate parents traced). Breakthrough archival-gap finding: Przemyśl 154/70/188 Lutowiska Births jumps from 1874 (Vol. II) directly to 1880 (Vol. IV), proving Volume III (1875-1879) is missing and directly explaining israelLieber1878's Sept. 15, 1878 absence! Cataloged contemporary 1880-1903 sibling-cohort births incl. Benzion LIEBER (1894, matching yv_1988230) & Mordche LIEBER (1884).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "source_ids": [
+        "S574"
+      ]
+    },
+    {
+      "id": "COV-362",
+      "run_id": "wave12-galicia-holocaust",
+      "checked_date": "2026-12-29",
+      "repository": "Yad Vashem Central Database of Shoah Victims' Names (collections.yadvashem.org/en/names)",
+      "series": "Husiatyn & Kopyczyńce Victim + Submitter Sweeps (Wasserman, Glaser, Mirocznik, Birnbaum, Stein, Altschuler, Polonski + Complete Klara Stein / Edward Werner / Lea Veisadler / Yaakov Glazer / Moshe Wasserman / Chaim Stein Submitter Follows)",
+      "locality": "Husiatyn (Austrian & Russian sides) & Kopyczyńce, Ternopil/Khmelnytskyi Oblasts, Ukraine (formerly Galicia/Podolia)",
+      "years": "1872-2013",
+      "names_checked": [
+        "Wasserman",
+        "Vaserman",
+        "Glaser",
+        "Glazer",
+        "Mirocznik",
+        "Birnbaum",
+        "Stein",
+        "Klara Shtein",
+        "Altschuler",
+        "Polonski"
+      ],
+      "scope": "Exhausted 100% of Husiatyn Wasserman (6), Glaser (2 sub), Birnbaum (8), Mirocznik (0); Kopyczyńce Wasserman (25), Glaser (42 across p1-p2), Stein (26), Polonski (4), plus complete Klara Stein submitter follow-up (8 Kopyczyńce Pages of Testimony). Archived & visually read 5 living-PII-free 1956-1957 original Pages of Testimony (full_read: 703615 Avraham Glazer, 730872 Elka Glazer & 3 children revealing surviving husband 'Yaakov in America', 700440 Gitel Glazer, 708007 Sima Goldring refuting ghost 'Beurika', & 1984003 Dwora Reimann nee Vaserman correcting Russian-side 'Gusiatin Rusia'); 2013 scan 10505038 intentionally withheld from git for living-submitter street address. Partial band on Altschuler Kopyczyńce (155) & global Mirocznik (790).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S565",
+        "S566",
+        "S567",
+        "S568",
+        "S569",
+        "S575"
+      ]
+    },
+    {
+      "id": "COV-363",
+      "run_id": "wave12-galicia-holocaust",
+      "checked_date": "2026-12-29",
+      "repository": "Yad Vashem Central Database of Shoah Victims' Names (collections.yadvashem.org/en/names)",
+      "series": "Sataniv/Kuzmin/Proskurov (Fishman, Milman, Gershgorin), Kryłów/Ustyluh/Hrubieszów (Elkis/Yelkis/Elkin, Reisel, Russ), & Polana/Lutowiska/Lesko (Lieber — STRICTLY Gen+2 Capped) Victim + Submitter Sweeps",
+      "locality": "Sataniv, Kuzmin, & Proskurov (Khmelnytskyi Oblast, Ukraine); Kryłów & Hrubieszów (Lublin, Poland) & Ustyluh (Volyn, Ukraine); Polana, Lutowiska, & Lesko (Subcarpathian, Poland)",
+      "years": "1880-2008",
+      "names_checked": [
+        "Fishman",
+        "Milman",
+        "Gershgorin",
+        "Elkis",
+        "Yelkis",
+        "Elkin",
+        "Elkins",
+        "Reisel",
+        "Russ",
+        "Lieber"
+      ],
+      "scope": "Exhausted 100% of town-filtered Victim+Submitter queries for Satanov (Fishman 0, Milman 0, Gershgorin 2), Kuzmin (Fishman 10 incl. 1944 ChGK Mot s/o Samuil & Abram s/o Shmil, Milman 0, Gershgorin 6), Proskurov (Milman 22, Fishman 11), Krylow/Ustilug/Hrubieszow (Elkis 0/0, Elkin 0, Russ 0/0, Reisel 1 = 1403532 Jisrael Rozenfeld mother Shoshana - Reizel), Polana (Lieber 0), & Lutowiska (Lieber 3/3); partial_band first-page triage on Lesko Lieber (108), global Elkis/Yelkis (687), and global submitters Elkis (158), Elkins (194), & Gershgorin (898). Archived & visually read 3 living-PII-free original scans (full_read: 7564793 Motya Fishman Kuzmin, 3897409 Motel Lieber & 1988230 Benzion Liber Lutowiska); post-1990 scans 1403532 (1993) & 4347517 (2001) intentionally withheld from git for living-submitter street addresses/phones.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman",
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "chReisel",
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "source_ids": [
+        "S570",
+        "S571",
+        "S572",
+        "S576",
+        "S577",
+        "S578"
+      ]
+    },
+    {
+      "id": "COV-364",
+      "run_id": "wave12-galicia-holocaust",
+      "checked_date": "2026-12-29",
+      "repository": "Arolsen Archives Online Collections (collections.arolsen-archives.org/en/search/)",
+      "series": "DP Cards (CM/1), Tracing/Documentation (T/D), & Postwar Lists Across All Wave 12 Clusters (Husiatyn/Kopyczyńce, Sataniv/Kuzmin, Kryłów/Ustyluh, Polana/Lutowiska/Lesko)",
+      "locality": "Germany / Austria / Poland / Ukraine DP Camps & Postwar Tracing Archives",
+      "years": "1939-1960",
+      "names_checked": [
+        "Wasserman",
+        "Glaser",
+        "Mirocznik",
+        "Fishman",
+        "Milman",
+        "Elkis",
+        "Reisel",
+        "Lieber"
+      ],
+      "scope": "NOT SEARCHED (access_blocked / refusal_kind: error — NEVER logged as negative evidence!). Live landing page displayed official bilingual outage banner ('Limited availability of the online archive: Due to technical issues... archive may be temporarily unavailable'); first probe (/en/search?s=Wasserman%20Husiatyn) returned HTTP 503 ('The service is unavailable.'), and single polite retry (/en/search/?s=Wasserman%20Husiatyn) returned HTTP 200 with IIS/iisnode fatal error body ('HRESULT: 0x6d, HTTP status: 500, subStatus: 1013 Internal Server Error'). Stopped immediately with zero hammering/bypasses. Queued for online retry once restored plus Tier-3 free formal Arolsen inquiry (especially for Holocaust survivor Jakob Glaser recte Wasserman who reached America by 1957 & Klara/Chaim Stein!).",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902",
+        "harryFishman1895",
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-365",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-182)",
+      "series": "Pennsylvania 1917-1920 Global Search: Harry Fishman, b. 1891-1894 (Page 1 of 42, 20 of 838 hits; Clears COV-307)",
+      "locality": "Pennsylvania, USA",
+      "years": "1917-1920",
+      "names_checked": [
+        "Harry Fishman"
+      ],
+      "scope": "PARTIAL BAND WITH NET-NEW CANDIDATE (index_only / sheet_triage — clears Wave 8 Batch 6 COV-307 paused_auth_or_captcha): HTTP 200; personas.json returned Page 1 = 20 of 838 hits (818 hits on Pages 2-42 uninspected). Confirms already-archived full_read S466 (#01/#02 VA Master Index), S234 (#03 WWI Draft), S229/S232/S291 (#05/#06 Phila. Marriage), S235 (#09 1930 Census), S236 (#10 1940 Census), and S253 (#14 1924 E.D. PA Nat.). Surfaces net-new 28 Nov 1919 E.D. PA naturalization pair (#07 1:1:QGYS-V63X / 3:1:33SQ-GPKV-9QWD & #08 M1248 1:1:KXFM-R7M / 3:1:33SQ-GYPT-L9B) queued for Lane 2. Disambiguates Lutsk, Bogopol, and Phila. FAG/marriage namesakes.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895"
+      ],
+      "source_ids": [
+        "S579",
+        "S234",
+        "S253",
+        "S466"
+      ]
+    },
+    {
+      "id": "COV-366",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-183)",
+      "series": "US Migration & Naturalization Search (f.collectionType=4, 1918-1925): Harry Fishman, b. 1891-1894 (Page 1 of 14, 20 of 264 filtered hits in personas-03.json)",
+      "locality": "United States (New York, Pennsylvania, New Jersey, Utah, Massachusetts)",
+      "years": "1918-1925",
+      "names_checked": [
+        "Harry Fishman"
+      ],
+      "scope": "PARTIAL BAND (index_only / sheet_triage): HTTP 200; personas-03.json returned Page 1 = 20 of 264 filtered Migration & Naturalization hits (personas.json, personas-02.json, personas-04.json are count=0 global facet calls showing 2,860 hits and 0 entries; 244 hits on Pages 2-14 uninspected). Confirms already-archived S253 (#11 1:1:QG1M-7CF9); zero additional Sataniv military naturalizations on Page 1. Disambiguates Grodno, Dombrowitz, Lutsk, Suwalki, Rotua UT, and Wolyn MA Harry Fishman contemporaries.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895"
+      ],
+      "source_ids": [
+        "S580",
+        "S253"
+      ]
+    },
+    {
+      "id": "COV-367",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 1810731 (fs_trickle Receipt FS-L1-184)",
+      "series": "United States, Census, 1930: Harry Fishman (b. 1891-1896, Spouse Yetta; All 8 of 8 filtered hits in personas-03.json)",
+      "locality": "United States (Pennsylvania, Massachusetts, Illinois, New York, Indiana)",
+      "years": "1930",
+      "names_checked": [
+        "Harry Fishman",
+        "Yetta Fishman"
+      ],
+      "scope": "EXHAUSTED WITH HITS (index_only / sheet_triage): HTTP 200; personas-03.json returned 100% (8/8) of filtered Collection 1810731 hits (personas.json/02/04 are count=0 global facet calls showing 1,950 hits). Entry #01 (1:1:XH4K-JC8 / 3:1:33SQ-GRC3-XRC) confirms already-archived full_read S235 as the sole 1930 US Census match for Harry x Yetta Fishman; all 7 remaining entries lack wife Yetta and are disambiguated.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S581",
+        "S235"
+      ]
+    },
+    {
+      "id": "COV-368",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 2000219 (fs_trickle Receipt FS-L1-185)",
+      "series": "United States, Census, 1940: Harry Fishman (b. 1891-1896, Spouse Yetta; All 5 of 5 filtered hits in personas-02.json)",
+      "locality": "United States (New York, Illinois, Florida, New Jersey)",
+      "years": "1940",
+      "names_checked": [
+        "Harry Fishman",
+        "Yetta Fishman",
+        "Yelta Fishman"
+      ],
+      "scope": "EXHAUSTED WITH HITS (index_only / sheet_triage): HTTP 200; personas-02.json returned 100% (5/5) of filtered Collection 2000219 hits (personas.json/03/04 are count=0 global facet calls showing 1,950 hits). Entry #01 (1:1:KQGC-MSK / 3:1:3QS7-89MY-BVST) confirms already-archived full_read S236 as the sole 1940 US Census match for Harry x Yetta/Yelta Fishman; all 4 remaining entries are disambiguated.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S582",
+        "S236"
+      ]
+    },
+    {
+      "id": "COV-369",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-186)",
+      "series": "Philadelphia, Pennsylvania 1917-1923 Marriages Search: Harry Fishman (Page 1 of 47, 20 of 930 hits)",
+      "locality": "Philadelphia, Pennsylvania, USA",
+      "years": "1917-1923",
+      "names_checked": [
+        "Harry Fishman",
+        "Yetta Wasserman"
+      ],
+      "scope": "PARTIAL BAND (index_only / sheet_triage): HTTP 200; personas.json returned Page 1 = 20 of 930 hits (meta.result_count=1966 is a DOM artifact; 910 hits on Pages 2-47 uninspected). Confirms Oct. 26, 1920 marriage (#01 ZWM5-GK2M, #02 Q2Z4-WGHC; S229/S232/S291) and VA Master Index (#19/#20; S466); disambiguates 16 Philadelphia namesake marriage/census/death entries (Harry x Anna Seitz, Dora Ball, Jennie Brown, Florence Cooper, Clara Lerner, and 1950/1984 Phila. Harrys).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S583",
+        "S229"
+      ]
+    },
+    {
+      "id": "COV-370",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 2060123 (fs_trickle Receipt FS-L1-187)",
+      "series": "New York, U.S. District and Circuit Court Naturalization Records, 1824-1991: Yetta Fishman (b. 1890-1903; Page 1 of 2, 20 of 32 filtered hits in personas-02.json)",
+      "locality": "New York, USA",
+      "years": "1924-1944",
+      "names_checked": [
+        "Yetta Fishman",
+        "Ita Wasserman",
+        "Edith Fishman"
+      ],
+      "scope": "PARTIAL BAND (index_only / sheet_triage): HTTP 200; personas-02.json returned Page 1 = 20 of 32 filtered Collection 2060123 hits (personas.json & personas-03.json are count=0 global facet calls showing 1,965 hits; 12 hits on Page 2 uninspected). Entries #04 (7TK7-26T2 / 3:1:3QS7-99HN-99DP-4) and #07 (7R1S-R6ZM / 3:1:3QS7-89HN-99XF-4, both DGS 007313474) confirm already-archived full_read SDNY Petition #390220 front and May 12, 1943 Oath reverse (S233). Disambiguates Brooklyn namesake couple Harry b. 1888 x Yetta b. 1894/95 (#03/#06/#14) and 6 additional NY Yetta/Edith Fishman naturalization packets.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "harryFishman1895"
+      ],
+      "source_ids": [
+        "S584",
+        "S233"
+      ]
+    },
+    {
+      "id": "COV-371",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 1937489 (fs_trickle Receipt FS-L1-188)",
+      "series": "New York, State Census, 1925: Yetta Fishman (b. 1890-1903; Exhaustive 5 of 5 filtered hits in personas-03.json)",
+      "locality": "New York, USA",
+      "years": "1925",
+      "names_checked": [
+        "Yetta Fishman",
+        "Edith Fishman"
+      ],
+      "scope": "PARTIAL BAND — INDEX-LEVEL ZERO TARGET HITS (index_only / sheet_triage): HTTP 200; personas-03.json returned 100% (5/5) of filtered Collection 1937489 hits (personas.json/02/04 are count=0 global facet calls showing 1,965 hits). All 5 rows are distinct Brooklyn/Manhattan households (K9BJ-QLX, KS3W-4TW, K915-RT4, K91W-XYW, K91W-XYH); zero match yettaUnknownFishman1902 at index level, fully consistent with Harry & Yetta residing continuously in Philadelphia PA from 1920 (S229) through April 1930 (S235).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "harryFishman1895"
+      ],
+      "source_ids": [
+        "S585",
+        "S229",
+        "S235"
+      ]
+    },
+    {
+      "id": "COV-372",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 2060123 (fs_trickle Receipt FS-L1-222)",
+      "series": "New York, U.S. District and Circuit Court Naturalization Records, 1824-1991: Louis Fishman (b. 1881-1885 Russia; Exhaustive 6 of 6 filtered hits in personas-03.json)",
+      "locality": "New York, USA",
+      "years": "1904-1927",
+      "names_checked": [
+        "Louis Fishman",
+        "Ida Fishman"
+      ],
+      "scope": "EXHAUSTED WITH MAJOR BULLSEYE (index_only / sheet_triage): HTTP 200; personas-03.json returned 100% (6/6) of filtered Collection 2060123 hits (personas.json/02/04 are count=0 global facet calls showing 196 hits). Entry #01 (1:1:QPC6-XGNZ / 3:1:3QS7-99HF-SSY7, SDNY DGS 007309853: Louis Fishman b. 28 May 1883 'Zuvitz, Russia', nat. 1926 NY, spouse Ida b. 28 May 1893) directly matches HYP-101 candidate Louis & Ida Fishman (S340/S341/S467) and is queued TOP PRIORITY for Lane 2 alongside companion 1927 SDNY test #05 (1:1:7HJ8-JXT2 / 3:1:3QSQ-G9HX-1B6G, DGS 007309845). Entries #02-#04 and #06 disambiguated.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "source_ids": [
+        "S586",
+        "S340",
+        "S341",
+        "S467"
+      ]
+    },
+    {
+      "id": "COV-373",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 1368704 (fs_trickle Receipt FS-L1-224)",
+      "series": "New York, Passenger Arrival Lists (Ellis Island), 1892-1925: Mir*cznik, 1911-1914 (Page 1 of 5, 20 of 86 filtered hits in personas-03.json)",
+      "locality": "Ellis Island, Port of New York, New York, USA",
+      "years": "1911-1914",
+      "names_checked": [
+        "Mir*cznik",
+        "Mirocznik",
+        "Miracznik"
+      ],
+      "scope": "PARTIAL BAND (index_only / sheet_triage): HTTP 200; personas-03.json returned Page 1 = 20 of 86 filtered Collection 1368704 hits (personas.json/02/04 are count=0 global facet calls showing 409 hits; meta.result_count=1902 is a DOM artifact; 66 hits on Pages 2-5 uninspected). Zero Sadie + Charles/Frieda/William Mirocznik arrivals appear on Page 1. Disambiguates high-risk Dec. 9, 1912 Odessa trap #09 Sore Mirocznik (b. 1883, JJ13-QPT, children Chaje & Leibe) and proves Coll 1368704 indexes origin under Residence rather than Birthplace.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S587",
+        "S476",
+        "S515"
+      ]
+    },
+    {
+      "id": "COV-374",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-225)",
+      "series": "New York Global Search (b. 1881-1885): Sadie Mirocznik (Page 1 of 2, 20 of 21 hits)",
+      "locality": "New York, USA",
+      "years": "1881-2007",
+      "names_checked": [
+        "Sadie Mirocznik",
+        "Sura Mirocznik",
+        "Sarah Marochnik"
+      ],
+      "scope": "PARTIAL BAND WITH ADJUDICATION TARGETS (index_only / sheet_triage): HTTP 200; personas.json returned Page 1 = 20 of 21 hits (1 hit on Page 2 uninspected). Surfaces #02 Sura Mirocznik 1937 SDNY Nat (74LZ-DDN2 / 3:1:3QS7-89HN-XLK4), #03 Sarah, Marochnik SDNY Index (XG8D-RPG, matching S495 1936 Decl. #381967), and #01/#04 T612 Book Indexes (Q2C3-MPD2 / 3:1:3QSQ-G966-PPNW & Q2C3-MLP9 / 3:1:3QSQ-G966-PPLH) recommended for Lane 2; disambiguates 16 unrelated entries (#05-#20).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S588",
+        "S476",
+        "S495"
+      ]
+    },
+    {
+      "id": "COV-375",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-226)",
+      "series": "New York 1911-1960 Global Search: Joseph Marotznik (Page 1 of 37, 20 of 731 hits)",
+      "locality": "New York, USA",
+      "years": "1911-1960",
+      "names_checked": [
+        "Joseph Marotznik"
+      ],
+      "scope": "PARTIAL BAND (index_only / sheet_triage): HTTP 200; personas.json returned Page 1 = 20 of 731 hits (711 hits on Pages 2-37 uninspected). Entry #01 (1:1:KFXN-4PV / 3:1:3QS7-89MC-ZDMT, Film 001522471 / DGS 005395097) confirms 1918 NY County Card Index cross-reference for Joseph Marotznik's already-archived Petition #75853 (S476/S477; not enqueued because card-index series is FHC-locked). Entries #02-#20 are 19 unrelated NY namesakes disambiguated.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S589",
+        "S476",
+        "S477"
+      ]
+    },
+    {
+      "id": "COV-376",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-227)",
+      "series": "New York Global Search (b. 1881-1885): Sadie Marotznik (Page 1 of 4, 20 of 73 hits)",
+      "locality": "New York, USA",
+      "years": "1881-1981",
+      "names_checked": [
+        "Sadie Marotznik",
+        "Sarah Marotznik"
+      ],
+      "scope": "PARTIAL BAND WITH MAJOR CANDIDATE (index_only / sheet_triage): HTTP 200; personas.json returned Page 1 = 20 of 73 hits (53 hits on Pages 2-4 uninspected). Surfaces major post-1948 NY death candidate #03 Sarah Marotznik (d. 10 Oct 1969, East Farmingdale, Suffolk, NY, FAG 114390857, 1:1:QVG7-DDVX, 0 FS images) matching Joseph's 1918 signature spelling; disambiguates #16 1898 Manhattan Sarah Teube Marochnick x Louis Marochnick (2WW9-1X8) and 18 other namesakes.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S590",
+        "S476",
+        "S481"
+      ]
+    },
+    {
+      "id": "COV-377",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 5000016 (fs_trickle Receipt FS-L1-228)",
+      "series": "U.S. Social Security NUMIDENT, 1936-2007: M*r*nik (Father Joseph, Mother Wasserman)",
+      "locality": "United States",
+      "years": "1936-2007",
+      "names_checked": [
+        "M*r*nik",
+        "Joseph Mirocznik",
+        "Sadie Wasserman"
+      ],
+      "scope": "ACCESS BLOCKED / RATE LIMITED (unread — NEVER logged as negative or exhausted_negative): meta.json outcome='rate_limit' (HTTP 429 on count=20&f.collectionId=5000016 and second count=0 global call; DOM displayed 'Try Your Search Again'; personas.json holds only an early count=0 global facet call with 46,681 unfiltered hits and 0 entries). Double-wildcard query replaced with zero-wildcard exact-surname NUMIDENT queries (Mirocznik, Morochnick, Marotznik, Morochnik) via Wave 13 queue hygiene.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-378",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Historical Records (fs_trickle Receipt FS-L1-229)",
+      "series": "New York Global Search (b. 1881-1885): Sadie M*r*chnick (Exhaustive 9 of 9 hits)",
+      "locality": "New York, USA",
+      "years": "1881-2002",
+      "names_checked": [
+        "Sadie M*r*chnick",
+        "Sadie Morochnick",
+        "Sarah Teube Marochnick"
+      ],
+      "scope": "EXHAUSTED WITH MAJOR CANDIDATE (index_only / sheet_triage): HTTP 200; personas.json returned 100% (9/9) of global hits. Surfaces major post-1948 NY death candidate #01 Sadie Morochnick (d. 30 Aug 1961, Staten Island, NY, FAG 279675968, 1:1:X39Y-4BMM) and adjudication scan #02 Sadie Morochnick (25 Aug 1953 NY Nat, 1:1:6PDD-3CDD / 3:1:3Q9M-CSMV-6H8P-B, DGS 007776382 — queued for Lane 2 to adjudicate DIS-153 EDNY Pet. #504148); disambiguates #03 1898 Sarah Teube Marochnick (2WW9-1X8) and #04-#09 CT/MI/Paris/Poland namesakes.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S591",
+        "S494",
+        "S515"
+      ]
+    },
+    {
+      "id": "COV-379",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 5000016 (fs_trickle Receipt FS-L1-230)",
+      "series": "U.S. Social Security NUMIDENT, 1936-2007: M*r*nick (Father Joseph, Mother Wasserman)",
+      "locality": "United States",
+      "years": "1936-2007",
+      "names_checked": [
+        "M*r*nick",
+        "Joseph Morochnick",
+        "Sadie Wasserman"
+      ],
+      "scope": "ACCESS BLOCKED / RATE LIMITED (unread — NEVER logged as negative or exhausted_negative): meta.json outcome='rate_limit' (HTTP 429 on count=20&f.collectionId=5000016; DOM displayed 'Try Your Search Again'; personas.json & personas-02.json hold only count=0 global facet calls with 33,762 unfiltered hits and 0 entries). Double-wildcard query replaced with zero-wildcard exact-surname NUMIDENT queries via Wave 13 queue hygiene.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-380",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 5000016 (fs_trickle Receipt FS-L1-233)",
+      "series": "U.S. Social Security NUMIDENT, 1936-2007: Lieber, Father Israel Lieber (Page 1 of 245, 20 of 10,514 filtered hits; STRICTLY Gen+2 Capped)",
+      "locality": "United States (New York)",
+      "years": "1892-2007",
+      "names_checked": [
+        "Lieber",
+        "Nathan Lieber",
+        "Israel Lieber",
+        "Anna Ames"
+      ],
+      "scope": "PARTIAL BAND WITH MAJOR BREAKTHROUGH (index_only / sheet_triage — STRICTLY Gen+2 upward cap honored): HTTP 200; personas.json returned Page 1 = 20 of 10,514 filtered Collection 5000016 hits (personas-02.json & personas-03.json are count=0 global facet calls showing 1,238,019 hits). Entry #01 (1:1:6KMB-CPZF: Nathan Lieber, b. 31 Aug 1914 NYC, d. 20 Jul 1988, res. Albany NY, Father Israel Lieber, Mother 'Anna Ames') converges on 4 details with canonical nathanLieber1915 (S428 Line 48 age 5) and reveals the first candidate maiden surname ('Anna Ames') for annaLieber1883. Entries #02-#20 (incl. #02 Botosani Romania Israel Lieber x Goldie Fickler) disambiguated.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "israelLieber1878",
+        "annaLieber1883",
+        "nathanLieber1915",
+        "bernardLieber1920"
+      ],
+      "source_ids": [
+        "S592",
+        "S428"
+      ]
+    },
+    {
+      "id": "COV-381",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 1368704 (fs_trickle Receipt FS-L1-242)",
+      "series": "New York, Passenger Arrival Lists (Ellis Island), 1892-1925: Morochn*, 1912, Birthplace Russia",
+      "locality": "Ellis Island, Port of New York, New York, USA",
+      "years": "1912",
+      "names_checked": [
+        "Morochn*",
+        "Morochnick",
+        "Morochnik"
+      ],
+      "scope": "ACCESS BLOCKED / RATE LIMITED WITH FILTER-TRAP DIAGNOSTIC (unread — NEVER logged as exhaustive negative): meta.json outcome='rate_limit' (HTTP 429 on second count=0 global wildcard call; personas.json/03 hold count=0 global facet calls showing 771 hits [630 Olonets, 76 US Censuses, 27 Migration/Nat, 18 NYC Vitals, 0 Ellis Island]; personas-02.json count=20&f.collectionId=1368704 returned HTTP 200 results=0). Cross-audit with FS-L1-224 proves Coll 1368704 indexes origin under Residence rather than q.birthLikePlace=Russia — replaced by zero-wildcard 1912 Coll 1368704 queries (Morochnick, Mirochnik, Marotznik) without q.birthLikePlace.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-382",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 1810731 (fs_trickle Receipt FS-L1-243)",
+      "series": "United States, Census, 1930: Joseph Morochnick (NY, b. 1879-1883, zero wildcards; Filtered 0 hits; 68 Global Non-Census Facet Hits)",
+      "locality": "New York, USA",
+      "years": "1930",
+      "names_checked": [
+        "Joseph Morochnick"
+      ],
+      "scope": "PARTIAL BAND — INDEX-LEVEL ZERO HITS FOR EXACT SPELLING IN 1930 CENSUS (index_only / sheet_triage — confirmed NOT a capture bug): HTTP 200 on all 3 calls; filtered count=20&f.collectionId=1810731 (personas-02.json) returned genuine results=0, entries=0, DOM 'No Results Found'. Unfiltered global count=0 facets (personas.json & personas-03.json, results=68) prove 8 NUMIDENT, 2 NY State Death, 1 NYC Death, 2 Find a Grave, 1 City Directory, 3 NY Passenger, and 8 NY Land Records exist for Joseph Morochnick — unlocking targeted zero-wildcard NUMIDENT/global & alternate-spelling census follow-ups.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S593",
+        "S515"
+      ]
+    },
+    {
+      "id": "COV-383",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 2000219 (fs_trickle Receipt FS-L1-244)",
+      "series": "United States, Census, 1940: Joseph Morochnick (NY, b. 1879-1883, zero wildcards; Filtered 0 hits; 68 Global Non-Census Facet Hits)",
+      "locality": "New York, USA",
+      "years": "1940",
+      "names_checked": [
+        "Joseph Morochnick"
+      ],
+      "scope": "PARTIAL BAND — INDEX-LEVEL ZERO HITS FOR EXACT SPELLING IN 1940 CENSUS (index_only / sheet_triage — confirmed NOT a capture bug): HTTP 200 on all 3 calls; filtered count=20&f.collectionId=2000219 (personas-02.json) returned genuine results=0, entries=0, DOM 'No Results Found'. Unfiltered global count=0 facets (personas.json & personas-03.json, results=68) match FS-L1-243 and map non-census hits (8 NUMIDENT, 2 NY State Death, 1 NYC Death, 2 FAG, 8 NY Land).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S593",
+        "S515"
+      ]
+    },
+    {
+      "id": "COV-384",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 5000016 (fs_trickle Receipt FS-L1-245)",
+      "series": "U.S. Social Security NUMIDENT, 1936-2007: Charles Morochnik (b. 1903-1905, Russia, zero wildcards; Filtered 0 hits; 3 Global Census Facet Hits incl. 1940 Census)",
+      "locality": "United States (New York)",
+      "years": "1903-2007",
+      "names_checked": [
+        "Charles Morochnik"
+      ],
+      "scope": "PARTIAL BAND — INDEX-LEVEL ZERO HITS WITH BIRTHPLACE=RUSSIA FILTER IN NUMIDENT; FACETS PROVE 1940 CENSUS HIT (index_only / sheet_triage — confirmed NOT a capture bug): HTTP 200 on all 4 calls; filtered count=20&f.collectionId=5000016 (personas-03.json) returned genuine results=0, entries=0, DOM 'No Results Found' because NUMIDENT frequently indexes Russian/Podolian births as Soviet Union, Ukraine, Poland, or exact town rather than 'Russia'. Unfiltered global count=0 facets (personas.json/02/04, results=3) prove exactly 3 census hits exist (1920=1, 1940=1 [UNCOLLECTED!], 1950=1 [S519]) — unlocking immediate zero-wildcard 1940 Census and place-unfiltered NUMIDENT follow-ups.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S593",
+        "S519"
+      ]
+    },
+    {
+      "id": "COV-385",
+      "run_id": "wave14-fs-scans",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 2060123 — SDNY Naturalization Records (DGS 007309853 i=1184 & DGS 007309845 i=174; fs_trickle FS-L2-041 & FS-L2-042)",
+      "series": "SDNY Petition for Naturalization #83893 (Louis Fishman, July 21, 1926) & Petition #81994 Reverse/Oath (Louis Fishman, June 2, 1926 / Mar. 28, 1927)",
+      "locality": "Manhattan, New York County, New York, USA; Sataniv / Podolia, Ukraine",
+      "years": "1883-1927",
+      "names_checked": [
+        "Louis Fishman",
+        "Leib Fischmann",
+        "Ida Fishman",
+        "Samuel Fishman",
+        "Hyman Fishman",
+        "David Bloom"
+      ],
+      "scope": "EXHAUSTED WITH MAJOR HYP-101 BREAKTHROUGH & DISAMBIGUATION (full_read of both archived primary scans): (1) FS-L2-041 (Petition #83893, filed July 21, 1926) converges across 5+ independent details with HYP-101 Satanover Society candidate Louis & Ida Fishman (S340/S341/S467), proves typed 'Zuvitz Russia' was a clerk misreading of cursive 'Satanof Poland Russia' (seen in provisional mirror bleed-through of 1920 Queens Decl. #15690), unlocks exact Ellis Island arrival ('Fischmann, Leib', Dec. 13, 1911, S.S. Noordam from Rotterdam, Cert. of Arrival #88688), documents son Samuel (b. Sept. 25, 1911 Russia), and surfaces witness Hyman Fishman (tailor, 703 De Kalb Ave., Brooklyn); (2) FS-L2-042 (Petition #81994 reverse, filed June 2, 1926, admitted Mar. 28, 1927, Cert. #2395235) cleanly disambiguates a separate Manhattan Louis Fishman (distinct signature; provisional bleed-through W. 177th St., window cleaner, wife Sadie, Podolsk Russia). Unobstructed adjacent frames i=1183 & i=1185 on DGS 007309853 and Dec. 13, 1911 S.S. Noordam manifest queued as follow-up.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "source_ids": [
+        "S594",
+        "S595",
+        "S340",
+        "S341",
+        "S467",
+        "S586"
+      ]
+    },
+    {
+      "id": "COV-386",
+      "run_id": "wave14-fs-scans",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collections 1913395 & 1937344 — E.D. PA Naturalization Petitions & M1248 Index (DGS 004845613 i=412 & DGS 004110716 i=1270; fs_trickle FS-L2-043 & FS-L2-046)",
+      "series": "E.D. PA Petition for Naturalization #33973 Reverse/Oath & Companion M1248 Card (Harry Fishman, Filed Aug. 29, 1919, Admitted Nov. 28, 1919, Cert. #1282985)",
+      "locality": "Philadelphia, Pennsylvania, USA; Kamianets-Podilskyi (Kamenitz), Ukraine",
+      "years": "1919",
+      "names_checked": [
+        "Harry Fishman"
+      ],
+      "scope": "EXHAUSTED WITH CONCLUSIVE REFUTATION OF HYP-173 (full_read of both archived scans): FS-L2-046 (M1248 card: P. 33973, C. 1282985, ad. 11/28/19, Russia) and FS-L2-043 (E.D. PA Petition #33973 reverse: filed Aug. 29, 1919, sworn & admitted Nov. 28, 1919 before Judge J. Whitaker Thompson, Cert. #1282985, fluent cursive signature 'Harry Fishman'; provisional bleed-through older 187x Kamianets/Kamenitz man at N. Franklin St.) conclusively exclude this 1919 naturalization from harryFishman1895 (naturalized Mar. 3, 1924 via E.D. PA Pet. #64194 / Cert. #1953454 S253; signed by X-mark on S234, S229, S253).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "harryFishman1895"
+      ],
+      "source_ids": [
+        "S596",
+        "S597",
+        "S253",
+        "S579"
+      ]
+    },
+    {
+      "id": "COV-387",
+      "run_id": "wave14-fs-scans",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collections 2060123 & 2299396 — SDNY Naturalization & NARA T612 Book Indexes (DGS 007313638 i=37 & DGS 100101976 i=1211-1212; fs_trickle FS-L2-044, FS-L2-047, FS-L2-048)",
+      "series": "SDNY Declaration of Intention #53912 & Certificate of Arrival #2-547943 (Sura Mirocznik / Sarah Cohen, Jan. 21, 1938) + T612 Book Index (Boulogne s/ Mer, Sheet 104, Line 26)",
+      "locality": "Manhattan, New York, USA; Englewood & Hackensack, Bergen County, New Jersey, USA; Khotyn (Hotin), Ukraine; Boulogne-sur-Mer, France",
+      "years": "1921-1938",
+      "names_checked": [
+        "Sura Mirocznik",
+        "Sura Mirochnik",
+        "Sarah Cohen"
+      ],
+      "scope": "EXHAUSTED WITH CONCLUSIVE TRIPLE-SCAN DISAMBIGUATION (full_read of all three archived scans): FS-L2-044 proves Sura Mirocznik (Cert. of Arrival #2-547943, June 18, 1921, S.S. Rotterdam from Boulogne-sur-Mer; last foreign res. Hotin [Russia] Roumania) became Sarah Cohen (widowed Apr. 15, 1935, dau. Ethel b. July 22, 1926 Englewood NJ, prior 1926 Hackensack NJ Decl. #16080, SDNY Decl. #53912 sworn Jan. 21, 1938 with photo). FS-L2-047 (sharp i=1212) and FS-L2-048 (blurred retake i=1211) are two exposures of the exact same Holland-America Line T612 book-index page ('3rd class from Boulogne s/ Mer: Mirocznik, Sura, Sheet 104, Line 26'), matching that exact June 18, 1921 S.S. Rotterdam arrival (S470 #18). All three scans are excluded from Podolian Sadie (Wasserman) Mirocznik (imm. 1912); separate 1936 SDNY Decl. #381967 (Sarah Marochnik, S495 / 1:1:XG8D-RPG) remains unexamined.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S598",
+        "S600",
+        "S470",
+        "S495",
+        "S588"
+      ]
+    },
+    {
+      "id": "COV-388",
+      "run_id": "wave14-fs-scans",
+      "checked_date": "2026-12-29",
+      "repository": "FamilySearch Collection 2060123 — EDNY Naturalization Records (DGS 007776382 Frame 00745; fs_trickle FS-L2-045)",
+      "series": "EDNY Petition for Naturalization #504148 Reverse — Affidavit of Witnesses & Oath of Allegiance (Sadie Morochnick, Bundle 504101-504150, Sworn July 22, 1953, Admitted Aug. 25, 1953, Cert. #7179199)",
+      "locality": "Brooklyn, Kings County, New York, USA",
+      "years": "1911-1953",
+      "names_checked": [
+        "Sadie Morochnick",
+        "Sarah Drucker",
+        "Beatrice May",
+        "Charles Drucker"
+      ],
+      "scope": "EXHAUSTED WITH 100% FULL-READ CONFIRMATION OF DIS-153 (full_read of archived primary scan): FS-L2-045 (folder range 504101-504150, EDNY Judge Abruzzo List 480, Cert. #7179199, sworn July 22, 1953, admitted Aug. 25, 1953) names Witness #1 Beatrice May at 1731 Sterling Place, Brooklyn, NY — exact street address match to Austrian-born Sadie Morochnick (b. ~1894, sons Solomon 26 & Martin 12) on 1950 Census S494 — and Witness #2 Charles Drucker (64 Marcy Ave., Brooklyn), while provisional bleed-through confirms arrival as Sarah Drucker (Aug. 26, 1911, S.S. Kaiserin Auguste Victoria), sons Solomon (b. Apr. 17, 1924) & Martin (b. May 2, 1938), and Alien Reg. A4 669 132. Conclusively excludes this record from Podolian Sadie (Wasserman) Mirocznik.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S599",
+        "S494",
+        "S495",
+        "S591"
+      ]
+    },
+    {
+      "id": "COV-389",
+      "run_id": "wave14-jripoland",
+      "checked_date": "2026-12-29",
+      "repository": "Jewish Records Indexing - Poland (legacy.jri-poland.org)",
+      "series": "Round 2 Tarnopol & All-Galicia Glaser/Wasserman/Goldring/Stein/Pick/Altschüler/Polońska Sweep (32 Queries W14_01-W14_28 & W14_46-W14_49)",
+      "locality": "Husiatyn, Kopychyntsi (Kopyczyńce), Buchach (Buczacz), Chortkiv (Czortków), Khorostkiv (Chorostków), & Ternopil, Ternopil Oblast, Ukraine (Galicia)",
+      "years": "1848-1938",
+      "names_checked": [
+        "Yaakov Glaser",
+        "Feiga Glaser",
+        "Abraham Glaser",
+        "Beila Wasserman",
+        "Sima Goldring",
+        "Moshe Goldring",
+        "Yetta Glaser",
+        "Jente Wasserman",
+        "Gitel Glaser",
+        "Jakob Wasserman",
+        "Moses Zallel Wasserman",
+        "Chaim Stein",
+        "Nuchim Pick",
+        "Perl Stein",
+        "Doba Altschüler",
+        "Dobe Sperber",
+        "Elka Polońska",
+        "Mechel Polański"
+      ],
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "scope": "Exhausted all 32 Round 2 Legacy JRI-Poland queries across Tarnopol Wojewodztwo and All Galicia (W14_01-W14_28, W14_46-W14_49; 32/32 HTTP 200): confirmed 0 Goldring in Kopyczyńce, 0 Goldring x Glaser in all Galicia, 0 other Abraham Glaser x Beila Wasserman across all Poland/Galicia (W14_08), 0 Yaakov & Feiga Glaser children in Kopyczyńce (even under all-surname guards W14_46/W14_47), and 0 births of Yetta/Jente/Gitel/Jakób/Moses Zallel. Logged as partial_band because post-1876 Husiatyn birth registers are lost, post-1910 Kopyczyńce births (covering Gitel ~1917) reside in Przemyśl State Archives Fond 154/70/26 outside AGAD/JRI-Poland, and Buczacz 1903 births (Sygn. 4050) are sparse delayed registrations only.",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S609"
+      ]
+    },
+    {
+      "id": "COV-390",
+      "run_id": "wave14-jripoland",
+      "checked_date": "2026-12-29",
+      "repository": "AGAD Warsaw Open Scan Gallery (agadd2.home.net.pl/metrykalia/300_new/album/)",
+      "series": "Open AGAD Fond 300 Round 2 Targeted Full-Read Verification — Kopyczyńce (Sygn. 2419, 4116, 3461), Buczacz (Sygn. 3333), Czortków (Sygn. 2829), Turka (Sygn. 4098), & Lwów (Sygn. 2600)",
+      "locality": "Kopychyntsi, Buchach, & Chortkiv, Ternopil Oblast; Turka & Lviv, Lviv Oblast, Ukraine (Lutowiska, Subcarpathian Voivodeship, Poland)",
+      "years": "1904-1932",
+      "names_checked": [
+        "Dobe Sperber",
+        "Doba Altschüler",
+        "Mechel Polański",
+        "Freide Waserman",
+        "Chawa Wasserman",
+        "Nuchim Pick",
+        "Kasiel Gläser",
+        "Itte Marym Ames",
+        "Hersz Ames",
+        "Mojżesz Izak Ames"
+      ],
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "scope": "Downloaded over IPv4, verified SHA-256 + JPEG magic ffd8ffe0 (0 duplicates vs. existing archived scans), and visually read at MediaResolution: high plus 1:1 zoomed crops in external scratch all 8 net-new AGAD Fond 300 original scans: (1) Sygn. 2419 p. 132 1904 B #74 Dobe [Sperber/Altschüler] House #547 (proving torn-off right leaf); (2) Sygn. 4116 p. 59 1926 M #14 Mechel Polański (Odessa brother of Elka Polońska, Karta pobytu Aug. 12, 1924, L. 20191 / Nr 98); (3) Sygn. 3461 Blatt 79 1919 D #70 Freide Waserman (age 26, widow); (4) Sygn. 3461 Blatt 209 1932 D #28 Chawa Wasserman (age 70, widow of Josel Wasserman); (5) Sygn. 3333 Strona 31 1920 D #168 Nuchim Pick (age 69, furrier, Buczacz); (6) Sygn. 2829 pp. 316-317 1908 M #31 Kasiel Gläser (age 69, b. ~1839, s/o Jakób & Feiga Gläser of Czortków — disambiguated); (7) Sygn. 4098 Blatt 80 1929 M #26 Itte Marym Ames (b. 1903 Lutowiska, d/o Hersz Ames & Serl Katz, farmers in Lutowiska); and (8) Sygn. 2600 pp. 317-318 1909 B #1562 Hirsz Meilech (father Mojżesz Izak Ames of Lutowiska, sandek A. Izak Stark). Strictly Gen+2 capped on Lieber/Ames.",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "source_ids": [
+        "S601",
+        "S602",
+        "S603",
+        "S604",
+        "S605",
+        "S606",
+        "S607",
+        "S608"
+      ]
+    },
+    {
+      "id": "COV-391",
+      "run_id": "wave14-jripoland",
+      "checked_date": "2026-12-29",
+      "repository": "Jewish Records Indexing - Poland (legacy.jri-poland.org)",
+      "series": "Nationwide Step-1 'Ames' (2,679) & 'Lieber x Ames' (0) plus Exhaustive 4-Province Galician Ames/Ams/Eimes/Emes Sweep (LW, KR, TA, ST — STRICTLY Gen+2 Capped)",
+      "locality": "Lutowiska, Polana, Lesko, Sanok, Rzeszów, Przemyśl, & Kraków, Poland; Lviv, Turka, Sambir, Staryi Sambir, Boryslav, Drohobych, & Ternopil, Ukraine (Galicia)",
+      "years": "1816-1937",
+      "names_checked": [
+        "Ames",
+        "Ams",
+        "Eimes",
+        "Emes",
+        "Ameis",
+        "Anna Ames",
+        "Chana Ames",
+        "Lieber x Ames"
+      ],
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "scope": "Exhausted Step-1 Poland-wide Ames (2,679 DM hits) & Lieber x Ames (0 hits), Galicia Lieber x Ames (0 hits), and 100% of all 866 Galician Step-1 DM-064000 records (893 parsed detail rows incl. spouses) across Lwów (375 Step-1 / 377 rows), Kraków (237 Step-1 / 262 rows), Stanisławów (179), and Tarnopol (75) provinces. Proved exact AMES clusters tightly in Lutowiska (2 full_read AGAD scans), Bystre bei Lutowiska, Michniowiec (intermarried with Lutowiska's Feiler family), and Lesko (8 rows), while disambiguating both 1882/1885 Borysław Chane Ames namesakes. Logged as partial_band strictly because Lutowiska/Polana vital registers are not indexed in JRI-Poland (only in Przemyśl Fond 154/70/188 via Gesher Galicia AGD). Strictly honored Gen+2 upward cap (zero expansion above immediate parents of israelLieber1878 & annaLieber1883).",
+      "person_ids": [
+        "israelLieber1878",
+        "annaLieber1883",
+        "nathanLieber1915"
+      ],
+      "source_ids": [
+        "S610",
+        "S607",
+        "S608"
+      ]
+    },
+    {
+      "id": "COV-392",
+      "run_id": "wave14-jripoland",
+      "checked_date": "2026-12-29",
+      "repository": "Jewish Records Indexing - Poland (legacy.jri-poland.org)",
+      "series": "Round 2 Lublin Gubernia 'Chaim' (All Surnames), 'Chaim x Reisel/Rajzel' Pairs, & 'Chaim + Rajs/Rusz' Sweep Across Kryłów, Hrubieszów, Grabowiec, Horodło, & Chełm (W14_36-W14_45)",
+      "locality": "Kryłów, Hrubieszów, Grabowiec, Horodło, & Chełm, Lublin Voivodeship, Poland",
+      "years": "1865-1905",
+      "names_checked": [
+        "Chaim",
+        "Reisel",
+        "Rajzel",
+        "Rajzla",
+        "Recel",
+        "Resel",
+        "Risel",
+        "Rajs",
+        "Rusz",
+        "Rus"
+      ],
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "scope": "Exhausted all 10 Round 2 Lublin queries (W14_36-W14_45; 10/10 HTTP 200) for Kryłów Chaim 1870-1903 (87 rows), Lublin Chaim x Reisel/Rajzel given pairs 1865-1905 (4,894 rows audited across all 5 target towns), Lublin Chaim + Rajs/Rusz surname pairs (290 rows), Hrubieszów/Chełm Reisel marriages 1870-1900, and Grabowiec/Horodło/Chełm Chaim & Rusz sweeps. Proved critical archival barrier: JRI-Poland's Cyrillic AP Zamość 88/778/0 Kryłów PSA index (1876-1903) does NOT extract parents' given names, making father 'R' Chaim' (S543) unsearchable via JRI-Poland's Kryłów birth index; surfaced Hrubieszów 1882 M #15 Chaim Penik x Rajzla Braumsztygel (Film 1860161) as the sole indexed Hrubieszów Chaim x Rajzla marriage 1870-1900 while disambiguating Chełm/Grabowiec/Horodło/Kryłów non-matching couples. Logged partial_band due to unindexed Kryłów years and omitted PSA parent fields.",
+      "person_ids": [
+        "sarahUnknownElkins",
+        "chReisel",
+        "phillipElkins"
+      ],
+      "source_ids": [
+        "S611"
+      ]
+    },
+    {
+      "id": "COV-393",
+      "run_id": "wave14-leib-manifest",
+      "checked_date": "2026-12-29",
+      "repository": "Stadsarchief Rotterdam (Rotterdam City Archives) via OpenArch API (Archive 318-04, HAL Passage A, Book 880, Folio 5)",
+      "series": "Holland-America Line Westbound Passenger Passage-Fee Registers (Register van passagegelden, Rotterdam-New York, Dec. 2, 1911 S.S. Noordam)",
+      "locality": "Rotterdam, Netherlands; Myslowitz (Mysłowice), Upper Silesia; New York, USA",
+      "years": "1911",
+      "names_checked": [
+        "Leib Fischmann",
+        "Selig Powerstein",
+        "Meyer Pausner",
+        "Riwe Braun",
+        "Berl Reiff",
+        "Jetti Manger",
+        "Israel Katz"
+      ],
+      "scope": "EXHAUSTED WITH DIRECT ORIGINAL SCAN HIT (full_read): OpenArch API search ('Fischmann Leib') returned exact departure record srt:C5C14779-9F35-4476-9226-CA8BA82214DB (Dec. 2, 1911, S.S. Noordam, Rotterdam -> NY) with direct downloadable original scan of Book 880 Folio 5 (3937x1752). Visual 1:1 inspection proved Leib Fischmann (Entry C 2439, Agenten-Contract 71552, Berth 241a, Handgeld C 23185 fl. 115.05 + A 4476 fl. 6.25 = fl. 121.30, M 220 Second-Cabin fare) booked consecutively through M. Weichmann (Myslowitz) and shared Cabin 241 with Sataniv native Selig Powerstein (Entry C 2438, Agent 71551, Berth 241b, C 23184 / A 4477).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "source_ids": [
+        "S612",
+        "S594"
+      ]
+    },
+    {
+      "id": "COV-394",
+      "run_id": "wave14-leib-manifest",
+      "checked_date": "2026-12-29",
+      "repository": "U.S. National Archives (NARA T715 Roll 1784, passengercrewlis1784unit) via Internet Archive",
+      "series": "Passenger and Crew Lists of Vessels Arriving at New York, NY, 1897-1957 — S.S. Noordam (Sailed Rotterdam Dec. 2, 1911; Arrived NY Dec. 12-13, 1911), Second-Cabin Lists A-D (n0390-n0404) & Affidavits (n0401, n0449-n0450)",
+      "locality": "New York (Ellis Island), USA; Rotterdam, Netherlands; Sataniv (Satonow), Podolia & Ozhigovtsy (Oschehowsky/Oschewsky), Volhynia, Ukraine",
+      "years": "1911",
+      "names_checked": [
+        "Leib Fischmann",
+        "Moische Fischman",
+        "M. Grossmann",
+        "Selig Powerstein",
+        "Modje Powerstein",
+        "Moses Krug"
+      ],
+      "scope": "EXHAUSTED WITH DECISIVE PRIMARY HIT & BROTHERHOOD REFUTATION (full_read of both native-resolution manifest pages n0399 & n0400 plus visual checks of adjacent Lists A/B/D and Master/Surgeon Affidavits): Located S.S. Noordam Second-Cabin List C (Sheet 5/10, n0399 & n0400) Line 27 'Fischmann, Leib' (age 28, married, merchant/Clerk, Last Res. 'Satonow' [Sataniv], Birthplace 'Oschewsky' [Ozhigovtsy], Col. 11 'Father Moische Fischman Oschehowsky Russia', Col. 18 'Cousin Mr M Grossmann 170 Rivington str New York'). Proves Louis Fishman (HYP-101) was son of Moische Fischman (NOT Samuel Fishman Sr.), conclusively refuting biological brotherhood with harryFishman1895 while identifying same-sheet Sataniv companions Selig Powerstein (Line 26) and Moses Krug (Line 21). No other Fishman/Fischmann appeared on Second-Cabin Lists A-D.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "source_ids": [
+        "S613",
+        "S612",
+        "S594",
+        "S229"
+      ]
+    },
+    {
+      "id": "COV-395",
+      "run_id": "wave14-leib-manifest",
+      "checked_date": "2026-12-29",
+      "repository": "U.S. National Archives 1950 Census Open API & IIIF (1950census.archives.gov)",
+      "series": "1950 U.S. Federal Census Population Schedules — Kings (Brooklyn), New York (Manhattan), Bronx, & Queens Counties",
+      "locality": "Brooklyn (Kings County), Manhattan (New York County), Bronx, & Queens, New York, USA",
+      "years": "1950",
+      "names_checked": [
+        "Hyman Fishman",
+        "Hyman Fischman",
+        "Hyman Fisman",
+        "Louis Fishman",
+        "Ida Fishman",
+        "Samuel Fishman"
+      ],
+      "scope": "PARTIAL BAND / OCR TRIAGE + 5 VISUAL IIIF SHEET READS (partial_band / sheet_triage): Paginated all indexed Fishman sheets across Kings (480), Manhattan (212), Bronx (282), and Queens (83) plus Kings Fischman (391) & Fisman (418). Visually verified 5 IIIF sheets: surfaced prime unlinked Brooklyn candidate Hyman & Jenny Fishman (Kings ED 24-3593 Sh. 7, 864 Saratoga Ave. Apt. GF, age 57 Russia, naturalized, dress operators — archived full_read), noted secondary younger Bronx candidate Hyman & Fannie Fishman (Bronx ED 3-454 Sh. 1, 592 Oak Terrace, age 52 Poland, dress operator), and disambiguated 3 unrelated Louis/Samuel Fishman households (Bronx ED 3-142, Kings ED 24-2663, Bronx ED 3-222). Absence of 703 De Kalb Ave. or HYP-101 Louis & Ida Fishman reflects NARA cursive-OCR limitations (strictly partial_band).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr"
+      ],
+      "source_ids": [
+        "S614",
+        "S615",
+        "S594"
+      ]
+    },
+    {
+      "id": "COV-396",
+      "run_id": "wave14-jg-arolsen",
+      "checked_date": "2026-12-29",
+      "repository": "Arolsen Archives Online Collections (collections.arolsen-archives.org)",
+      "series": "Round 2 Post-Outage ITS-WS.asmx Sweep (29 Queries Across Kopyczyńce/Husiatyn/Buczacz, Kryłów/Hrubieszów, Sataniv/Kuzmin, & Lutowiska/Lesko/Polana — Resolving Wave 12 COV-364) + Archived Auschwitz Deathbook 137349086",
+      "locality": "Germany / Austria / Poland / Ukraine DP Camps, Concentration Camps, & Postwar Tracing Archives",
+      "years": "1939-1960",
+      "names_checked": [
+        "Jakob Glaser",
+        "Jakob Wasserman",
+        "Abraham Glaser",
+        "Moses Wasserman",
+        "Klara Stein",
+        "Keile Stein",
+        "Chaim Stein",
+        "Elka Polonska",
+        "Elka Glaser",
+        "Gitel Glaser",
+        "Sima Goldring",
+        "Doba Altschuler",
+        "Elkis",
+        "Reisel",
+        "Fishman",
+        "Lieber",
+        "Ames"
+      ],
+      "scope": "Resolves Wave 12 COV-364 outage: executed 29/29 HTTP 200 ITS-WS.asmx queries (>= 10.5s spacing, session cookies via credentials:'include', 0 search errors). Archived and visually inspected 2466x3603 original 1942 Auschwitz Deathbook scan DocID 137349086 (full_read: Mozes Ames, b. 1921-08-02 Lutowiska, Lutowiska Nr. 2, parents Salomon Ames & Hanna Landau — STRICTLY Gen+2 capped!). Triaged 131 Jakob Glaser, 146 Jakob Wasserman, 103 Abraham Glaser, 54 Elka Glaser, 19 Gitel Glaser, 5 Elka Polonska, 3 Sima Goldring, 3 Keile Stein, 1 Moses Wasserman 1904, 14 Elkis archives, 4 Reisel Hrubieszow, & 6 Ames Lesko hits. Honestly classified partial_band (not exhaustive negative for town-filtered 0s) because Arolsen's global search omits many CM/1 & Red Line birthplaces, and direct SSR document view of JewishGen-surfaced DocID 100522889 (GLASER Jack, Husiatyn) hit transient HTTP 503.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902",
+        "harryFishman1895",
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "source_ids": [
+        "S616",
+        "S622"
+      ]
+    },
+    {
+      "id": "COV-397",
+      "run_id": "wave14-jg-arolsen",
+      "checked_date": "2026-12-29",
+      "repository": "JewishGen Unified, Poland, Ukraine, Holocaust, Yizkor, & JOWBR Databases (jewishgen.org)",
+      "series": "Round 2 Authenticated Sweep (14 Catalogs, 22 Tables incl. Arolsen Red Line Cards & Lwow Yizkor, & 9 Multi-Field JOWBR Burial Searches Across Kopyczyńce, Husiatyn, Buczacz, Lutowiska, Polana, Kryłów, Sataniv, Ozhigovtsy, & USA)",
+      "locality": "Kopyczyńce, Husiatyn, Buczacz, Lutowiska, Polana, Kryłów, Hrubieszów, Sataniv, Kuzmin, Ozhigovtsy (Poland/Ukraine); New York, New Jersey, & Pennsylvania, USA",
+      "years": "1863-2024",
+      "names_checked": [
+        "Glaser",
+        "Glazer",
+        "Wasserman",
+        "Goldring",
+        "Stein",
+        "Altschuler",
+        "Polonski",
+        "Ames",
+        "Ams",
+        "Eimes",
+        "Lieber",
+        "Fishman",
+        "Reisel"
+      ],
+      "scope": "INDEX_ONLY SWEEP (sheet_triage; authenticated free tier on CDP 9223, >= 11.2s spacing, 0 blocks). Exhausted 100% of Kopyczyńce Arolsen Red Line (153/151), DP USA/SA (7), Pinkas I (4), RG59 (8), Galicia 1891 (16), USC (66); Husiatyn Arolsen Red Line (222/219 — surfacing GLASER Jack b. 28-NOV-1902 Husiatyn T/D 483554 / DocID 100522889 + Altschuler cluster!), DP USA/SA (29), Pinkas I (1), USC (51); exact AMES Galicia 1891 (1/1 = Moses Ames Lutowiska), Lwow Yizkor Necrology (17/17 = 16 Lutowiska!), Lwow Ghetto (3/3), JOWBR NY (31/31) & NJ (2/2), Lutowiska Galicia 1891 (102/102) & Red Line (66/66), Polana Galicia 1891 (4/4); Satanov Red Line (23), USC (15), HIAS (4); Kryłów Lublin Seized Property (1) & HIAS (1); plus 9 multi-field JOWBR burial queries (Jacob Glaser/Wasserman 1901/1902/Avraham, Klara/Chaim Stein, Goldring+Moshe, Louis/Hyman Fishman) & Ozhigovtsy catalog (306 Ukraine Revision Lists G2 queued for follow-up). Strictly honors Lieber Gen+2 cap.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902",
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "israelLieber1878",
+        "annaLieber1883",
+        "nathanLieber1915"
+      ],
+      "source_ids": [
+        "S623",
+        "S624",
+        "S625"
+      ]
+    },
+    {
+      "id": "COV-398",
+      "run_id": "wave14-jg-arolsen",
+      "checked_date": "2026-12-29",
+      "repository": "Yad Vashem Central Database of Shoah Victims' Names (collections.yadvashem.org/en/names)",
+      "series": "Round 2 Net-New Wave 13/14 Anchor Sweep (Victims, Submitters, & Other — 19 Queries incl. Positive Control + 5 Archived 1955-1957 Original Pages of Testimony)",
+      "locality": "Lutowiska, Lesko, Sanok, & Polana (Subcarpathian, Poland); Buczacz, Kopyczyńce, & Husiatyn (Ternopil, Ukraine); Odessa & Ozhigovtsy (Ukraine); Kryłów (Lublin, Poland)",
+      "years": "1870-2010",
+      "names_checked": [
+        "Ames",
+        "Goldring",
+        "Polonski",
+        "Altschuler",
+        "Chaim Stein",
+        "Perla Stein",
+        "Pick",
+        "Rajs",
+        "Chaim",
+        "Fishman"
+      ],
+      "scope": "Positive control passed 100% (Glaser+Kopyczynce = 32V/5S/5O = exact Wave 12 S575 match); 19/19 HTTP 200 queries (>= 10.2s spacing, 0 blocks). Exhausted town-filtered Victim+Submitter+Other searches for Ames in Lutowiska (22V), Lesko (22V), Sanok (2V/2O), Polana (0); Goldring in Kopyczynce (2V), Husiatyn (0), Buczacz (0); Polonski Gershon Odessa (0) & Mechel (15V/4S/2O); Altschuler Doba (0) & Lea (1V) Kopyczynce; Chaim/Perla Stein & Pick Buczacz (uncovering Chaim Stein's 5 June 28, 1957 Pages of Testimony + survivor item 15856088!); Rajs Krylow (2V/4S) & Chaim Krylow (14V/12S/33O, p1 25/33 Other triaged); Fishman Ozhigovtsy (0). Archived & visually read 5 pre-1958 living-PII-free original Pages of Testimony (full_read: 1017831, 1007756, 1894202, 1271045, 1271047). Strictly honors Lieber Gen+2 cap.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902",
+        "harryFishman1895",
+        "sarahUnknownElkins",
+        "chReisel",
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "source_ids": [
+        "S617",
+        "S618",
+        "S619",
+        "S620",
+        "S621",
+        "S626"
+      ]
+    },
+    {
+      "id": "COV-399",
+      "run_id": "wave14-jg-arolsen",
+      "checked_date": "2026-12-29",
+      "repository": "Gesher Galicia All Galicia Database (app.geshergalicia.org/agd)",
+      "series": "Post-Cooldown Round 2 Direct API Sweep: Lutowiska Exact AMES (45/75 Rows, pp. 1-3, STRICTLY Gen+2 Capped), Lesko Exact AMES (0/0), & Kopyczyńce ALTSCHÜLER (15/22 Rows, p. 1)",
+      "locality": "Lutowiska & Lesko (Subcarpathian Voivodeship, Poland); Kopyczyńce (Ternopil Oblast, Ukraine)",
+      "years": "1850-1942",
+      "names_checked": [
+        "Ames",
+        "Altschuler"
+      ],
+      "scope": "INDEX_ONLY PARTIAL BAND (sheet_triage; after >30-min cooldown, called /api/agd/search directly at >= 38s spacing). Extracted 45/75 exact Lutowiska AMES rows (pp. 1-3 of Przemyśl 154/70/188 & 154/70/360 — incl. 1879-1885 Vol. III births #716:43-56 & 1924 Samuel Juda STARK recte AMES #716:5882; strictly Gen+2 capped!), 0/0 exact Lesko AMES rows, and 15/22 Kopyczyńce ALTSCHÜLER births (p. 1, 1895-1919, Przemyśl 154/70/26). Cleanly halted on HTTP 429 at altschuler_kopyczynce pg=2.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "israelLieber1878",
+        "annaLieber1883",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S627"
+      ]
+    },
+    {
+      "id": "COV-400",
+      "run_id": "wave14-jg-arolsen",
+      "checked_date": "2026-12-29",
+      "repository": "Gesher Galicia All Galicia Database (app.geshergalicia.org/agd) & Arolsen Archives SSR Document Viewer (collections.arolsen-archives.org/en/document/)",
+      "series": "Deferred Round 2 Queries Halted by HTTP 429 / Transient HTTP 503 (AGD: Lutowiska AMES pp. 4-5, Kopyczyńce Altschuler p. 2 & Polonski/Stein, Husiatyn Glaser, Buczacz Stein/Pick, Sanok Ames, All-Galicia Goldring/Abraham Glaser/Beila Wasserman; Arolsen: Direct View of DocID 100522889 GLASER Jack)",
+      "locality": "Lutowiska, Sanok, Kopyczyńce, Husiatyn, Buczacz, & Tarnopol (Galicia); Bad Arolsen Online Document Viewer",
+      "years": "1850-1960",
+      "names_checked": [
+        "Ames",
+        "Altschuler",
+        "Polonski",
+        "Stein",
+        "Pick",
+        "Glaser",
+        "Goldring",
+        "Wasserman"
+      ],
+      "scope": "NOT COMPLETED (access_blocked / refusal_kind: too-many & error — NEVER logged as negative evidence!). Gesher Galicia AGD returned HTTP 429 ('Too Many Requests') on altschuler_kopyczynce pg=2 after 6 API calls in the sliding window; stopped immediately with zero retries/bypasses. Separately, Arolsen Archives' SSR frontend returned transient HTTP 503 ('The service is unavailable.') when opening DocID 100522889 (GLASER Jack, b. 28-NOV-1902 Husiatyn, T/D 483554); stopped immediately. Both deferred cleanly to Wave 15 / Tier-3 leads.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902",
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "source_ids": []
     }
   ]
 }

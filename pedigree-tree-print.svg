@@ -18,7 +18,7 @@
 <text class="hdr-title" x="44" y="52">The McIlwain–Fishman Ledger — Direct Pedigree</text>
 <text class="hdr-sub" x="44" y="73">McIlwain, McGlamery, Fishman &amp; Elkins Family Archive — Redacted Shareable Edition (Living Individuals Scrubbed)</text>
 <text class="hdr-meta" x="5140" y="50" text-anchor="end">Gen 0–17 · 152 unique ancestors · 152 nodes · 4 shared (merged)</text>
-<text class="hdr-meta" x="5140" y="68" text-anchor="end">Built 2026-12-28 · Redacted Shareable</text>
+<text class="hdr-meta" x="5140" y="68" text-anchor="end">Built 2026-12-29 · Redacted Shareable</text>
 <line x1="44" y1="86" x2="5140" y2="86" stroke="#c9c3b6" stroke-width="1"/>
 <text class="gen-hdr" x="161.0" y="109" text-anchor="middle">GEN 0</text>
 <text class="gen-sub" x="161.0" y="122" text-anchor="middle">Self</text>
@@ -66,8 +66,8 @@
 <text class="gen-hdr" x="5023.0" y="109" text-anchor="middle">GEN 17</text>
 <text class="gen-sub" x="5023.0" y="122" text-anchor="middle">15x Gt-GP</text>
 <g id="connectors">
-<path data-child="living_01" data-parent="living_30" d="M 278.0 1330.2 H 304.0 V 1295.2 H 330.0" fill="none" stroke="#4d789e" stroke-width="1.9" stroke-opacity="0.92"/>
-<path data-child="living_30" data-parent="robertAlexanderMcilwain" d="M 564.0 1295.2 H 590.0 V 1225.2 H 616.0" fill="none" stroke="#3875a9" stroke-width="1.9" stroke-opacity="0.92"/>
+<path data-child="living_01" data-parent="living_33" d="M 278.0 1330.2 H 304.0 V 1295.2 H 330.0" fill="none" stroke="#4d789e" stroke-width="1.9" stroke-opacity="0.92"/>
+<path data-child="living_33" data-parent="robertAlexanderMcilwain" d="M 564.0 1295.2 H 590.0 V 1225.2 H 616.0" fill="none" stroke="#3875a9" stroke-width="1.9" stroke-opacity="0.92"/>
 <path data-child="robertAlexanderMcilwain" data-parent="charlesDavidMcilwain1886" d="M 850.0 1225.2 H 876.0 V 1085.2 H 902.0" fill="none" stroke="#3875a9" stroke-width="1.9" stroke-opacity="0.92"/>
 <path data-child="charlesDavidMcilwain1886" data-parent="jeffersonMarlboroMcilwain1853" d="M 1136.0 1085.2 H 1162.0 V 823.9 H 1188.0" fill="none" stroke="#3875a9" stroke-width="1.9" stroke-opacity="0.92"/>
 <path data-child="jeffersonMarlboroMcilwain1853" data-parent="williamMauriceMcilwain1818" d="M 1422.0 823.9 H 1448.0 V 648.9 H 1474.0" fill="none" stroke="#3875a9" stroke-width="1.9" stroke-opacity="0.92"/>
@@ -132,7 +132,7 @@
 <path data-child="simonStacy1711" data-parent="josephStacy1690" d="M 2852.0 1038.8 H 2878.0 V 1038.8 H 2904.0" fill="none" stroke="#3875a9" stroke-width="1.4" stroke-opacity="0.78" stroke-dasharray="5,4"/>
 <path data-child="josephStacy1690" data-parent="simonStacy1665" d="M 3138.0 1038.8 H 3164.0 V 1010.8 H 3190.0" fill="none" stroke="#3875a9" stroke-width="1.4" stroke-opacity="0.78" stroke-dasharray="5,4"/>
 <path data-child="sarahStacy1804" data-parent="keziahBraswell1776" d="M 1994.0 1075.9 H 2020.0 V 1171.0 H 2046.0" fill="none" stroke="#3875a9" stroke-width="1.9" stroke-opacity="0.92"/>
-<path data-child="living_30" data-parent="loisEleanorMcglamery" d="M 564.0 1295.2 H 590.0 V 1295.2 H 616.0" fill="none" stroke="#24908b" stroke-width="1.9" stroke-opacity="0.92"/>
+<path data-child="living_33" data-parent="loisEleanorMcglamery" d="M 564.0 1295.2 H 590.0 V 1295.2 H 616.0" fill="none" stroke="#24908b" stroke-width="1.9" stroke-opacity="0.92"/>
 <path data-child="loisEleanorMcglamery" data-parent="walterGafordMcglamery1899" d="M 850.0 1295.2 H 876.0 V 1225.2 H 902.0" fill="none" stroke="#24908b" stroke-width="1.9" stroke-opacity="0.92"/>
 <path data-child="walterGafordMcglamery1899" data-parent="thomasAsburyMcglamery1857" d="M 1136.0 1225.2 H 1162.0 V 1103.9 H 1188.0" fill="none" stroke="#24908b" stroke-width="1.9" stroke-opacity="0.92"/>
 <path data-child="thomasAsburyMcglamery1857" data-parent="milesAsburyMcglamery1836" d="M 1422.0 1103.9 H 1448.0 V 1138.9 H 1474.0" fill="none" stroke="#24908b" stroke-width="1.9" stroke-opacity="0.92"/>
@@ -237,7 +237,7 @@
 <text class="node-dates" x="342.0" y="1374.2">b. 1948</text>
 <text class="node-badge" x="556.0" y="1385.2" text-anchor="end" fill="#525a66">LIVING</text>
 </g>
-<g id="ped-living_30" data-pid="living_30">
+<g id="ped-living_33" data-pid="living_33">
 <title>David McIlwain (b. 1948) — Gen 1 — Unrated</title>
 <rect x="330.0" y="1267.2" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
 <rect x="330.0" y="1268.2" width="5" height="54" rx="2" fill="#4d789e" opacity="1"/>
@@ -528,11 +528,11 @@
 <text class="node-badge" x="1700.0" y="1508.9" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-louizaCarolineStephens1850" data-pid="louizaCarolineStephens1850">
-<title>Louiza Caroline Stephens (abt 1849–1932-11-02) — Gen 5 — Documented</title>
+<title>Louiza Caroline Stephens (1842-12-04–1932-11-02) — Gen 5 — Documented</title>
 <rect x="1474.0" y="1040.9" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
 <rect x="1474.0" y="1041.9" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="1486.0" y="1061.9">Louiza Caroline Stephens</text>
-<text class="node-dates" x="1486.0" y="1077.9">c. 1849–1932</text>
+<text class="node-dates" x="1486.0" y="1077.9">1842–1932</text>
 <text class="node-badge" x="1700.0" y="1088.9" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-maconSobieskieCox1837" data-pid="maconSobieskieCox1837">
@@ -592,12 +592,12 @@
 <text class="node-badge" x="1986.0" y="1305.9" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
 </g>
 <g id="ped-charlesMcilwain1782" data-pid="charlesMcilwain1782">
-<title>Charles McIlwain (1782–1854) — Gen 6 — Likely</title>
+<title>Charles McIlwain (abt 1782–1854) — Gen 6 — Strongly Supported</title>
 <rect x="1760.0" y="638.4" width="234" height="56" rx="6" fill="#ffffff" stroke="#9a630b" stroke-width="2.1"/>
 <rect x="1760.0" y="639.4" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="1772.0" y="659.4">Charles McIlwain</text>
-<text class="node-dates" x="1772.0" y="675.4">1782–1854</text>
-<text class="node-badge" x="1986.0" y="686.4" text-anchor="end" fill="#9b650c">LIKELY</text>
+<text class="node-dates" x="1772.0" y="675.4">c. 1782–1854</text>
+<text class="node-badge" x="1986.0" y="686.4" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
 <rect x="1932.0" y="642.4" width="54" height="13" rx="3" fill="#fdf2d8" stroke="#9a630b" stroke-width="0.9"/>
 <text class="node-badge" x="1959.0" y="651.7" text-anchor="middle" fill="#9a630b">2× PATHS</text>
 </g>
@@ -634,12 +634,12 @@
 <text class="node-badge" x="1986.0" y="616.4" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
 </g>
 <g id="ped-margaretArdrey1785" data-pid="margaretArdrey1785">
-<title>Margaret Ardrey (b. abt 1785) — Gen 6 — Candidate</title>
-<rect x="1760.0" y="708.4" width="234" height="56" rx="6" fill="#f5f2ea" stroke="#9a630b" stroke-width="2.1" stroke-dasharray="4,3"/>
-<rect x="1760.0" y="709.4" width="5" height="54" rx="2" fill="#3875a9" opacity="0.68"/>
+<title>Margaret Ardrey (b. abt 1788) — Gen 6 — Strongly Supported</title>
+<rect x="1760.0" y="708.4" width="234" height="56" rx="6" fill="#ffffff" stroke="#9a630b" stroke-width="2.1"/>
+<rect x="1760.0" y="709.4" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="1772.0" y="729.4">Margaret Ardrey</text>
-<text class="node-dates" x="1772.0" y="745.4">b. c. 1785</text>
-<text class="node-badge" x="1986.0" y="756.4" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
+<text class="node-dates" x="1772.0" y="745.4">b. c. 1788</text>
+<text class="node-badge" x="1986.0" y="756.4" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
 <rect x="1932.0" y="712.4" width="54" height="13" rx="3" fill="#fdf2d8" stroke="#9a630b" stroke-width="0.9"/>
 <text class="node-badge" x="1959.0" y="721.7" text-anchor="middle" fill="#9a630b">2× PATHS</text>
 </g>

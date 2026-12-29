@@ -1441,20 +1441,23 @@ def _extract_result_count(dom_text: str, payloads: list[Any]) -> int | None:
         if isinstance(payload, dict):
             for key in ("totalCount", "totalHits", "total", "searchHits", "resultCount"):
                 val = payload.get(key)
-                if isinstance(val, int) and val >= 0:
+                if isinstance(val, int) and not isinstance(val, bool) and val >= 0:
                     return val
             results = payload.get("results")
+            if isinstance(results, int) and not isinstance(results, bool) and results >= 0:
+                return results
             if isinstance(results, dict):
                 for key in ("totalCount", "total", "count"):
                     val = results.get(key)
-                    if isinstance(val, int) and val >= 0:
+                    if isinstance(val, int) and not isinstance(val, bool) and val >= 0:
                         return val
-    m = re.search(r"([\d,]+)\s+results?\b", dom_text, re.IGNORECASE)
-    if m:
-        try:
-            return int(m.group(1).replace(",", ""))
-        except ValueError:
-            return None
+    for pattern in (r"\bresults?\s*\(\s*([\d,]+)\s*\)", r"([\d,]+)\s+results?\b"):
+        m = re.search(pattern, dom_text, re.IGNORECASE)
+        if m:
+            try:
+                return int(m.group(1).replace(",", ""))
+            except ValueError:
+                return None
     return None
 
 
@@ -1799,6 +1802,22 @@ def _save_meta(out_dir: Path, meta: dict[str, Any]) -> None:
     atomic_write_json(out_dir / "meta.json", meta)
 
 
+def _is_facet_only_search_url(url: str) -> bool:
+    """Return True when a search API URL explicitly requests zero result rows (count=0 facet call)."""
+    try:
+        parsed = urllib.parse.urlparse(url)
+    except ValueError:
+        return False
+    qs = urllib.parse.parse_qs(parsed.query, keep_blank_values=True)
+    counts = [v for k, vals in qs.items() if k.lower() == "count" for v in vals]
+    if not counts:
+        return False
+    try:
+        return all(int(c.strip()) == 0 for c in counts)
+    except ValueError:
+        return False
+
+
 def execute_lane1_search(
     cdp: CDPClient,
     item: dict[str, Any],
@@ -1818,7 +1837,9 @@ def execute_lane1_search(
 
     def _is_primary(u: str) -> bool:
         low = u.lower()
-        return "/service/search/hr/v2/personas" in low or "/service/search/fulltext/search" in low
+        if "/service/search/hr/v2/personas" not in low and "/service/search/fulltext/search" not in low:
+            return False
+        return not _is_facet_only_search_url(u)
 
     recorder = _navigate_and_settle(cdp, item["url"], is_target_api=_is_primary, max_wait=max_wait)
     dom = _safe_eval_dom(cdp, recorder, item["url"])
@@ -1829,7 +1850,9 @@ def execute_lane1_search(
     saved_files: list[dict[str, Any]] = []
     parsed_payloads: list[Any] = []
     personas_idx = 0
+    facets_idx = 0
     fulltext_idx = 0
+    fulltext_facets_idx = 0
     companion_idx = 0
 
     for req_id, info in recorder.responses.items():
@@ -1846,9 +1869,16 @@ def execute_lane1_search(
         body = _read_cdp_body(cdp, req_id)
         if not body:
             continue
-        if is_personas:
+        is_facet_only = (is_personas or is_fulltext) and _is_facet_only_search_url(info["url"])
+        if is_personas and is_facet_only:
+            facets_idx += 1
+            fname = "facets.json" if facets_idx == 1 else f"facets-{facets_idx:02d}.json"
+        elif is_personas:
             personas_idx += 1
             fname = "personas.json" if personas_idx == 1 else f"personas-{personas_idx:02d}.json"
+        elif is_fulltext and is_facet_only:
+            fulltext_facets_idx += 1
+            fname = "fulltext-facets.json" if fulltext_facets_idx == 1 else f"fulltext-facets-{fulltext_facets_idx:02d}.json"
         elif is_fulltext:
             fulltext_idx += 1
             fname = "fulltext.json" if fulltext_idx == 1 else f"fulltext-{fulltext_idx:02d}.json"
@@ -1856,7 +1886,7 @@ def execute_lane1_search(
             companion_idx += 1
             fname = f"companion-{companion_idx:02d}.json"
         saved_files.append(_record_saved_file(out_dir, fname, body))
-        if is_personas or is_fulltext:
+        if (is_personas or is_fulltext) and not is_facet_only:
             try:
                 parsed_payloads.append(json.loads(body.decode("utf-8")))
             except (UnicodeDecodeError, json.JSONDecodeError):

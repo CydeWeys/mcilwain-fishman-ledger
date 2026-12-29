@@ -2475,6 +2475,955 @@
         "S465",
         "S450"
       ]
+    },
+    {
+      "id": "DIS-149",
+      "run_id": "wave8-fs-receipts-batch6",
+      "checked_date": "2026-12-28",
+      "namesake_name": "New York Phonetic Mirocznik Namesakes (FS-L1-177 #6-#20): Joseph Misrochnik (b. 1898 Russia x Anna, 1940 Bronx 1:1:KQ2R-PZY), Josef Miraftchik (b. 1889 x Rose Rosenberg, 1915 NYC 1:1:Q2CK-R7QR), Jacob Meranchik (1892-1939 Brooklyn), & 9 Meronchyk/Mirshnick/Mironick/Mirojnick/Mironchik/Morafchik/Mironchak Households",
+      "locality": "New York City (Manhattan, Brooklyn, Bronx, Queens), New York, USA",
+      "years": "1888-1950",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "FamilySearch NY extract FS-L1-177 (index_only, #6-#20) documents 15 phonetic/unrelated records: (1) #19 Joseph Misrochnik (b. 1898 Russia, wife Anna b. 1898 Russia, 1940 Bronx AD 6 ED 3-843, 1:1:KQ2R-PZY / 3:1:3QS7-L9MY-NL); (2) #14 Josef Miraftchik (b. 1889, parents Isaac & Rachel Miraftchik, m. 27 Jun 1915 NYC to Rose Rosenberg b. 1892, parents Isaac & Sonie Kruhitsky, 1:1:Q2CK-R7QR / 3:1:3QSQ-G9ZD-76XX); (3) #6/#7 Jacob Meranchik (b. 1892 Russia, d. 9 Apr 1939 Brooklyn, fruit dealer, parents Isaac Meranchik & Fannie Weiss, wife Eva, Montefiore Cemetery, 1:1:2WTV-9L5, 1:1:QK1G-GDGJ); (4) #13/#17/#18 John Mironchik (b. 1893 Russia, imm. 1914, wife Natasha, Manhattan 1925/1930, X4K7-WJ6, KSH3-5QM) & brother Jack Mironchik (b. 1888 Russia, KSH3-53G); (5) #8/#11 John Meronchyk (b. 1925 NY, mother Olga b. 1891/93 Austria, Manhattan 1940/1950, KQGC-SNK, 6XTP-8RZD); (6) #9 Jack Mirshnick (b. 1930 NY, mother Ida, Brooklyn 1940, KQ9T-8Y1); (7) #10 Julia Mironick (b. 1926 NY, parents William & Anna, Manhattan 1940, K7M4-DYP); (8) #12 Jack Mirojnick (b. 1929 NY, wife Nancy b. 1931 NY, Brooklyn 1950, 6XT2-7GHS; young children omitted for living-privacy hygiene); (9) #15/#16 John (b. 1896 US) & Jane (b. 1908 US) Morafchik (Queens 1925, KSCP-4QS, KSCP-4QW); and (10) #20 Jack Mironchak (b. 1891 Russia, wife Stella, Brooklyn 1940, KQT9-27F).",
+      "reason_excluded": "Cleanly isolates FS-L1-177 #1/#2/#5 (Joseph Mirocznik, b. 26 Jan 1881 Podolsk, Russia, naturalized 1918 NY, wife Sadie Wasserman b. 15 Mar 1883) from phonetic New York namesakes. In particular, Joseph Misrochnik (#19) is 17 years younger (b. 1898) with wife Anna, Josef Miraftchik (#14) is 8 years younger (b. 1889) marrying Rose Rosenberg in 1915, and all remaining Meranchik/Mironchik/Meronchyk/Mirojnick entries conflict on surname, birth cohort, and spouse.",
+      "source_ids": [
+        "S469",
+        "S459"
+      ]
+    },
+    {
+      "id": "DIS-150",
+      "run_id": "wave8-fs-receipts-batch6",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Non-Sataniv Gersh/Gershon Milman & Mellman Namesakes (FS-L1-179 #2-#20): Odessa Gersh Milman x Sonya Sandik (1:1:6K97-ZC5P), Baltimore Gershen Mellman of Kamenetz (b. 5 Apr 1870 x Sarah, imm. 1903 — M63B-NTP & 6YLH-ZKJH), & Mogilev Teen Gershon Milman (b. 1910-1912)",
+      "locality": "Odessa (Ukraine); Baltimore, Maryland; Mogilev (Belarus); New York; Missouri; Kansas; & North Carolina, USA",
+      "years": "1870-2009",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "proven_identity": "FamilySearch extract FS-L1-179 (index_only, #2-#20) documents: (1) #2 Odessa Gersh Milman & wife Sonya Sandik (parents of Khasya Milman/Fishilevich, b. 6 May 1918 Odessa, Soviet Union, d. Oct 1989, NUMIDENT 1:1:6K97-ZC5P / 6K97-ZC5R / 6K97-ZC5T); (2) #7-#10 & #15 Gershen/Gershon/Gershan Mellman (b. 5 Apr 1870 Kamenetz, Russia, imm. 1903, wife Sarah b. 1872 Lemberg, Austria, 1920 Baltimore Ward 10 census M63B-NTP with MD-born children David 1907, Eli 1908, Sophie 1912, naturalized MD Dec 1921 / Apr 1924: 6YLH-ZKJH, 6Y2V-SPWM, 6YY4-8KBS, 6YLH-ZKJZ); (3) #3-#5 teen Gershon Milman (b. 1910-1912 Mogilev, 1926-1928 Canada-US border crossings XGL9-RNY, Q23H-T7YL, QK3R-KW64); and (4) unrelated US Mailman/Mehlman/Millman/Moehlmann men (#6 NC Gersh Moehlmann, #11/#13/#17/#19 KS Gershom Mailman 1926-2009, #12/#16/#20 MD Gerson B Mehlman 1950-1999, #14 MO Gerson B Millman b. 1898, #18 Brooklyn Gershon Mailman b. 1928).",
+      "reason_excluded": "Prevents conflating HYP-135 Sataniv Gersh Milman (married to Edith/Etya Fishman, in Sataniv June 1913 per 1:1:6K4W-CSVB & 1:1:6FY4-DMX3) with Odessa Gersh Milman (different wife Sonya Sandik, different city Odessa), Baltimore Gershen Mellman (despite Podolian Kamenetz origin, immigrated in 1903 and lived continuously in Baltimore 1907-1924 with wife Sarah), or Mogilev teen Gershon Milman (born 1910-1912, biologically unable to father Udya Milman b. 11 Jun 1913).",
+      "source_ids": [
+        "S471",
+        "S472",
+        "S458"
+      ]
+    },
+    {
+      "id": "DIS-151",
+      "run_id": "wave8-fs-receipts-batch6",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Non-Sataniv Udia, Etla, & Ester Milman Namesakes (FS-L1-180 #6-#20 & FS-L1-181 #1-#20): Anna/Enia Udia Millman of Werba, Poland (b. 1901, 1931 MA nat. 1:1:65QR-5VRN), Etla Milman of Ostrog (b. 1883, 1920 Ellis Island 1:1:J6H4-ZWL), & Ester Milman of Kamienice (b. 1909, 1922 Ellis Island 1:1:JNL3-ZJZ)",
+      "locality": "Massachusetts; Ellis Island, New York; Delaware; Connecticut; Florida; England; & Germany",
+      "years": "1688-2009",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "proven_identity": "FamilySearch extracts FS-L1-180 (#6-#20) & FS-L1-181 (#1-#20) (index_only) document: (1) FS-L1-180 #6 Anna or Enia Udia Millman/Milman (b. 20 Dec 1901 Werba, Poland, naturalized 24 Feb 1931 MA, 1:1:65QR-5VRN / 3:1:3Q9M-CSMJ-CQ5M-K); (2) FS-L1-181 #8 Etla Milman (b. 1883, Married, Ostrog, Poland, arr. 11 Sep 1920 Kroonland, contacts Jankiel Girsztein & Zeidel Milman, 1:1:J6H4-ZWL); (3) FS-L1-181 #15 Ester Milman (b. 1909, age 13, Kamienice, Russia, arr. 28 May 1922 Zeeland, contacts Krajtman Symche & Morris Millman, 1:1:JNL3-ZJZ); (4) remaining FS-L1-180 #7-#20 unrelated entries (1942 FL Toby U Milman [exact DOB/address omitted], Devon/Herefordshire England 1688-1927, 1866 New Haven CT, Sussex Co. DE Frank & Louisa Milman 1902-1913, and 1905 Dachau FAG 1:1:QVG9-HXSW); and (5) remaining FS-L1-181 #1-#7, #9-#14, #16-#20 unrelated arrivals (Bucharest Ester/Estera/Elia/Elie Milmans, Czudnow Esther b. 1913, Stolin Elie, 1906 Paris Elka, 1910 Kischinew Elke, Chicago Ralph Edward, and 7 Anglo/US Emily/Violet Milmans).",
+      "reason_excluded": "Werba-born Anna/Enia Udia Millman (#6) differs from Sataniv Udya Milman (6K4W-CSVB / 6FY4-DMX3 / VGT6-3X3) by 12 years of birth (1901 vs. 11 Jun 1913), birthplace (Werba, Volhynia vs. Sataniv, Podolia), and 1931 MA naturalization (vs. July 17, 1979 immigration & 1990 San Francisco death); Ostrog-born Etla Milman (J6H4-ZWL) has Volhynian residence and contact Zeidel Milman (not Gersh), while Kamienice Ester Milman (b. 1909) was only 4 years old in 1913.",
+      "source_ids": [
+        "S472",
+        "S473",
+        "S458"
+      ]
+    },
+    {
+      "id": "DIS-152",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Louis Marotznik (b. Oct. 1, 1885, Kovna, Russia; arr. Dec. 13, 1906 NY; 2742 Pitkin Ave., Brooklyn; RG 566 A-File NAID 608614977 / A3321210 & WWII 4th Reg. Draft Card NAID 500748255 #0848-#0849)",
+      "locality": "Brooklyn (Kings County), New York, USA & Kaunas (Kovna), Lithuania",
+      "years": "1885-1942",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Primary original WWII Fourth Registration Draft Card (NARA RG 147, NAID 500748255 #0848-#0849, Serial U 2407, Apr. 27, 1942, full_read) paired with NARA RG 566 A-File index (NAID 608614977, A3321210, index_only) identifies Louis Marotznik (age 57, DOB Oct. 1, 1885, entry Dec. 13, 1906 NY, residing & employed with Meyer Marotznik at 2742 Pitkin Ave., Brooklyn) as born in Kovna, Russia (Kaunas, Lithuania).",
+      "reason_excluded": "Despite sharing the rare spelling 'Marotznik' signed on Joseph Mirocznik's 1918 NY Petition #75853 (S476/S477), Kovna (Lithuania) lies >650 km north of Podolia Governorate / Husiatyn where Joseph Mirocznik (b. Jan. 26, 1881, Podolsk, Russia) and Sadie Wasserman (b. Mar. 15, 1883, Podolsk, Russia) originated. Saves unnecessary NARA Kansas City A-File ordering expense.",
+      "source_ids": [
+        "S492",
+        "S493",
+        "S483"
+      ]
+    },
+    {
+      "id": "DIS-153",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Sadie Morochnick / Marochnick (b. ~1894, Austria; 1731 Sterling Place, Brooklyn; 1950 Census Kings ED 24-3475 Sheet 22 & GGG EDNY 1953 Petition #504148) & Berta Mirocznik (b. 1903 Poland, arr. 1950, RG 566 NAID 495527016)",
+      "locality": "Brooklyn (Kings County), New York, USA; Austria; & Poland",
+      "years": "1894-1956",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Original April 8, 1950 U.S. Census (Kings ED 24-3475, Sheet 22, Lines 1-3, full_read) documents Sadie Morochnick (age 56 -> b. ~1894, birthplace Austria, Nat No, sons Solomon 26 & Martin 12 at 1731 Sterling Pl., Brooklyn), explaining GGG EDNY 1953 Petition #504148 ('Sadie Marochnick'). NARA RG 566 NAID 495527016 (A7929690, index_only) & RG 21 NAID 73350182/73350180 document post-WWII Polish immigrants Berta Mirocznik (b. Apr. 15, 1903 Poland, arr. Dec. 21, 1950 NY, nat. Apr. 10, 1956) and Aron Mirocznik (b. 1932, nat. 1956).",
+      "reason_excluded": "Austrian-born Sadie Morochnick is ~11 years younger than Sadie (Wasserman) Mirocznik (b. Mar. 15, 1883, Podolsk, Russia, S476), has different children (Solomon b. ~1924 & Martin b. ~1938 vs. Charles 1903, Frieda 1907, William 1911, Mary 1914, Dora 1917), and remained an unnaturalized alien in 1950 (whereas Joseph's July 23, 1918 Certificate #918198 naturalized his wife pre-1922 Cable Act). Berta & Aron Mirocznik arrived in Dec. 1950.",
+      "source_ids": [
+        "S494",
+        "S495",
+        "S483"
+      ]
+    },
+    {
+      "id": "DIS-154",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Louis Lieber (b. ~1906-1909, Poland, Fur Operator) & Adele Meister (b. ~1915, Poland) — GGG Bronx Nov. 14, 1937 Marriage #9616 & 1950 Census Bronx ED 3-1115 Sheet 16 (2000 Daly Ave., Sons Herbert, Fred, & Paul)",
+      "locality": "Bronx, Bronx County, New York, USA & Poland",
+      "years": "1906-1950",
+      "distinct_from_person_ids": [
+        "louisLieber1906",
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "proven_identity": "Original April 7, 1950 U.S. Census (Bronx ED 3-1115, Sheet 16, Lines 21-25 & Sample Line 23, full_read) enumerates Louis Lieber (age 41 [alt. paleographic 44, b. ~1906-1909], born Poland, naturalized, Operator - Fur) and wife Adele (age 35, born Poland, naturalized) at 2000 Daly Ave., Apt 7B, Bronx, with NY-born sons Herbert (11, Sample Line 23 confirming Father: Poland, Mother: Poland), Fred (8), and Paul (5), matching GGG Bronx Nov. 14, 1937 Marriage #9616 ('Louis Lieber x Adele Meister').",
+      "reason_excluded": "Definitively ruled out as a match for louisLieber1906, who was born in New York (~1906, S428) and had sons Jerry and Harvey per David Kersh's Chart 2 (S475), not Polish-born with sons Herbert, Fred, and Paul.",
+      "source_ids": [
+        "S491",
+        "S495"
+      ]
+    },
+    {
+      "id": "DIS-155",
+      "run_id": "wave9-nara-lieber",
+      "checked_date": "2026-12-28",
+      "namesake_name": "NARA RG 566 A-File Namesakes: Phillip Elkins (b. Jan. 1, 1868 Russia, NAID 217754185/146831757 A5813137), Three Anna Lieber A-Files (NAIDs 40146696 b. 1881, 626260783 b. 1887, 7138278 b. 1907), & Six Louis Fishman A-Files (NAIDs 5492782, 5410513, 7163616, 701472321, 608595792, 217961648)",
+      "locality": "National Archives at Kansas City, MO (United States / Russia / Poland / Austria / Hungary)",
+      "years": "1868-1958",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "annaLieber1883",
+        "harryFishman1895"
+      ],
+      "proven_identity": "NARA Catalog v3 RG 566 API sweep (index_only) identifies: (1) Phillip Elkins (duplicate NAIDs 217754185 & 146831757, A5813137, Box 687 KC, DOB 1/1/1868 Russia); (2) Anna Lieber (NAID 40146696 A4003570 b. 5/20/1881 Poland arr. 3/1/1903; NAID 626260783 A2036027 Anna Obligen alias Anna Lieber b. 5/19/1887 Austria arr. 10/1900; NAID 7138278 A1725841 b. 8/18/1907 Poland arr. 10/15/1920); and (3) six Louis Fishman A-Files (b. 1874, 1885 alias Leiser Fishenson, 1896 Hungary, 1901 Poland, 1904 alias Peisach Mostisczer, and 1905 Newark POE).",
+      "reason_excluded": "Phillip Elkins (b. 1868) is 18 years older than phillipElkins (Feivel Elkis, b. 1886 Ustyluh, naturalized April 29, 1925 S258 — 19 years before INS A-Files began in 1944). None of the three Anna Lieber A-Files matches annaLieber1883 (b. abt 1883 Galicia, arr. 1904, naturalized via SDNY Petition #427297 in Feb. 1943 before A-Files began). None of the six Louis Fishman A-Files matches Satanover candidate Louis Fishman (b. May 28, 1883 Ukraine, S340, already naturalized by April 1940 S467).",
+      "source_ids": [
+        "S483"
+      ]
+    },
+    {
+      "id": "DIS-156",
+      "run_id": "wave9-paternal-open",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Five 17th-Century London/Middlesex Namesakes in Jeaffreson Middlesex County Records Vols. 3-4 (George Reade East Smithfield carman 1639; Anthony & Anne Roberts 1631-41; Margaret Roberts St. Andrew Holborn widow 1643; John Allenson Norwood gent. 1635; George Roberts St. Martin-in-the-Fields gent. 1680s)",
+      "locality": "Middlesex / London, England",
+      "years": "1631-1688",
+      "distinct_from_person_ids": [
+        "georgeReade1580",
+        "georgeRoberts1601",
+        "anneReade1618",
+        "thomasAllanson1638"
+      ],
+      "proven_identity": "BHO Jeaffreson Middlesex County Records Vol. 3 & Vol. 4 (full_read, receipt bho_1638_london_and_middx_records_v3_v4.txt): (1) George Reade of East Smithfield, carman (16 Apr 1639, Vol. 3 p. 169); (2) Anthony Roberts, gentleman, & wife Anne Roberts (Process Book 1631-41, Vol. 3 p. 150); (3) Margaret Roberts of St. Andrew's Holborne, widow (Aug. 1643, Vol. 3 pp. 176-177); (4) John Allenson, gentleman, of Norwood, Middx. (28 Dec 1635, Vol. 3 p. 60 — matching armigerous Norwood family in Harleian Vol. 15 p. 13); (5) George Roberts, gentleman, late of St. Martin-in-the-Fields (Vol. 4 p. 148, 1680s recusancy indictment).",
+      "reason_excluded": "Distinct parishes, occupations, spouses, social ranks, or post-1654 chronology incompatible with Gray's Inn Lane victualler George Reade (d. 1645), draper George Roberts (d. 1654) & wife Anne Reade, and Maryland planter Thomas Allanson (b. ~1638).",
+      "source_ids": [
+        "S505"
+      ]
+    },
+    {
+      "id": "DIS-157",
+      "run_id": "wave9-paternal-open",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Two Competing 1850 Marshall County, TN 'William Stephens' Households (William Stephens age 72 SC, Dist. 14 lf0235 Dw. 351; Wm Stephens age 24 TN Cabinet Maker, Dist. 8 lf0130)",
+      "locality": "Marshall County, Tennessee, USA",
+      "years": "1850",
+      "distinct_from_person_ids": [
+        "williamAndersonStephens1802"
+      ],
+      "proven_identity": "Original 1850 Marshall County, TN Census (M432 Roll 890, visually read): (1) District No. 14, Oct. 12, 1850, leaf 235, Dwelling 351: William Stephens (72, S.C.), wife Polly (62, NC), James H. (34), Robert G. (27), Caroline (21); (2) District No. 8, Oct. 16, 1850, leaf 130: Wm Stephens (24, Cabinet Maker, Tenn) & Martha (20, Tenn).",
+      "reason_excluded": "Both have incompatible ages (72 & 24 vs. 48), birthplaces (SC & TN vs. VA), wives (Polly & Martha vs. Elizabeth [Manire]), and household members compared to our William A. Stephens (48, Carpenter, Va) on leaf 213 Dwelling 186.",
+      "source_ids": [
+        "S497"
+      ]
+    },
+    {
+      "id": "DIS-158",
+      "run_id": "wave9-paternal-open",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Samuel J. McElwe (1850 Marshall County, MS p. 374B lf0334 Dw. 1321, age 30 Carpenter b. Tennessee) & Alexander (27) / James M. (25) McIlwaine (1850 York District, SC p. 177A lf0126 Dw. 205)",
+      "locality": "Marshall County, Mississippi & York District, South Carolina, USA",
+      "years": "1850",
+      "distinct_from_person_ids": [
+        "davidMcilwain1820",
+        "williamMauriceMcilwain1818",
+        "charlesMcilwain1782"
+      ],
+      "proven_identity": "Original 1850 censuses visually inspected: (1) Northern Division, Marshall Co., MS p. 374B (M432 Roll 377 lf0334, Dec. 17, 1850, Dw. 1321): Samuel J. McElwe (30, Carpenter, $400, Tennessee), Susan D. (23, Tenn), Thomas H. (3, Miss); (2) York District, SC p. 177A (M432 Roll 860 lf0126, Aug. 13, 1850, Dw. 205): Alexander McIlwaine (27, Trader, York Dist) & James M. McIlwaine (25, Laborer, York Dist).",
+      "reason_excluded": "Samuel J. McElwe is a Tennessee-born carpenter with wife Susan (distinct from SC-born David McIlwain & wife Sarah A. Presley); Alexander & James M. McIlwaine are York District contemporaries (candidate sons/nephews of Charles McIlwain & Margaret Ardrey, kept strictly unlinked until primary probate/deed proof).",
+      "source_ids": [
+        "S500",
+        "S502"
+      ]
+    },
+    {
+      "id": "DIS-159",
+      "namesake_name": "Golde Frishman",
+      "locality": "Philadelphia, Philadelphia County, Pennsylvania (from Russia via S.S. Haverford)",
+      "years": "1896-1914",
+      "distinct_from_person_ids": [
+        "harryFishman1895"
+      ],
+      "proven_identity": "Pennsylvania, Philadelphia Passenger Lists, 1883-1945 (FamilySearch Collection 1921481, Film 001402628, DGS 004855910, Person ARK 1:1:237S-85Z, Image ARK 3:1:33S7-9P18-9N73; complete 1/1 hit in FS-L1-176 personas-02.json): Golde Frishman, Female, age 18, est. birth year 1896 in Russia, arrived Philadelphia in 1914 aboard S.S. Haverford (roll span Aug. 1 - Oct. 30, 1914).",
+      "reason_excluded": "Wrong sex (Female vs. Male), different surname (Frishman vs. Fishman), different birth year/age (1896 / 18 vs. 1895 / ~19), and wrong voyage/port (Liverpool-Philadelphia S.S. Haverford Aug.-Oct. 1914 vs. March 1914 Hamburg sailing). Exhausts the 1/1 Philadelphia 1921481 hit from FS-L1-041/FS-L1-176.",
+      "source_ids": [
+        "S524"
+      ],
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28"
+    },
+    {
+      "id": "DIS-160",
+      "namesake_name": "Miriam bat Hirsch Tishman (Марьямъ дочь Гершка Тишманъ)",
+      "locality": "Sataniv & Russian-Side Husiatyn, Kamianets-Podilskyi Uyezd, Podolia Governorate",
+      "years": "c. 1845-1863",
+      "distinct_from_person_ids": [
+        "harryFishman1895"
+      ],
+      "proven_identity": "DAKhO Fond 227, Opis 1д, Delo 619 (1863 Husiatyn Jewish Marriages), pp. 4-5, Marriage #2 (Aug. 6 / 3 Elul 1863): bride age 18 from Sataniv, Russian 'Марьямъ дочь Гершка Тишманъ м. Сатанова', Hebrew 'בתולה מרים בת הירש טישמאן מסאטאנאוו', married 'Іосеръ Дувидовичъ Блаумъ' (איסר בן דוד בלאום).",
+      "reason_excluded": "Cyrillic cursive 'Тишманъ' could visually mimic 'Фишманъ' on low-res triage, especially paired with Sataniv (Harry Fishman's shtetl) and father Hirsch/Gershko, but native-resolution bilingual Hebrew reading unmistakably shows initial tet 'טישמאן' (Tishman), NOT pe 'פישמאן' (Fishman).",
+      "source_ids": [
+        "S513",
+        "S514"
+      ],
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28"
+    },
+    {
+      "id": "DIS-161",
+      "namesake_name": "1950 NYC Mirocznik / Morochnick / Marotznik / Merochnick Namesake Households (10 Sheets Excluding Bronx ED 3-276 Charles Morochnik)",
+      "locality": "Brooklyn (Kings), Bronx, Manhattan (New York), & Queens, New York City, New York",
+      "years": "1880-1950",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Ten visually inspected 1950 U.S. Federal Census sheets (distinct from COV-323 Kings ED 24-3475 Sh 22): Kings 24-3616 Sh 9 (Jacob Morochnik 64 Wd Russia, 865 Hopkinson Ave), Kings 24-3687 Sh 10 (Morris Morochnick 45 Russia), Kings 24-3486 Sh 76 (Josephine Morochnik 35 Div NY), Kings 24-3613 Sh 5 (Dorothy Morochnik 50 Sep Russia), Kings 24-3607 Sh 25 (Abraham 64 & Kate 57 Merochnick, parents-in-law of Jack Strumwasser), Kings 24-3502 Sh 13 (Louis Morochnik 45 Russia, 1920 Union St), Kings 24-3512 Sh 18 (Charles Marochnik 57 Russia, 1167 Union St — b. ~1893, too old to be Joseph & Sadie's son Charles b. 1904), Bronx 3-1803 Sh 15 (Rebecca Morochnick 70 Wd Russia), NY 31-2292 Sh 9 (Meyer 64 & Minnie 43 Merochnik), and Queens 41-2127 Sh 2 (Louis L. Marotznik 65 Russia, wholesale poultry — corroborating Kovna-born Louis Marotznik COV-324).",
+      "reason_excluded": "Wrong given names, ages, birth years, marital statuses, or proven separate origin (Kovna Louis L. Marotznik); none matches Joseph Mirocznik/Morochnack (b. Jan. 26, 1881) or Sadie (Wasserman) Mirocznik/Morochnack (b. Mar. 15, 1883). Only Bronx ED 3-276 Sheet 71 (Charles Morochnik, 45, Russia, cleaning store manager) remains a prime unlinked candidate for son Charles.",
+      "source_ids": [
+        "S519"
+      ],
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28"
+    },
+    {
+      "id": "DIS-162",
+      "namesake_name": "1920/1942/1950 NYC David Birnbaum Namesakes (Non-Husiatyn 1942 Kings Draft Cards, 1920 Manhattan 66-70 Ave D Austrian Household, & 1950 Non-Matching Households)",
+      "locality": "Brooklyn (Kings), Manhattan (New York), & Bronx, New York City, New York",
+      "years": "1878-1950",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Visually verified primary records documenting multiple distinct NYC David Birnbaums distinct from Josef Miracznik's Feb. 1911 'b-i-l: David Birnbaum, 330 Sackman St. Brooklyn' (S480): (1) 1920 Manhattan ED 470 Sh 12A (66-70 Ave D — 1 block east of 77 Ave C): David Birnbaum (40, Austria, imm. 1900 Na 1906, Operator Cloaks) & Anna (41, Austria); (2) 1942 Kings WWII 4th Registration NAID 500375337 non-Russian/non-Husiatyn cards: David (147 Remsen Ave, b. Oct. 3, 1892 Austria), David (2319 E. 18 St., b. Mar. 15, 1891 Monasterzyska, Poland), David Isador (2112-20 64th St., b. Jun. 9, 1895 Hungary/Austria — also on 1950 Kings ED 24-2925 w/ Hilda), David Nathan (8002 21 Ave, b. Jan. 14, 1884 Zaleszczyki, Austria), Dave (369 Vernon Ave, b. Apr. 1888 Russia, contact Max Birnbaum — 22 yrs old in 1911), and David U 58 (1022 Rogers Ave -> 29 Clinton St., b. Apr. 1, 1878 Koppl, Russia, wife Ethel, business 171 Rivington St. — matches 1920 Kings ED 1333 Sh 1B '1072 Rogers Ave'); (3) 1950 non-matching households: Kings 24-3723 (Isaac 47 & child David 7), NY 31-523 (David 56 Russia b. ~1894 & Bertha 57), Bronx 3-1426 (David 27 Canada); and (4) RG 566 A-Files (NAID 701362409 b. 1859 Austria; 626308227 b. 1909 Poland; 608758072 b. 1922 Canada).",
+      "reason_excluded": "Austrian/Galician/Hungarian/Canadian birthplaces, age incompatibilities, or non-Husiatyn Russian town ('Koppl, Russia' for Rogers Ave David & Ethel Birnbaum, kept only as a low-probability residual candidate unless Ethel's maiden name proves Wasserman/Mirocznik). Confirms that 330 Sackman St. David Birnbaum (likely matching 1909-1910 Brownsville tailor 'David Birnbaum, h 1904 Park pl') requires 1910/1915 Brooklyn census lookup (FS-L1-232) to identify his wife's maiden surname.",
+      "source_ids": [
+        "S520",
+        "S521",
+        "S522",
+        "S523"
+      ],
+      "run_id": "wave10-maternal",
+      "checked_date": "2026-12-28"
+    },
+    {
+      "id": "DIS-163",
+      "run_id": "wave10-paternal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Thomas Curtis (NARA M804 W. 6748, b. 1742 Loudon, PA, m. Mary Allison May 6, 1776 Orange Co., NC, lived 13-14 yrs Burke Co., NC, d. June 28, 1836 White Co., TN) & 1800 Burke Co. p. 733 Younger Thomas Curtis (26-45)",
+      "locality": "Orange & Burke Counties, North Carolina; White County, Tennessee, USA",
+      "years": "1742-1836",
+      "distinct_from_person_ids": [
+        "thomasCurtis1740",
+        "mosesCurtis1777"
+      ],
+      "proven_identity": "Original NARA M804 W. 6748 (naId=54354782): archived pp. 12 & 14 (full_read) establish born 1742 at Loudon, PA near Laurel Hill, lived 16 yrs in Orange Co., NC, married Mary Allison of Orange County, and lived 13-14 yrs in Burke Co., NC & Buncombe Co., NC before removing to Blount & White Cos., TN (alive 1832; other triaged non-archived pages of W. 6748 give exact May 6, 1776 marriage & June 28, 1836 White Co., TN death). Separately, 1800 Burke Co. p. 733 Line 4 enumerates a younger Thomas Curtis (age 26-45, 4M <10).",
+      "reason_excluded": "W. 6748 Thomas Curtis was born in PA, married Mary Allison in Orange Co., and died in White Co., TN in 1836 — creating a major conflation hazard with compiled ancestor thomasCurtis1740 (allegedly b. abt 1740 Randolph NC, d. abt 1810 Burke NC) and explaining why 1800 Burke Co. p. 732 Thomas Curtis (45+) cannot be blindly assigned without Burke Co. deeds/probate; p. 733 Thomas Curtis (26-45) is a younger generation.",
+      "source_ids": [
+        "S533",
+        "S537"
+      ]
+    },
+    {
+      "id": "DIS-164",
+      "run_id": "wave10-paternal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Lt. Moses Curtis (1779 Montgomery County, NC Revolutionary War Officer — NARA M804 S. 12664 & NC State Records Vol. 16 p. 1035)",
+      "locality": "Montgomery County, North Carolina, USA",
+      "years": "1779-1790",
+      "distinct_from_person_ids": [
+        "mosesCurtis1777"
+      ],
+      "proven_identity": "Original NARA M804 S. 12664 (naId=54354763, Russel Curtis, p. 5, full_read) testifies to serving in 1779 in Montgomery County, NC under Lt. Moses Curtis (matching NC State Records Vol. 16 p. 1035 'Curtis, Moses, army rank').",
+      "reason_excluded": "An adult commissioned officer in 1779 (born <= 1758) cannot be Rev. Moses Curtis (mosesCurtis1777, born Oct. 3, 1777 — only 1-2 years old in 1779).",
+      "source_ids": [
+        "S533",
+        "S540"
+      ]
+    },
+    {
+      "id": "DIS-165",
+      "run_id": "wave10-paternal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Four Distinct Revolutionary-Era Carolinas Potts Veterans & Estates (NARA R. 8,383 Laurens SC John Potts d. 1839 & Mecklenburg NC John Potts w/ Sister Letty; Salley Pre-1784 SC Est. of John Potts; NARA S. 31913 / R. 8,386 / S. 3707 Rowan-Iredell Brothers William & James Potts)",
+      "locality": "Mecklenburg & Rowan/Iredell Counties, NC; Laurens & Marion's Brigade, South Carolina, USA",
+      "years": "1759-1852",
+      "distinct_from_person_ids": [
+        "johnPotts1756",
+        "jamesPotts1719"
+      ],
+      "proven_identity": "(1) NARA R. 8,383 (naId=196427992, p. 9, full_read): Sept. 20, 1852 Cass Co., GA affidavit of Frederick C. Reese testifying he lived in Mecklenburg Co., NC 1818-1833, knew Rev War soldier John Potts & sister Letty Potts (who drew his back pay), and swore applicant widow Hannah Parmelia Potts (husband died March 22, 1839 per other triaged file pages) was that John Potts's widow; (2) Salley SC Stub Entries (Aug. 1784, pp. 55 & 106): Est. of John Potts dec'd (Marion's Brigade 1781); (3) NARA S. 31913 (naId=196427955, archived p. 5 full_read: Catawba/Yadkin fork, elder brother James Potts [R. 8,386] wounded Ramsour's Mills, Sumter / Wade Hampton / Capt. John Reid matching Salley Lib M No. 192; other triaged file pages give June 1759 Lancaster PA birth & Rowan NC residence; plus S. 3707 Iredell James Potts).",
+      "reason_excluded": "Incompatible death dates (1839 & pre-1784 vs. May 1809), widows/sisters (Hannah Parmelia / Letty vs. Agnes Houston), or Rowan/Iredell vs. Mecklenburg/Six-Mile Run residence and post-1781 survival.",
+      "source_ids": [
+        "S534",
+        "S540"
+      ]
+    },
+    {
+      "id": "DIS-166",
+      "run_id": "wave10-paternal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Charles McIlwain (1800 Lancaster District, SC Census p. 11 Line 38, Age 26-45 w/ Wife 26-45 & 4 Children)",
+      "locality": "Lancaster District, South Carolina, USA",
+      "years": "1800",
+      "distinct_from_person_ids": [
+        "charlesMcilwain1782"
+      ],
+      "proven_identity": "Original 1800 US Federal Census, Lancaster District, SC (M32 Roll 50 leaf 16, p. 11 / stamped 183, Line 38, full_read): 'Charles McIlwain' — 1-2-0-1-0 / 1-0-0-1-0 / 0-0 (1M 26-45, 1F 26-45, 2M 10-16, 1M <10, 1F <10), immediately below John Crocket (Line 37).",
+      "reason_excluded": "Already age 26-45 (born 1755-1774) with two sons age 10-16 in 1800 — chronologically impossible to be York District ancestor charlesMcilwain1782 (born abt 1782 in Ireland, age ~18 in 1800).",
+      "source_ids": [
+        "S535"
+      ]
+    },
+    {
+      "id": "DIS-167",
+      "run_id": "wave10-paternal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Robert Birth / Robert Birtch (1660-1661 Charles County, MD Servant Boy Adjudged Age 14 & 16 Under Henry Adams)",
+      "locality": "Charles County, Maryland, USA",
+      "years": "1660-1661",
+      "distinct_from_person_ids": [
+        "oliverBurch1647"
+      ],
+      "proven_identity": "Archives of Maryland Vol. 53 pp. 204 & 207 (Liber A:202, 204, official MSA PDFs full_read): Mr. Henry Addames presents servant boy 'Robert Birth' / 'Robert Birtch' to Charles County Court to have his age adjudged (adjudged 14, then 16 — born ~1645-1646).",
+      "reason_excluded": "Distinct given name (Robert vs. Oliver), though a striking contemporary Charles County 'Birtch' age-cohort parallel (b. ~1645-46 vs. oliverBurch1647 b. ~1647) worth noting against unverified English origin claims.",
+      "source_ids": [
+        "S528"
+      ]
+    },
+    {
+      "id": "DIS-168",
+      "run_id": "wave10-paternal",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Six Revolutionary-Era Houston, Crockett, McKee, & Stacy Pension Namesakes (W. 13500 Capt. James Houston & Asenath Brevard; S. 21,288 SC James Houston & Sarah; S. 8717 NC James Huston; S. 30,353 VA Robert Crockett; W. 18,500 Rowan NC William McKee; W. 19118 Burke NC Aaron Stacy & W. 6192 PA Thomas Stacy)",
+      "locality": "North Carolina, South Carolina, Virginia, & Pennsylvania, USA",
+      "years": "1775-1848",
+      "distinct_from_person_ids": [
+        "jamesHouston1729",
+        "robertCrockett1739",
+        "thomasStacy1769",
+        "johnStacy1740"
+      ],
+      "proven_identity": "NARA Catalog v3 M804 RG 15 triage receipt (ia_nc_sc_va_primary_compilations_extract.txt): W. 13500 (naId=54932412, Capt. James Houston of Rowan/Iredell NC, widow Asenath Brevard), S. 21,288 (naId=54932135, Chester/Abbeville SC James Houston, widow Sarah), S. 8717 (naId=196079478, NC James Huston), S. 30,353 (naId=54335680, VA Robert Crockett), W. 18,500 (naId=144189070, Rowan NC William McKee), W. 19118 (naId=196707277, Burke NC Aaron Stacy), & W. 6192 (naId=196707347, PA Thomas Stacy).",
+      "reason_excluded": "Distinct widows, survival past 1801/1802 deaths, or non-overlapping states/counties (Rowan/Iredell NC, Chester/Abbeville SC, Burke NC, VA, PA).",
+      "source_ids": [
+        "S540"
+      ]
+    },
+    {
+      "id": "DIS-169",
+      "run_id": "wave11-ustyluh-1874",
+      "checked_date": "2026-12-28",
+      "namesake_name": "Leib Einokhovich Dratva (10th rev. #37) & Mordko Benyumenovich Frishman / son Ariya-Leivi (10th rev. #287) of Ustyluh (April 30, 1874 Supplementary Revision List, DAZhO 118/14/331 Frame 378)",
+      "locality": "Ustyluh (Uscilug), Vladimir-Volynsk Uyezd, Volhynia Governorate, Russian Empire (Volyn Oblast, Ukraine)",
+      "years": "1874",
+      "distinct_from_person_ids": [
+        "leibElkins",
+        "phillipElkins"
+      ],
+      "proven_identity": "1:1 native zoom inspection of DAZhO 118/14/331 Frame 378 (Folio 372, ARK 3:1:3QHV-SW9T-WWD4-9) confirms Entry #1 is 'Лейбы Эйноховича Дратвы сынъ Симха' (age 28, 10th rev. #37, surname Dratva, father Leib Einokhovich) and Entry #5 is 'Мордка Бенюменовича Фришмана сынъ Арія-Лейви' (age 28, 10th rev. #287, surname Frishman, father Mordko Benyumenovich).",
+      "reason_excluded": "Distinct surnames (Dratva, Frishman), distinct patronymics (Einokhovich, Benyumenovich), and distinct 1858 10th-revision family numbers (#37, #287) compared to 1858 Ustyluh Elkis families #9 (Leib Moshkovich Elkis) and #53 (Mordko Moshkovich Elkis); also cleanly distinct from surname Fishman.",
+      "source_ids": [
+        "S542"
+      ]
+    },
+    {
+      "id": "DIS-170",
+      "namesake_name": "Krilov / Krylov (Chigirin / Cherkassy Uyezd, Kiev Gubernia, Ukraine) — Distinct from Lublin Kryłów, Poland",
+      "locality": "Krilov (Chigirin/Cherkassy, Kiev Gubernia, Ukraine) vs. Kryłów (Hrubieszów County, Lublin, Poland)",
+      "years": "1834-1895",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "proven_identity": "JewishGen Town='Krylow' Unified Search (1,127 total hits) returns 707 Ukraine Revision Lists Group 2 rows and 4 Births (DAchkO 8/1/773, 8/1/783, LNKKR 484/1/1472 & 1476) belonging exclusively to Krilov, Chigirin/Cherkassy Uyezd, Kiev Gubernia (now submerged under Kremenchuk Reservoir, central Ukraine), NOT Kryłów on the Bug River in Hrubieszów County, Lublin, Poland.",
+      "reason_excluded": "Wrong province (>500 km east in Kiev Gubernia vs. Hrubieszów County, Lublin). Prevents false negative or false positive linkage of Ukrainian Krilov entries to Sarah & Phillip Elkins's Kryłów, Poland origins; Kryłów civil records reside in Polish State Archives / JRI-Poland (AP Zamość Fond 88/778/0 & AP Lublin Fond 35/1749/0), not JewishGen Ukraine DB.",
+      "source_ids": [
+        "S555"
+      ],
+      "run_id": "wave11-jewishgen",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-171",
+      "namesake_name": "JOWBR U.S. Namesake Burials for Fishman (Paramus Radomer Block 5; Baltimore/DC/Ferndale Samuels), Mirocznik/Meratchnik (NY/NJ/FL), and Lieber (Mt. Hebron/Mt. Zion NY)",
+      "locality": "Paramus (NJ), Baltimore (MD), Washington (DC), Ferndale (MI), Newark (NJ), Queens/Brooklyn/Albany/Rochester (NY), Daytona Beach (FL)",
+      "years": "1870-2020",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902",
+        "samuelFishman",
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "proven_identity": "JewishGen JOWBR index_only entries confirmed distinct from focal relatives: (1) Paramus Cedar Park & Beth El Radomer Culture Center Block 5 (USA-08683): Paul Fishman (Peretz ben Yitzchak, 1896-1970, J_NJ_0051667) & Tillie Fishman (Toba bat Mordechai, 1900-1976, J_NJ_0051666); (2) Samuel Fishman namesakes: Baltimore Rosedale 1969 (J_MD_0003811), Washington DC Elesavetgrad 1948 (Simcha Yaakov ben Abraham Mordechai, 1896-1948, J_DC_0003870), and Ferndale MI Beth Tefilo 1954 (1878-1954, J_MI_0011783); (3) Mirocznik/Meratchnik NY/NJ/FL (41 rows): Kovner Newark Kalman (1871-1955) & Anna Meratchnik (d. 1929, Elke Dina b. Yosef), Queens Mt. Carmel Louis (d. 1958) / Isaac / Anna Marotznick, Mt. Hebron Abraham & Kate Merochnick, Daytona Beach Robert Merachnik (1932-2002); (4) Lieber NY namesakes: Mt. Hebron Israel (d. 1933, J_NY_0395941) & Annie (d. 1994, J_NY_0395928), Mt. Zion Joseph (Yisrael Melech b. Shmuel Mordechai HaCohen, d. 1929, J_NY_0010295).",
+      "reason_excluded": "Mismatched death dates, ages, Hebrew patronymics, landsmanshaftn/cemetery societies, and burial locations; confirms that the Paramus LIEBER/FISHMAN plot, Adelphi MD Mount Lebanon Cemetery, Queens Montefiore Lutowisker Y.M.B.S. section, and Joseph & Sadie Mirocznik's burial plot are not yet indexed in JOWBR.",
+      "source_ids": [
+        "S556"
+      ],
+      "run_id": "wave11-jewishgen",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-172",
+      "namesake_name": "Gersh Shmul Elkis (Sataniv, Proskurov Uyezd, 1875 Census) & Podolian Elkis Families (Medzhibozh, Mikhalpol, Tulchin, Shargorod, Husiatyn)",
+      "locality": "Sataniv, Medzhibozh, Mikhalpol, Tulchin, Shargorod, & Husiatyn, Podolia Governorate, Ukraine",
+      "years": "1816-1922",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "leibElkins"
+      ],
+      "proven_identity": "JewishGen Ukraine Revision Lists G1/G2 & Metricals (index_only): Sataniv 1875 Census (DAKhO 226/80/1186 Tom 5 p. 89) Gersh Shmul Elkis (72), sons Moshko (24) & Abramko (21), brother Shimon (80); 1829-1833 Medzhibozh/Mikhalpol Elkis (GAKhmO 226/79/4747); 1850 Gusyatin Ilakas/Elkes (DAKhO 227/1/8824 & 8827); and 1845-1888 Shargorod/Tulchin Yelkis families.",
+      "reason_excluded": "Geographically separate Podolia Governorate Elkis clusters (>250 km southeast of Ustyluh/Kryłów in Volhynia/Lublin), recorded so future Sataniv/Husiatyn sweeps never conflate Podolian Elkis entries with Phillip Elkins's Volhynia/Lublin Elkis lineage.",
+      "source_ids": [
+        "S555"
+      ],
+      "run_id": "wave11-jewishgen",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-173",
+      "run_id": "wave11-jripoland",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Husiatyn JRI-Poland DM-Soundex False-Friends for 'Glacer' (HALICZER / HELICZER / GLOGER / GLOGIER / MONDSCHEIN / ADLER) & 'Fishman' (WEISSMAN / WEISMAN / WEITZMAN)",
+      "locality": "Husiatyn & Kopychyntsi, Ternopil Oblast, Ukraine (Austrian Galicia)",
+      "years": "1815-1939",
+      "proven_identity": "Unrelated Galician Jewish families sharing Daitch-Mokotoff Soundex codes with 'Glacer' (36 of 41 Husiatyn hits in L09) and 'Fishman' (22 of 23 Husiatyn hits in L23, plus 56/56 in Skałat L24) that inflated Wave 10 Step-1 aggregate counts (S527/COV-337).",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902",
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "reason_excluded": "Authenticated Legacy Step-2 detail inspection proved 36 of 41 Husiatyn 'Glacer' hits are phonetically unrelated surnames (HALICZER, HELICZER, GLOGER, GLOGIER, MONDSCHEIN, ADLER, KARLIK, etc.) and 22 of 23 Husiatyn 'Fishman' hits are WEISSMAN/WEISMAN/WEITZMAN (the sole true FISCHMAN row is Mojżesz Fischman s/o Nuchim & Sura, 1909 M #7). Eliminates false-positive Step-1 inflation from S527.",
+      "source_ids": [
+        "S561",
+        "S563",
+        "S527"
+      ]
+    },
+    {
+      "id": "DIS-174",
+      "run_id": "wave11-jripoland",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Tarnopol Wojewodztwo Regional 'Abraham Wasserman' & 'Beile Wasserman' Namesakes (Jezierzany/Borszczów Isak Abraham Wasserman x Beile Walzer; Skałat Abraham Meyer Wasermann x Feige Grünberg; Tarnopol Abraham Wassermann x Mamcze)",
+      "locality": "Borszczów (Jezierzany/Korolówka), Skałat, Ternopil, & Strusów/Trembowla, Ternopil Oblast, Ukraine",
+      "years": "1880-1926",
+      "proven_identity": "Three distinct Galician Wasserman households in neighboring Tarnopol districts: (1) Isak Abraham Wasserman x Beile Walzer of Jezierzany/Korolówka (Borszczów AGAD 300/2238, 2541, 2542, 2818, 3067, 3291, children 1903-1911 & 1926 M #17); (2) Abraham Meyer Wasermann x Feige Grünberg (Skałat 1896 B #37, Sygn. 1861); (3) Abraham Wassermann x Mamcze (Tarnopol 1886 D #148, Sygn. 1439).",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "reason_excluded": "Each namesake couple lives in a different Galician town (Jezierzany/Korolówka, Skałat, or Tarnopol city rather than Husiatyn) and carries a non-matching maternal maiden surname (Walzer, Grünberg, or Mamcze rather than Glaser/Glacer or Wasserman). Disambiguated explicitly so Jezierzany 'Isak Abraham Wasserman x Beile Walzer' is never conflated with Yetta's parents or the Husiatyn -> Kopyczyńce couple 'Abraham Glaser x Beila Wasserman'.",
+      "source_ids": [
+        "S561"
+      ]
+    },
+    {
+      "id": "DIS-175",
+      "run_id": "wave11-jripoland",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Older Lesko & Lutowiska 'Israel Lieber' Namesakes (Lesko 1899 D #21 Israel Lieber b. ~1844 s/o Jüdel Lieber; Lesko 1894 D #47 father Izrael x Pesla Lieber; Stary Sambor 1900 D #26 father Israel x Perl Lieber of Lutowiska)",
+      "locality": "Lesko, Lutowiska, Drohobycz, & Stary Sambor, Galicia",
+      "years": "1840-1900",
+      "proven_identity": "One or more earlier-generation men named Israel Lieber active in Lesko and Lutowiska in the 1840s-1890s (d. 1899 age 55 in Lesko; father of Chaim d. 1900 age 29 in Stary Sambor; father of Chane d. 1880 age 40 in Drohobycz).",
+      "distinct_from_person_ids": [
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "reason_excluded": "Chronologically impossible to be israelLieber1878 (b. Sept. 15, 1878 in Polana per WWII Draft Card S408; married Anna; emigrated to Manhattan NY; died May 16, 1943 aged ~64, buried Montefiore Cemetery Lutowisker Y.M.B.S. plot S410/S411). Older Lesko/Lutowiska Israel Liebers were born ca. 1820-1844 (a full generation or two earlier) and are kept strictly distinct and unlinked under our Gen+2 Lieber cap.",
+      "source_ids": [
+        "S564",
+        "S408",
+        "S410",
+        "S411"
+      ]
+    },
+    {
+      "id": "DIS-176",
+      "namesake_name": "Yad Vashem Ghost Record 'Beurika Goldring' (Item 8863824) + Budzanów/Kopyczyńce Namesakes Jaakow & Sara (Grunberg) Glazer (5591597/995651), Malka & Shalom Glazer (752478), & Grodno/Otwock Klara Stein Submissions",
+      "locality": "Kopyczyńce & Budzanów (Tarnopol, Galicia) / Grodno & Otwock (Poland)",
+      "years": "1872-1957",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "High-resolution visual reading of original 1957 Page of Testimony #585,532 (Item 708007, Sima Goldring nee Glazer, SRC_W12GH_YV_708007_SIMA_GOLDRING_GLAZER_KOPYCZYNCE) proves Field 12 literally reads 'מספר הילדים 1 באמריקה' ('1 [child] in America') with Field 14 blank — proving Yad Vashem Item 8863824 ('Beurika Goldring', murdered child of Moshe & Sima) is a pure transcription ghost misreading Hebrew 'באמריקה' ('in America') as a given name! Simultaneously disambiguates two distinct Kopyczyńce Glazer families in Yad Vashem: (a) Jaakow Glazer (b. Budzanów, wife Sara nee Grunberg, murdered Kopyczyńce 1942-43, Items 5591597/995651, submitted by nephew Edward Werner — distinct from Husiatyn-born Jakob Glaser recte Wasserman m. Elka Polońska who survived to America!); (b) Malka Glazer (b. 1895, husband Shalom, Item 752478, submitted by Lea Veisadler — distinct from Yetta/Yutte Malka Wasserman in NYC); and (c) unrelated Grodno/Otwock/Vienna Pages of Testimony submitted by a different Klara Stein.",
+      "reason_excluded": "Prevents adding a nonexistent 'Beurika Goldring' cousin or conflating Budzanów-born Jaakow & Sara Glazer / Kopyczyńce Malka & Shalom Glazer / Grodno Klara Stein with Abraham Glaser & Beila Wasserman's verified 5-child family.",
+      "source_ids": [
+        "S568",
+        "S566",
+        "S575"
+      ],
+      "run_id": "wave12-galicia-holocaust",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-177",
+      "namesake_name": "Russian-Side Husiatyn Dwora Reimann nee Vaserman (Item 1984003, Mis-Geocoded by Yad Vashem as Polish Tarnopol) + Austrian-Side Eli & Clara (Hornstein) Wasserman (10505038/10505039) & Non-Husiatyn Galician Mirocznik Families (18 AGD Rows)",
+      "locality": "Russian-Side Husiatyn ('Gusiatin Rusia', Podolia) vs. Austrian-Side Husiatyn (Tarnopol, Galicia) & 18 Galician AGD Localities",
+      "years": "1787-1942",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "High-resolution visual reading of original 1956 Page of Testimony #895,801 (Item 1984003, SRC_W12GH_YV_1984003_DWORA_REIMANN_VASERMAN_HUSIATYN) proves Dwora Reimann nee Vaserman (b. 1882, parents Moshe & Rachel, perished Dunaivtsi) explicitly wrote 'גוסיטין רוסיה / Gusiatin Rusia' (Russian-side Husiatyn, Podolia, Russian citizenship 'רוסית') — correcting Yad Vashem's Polish/Tarnopol mis-geocoding. Separately records Austrian-side Husiatyn Eli & Clara (Hornstein) Wasserman (10505038/10505039, no parent names) and Bezalel Morgenstern Waserman (14019490, b. 1890 Husiatyn -> Czortków) as distinct/unlinked, and confirms ZERO Mirocznik entries in Austrian Husiatyn or Kopyczyńce across all 18/18 Gesher Galicia AGD rows (Skała, Budzanów, Jagielnica, Lwów, Stanisławów, Brody, etc.).",
+      "reason_excluded": "Prevents cross-border misattribution between Russian-side Podolia Vaserman (Moshe & Rachel) and Austrian-side Husiatyn/Kopyczyńce Glaser/Wasserman, while reinforcing Wave 11's proof that Joseph Mirocznik's family came from Russian-side Husiatyn rather than Austrian Galicia.",
+      "source_ids": [
+        "S569",
+        "S575",
+        "S573"
+      ],
+      "run_id": "wave12-galicia-holocaust",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-178",
+      "namesake_name": "Yad Vashem Ghost Surname 'Lakher' on Lutowiska Benzion Liber (Item 1988230) + Podolian/Galician/Lithuanian Elkis/Yelkis Clusters & Moldavian Khanna Eterman nee Fishman (8780682)",
+      "locality": "Lutowiska (Galicia); Kuzmin (Horodok vs. Krasyliv Raions, Podolia) & Kuzmin (Moldavia ASSR); Bar, Tulchin, Kolomyia, Kaunas, & Mińsk Mazowiecki",
+      "years": "1880-1956",
+      "distinct_from_person_ids": [
+        "israelLieber1878",
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "phillipElkins"
+      ],
+      "proven_identity": "High-resolution reading of 1956 Page of Testimony #252,584 (Item 1988230, SRC_W12GH_YV_1988230_BENZION_LIBER_LUTOWISKA) proves the handwritten surname is strictly 'לבר / LIBER' (refuting Yad Vashem's erroneous alternate surname 'Lakher'). Simultaneously disambiguates: (a) Item 8780682 Khanna Eterman nee Fishman (b. 1880 Mogilev Podolskiy, father Zelman, lived in Kuzmin, Kamenka Moldavskaya, Moldavia ASSR — a THIRD Kuzmin >150 km south of Podolia's Krasyliv/Horodok Kuzmin!); (b) Podolian/Galician/Lithuanian Elkis/Yelkis families in Yad Vashem (Bar, Tulchin, Vinnitsa, Kolomyia, Kaunas, Polotsk, Mińsk Mazowiecki) from Volhynia/Lublin phillipElkins; and (c) Lutowiska child/earlier death #724:1463 Srul LIBER (d. 1884) from israelLieber1878 (d. 1943 NY).",
+      "reason_excluded": "Eliminates index transcription ghost 'Lakher', separates Moldavian Kuzmin (father Zelman) from Podolian Kuzmin (father Samuil/Shmil), prevents cross-regional Elkis conflation, and excludes 1884 Lutowiska death Srul Liber from living 1878-1943 Israel Lieber.",
+      "source_ids": [
+        "S572",
+        "S576",
+        "S577",
+        "S574"
+      ],
+      "run_id": "wave12-galicia-holocaust",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-179",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Non-Sataniv Russian-Born Harry Fishman Contemporaries (1891-1894 Cohort, FS-L1-182/183/184/185/186): Grodno Harry x Celia (Brooklyn 1921/1925), Dombrowitz Harry x Rose (Newark/Brooklyn 1923/1927), Suwalki (NY 1919), Rotua (UT 1919/1920), Wolyn (MA 1914), Bogopol Harry K. (Harrisburg PA 1916), Additional Lutsk PA Cards, & Philadelphia Marriage/Census Namesakes",
+      "locality": "New York, Pennsylvania, New Jersey, Massachusetts, Illinois, Florida, Utah, & Indiana, USA",
+      "years": "1880-1987",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "FamilySearch extracts FS-L1-182..186 (index_only) document six non-Sataniv Russian-born 1891-1894 Harry Fishman men plus regional Philadelphia/US namesakes: (1) Grodno/Grodna Harry Fishman (b. 15 Dec 1892) x Celia (b. 1893 Kochinoff, Russia), Brooklyn nat. 10 Jan 1921 & 4 May 1925 (6LHN-JQML, 6LHZ-3WX7, QL3J-X11Y, 6LHZ-3WX4); (2) Dombrowitz Harry Fishman (b. 15 Jul 1892) x Rose (b. 1897 Russia), Newark NJ 7 Nov 1923 & Brooklyn 1 Aug 1927 (6B4B-P7KP, 6B4P-N65H, 6B4P-N65Z); (3) Lutsk PA Harry Fishman (b. 15 Apr 1892, expanding DIS-143 with 29 Nov 1915 nat. QGJ5-T9SL & X9KF-BF66 alongside WBV9-M6MM, QGJ5-T9SG, QGJ5-T9SP, KXFM-RQ1); (4) Suwalki Harry Fishman (b. 15 Apr 1894, NY 1919, QP34-HMDK); (5) Rotua Russia Harry Fishman (b. 20 May 1892, Salt Lake UT 1919-1920, 6BFZ-CKH5, 6BF9-C6NH); (6) Wolyn Russia Harry Fishman (b. 27 Aug 1893, Oxford MA 29 Oct 1914, 65QR-7RDC); (7) Bogopol Russia Harry K. Fishman (b. 4 Jul 1894, Harrisburg PA 18 May 1916, 6KBZ-Q26W); (8) Philadelphia marriage/father namesakes Harry Fishman x Anna Seitz (m. Dec 1922/Jan 1923, parents Max & Anna; dau. Mitzi), x Dora/Lora Ball, x Jennie Brown, x Florence Cooper, x Clara Lerner, x Eleanor Beifus, x Elizabeth Skloff, plus 1930/1940/1950 non-Yetta census households (Brockton MA single Harry M s/o Diana b. 1864 XQ5N-3JP; Phila. single s/o Charles & Lena XHW7-ZP3/XHW7-6LS; Chicago/Newark/Miami Beach/Terre Haute rows; 1950 Phila. PE teacher b. 1909 PA & widower b. 1880 Russia) and 1929/1940/1958 PA Find a Grave burials.",
+      "reason_excluded": "Every disambiguated man conflicts with harryFishman1895 (b. Sataniv/Sotonof, Podolia, Russia 1891-1894; m. Oct. 26, 1920 Phila. to Yetta Wasserman; naturalized Mar. 3, 1924 E.D. PA #64194; d. Jan. 22, 1966) on European birthplace town, wife's name, marital status, or state of residence. Notably prevents conflation of the Grodno, Dombrowitz, Lutsk, and Brockton MA (mother Diana) namesakes.",
+      "source_ids": [
+        "S579",
+        "S580",
+        "S581",
+        "S582",
+        "S583",
+        "S253"
+      ]
+    },
+    {
+      "id": "DIS-180",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Brooklyn Namesake Couple Harry Fishman (b. 1888 Galicia/Wilshowola) x Yetta Fishman (b. 1894-1895 Gluchkov/Galicia) & NY Yetta/Edith Fishman Naturalization/1925 Census Namesakes (FS-L1-187 & FS-L1-188)",
+      "locality": "Brooklyn (Kings County), Manhattan (New York County), & Buffalo (Erie County), New York, USA",
+      "years": "1876-1944",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "harryFishman1895"
+      ],
+      "proven_identity": "FamilySearch extracts FS-L1-187 & FS-L1-188 (index_only) document: (1) High-risk Brooklyn namesake couple Harry Fishman (b. 28 May 1888 Galicia/Wilshowola, Poland) x Yetta Fishman (b. 25 Dec 1894 Gluchkov, Poland / 1895 Galicia, Austria): FS-L1-187 #03 (6B6V-9HZJ, Brooklyn 26 Jun 1940), #06 (6T9R-TFPM, Brooklyn 26 Jan 1928), #14 (6T9R-TFGB, Brooklyn 28 May 1924), and 1925 Brooklyn AD 4 ED 6 Census #02 (KS3W-4TW, Yetta age 30 Austria); (2) Woroshilovka Yetta Fishman (b. 18 Apr 1903) x Louis (b. 1904) (#01 7WVR-K12M & #10 7WVR-K1T2, expanding DIS-091); (3) Radziechow Yetta Fishman (b. 25 Dec 1901) x Max/Jechiel Fishman/Fischoff (b. 10 Oct 1898/1900 Winkovitz) (#02 7X1V-YRN2, #12 7X1V-YRPZ, #05 QR9H-83PZ, #16 QR9H-83N2, expanding DIS-091); (4) Pinsk Morris Fishman (b. 5 Mar 1876) x Yetta (#15 6YLZ-RD6R); (5) Janow Edith Fishman (b. 1 Mar 1899, Brooklyn nat. 1926/1928: #17-#20 6TCF-88FP, 6TCC-4TNP, 6YZL-3J72, 6TCF-R9XF; 1925 Manhattan AD 8 ED 26 #03 K915-RT4); (6) 1925 Brooklyn AD 13 ED 23 Yetta Fishman b. 1896 Russia (K9BJ-QLX), Brooklyn AD 18 ED 51 unnamed Fishmans (K91W-XYW/XYH), and miscellaneous 1928-1944 NY Yetta Fishman nat. sheets (#08 Buffalo 68MC-9XZH, #09 QPC3-T6X3, #11 6Y5K-BDV8, #13 QP7X-FCYW).",
+      "reason_excluded": "Prevents severe conflation of the Brooklyn Harry (b. 1888 Wilshowola/Galicia) x Yetta (b. 1894/95 Gluchkov/Galicia) couple — who lived in Brooklyn in 1924-1940 — with our Harry (b. 1891-1894 Sataniv, Podolia) x Yetta/Ita Wasserman (b. 25 Jun 1893 Husiatyn, Galicia; Philadelphia 1920-1930, Manhattan 255 E. 7th St. 1935-1943, SDNY Pet. #390220 S233). All remaining Yetta/Edith entries conflict on spouse, birthplace town, or 1925 NY residence.",
+      "source_ids": [
+        "S584",
+        "S585",
+        "S233",
+        "S235"
+      ]
+    },
+    {
+      "id": "DIS-181",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Non-HYP-101 New York Louis Fishman Naturalization Namesakes (FS-L1-222 #02-#04 & #06): 1906 SDNY Louis L fishman (b. 1884), 1904 EDNY Louis Fishman (b. Aug 1881), & 1926 Brooklyn Abraham Fishman (b. 1869 Volin x Celia)",
+      "locality": "New York (Manhattan & Brooklyn), USA",
+      "years": "1869-1926",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "proven_identity": "FamilySearch extract FS-L1-222 (#02-#04, #06; index_only) documents: (1) #02 Louis L fishman (b. 1884 Russia, nat. 30 Jan 1906 SDNY, 1:1:6B36-ZVCK / DGS 007790855); (2) #03/#04 Louis Fishman (b. Aug 1881 Russia, nat. 14 May 1904 EDNY/NY, 1:1:6TT9-MJWR & 6TRB-NVDJ / DGS 007784807); and (3) #06 Abraham Fishman (b. 2 Jul 1869 Volin, Russia, wife Celia b. 1872 Volin, nat. 4 Jan 1926 Brooklyn, 1:1:6L7S-F3T1 / 6183-KLMP).",
+      "reason_excluded": "Isolates HYP-101 bullseye FS-L1-222 #01 (Louis Fishman b. 28 May 1883, wife Ida, nat. 1926 SDNY, 1:1:QPC6-XGNZ) from earlier 1904/1906 Louis Fishman naturalizations (conflicting birth months/years 1881 & 1884) and Volhynian Abraham Fishman (14 years older, wife Celia).",
+      "source_ids": [
+        "S586",
+        "S340",
+        "S467"
+      ]
+    },
+    {
+      "id": "DIS-182",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Mirocznik / Marotznik / Marochnick Namesake Traps (FS-L1-224/225/226/227/229): Dec. 1912 Odessa Sore Mirocznik (b. 1883, S.S. Czar, JJ13-QPT), 1898 Manhattan Sarah Teube Marochnick x Louis Marochnick (2WW9-1X8), 1895 Sarah Marochnik Goldberg (2WS4-36C), CT/MI William Aronovitz x Sarah Morachnick, & NY Phonetic Namesakes",
+      "locality": "New York, Connecticut, Michigan, Minnesota, California, & Ohio, USA; Odessa, Volochysk, & Molodkowo, Ukraine",
+      "years": "1866-2006",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "FamilySearch extracts FS-L1-224..227 & FS-L1-229 (index_only) document major namesake traps distinct from Podolian Joseph Mirocznik/Marotznik/Morochnack (b. 26 Jan 1881) & Sadie Wasserman (b. 15 Mar 1883, imm. 1912 with Charles/Frieda/William, S476/S515): (1) HIGH-RISK TRAP FS-L1-224 #09 Sore Mirocznik (b. 1883, age 29, Married, arr. 9 Dec 1912 S.S. Czar, 1:1:JJ13-QPT) — residence Odessa with children Chaje (b. 1909 JJ13-QPY) & Leibe (b. 1910 JJ13-QPB) and contacts A Dodin & Jakow Mirocznik; (2) FS-L1-227 #16 & FS-L1-229 #03 Sarah Teube Marochnick (age 25 -> b. ~1873 Russia) x Louis Marochnick (Poland), Manhattan birth of son Harris Marochnick 4 Apr 1898 (1:1:2WW9-1X8 / 2WW9-1XD); (3) FS-L1-225 #05 Sarah Marochnik Goldberg (age 29 -> b. ~1866) x Chaien Goldberg, 1895 Manhattan birth Esther (2WS4-36C); (4) FS-L1-229 #04/#07/#09 CT/MI children of William Aronovitz x Sarah/Zelda S Morachnick/Morotchnick/Moruchnick (6KQV-RYG2, 6KQJ-YTDB, 6KQ6-FKLK); (5) FS-L1-225 #06 & FS-L1-229 #05 Sam Cohen x Sarah Mirochnik/Maruchnick (1912 Paris / 1917 MN); (6) FS-L1-229 #06 Abraham Weintraub x Sarah Marotchnick (1925 Poland); (7) FS-L1-227 #01/#02/#04 NY-born Islip inmate/patient Sadie Markewoch (b. 1882-83, d. 1927) & #05-#07/#20 Latvia Sarah Magarik; (8) FS-L1-226 #02-#20 NY Joseph Marinik, Marunack, Marochoke, Mayernik, Marchnock, Marxnach, Marmarock; and (9) FS-L1-224 Volochysk Mar. 1913 Sima Mirocznik family (JNBR-W2C), Molodkowo Dec. 1913 Bassia Mirocznik family (JNRF-P2R), and 1912-1914 Lanowice/Wladimir/Kieszguiow/Hokacz/Radomesz/London/Noworow arrivals.",
+      "reason_excluded": "Odessa Sore Mirocznik (JJ13-QPT) shares Sadie's exact 1883 birth year and 1912 arrival year but conflicts on city (Odessa vs. Podolia), husband/contact (Jakow vs. Joseph), and children (Chaje & Leibe vs. Charles, Frieda, & William). Sarah Teube Marochnick (2WW9-1X8) was 10 years older (b. ~1873), married to Louis Marochnick, and already giving birth in Manhattan in 1898 (14 years before Sadie's 1912 immigration). All remaining Aronovitz, Cohen, Weintraub, Markewoch, Magarik, and Marinik/Mayernik entries conflict on spouse, geography, or surname.",
+      "source_ids": [
+        "S587",
+        "S588",
+        "S589",
+        "S590",
+        "S591",
+        "S476",
+        "S515"
+      ]
+    },
+    {
+      "id": "DIS-183",
+      "run_id": "wave13-fs-overnight",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Botosani Romania Israel Lieber x Goldie Fickler (Daughter Mollie Lieber Wassermann, 1:1:6K9G-DQBG) & Non-Target FS-L1-233 NUMIDENT Entries (#02-#20, Strictly Gen+2 Capped)",
+      "locality": "Botosani, Romania; Wilno, Poland; & United States",
+      "years": "1892-2007",
+      "distinct_from_person_ids": [
+        "israelLieber1878",
+        "annaLieber1883",
+        "nathanLieber1915"
+      ],
+      "proven_identity": "FamilySearch NUMIDENT extract FS-L1-233 (#02-#20; index_only) documents: (1) #02 Mollie Lieber Wassermann (b. 22 Aug 1892 Botosani, Romania, Father Israel Lieber, Mother Goldie Fickler, 1:1:6K9G-DQBG); (2) #03-#05 Wilno/Poland Israel Borowik children (Vera Borowik Klott 6K3Y-WTTB, Sonia Golad 6KQ4-T8VT, Rose Aveis 6KMG-JD33); and (3) #06-#20 unrelated US Lieber/Leiber/Liebert/Borah/Borghi/Laber NUMIDENT entries (parents Jack W Lieber, Karl E Lieber, Issac I Lieber x Goldie Epstein, Philip Lieber, Otto Lieber, Milton I Leiber, etc.).",
+      "reason_excluded": "Prevents conflating Romanian Israel Lieber x Goldie Fickler (whose daughter Mollie was born in Botosani, Romania in 1892 when Polana-born israelLieber1878 was only 13 years old, and whose married surname Wassermann is pure coincidence) or Wilno Israel Borowik with Polana Galicia immigrants Israel & Anna Lieber (S408/S428). Strictly respects Lieber Gen+2 upward cap.",
+      "source_ids": [
+        "S592",
+        "S408",
+        "S428"
+      ]
+    },
+    {
+      "id": "DIS-184",
+      "run_id": "wave14-fs-scans",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Louis Fishman (SDNY Petition #81994, Filed June 2, 1926, Admitted March 28, 1927, Cert. #2395235; FS-L2-042 3:1:3QSQ-G9HX-1B6G — Window Cleaner, Wife Sadie, Washington Heights)",
+      "locality": "Manhattan (Washington Heights, W. 177th St.), New York, USA; Podolsk Governorate, Russia",
+      "years": "1883-1927",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "proven_identity": "Primary original scan FS-L2-042 (full_read, DGS 007309845, Frame 00885, Image 174, ARK 3:1:3QSQ-G9HX-1B6G / 1:1:7HJ8-JXT2) documents the Oath of Allegiance and Admission Order of SDNY Petition #81994 (facing right page #81995 Amalie Machovics), filed June 2, 1926, sworn and admitted March 28, 1927, Certificate #2395235, signed 'Louis Fishman' in distinct handwriting. Provisional mirror-reversed bleed-through of Petition #81994 front shows Washington Heights address '[605/611] W. 177 St', occupation 'window cleaner', DOB '15 Dec [1883?]' at 'Podolsk Russia', wife 'Sadie' (Russia), NY-born children incl. 'Isidore', and Decl. No. 91213.",
+      "reason_excluded": "Prevents conflation of two contemporaneous 1926 SDNY Louis Fishman petitions: FS-L2-042 (#81994, filed June 2, 1926, Washington Heights window cleaner married to Sadie with NY-born children) is definitively distinct from HYP-101 Satanover Society candidate Louis & Ida Fishman (FS-L2-041 #83893, filed July 21, 1926, 635 E. 5th St. merchant, b. May 28, 1883, wife Ida, son Samuel b. Sept. 25, 1911 Russia, arr. Dec. 13, 1911 S.S. Noordam). Noted Podolsk Governorate origin coincidence without linking to family/tree.json.",
+      "source_ids": [
+        "S595",
+        "S594",
+        "S340",
+        "S467"
+      ]
+    },
+    {
+      "id": "DIS-185",
+      "run_id": "wave14-fs-scans",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Harry Fishman (E.D. PA Petition #33973, Filed Aug. 29, 1919, Admitted Nov. 28, 1919, Cert. #1282985; FS-L2-043 3:1:33SQ-GPKV-9QWD & M1248 Card FS-L2-046 3:1:33SQ-GYPT-L9B — Refuting HYP-173)",
+      "locality": "Philadelphia (N. Franklin St.), Pennsylvania, USA; Kamianets-Podilskyi (Kamenitz), Ukraine",
+      "years": "1871-1919",
+      "distinct_from_person_ids": [
+        "harryFishman1895"
+      ],
+      "proven_identity": "Primary original scan FS-L2-043 (full_read, DGS 004845613, Frame 00413, Image 412, ARK 3:1:33SQ-GPKV-9QWD / 1:1:QGYS-V63X) paired with NARA M1248 card scan FS-L2-046 (DGS 004110716, Image 1270, ARK 3:1:33SQ-GYPT-L9B / 1:1:KXFM-R7M) documents Harry Fishman (Russia), E.D. PA Petition #33973, filed Aug. 29, 1919, sworn and admitted Nov. 28, 1919 before Judge J. Whitaker Thompson ('JWT, J.'), Certificate #1282985, signed 'Harry Fishman' in fluent cursive. Provisional mirror bleed-through of Petition #33973 front shows '[46/416?] N Franklin St', Philadelphia, born '15 Nov 187[1/7]' at 'Kamenitz, Russia', wife born Kamenitz, Russia.",
+      "reason_excluded": "Conclusively refutes HYP-173 and excludes this man from harryFishman1895: (1) already naturalized Nov. 28, 1919 (Cert. #1282985) whereas harryFishman1895 remained an alien until his Mar. 3, 1924 E.D. PA WWI veteran naturalization (Petition #64194, Cert. #1953454, S253, independently confirmed on Yetta's SDNY Petition S233); (2) fluent cursive signature vs. harryFishman1895's consistent X-mark (S234, S229, S253); and (3) older 187x Kamianets/Kamenitz cohort vs. 1891-1894 Sataniv.",
+      "source_ids": [
+        "S596",
+        "S597",
+        "S253",
+        "S234",
+        "S229"
+      ]
+    },
+    {
+      "id": "DIS-186",
+      "run_id": "wave14-fs-scans",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Sura Mirocznik / Sarah Cohen (Hotin, Romania; Arr. June 18, 1921 S.S. Rotterdam from Boulogne-sur-Mer; SDNY Decl. #53912 Jan. 21, 1938 & T612 Book Index Sheet 104 Line 26; FS-L2-044, FS-L2-047, FS-L2-048)",
+      "locality": "Manhattan, New York, USA; Englewood & Hackensack, Bergen County, New Jersey, USA; Khotyn (Hotin), Ukraine",
+      "years": "1921-1938",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Primary original scan FS-L2-044 (full_read, DGS 007313638, Frame 00043, Image 37, ARK 3:1:3QS7-89HN-XLK4 / 1:1:74LZ-DDN2) paired with both exposures of NARA T612 book-index page FS-L2-047/FS-L2-048 (DGS 100101976, sharp Image 1212 3:1:3QSQ-G966-PPNW & blurred retake Image 1211 3:1:3QSQ-G966-PPLH: '3rd class from Boulogne s/ Mer: Mirocznik, Sura, Sheet 104, Line 26') documents Sura Mirocznik (last foreign res. Hotin [Russia] Roumania), who sailed from Boulogne-sur-Mer and arrived NY June 18, 1921 on S.S. Rotterdam (Cert. of Arrival #2-547943 issued Dec. 28, 1937, received Jan. 6, 1938; matching S470 #18), married surname Cohen (portrait & signature 'Sarah Cohen'), husband died Apr. 15, 1935, daughter Ethel (b. July 22, 1926 Englewood, NJ), prior Decl. #16080 (Apr. 13, 1926 Hackensack, NJ), SDNY Decl. #53912 sworn Jan. 21, 1938.",
+      "reason_excluded": "Conflicts completely with Podolian Sadie (Wasserman) Mirocznik/Marotznik/Morochnack (b. Mar. 15, 1883 Podolia, arr. 1912 with children Charles, Frieda, & William, married to Joseph Mirocznik, S476/S515) on immigration year (1921 vs. 1912), origin (Hotin, Bessarabia vs. Podolia), married surname (Cohen vs. Mirocznik), husband/children (1 daughter Ethel b. 1926 NJ vs. 5 children Charles/Frieda/William/Mary/Dora), and NJ residence. Also confirms SDNY Decl. #53912 (1938) is distinct from separate unexamined 1936 SDNY Decl. #381967 (Sarah Marochnik, S495).",
+      "source_ids": [
+        "S598",
+        "S600",
+        "S470",
+        "S476",
+        "S515"
+      ]
+    },
+    {
+      "id": "DIS-187",
+      "run_id": "wave14-fs-scans",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Sadie (Drucker) Morochnick — Full-Read Primary Confirmation of DIS-153 (EDNY Petition #504148 Reverse, Bundle 504101-504150, Admitted Aug. 25, 1953, Judge Abruzzo, List 480, Cert. #7179199; FS-L2-045 3:1:3Q9M-CSMV-6H8P-B)",
+      "locality": "Brooklyn (1731 Sterling Place), Kings County, New York, USA; Galicia (Austria/Poland)",
+      "years": "1911-1953",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Primary original scan FS-L2-045 (full_read, DGS 007776382, Frame 00745, ARK 3:1:3Q9M-CSMV-6H8P-B / 1:1:6PDD-3CDD, folder bundle '504101 - 504150') documents the Affidavit of Witnesses (sworn July 22, 1953, Brooklyn, NY: Beatrice May, 1731 Sterling Place, Brooklyn; Charles Drucker, 64 Marcy Ave., Brooklyn) and Oath of Allegiance (signed 'Sadie Morochnick', admitted Aug. 25, 1953 before EDNY Judge Abruzzo, List No. 480, Cert. #7179199) for EDNY Petition #504148. Provisional mirror bleed-through of Petition #504148 front confirms 'Poland', 2 sons '[Solomon (m)] April 17, 1924; Martin (m) May 2, 1938', arrival as 'Sarah Drucker' at NY Aug. 26, 1911 on S.S. Kaiserin Auguste Victoria, and Alien Reg. A4 669 132.",
+      "reason_excluded": "Upgrades DIS-153 from census-plus-index inference to 100% full_read naturalization confirmation: exact street address '1731 Sterling Place, Brooklyn' (Witness Beatrice May), sons Solomon & Martin, and maiden arrival name Sarah Drucker (Aug. 26, 1911, Austria/Poland) conclusively separate this woman from Russian/Podolian-born Sadie (Wasserman) Mirocznik (b. Mar. 15, 1883, arr. 1912, derivatively naturalized via Joseph's July 23, 1918 Cert. #918198, S476/S477/S515).",
+      "source_ids": [
+        "S599",
+        "S494",
+        "S495",
+        "S476",
+        "S515"
+      ]
+    },
+    {
+      "id": "DIS-188",
+      "run_id": "wave14-jripoland",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Czortków 'Jakób & Feiga Gläser' (Parents of Shopkeeper Kasiel Gläser, b. ~Feb. 1839, Czortków 1908 M #31, AGAD 300/2829 pp. 316-317)",
+      "locality": "Chortkiv (Czortków), Ternopil Oblast, Ukraine (Galicia)",
+      "years": "1810-1908",
+      "proven_identity": "Earlier-generation Czortków shopkeeper couple Jakób & Feiga Gläser (born ca. 1810-1820), whose son Kasiel Gläser (shopkeeper, House #137 Czortków, age 69y 4m 18d in July 1908 -> b. ~Feb. 1839) legalized his religious marriage to widow Jütta Weissman (age 71) in Czortków 1908 M #31 (AGAD 300/2829 scan 0150, full_read).",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "reason_excluded": "Full-read verification of AGAD 300/2829 pp. 316-317 proves Kasiel Gläser was born ca. Feb. 1839 in Czortków, making his parents Jakób & Feiga Gläser a full generation too early to be the Yaakov & Feiga Glazer recorded on S565/S568 as parents of Sima (b. 1872) and Avraham Glazer (b. 1877) in Kopyczyńce (33-38 years later). Prevents false conflation of Czortków and Kopyczyńce Jakób & Feiga Glaser couples.",
+      "source_ids": [
+        "S606",
+        "S565",
+        "S568"
+      ]
+    },
+    {
+      "id": "DIS-189",
+      "run_id": "wave14-jripoland",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Kopyczyńce 1919 Widow Freide Waserman (age 26, AGAD 300/3461 Blatt 79 D #70), Chorostków/Skałat Goldring Couples, & Borysław Hersch Wolf Glaser x Ciwie Wasserman",
+      "locality": "Kopychyntsi, Khorostkiv, Skalat, & Boryslav, Galicia, Ukraine",
+      "years": "1886-1921",
+      "proven_identity": "Distinct Galician namesake households: (1) Freide Waserman (d. Oct. 20, 1919 Kopyczyńce, age 26, explicitly recorded as 'wdowa' [widow] on AGAD 300/3461 Blatt 79 Akt #70, full_read); (2) Chajem Meier Goldring x Sime Kohn (Chłopówka/Husiatyn 1893 B #106, Chorostków Sygn. 1969) & Moses Goldring x Sure Scharf (Skałat/Podwołoczyska 1886-1921); (3) Hersch Wolf Glaser (b. Bolechów) x Ciwie Wassermann (Borysław 1893-1918, Sygn. 62/2544/2822/3306).",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "reason_excluded": "Visual full_read of AGAD 300/3461 Blatt 79 proves Freide Waserman (age 26 in 1919) was a widow ('wdowa', likely WWI widow), ruling her out as an unmarried daughter of Abraham Glaser & Beila Wasserman (whose 5-child set on S565 is already accounted for). Chorostków's Sime Kohn (maiden surname Kohn, husband Chajem Meier) and Skałat's Moses Goldring x Sure Scharf fail on spouse name/maiden surname vs. S568 Sima Goldring nee Glazer x Moshe Goldring; Borysław's Hersch Wolf Glaser x Ciwie Wassermann differs on both given names and town.",
+      "source_ids": [
+        "S603",
+        "S609",
+        "S565",
+        "S568"
+      ]
+    },
+    {
+      "id": "DIS-190",
+      "run_id": "wave14-jripoland",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Borysław 'Chane Ames' Contemporary Births (1882 B #114 Majdan d/o Hersch Leib Ames & Hencze Lieb; 1885 B #143 Kropiwnik d/o Moses Ames & Hencze Maurer — STRICTLY Gen+2 Capped)",
+      "locality": "Boryslav (Majdan, Kropiwnik Nowy, Schodnica), Lviv Oblast, Ukraine (Galicia)",
+      "years": "1882-1937",
+      "proven_identity": "Two contemporary Galician women named Chane Ames born in the Borysław registration district: (1) Chane Ames of Majdan (1882 B #114, Sygn. 36) who married Wolf Hauptman f. Wiesengrün and remained in Majdan/Jawora (births 1902 B #5, 1904 B #7, 1907 B #73; dau. Masie 1937 Turka M #55); (2) Chane Ames of Kropiwnik Nowy (1885 B #143, Sygn. 39) who married Chaim Alter Kappel/Koppel and remained in Schodnica (births 1907 B #154, 1908 B #423).",
+      "distinct_from_person_ids": [
+        "annaLieber1883",
+        "israelLieber1878"
+      ],
+      "reason_excluded": "Both Borysław Chane Ames women married other Galician men (Wolf Hauptman and Chaim Alter Kappel/Koppel) and bore children in Majdan and Schodnica between 1902 and 1908 — at the exact time annaLieber1883 was already married to Israel Lieber in Manhattan, NY raising Jonas Hyman Lieber (b. 1904 NY, S428). Disambiguating both Borysław namesakes sharpens the focus onto the Lutowiska/Bystre/Michniowiec/Lesko Ames cluster strictly within our Gen+2 cap.",
+      "source_ids": [
+        "S610",
+        "S428",
+        "S592"
+      ]
+    },
+    {
+      "id": "DIS-191",
+      "run_id": "wave14-jripoland",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Lublin Gubernia 'Chaim x Rajzla' & Kryłów 'Dawid Mondszejn x Chana Rajzla Worcel' Namesakes (Chełm 1890 B #91 Szulzinger, Grabowiec 1876-89 Gus, Horodło 1901 Szlechter, Chełm 1900/1905 Mondszejn)",
+      "locality": "Chełm, Grabowiec, Horodło, & Kryłów, Lublin Voivodeship, Poland",
+      "years": "1876-1905",
+      "proven_identity": "Distinct Lublin Gubernia households sharing given names Chaim and/or Chana Rajzla: (1) Chełm 1890 B #91 Marya Sura Szulzinger (d/o Chaim Luzer & Chaia Rajzla Goldman, Perm. Res. Chełm, Film 702684); (2) Grabowiec 1876 M #3 Moser Chaim Gus x Rajzla Gipsz (children 1878-1889 Berek/Gaskiel/Szloma/Rosa/Marija, Films 1860534-35); (3) Horodło 1901 B #4 Srul Moszko Szlechter (parents Chaim & Rajzla Cung); (4) Kryłów permanent residents Dawid Mondszejn x Chana Rajzla Worcel/Wechcel (Chełm 1900 B #227 & 1905 M #12, Films 702686/702688).",
+      "distinct_from_person_ids": [
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "reason_excluded": "Dawid Mondszejn x Chana Rajzla Worcel of Kryłów contradicts S543 ('Sarah bat R' Chaim' — father Chaim, not Dawid); Chełm's Szulzinger household had permanent residence in Chełm rather than Kryłów (and daughter Marya Sura b. Apr. 1890 vs. Sarah b. ~1887-88 Kryłów); Grabowiec's Chaim Gus x Rajzla Gipsz bore no daughter Sura in 1878-1889; Horodło's Szlechter resides in Horodło with a 1901 infant. Disambiguated cleanly to prevent false linkage.",
+      "source_ids": [
+        "S611",
+        "S113",
+        "S543"
+      ]
+    },
+    {
+      "id": "DIS-192",
+      "run_id": "wave14-leib-manifest",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Louis Fishman / Leib Fischmann (b. May 28, 1883 Oschewsky [Ozhigovtsy], s/o Moische Fischman; Arr. Dec. 12-13, 1911 S.S. Noordam; Mount Hebron SATANOVER BENEVOLENT SOCIETY) — Excluded as Biological Brother of harryFishman1895, Retained as Unlinked Collateral/Cousin Candidate",
+      "locality": "Ozhigovtsy (Oschehowsky/Oschewsky), Volhynia & Sataniv (Satonow), Podolia, Ukraine; Lower East Side, Manhattan, NY, USA",
+      "years": "1883-1976",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "proven_identity": "Primary original NARA T715 Roll 1784 S.S. Noordam Second-Cabin List C (n0399 & n0400, Line 27, full_read) paired with Stadsarchief Rotterdam HAL Folio 5 (Entry C 2439, Berth 241a, full_read) and 1926 SDNY Petition #83893 / Form 145 COA #88688 (S594) proves Louis Fishman (b. May 28, 1883, wife Ida, son Samuel b. Sept. 25, 1911 Russia, d. Feb. 14, 1976 Mount Hebron S340/S341/S467) arrived Dec. 12-13, 1911 as 'Fischmann, Leib', age 28, married, last permanent residence 'Satonow' (Sataniv), birthplace 'Oschewsky' (Ozhigovtsy), naming 'Father Moische Fischman, Oschehowsky Russia' (alive Dec. 1911) in Col. 11 and 'Cousin Mr M Grossmann, 170 Rivington str New York' in Col. 18.",
+      "reason_excluded": "Directly refutes full biological brotherhood with harryFishman1895: harryFishman1895's father was Samuel Fishman (samuelFishmanSr, sworn dead by Oct. 26, 1920 on S229), whereas Leib Fischmann's father was Moische (Moshe/Moses) Fischman (alive Dec. 1911 in Ozhigovtsy). Kept strictly out of family/tree.json while retained as an unlinked Sataniv-Ozhigovtsy collateral/cousin candidate (testing whether Moische Fischman and Samuel Fishman Sr. were brothers/cousins).",
+      "source_ids": [
+        "S613",
+        "S612",
+        "S594",
+        "S229",
+        "S340",
+        "S341",
+        "S467"
+      ]
+    },
+    {
+      "id": "DIS-193",
+      "run_id": "wave14-leib-manifest",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Hyman Fishman (1950 Bronx ED 3-454 Sh. 1, 592 Oak Terrace Apt. 1E, Age 52 b. ~1898 Poland, Wife Fannie, Dress Operator) — Distinct From Prime Brooklyn ED 24-3593 Candidate (864 Saratoga Ave., Age 57 Russia, Wife Jenny)",
+      "locality": "Bronx & Brooklyn (Kings County), New York, USA",
+      "years": "1893-1950",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr"
+      ],
+      "proven_identity": "Two distinct NYC 1950 Census garment-operator Hyman Fishman households surfaced via 1950census.archives.gov: (1) Brooklyn Kings ED 24-3593 Sh. 7 (864 Saratoga Ave. Apt. GF, archived full_read): Hyman Fishman age 57 (b. ~1893) Russia, naturalized, dress operator, wife Jenny 57 Russia, son Irvin G. 20 NY; (2) Bronx ED 3-454 Sh. 1 (592 Oak Terrace Apt. 1E, visually verified): Hyman Fishman age 52 (b. ~1898) Poland, naturalized, operator on dresses, wife Fannie 48 Poland, son Daniel 19 NY.",
+      "reason_excluded": "Prevents conflation of the two 1950 NYC dress-operator Hyman Fishman households with each other or with harryFishman1895's direct line; Brooklyn ED 24-3593 (same borough, older Russia-born cohort) is the stronger unlinked candidate for 1926 Brooklyn witness Hyman Fishman (tailor, 703 De Kalb Ave., S594), pending 1920-1930 Brooklyn census/naturalization bridge.",
+      "source_ids": [
+        "S614",
+        "S615",
+        "S594"
+      ]
+    },
+    {
+      "id": "DIS-194",
+      "run_id": "wave14-leib-manifest",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Three Disambiguated 1950 NYC Louis & Samuel Fishman Households (Bronx ED 3-142 Louis & Rebecca [Roumania]; Kings ED 24-2663 Louis & Bessie [Russia/Austria]; Bronx ED 3-222 Samuel & Ida [Age 41 NY])",
+      "locality": "Bronx & Brooklyn (Kings County), New York, USA",
+      "years": "1883-1950",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr"
+      ],
+      "proven_identity": "Visual NARA IIIF inspection of three 1950 NYC API hits documented: (a) Bronx ED 3-142 Sh. 5 (1764 Weeks Ave.): Louis Fishman 55 Roumania, wife Rebecca 53 Roumania, son Ira F. 16 NY; (b) Kings ED 24-2663 Sh. 71: Louis Fishman 67 Russia, street cleaner, wife Bessie 63 Austria, son Sam 30 NY (adjacent to separate household Hyman Hetko); (c) Bronx ED 3-222 Sh. 17 (1156 College Ave.): Samuel Fishman 41 NY, film industry, wife Ida 37 NY.",
+      "reason_excluded": "Cleanly excludes all three households from HYP-101 Louis & Ida Fishman (b. May 28, 1883 Ozhigovtsy/Sataniv, Russia; wife Ida Russia; Lower East Side lace cutter/merchant, S467/S594) and their Russian-born son Samuel Fishman (b. Sept. 25, 1911 Russia, S594).",
+      "source_ids": [
+        "S615",
+        "S467",
+        "S594"
+      ]
+    },
+    {
+      "id": "DIS-195",
+      "namesake_name": "Arolsen Non-Husiatyn Glaser/Wasserman/Stein/Polonska/Goldring Namesakes (incl. 1901 Czech/Vienna Jakob Glaser, 1912 Lodz/Dachau Jakob Waserman, 1904 Warsaw Mojsze Wasserman, 1913 Dworitz/Shanghai Ela Polonski, 1917 Lodz Gitla Glazer) & JOWBR Toronto Hyman Charles Stein (1903), Pittsburgh Nathan Fishman (1958), & Queens Infant Ephraim Fishman (1923)",
+      "locality": "Czechia/Vienna, Lodz, Warsaw, Pabianice, Dworitz/Shanghai, Jarzynowka, Blasnki, Munich; Toronto (ON), Pittsburgh (PA), & Queens (NY)",
+      "years": "1869-1958",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902",
+        "harryFishman1895"
+      ],
+      "proven_identity": "Arolsen ITS-WS.asmx triage disambiguates dated namesakes from Kopyczyńce/Husiatyn candidates: (a) Jakob Glaser b. 03/04/1901 (ObjIds 5030035/130502271, Czech/Vienna Gestapo deportations — wrong DOB & country vs. b. 19-AUG-1901 Husiatyn); (b) Jakob Waserman b. 03/15/1912 Litzmannstadt/Lodz (Dachau cluster & 1901 Dachau 03/15 entry) & Abraham Jakob Waserman b. 1900 (Buchenwald); (c) Mojsze Wasserman b. 10/13/1904 Warsaw (80212667 vs. Moses Zallel b. 19-APR-1904 Husiatyn); (d) Abram Jacub Glass b. 12/25/1879 Pabianice (135243104 vs. Avraham Glazer Kopyczyńce); (e) Ela Polonski b. 06/05/1913 Dworitz/Shanghai (78797325/132261593 vs. Elka Polońska b. 1902 Odessa, murdered Auschwitz 1941); (f) Gitla Glazer b. 1917 Lodz Ghetto (1204500 vs. Gitel Glazer Kopyczyńce); (g) Kajla Stein b. 1869 Blasnki (134434759) & Kela Steinberg b. 1932 Munich. JOWBR multi-field audit disambiguates Hyman Charles Stein (b. 15-Mar-1903, d. 08-Mar-1950 Toronto, J_ON_0032770 — dead 7 years before Chaim Stein signed Ramat Gan Pages of Testimony June 28, 1957!), Nathan Fishman (d. 25-Jul-1958 Pittsburgh, J_PA_0007037), and infant Ephraim Fishman Evenitzky (d. 1923 Queens, J_NY_0111480), plus pre-1957 Mount Hebron Jacob Glasser (1932) & Jacob Wasserman (1920/1933/1936/1946) burials.",
+      "reason_excluded": "Prevents conflating dated Czech/Lodz/Warsaw/Shanghai/Toronto Holocaust or burial namesakes with Abraham Glaser & Beila Wasserman's Husiatyn/Kopyczyńce children or Chaim & Klara Stein (alive in Ramat Gan June 1957).",
+      "source_ids": [
+        "S622",
+        "S625",
+        "S617"
+      ],
+      "run_id": "wave14-jg-arolsen",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-196",
+      "namesake_name": "Lutowiska 1889 Death 'Hene AMES' (#724:30) & 1881-1883 Infant Deaths (Froim/Wolf/Jenta AMES) + Non-Lutowiska Ames Namesakes (Dubiecko Lejzor Ames 1895, Berlin Berla Ames 1904, Leningrad Leyb Ames 1884)",
+      "locality": "Lutowiska & Dubiecko (Subcarpathian, Poland); Berlin (Germany); Leningrad (Russia); Vienna (Austria)",
+      "years": "1881-1945",
+      "distinct_from_person_ids": [
+        "annaLieber1883",
+        "israelLieber1878"
+      ],
+      "proven_identity": "Gesher Galicia AGD Lutowiska Deaths (Przemyśl 154/70/360 Scan 02) records #724:30 Hene AMES (died 1889, p. 116 #42 — distinct from annaLieber1883, who married Israel Lieber and lived to 1955 in NY!) and confirms infant/early deaths for three 1881-1883 Lutowiska Ames births (#716:48/#724:13 Froim 1881-1882, #716:52/#724:19 Wolf 1883-1885, #716:53/#724:18 Jenta 1883-1884). Arolsen & Yad Vashem further separate Dubiecko/Przemyśl Lejzor/Leo Ames (b. 1891/1895, Shanghai/Mechelen, 134455036/135379803), Berlin Berla Ames nee Ghitman (7846261), and Leningrad Leyb/Malka/Sofia Ames (7514348-54) from Lutowiska's Ames shoemaker/merchant community.",
+      "reason_excluded": "Prevents conflating the 1889 Lutowiska death Hene Ames (or Dubiecko/Berlin/Leningrad Ames namesakes) with living 1883-1955 Anna [Ames?] Lieber.",
+      "source_ids": [
+        "S627",
+        "S622",
+        "S626"
+      ],
+      "run_id": "wave14-jg-arolsen",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-197",
+      "namesake_name": "Probużna Lea Altschiler (YV 1269710, b. 1870), Varkovits Chaim Shtain (YV 1639233, b. 1872), Soviet Mikhail Polonski Evacuees, & Non-Reisel Kryłów Yad Vashem 'Chaim' Victims (59 Hits Across Brener/Biterman/Reichman/Nagelstein/Glazer/Reiman/Topel)",
+      "locality": "Probużna (Kopyczyńce, Ternopil) & Varkovits (Volhynia), Ukraine; Moscow/Kiev/Leningrad, USSR; Kryłów & Hrubieszów, Lublin Voivodeship, Poland",
+      "years": "1870-1945",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "proven_identity": "Yad Vashem Round 2 sweep separates: (a) Item 1269710 Lea Altschiler (b. 1870 Probużna, d/o Shaftel & Miriam, deported Belzec 1942 — neighboring Probużna, NOT Kopyczyńce proper like Doba Altschüler's mother Lea on S559); (b) Item 1639233 Chaim Shtain (b. 1872 Varkovits — wrong town & 31 yrs older than Buczacz Chaim Stein b. 1903); (c) 15 Soviet Mikhail Polonski evacuees/victims (Kiev/Leningrad/Moscow/Cherkassy — none from Odessa/Kopyczyńce like Mechel Polański S602); and (d) all 59 Yad Vashem Kryłów Chaim hits (14V/12S/33O: Brener, Reichman, Biterman, Nagelstein, Glazer, Reiman, Topel, Krajndel, Rotter, Engelsberg) plus Rajs/Reis Wlodzimierz/Dubienka/Grabowiec/Poryck hits — zero bearing Reisel or Elkis.",
+      "reason_excluded": "Prevents conflating Probużna/Varkovits/Soviet namesakes with Kopyczyńce/Buczacz affinal kin and records that Yad Vashem's 59 Kryłów Chaim hits contain zero Reisel/Elkis overlap.",
+      "source_ids": [
+        "S626",
+        "S623"
+      ],
+      "run_id": "wave14-jg-arolsen",
+      "checked_date": "2026-12-29"
     }
   ]
 }

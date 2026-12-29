@@ -1135,5 +1135,191 @@ class SchedulingAndGuardrailTests(unittest.TestCase):
                 self.assertEqual(info2["result"]["status"], "done")
 
 
+class Lane1FacetAndCountTests(unittest.TestCase):
+    def test_is_facet_only_search_url(self) -> None:
+        self.assertTrue(fst._is_facet_only_search_url("https://www.familysearch.org/service/search/hr/v2/personas?count=0&m.defaultFacets=on"))
+        self.assertTrue(fst._is_facet_only_search_url("https://www.familysearch.org/service/search/hr/v2/personas?COUNT=0&offset=0"))
+        self.assertTrue(fst._is_facet_only_search_url("https://www.familysearch.org/service/search/hr/v2/personas?count=00"))
+        self.assertFalse(fst._is_facet_only_search_url("https://www.familysearch.org/service/search/hr/v2/personas?count=20&offset=0"))
+        self.assertFalse(fst._is_facet_only_search_url("https://www.familysearch.org/service/search/hr/v2/personas?q=1"))
+        self.assertFalse(fst._is_facet_only_search_url("https://www.familysearch.org/service/search/hr/v2/personas?count=0&count=20"))
+        self.assertFalse(fst._is_facet_only_search_url("https://www.familysearch.org/service/search/hr/v2/personas?q.givenName=count%3D0"))
+        self.assertFalse(fst._is_facet_only_search_url("https://www.familysearch.org/service/search/hr/v2/personas?q=1#count=0"))
+        self.assertFalse(fst._is_facet_only_search_url("https://www.familysearch.org/service/search/hr/v2/personas?count="))
+        self.assertFalse(fst._is_facet_only_search_url("https://www.familysearch.org/service/search/hr/v2/personas?count=abc"))
+
+    def test_extract_result_count_int_dict_and_dom(self) -> None:
+        self.assertEqual(fst._extract_result_count("", [{"results": 0, "entries": []}]), 0)
+        self.assertEqual(fst._extract_result_count("", [{"results": 838, "entries": []}]), 838)
+        self.assertEqual(fst._extract_result_count("", [{"results": {"totalCount": 2}}]), 2)
+        self.assertEqual(fst._extract_result_count("", [{"results": {"total": 5}}]), 5)
+        self.assertEqual(fst._extract_result_count("", [{"results": {"count": 9}}]), 9)
+        self.assertEqual(fst._extract_result_count("", [{"totalHits": 14}]), 14)
+        self.assertEqual(fst._extract_result_count("", [{"resultCount": 3}]), 3)
+        self.assertIsNone(fst._extract_result_count("", [{"results": True}]))
+        self.assertIsNone(fst._extract_result_count("", [{"results": False}]))
+        self.assertIsNone(fst._extract_result_count("", [{"results": -1}]))
+        self.assertIsNone(fst._extract_result_count("", [{"totalCount": True}]))
+        self.assertIsNone(fst._extract_result_count("", [{"results": []}]))
+        self.assertEqual(fst._extract_result_count("Historical Record Search Results (838)", []), 838)
+        self.assertEqual(fst._extract_result_count("Historical Record Filtered Search Results (0)\nNo Results Found", []), 0)
+        self.assertEqual(fst._extract_result_count("Results (1,234)\nShowing 20 results", []), 1234)
+        self.assertEqual(fst._extract_result_count("Result (1)", []), 1)
+        self.assertEqual(fst._extract_result_count("2 results found", []), 2)
+        self.assertEqual(fst._extract_result_count("1 result", []), 1)
+        self.assertIsNone(fst._extract_result_count("No Results Found", []))
+
+    def test_facet_does_not_trigger_settle_early(self) -> None:
+        facet_url = "https://www.familysearch.org/service/search/hr/v2/personas?count=0&m.defaultFacets=on&q.surname=Fishman"
+        primary_url = "https://www.familysearch.org/service/search/hr/v2/personas?count=20&f.collectionId=2060123&q.surname=Fishman"
+        clock = {"t": 10.0}
+        observations: list[bool] = []
+
+        class StagedCDP(FakeCDP):
+            def pump_events(self, max_seconds: float, *, event_handler=None, should_stop=None):
+                assert event_handler is not None and should_stop is not None
+                # 1) count=0 facet finishes at t=10.0; even at t=13.0 (>2.5s), must NOT stop!
+                event_handler({
+                    "method": "Network.responseReceived",
+                    "params": {"requestId": "f1", "type": "XHR", "response": {"url": facet_url, "status": 200, "mimeType": "application/json"}},
+                })
+                event_handler({"method": "Network.loadingFinished", "params": {"requestId": "f1"}})
+                clock["t"] = 13.0
+                observations.append(should_stop())
+
+                # 2) count=20 primary finishes at t=13.5; at t=15.0 (1.5s) still settling, at t=16.1 (>=2.5s) stops!
+                clock["t"] = 13.5
+                event_handler({
+                    "method": "Network.responseReceived",
+                    "params": {"requestId": "p1", "type": "XHR", "response": {"url": primary_url, "status": 200, "mimeType": "application/json"}},
+                })
+                event_handler({"method": "Network.loadingFinished", "params": {"requestId": "p1"}})
+                observations.append(should_stop())
+                clock["t"] = 15.0
+                observations.append(should_stop())
+                clock["t"] = 16.1
+                observations.append(should_stop())
+
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg = fst.Config.default(Path(tmp))
+            state = fst.default_state()
+            cdp = StagedCDP(
+                http_events=[],
+                bodies={
+                    "f1": json.dumps({"results": 196, "entries": [], "facets": []}).encode("utf-8"),
+                    "p1": json.dumps({"results": 6, "entries": [{"id": "a"}], "facets": []}).encode("utf-8"),
+                },
+                dom_result={
+                    "href": "https://www.familysearch.org/en/search/record/results?count=20&f.collectionId=2060123&q.surname=Fishman",
+                    "title": "Search",
+                    "visibleText": "Historical Record Filtered Search Results (6)",
+                },
+            )
+            item = {
+                "id": "FS-L1-222",
+                "lane": 1,
+                "kind": "search",
+                "priority": 10,
+                "url": "https://www.familysearch.org/en/search/record/results?count=20&f.collectionId=2060123&q.surname=Fishman",
+            }
+            with mock.patch.object(fst.time, "monotonic", side_effect=lambda: clock["t"]):
+                res = fst.execute_lane1_search(cdp, item, cfg, state, now_fn=lambda: 100.0)
+            self.assertEqual(observations, [False, False, False, True])
+            self.assertEqual(res["result_count"], 6)
+            self.assertTrue(res["primary_payload_saved"])
+            out_dir = cfg.inbox_dir / "FS-L1-222"
+            self.assertEqual(json.loads((out_dir / "facets.json").read_text(encoding="utf-8"))["results"], 196)
+            self.assertEqual(json.loads((out_dir / "personas.json").read_text(encoding="utf-8"))["results"], 6)
+            self.assertFalse((out_dir / "personas-02.json").exists())
+
+    def test_facet_filenames_zero_results_and_fulltext(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg = fst.Config.default(Path(tmp))
+            item = {
+                "id": "FS-L1-243",
+                "lane": 1,
+                "kind": "search",
+                "priority": 10,
+                "url": "https://www.familysearch.org/en/search/record/results?count=20&f.collectionId=1810731&q.surname=Morochnick",
+            }
+            # 1) Multiple count=0 facets + count=20 with results: 0 (FS-L1-243 shape)
+            cdp_zero = FakeCDP(
+                http_events=[
+                    {"request_id": "f1", "url": "https://www.familysearch.org/service/search/hr/v2/personas?count=0&q.surname=Morochnick", "status": 200},
+                    {"request_id": "p1", "url": "https://www.familysearch.org/service/search/hr/v2/personas?count=20&f.collectionId=1810731&q.surname=Morochnick", "status": 200},
+                    {"request_id": "f2", "url": "https://www.familysearch.org/service/search/hr/v2/personas?count=0&offset=0&q.surname=Morochnick", "status": 200},
+                ],
+                bodies={
+                    "f1": json.dumps({"results": 68, "entries": [], "facets": []}).encode("utf-8"),
+                    "p1": json.dumps({"results": 0, "entries": [], "facets": []}).encode("utf-8"),
+                    "f2": json.dumps({"results": 68, "entries": [], "facets": []}).encode("utf-8"),
+                },
+                dom_result={
+                    "href": item["url"],
+                    "title": "Search",
+                    "visibleText": "Historical Record Filtered Search Results (0)\nNo Results Found",
+                },
+            )
+            st1 = fst.default_state()
+            res1 = fst.execute_lane1_search(cdp_zero, item, cfg, st1, now_fn=lambda: 200.0)
+            out1 = cfg.inbox_dir / "FS-L1-243"
+            self.assertEqual(res1["result_count"], 0)
+            self.assertTrue(res1["primary_payload_saved"])
+            self.assertTrue((out1 / "facets.json").exists())
+            self.assertTrue((out1 / "facets-02.json").exists())
+            self.assertTrue((out1 / "personas.json").exists())
+            self.assertFalse((out1 / "personas-02.json").exists())
+            self.assertEqual(json.loads((out1 / "personas.json").read_text(encoding="utf-8"))["results"], 0)
+            self.assertEqual(json.loads((out1 / "meta.json").read_text(encoding="utf-8"))["result_count"], 0)
+            self.assertEqual(json.loads((out1 / "dom-summary.json").read_text(encoding="utf-8"))["result_count"], 0)
+
+            # 2) Only count=0 facets captured (FS-L1-041 shape) + companion 429:
+            #    primary_payload_saved=False, status=rate_limited, DOM count=0 beats unfiltered 371.
+            cdp_only_facet = FakeCDP(
+                http_events=[
+                    {"request_id": "f1", "url": "https://www.familysearch.org/service/search/hr/v2/personas?count=0&q.surname=F%2Ashman", "status": 200},
+                    {"request_id": "c1", "url": "https://www.familysearch.org/service/search/hr/v2/collections/1", "status": 429},
+                ],
+                bodies={"f1": json.dumps({"results": 371, "entries": [], "facets": []}).encode("utf-8")},
+                dom_result={
+                    "href": item["url"],
+                    "title": "Search",
+                    "visibleText": "Historical Record Filtered Search Results (0)",
+                },
+            )
+            st2 = fst.default_state()
+            item2 = {**item, "id": "FS-L1-041"}
+            res2 = fst.execute_lane1_search(cdp_only_facet, item2, cfg, st2, now_fn=lambda: 300.0)
+            out2 = cfg.inbox_dir / "FS-L1-041"
+            self.assertEqual(res2["status"], "rate_limited")
+            self.assertFalse(res2["primary_payload_saved"])
+            self.assertTrue((out2 / "facets.json").exists())
+            self.assertFalse((out2 / "personas.json").exists())
+            self.assertEqual(json.loads((out2 / "meta.json").read_text(encoding="utf-8"))["result_count"], 0)
+            self.assertFalse(json.loads((out2 / "meta.json").read_text(encoding="utf-8"))["primary_payload_saved"])
+
+            # 3) fulltext count=0 facet saved separately from fulltext.json
+            cdp_ft = FakeCDP(
+                http_events=[
+                    {"request_id": "ftf", "url": "https://www.familysearch.org/service/search/fulltext/search?count=0&q=Fishman", "status": 200},
+                    {"request_id": "ft1", "url": "https://www.familysearch.org/service/search/fulltext/search?count=20&q=Fishman", "status": 200},
+                ],
+                bodies={
+                    "ftf": json.dumps({"results": 40}).encode("utf-8"),
+                    "ft1": json.dumps({"results": 4}).encode("utf-8"),
+                },
+                dom_result={"href": item["url"], "title": "FullText", "visibleText": "Results (4)"},
+            )
+            st3 = fst.default_state()
+            item3 = {**item, "id": "FS-L1-FT"}
+            res3 = fst.execute_lane1_search(cdp_ft, item3, cfg, st3, now_fn=lambda: 400.0)
+            out3 = cfg.inbox_dir / "FS-L1-FT"
+            self.assertEqual(res3["result_count"], 4)
+            self.assertTrue(res3["primary_payload_saved"])
+            self.assertTrue((out3 / "fulltext-facets.json").exists())
+            self.assertTrue((out3 / "fulltext.json").exists())
+            self.assertFalse((out3 / "fulltext-02.json").exists())
+
+
 if __name__ == "__main__":
     unittest.main()

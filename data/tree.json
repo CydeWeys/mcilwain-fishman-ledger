@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "root": "living_01",
   "description": "Private evidence-linked family archive (The McIlwain–Fishman Ledger).",
   "people": [
@@ -21,7 +21,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_30",
+      "id": "living_33",
       "name": "David McIlwain",
       "living": true,
       "sex": "M",
@@ -671,7 +671,8 @@
         "S348",
         "S427",
         "S446",
-        "S447"
+        "S447",
+        "S468"
       ],
       "summary": "Maternal great-grandmother of Benjamin McIlwain (mother of Doris, Sadie, and Harry Elkins; daughter of Ch. Reisel of Kryłów, Lublin, Poland — maiden surname Reisel/Rajzel awaiting confirmation vs. double Yiddish given name Chaja Reisel). Born c. 1887-1888 in Kryłów, Hrubieszów County, Lublin Governorate/Voivodeship, Congress Poland (Russian Empire) (exact shtetl 'Krylow, Lublin' proven on her original July 29, 1920 S.S. Noordam arrival manifest; husband's Oct. 20, 1924 Petition #11044 S257 gives June 15, 1887 while Find a Grave Index GRid 131163147 gives April 3, 1888, both reconciling with 1930/1940/1950 censuses ages 42/52/62). Married Phillip Elkins (Polish surname Elkis) c. 1905 in Poland; residing at Ustyluh ('Osteluck') in Dec. 1912 (S275) and Kryłów in July 1920 (S113). Departed Rotterdam on July 17, 1920 aboard S.S. Noordam as 'Sura Elkis' (height 5 ft 1 in, fair complexion, brown hair and eyes), leaving mother 'Ch. Reisel' in Kryłów; arrived Ellis Island on July 29, 1920, held briefly for Board of Special Inquiry spousal illiteracy-exemption verification ('Ill.'), and admitted August 1, 1920 at 10:20 AM to join husband Phillip Elkins in Detroit (62 Brewster St. -> 168 Elliott St.). Remained a non-naturalized alien in 1930 ('al'), 1940 ('Al'), and 1950 ('No'). Resided in Lenox Twp. / Richmond, MI by Nov. 1923 and Mount Clemens, Macomb County, MI from 1926 through at least April 4, 1950 (56 Floral, 122 South Ave., 53 Church, 102 / 102 1/2 S. Walnut). Died likely September 11, 1967 (age 79-80, corroborating Ann Fishman's family memory 'died in her 70s' S348) and buried at Beth Tephilath Moses Cemetery, Mount Clemens, MI (Find a Grave Index 1:1:QVGB-3HT2 / GRid 131163147 & Macomb Co. Cemetery Index S19; held strictly at likely/secondary_compilation awaiting visual verification of gravestone photo 131163147 for Hebrew patronymic and 1967 Michigan death certificate).",
       "events": [
@@ -2469,7 +2470,9 @@
         "S261",
         "S262",
         "S263",
-        "S266"
+        "S266",
+        "S532",
+        "S538"
       ],
       "events": [
         {
@@ -2484,9 +2487,9 @@
           "type": "residence",
           "date": "1798",
           "place": "Burke County, North Carolina, USA",
-          "status": "likely",
-          "basis": "indirect_records",
-          "source": "S197"
+          "status": "documented",
+          "source": "S532",
+          "note": "Upgraded from likely/indirect_records (S197 transcription) to documented/original_record via two visually verified original NARA M804 manuscript affidavits signed 'Moses Curtis' in File R. 4599 (naId=54789516, full_read): Image 16 (Feb. 11, 1853 before Thomas J. Greenlee JP: boarded with John & Nancy Hardin in Burke County in 1798) and Image 4 (March 26, 1853 before Albertus / A. Higgins JP: boarded at John Hardin's in 1798 and purchased their family Bible from son-in-law Robert Woody 'about the year 1798 or 99')."
         },
         {
           "type": "residence",
@@ -2495,6 +2498,15 @@
           "status": "documented",
           "source": "S266",
           "note": "Named on original Burke County Court of Pleas & Quarter Sessions road jury (1805 p. 533; also July 1810 p. 163) alongside Thomas Allison, Posey Allison, Benjamin Allison Sr. & Jr., Benjamin Bird, and John Moffett Jr."
+        },
+        {
+          "type": "residence",
+          "date": "1810",
+          "place": "Burke County, North Carolina, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S538",
+          "note": "Actual original 1810 US Federal Census schedule (NARA M252 Roll 39 leaf 224, Sheet 34 / p. 333 / stamped 119, Line 16, full_read, verified via headers lf0189/lf0190 & zoomed crop_1810_burke_p119_curtis_moffitt.png): 'Moses Curtis' — 1M <10, 1M 26-45 (Moses age 32), 2F <10, 1F 16-26 (wife Mary Allison age 27 ticked 1 yr below bracket boundary), 2 slaves (faint digit '2', possibly '1'), enumerated 4 doors from John Moffitt (Line 20) and on the same sheet as Benj. & Burch Allison."
         },
         {
           "type": "residence",
@@ -2513,11 +2525,19 @@
         },
         {
           "type": "residence",
+          "date": "1853-02-11",
+          "place": "McDowell County, North Carolina, USA",
+          "status": "documented",
+          "source": "S532",
+          "note": "Previously undiscovered original sworn affidavit signed 'Moses Curtis' in McDowell County, NC on Feb. 11, 1853 before Thomas J. Greenlee JP (NARA M804 File R. 4599, John & Nancy Hardin, naId=54789516, Image 16, full_read; absent from revwarapps.org transcription S197), deposing he knew John & Nancy Hardin late of Burke County prior to 1800, boarded with them in 1798, that they lived as husband & wife until John's death abt 1820, that Nancy moved to Tennessee, and he did not distinctly recollect whether John was reputed a Rev War soldier."
+        },
+        {
+          "type": "residence",
           "date": "1853-03-26",
           "place": "McDowell County, North Carolina, USA",
-          "status": "strongly_supported",
-          "basis": "indirect_records",
-          "source": "S197"
+          "status": "documented",
+          "source": "S532",
+          "note": "Upgraded from strongly_supported/indirect_records (S197 transcription) to documented/original_record via visually verified original NARA M804 manuscript scans (File R. 4599, naId=54789516, Images 4-5, full_read): original affidavit signed 'Moses Curtis' before Albertus / A. Higgins JP on March 26, 1853 testifying to purchasing the Hardin Bible from Robert Woody 'about the year 1798 or 99' and authenticating Bible birth sheet 'A', certified same day by McDowell County Court Clerk ('I Samuel J Neal Clerk...', signed 'S Jasper Neal Clk', with pinned torn Hardin Bible sheet 'A' 1775-1794)."
         },
         {
           "type": "death",
@@ -2572,7 +2592,8 @@
         "S199",
         "S260",
         "S261",
-        "S263"
+        "S263",
+        "S538"
       ],
       "events": [
         {
@@ -2606,6 +2627,15 @@
           "status": "documented",
           "source": "S142",
           "note": "Enumerated as Mary Curtis, age 68, b. Virginia (corroborating Dec 11, 1782 Washington County, VA birth), with husband Moses Curtis (72, M. E. Clergyman, NC), directly next door to mother Casandra Allison (91, Maryland) at Dwelling 283/283."
+        },
+        {
+          "type": "residence",
+          "date": "1810",
+          "place": "Burke County, North Carolina, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S538",
+          "note": "Unnamed adult female (1F 16-26 — Mary born Dec. 1782 was ~27, 1 yr above bracket boundary) in husband Moses Curtis's 1810 Burke Co., NC household (M252 Roll 39 leaf 224, Sheet 34 / p. 333 / stamped 119, Line 16, full_read)."
         }
       ]
     },
@@ -2626,7 +2656,9 @@
         "S46",
         "S194",
         "S196",
-        "S198"
+        "S198",
+        "S537",
+        "S538"
       ],
       "events": [
         {
@@ -2653,6 +2685,24 @@
           "status": "likely",
           "basis": "secondary_compilation",
           "source": "S44"
+        },
+        {
+          "type": "residence",
+          "date": "1800",
+          "place": "Burke County, North Carolina, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S537",
+          "note": "Actual original 1800 US Federal Census schedule (NARA M32 Roll 29 leaf 200, p. 777, Line 14, full_read, verified bottom-up via zoomed crop_1800_burke_p777_moffet.png): 'John Moffet' — 3-0-0-1-0 / 3-0-0-1-0 / 0-0 (couple age 26-45 matching John & Sarah both b. late 1767, with 3 sons <10 & 3 daughters <10), directly above William Moffet."
+        },
+        {
+          "type": "residence",
+          "date": "1810",
+          "place": "Burke County, North Carolina, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S538",
+          "note": "Actual original 1810 US Federal Census schedule (NARA M252 Roll 39 leaf 224, Sheet 34 / p. 333 / stamped 119, Line 20, full_read, verified via crop_1810_burke_p119_curtis_moffitt.png): 'John Moffitt' — 0-1-0-1-0 / 2-2-1-0-1 / 0-0, enumerated 4 doors from future son-in-law's father Moses Curtis (Line 16)."
         }
       ]
     },
@@ -2670,7 +2720,9 @@
       "sources": [
         "S44",
         "S46",
-        "S198"
+        "S198",
+        "S537",
+        "S538"
       ],
       "events": [
         {
@@ -2688,6 +2740,15 @@
           "status": "candidate",
           "basis": "secondary_compilation",
           "source": "S46"
+        },
+        {
+          "type": "residence",
+          "date": "1800",
+          "place": "Burke County, North Carolina, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S537",
+          "note": "Unnamed female age 26-45 (Sarah born Nov. 29, 1767, age 32) in husband John Moffet's 1800 Burke Co., NC household (M32 Roll 29 leaf 200, p. 777, Line 14, verified via zoomed crop_1800_burke_p777_moffet.png)."
         }
       ]
     },
@@ -2713,7 +2774,8 @@
         "S265",
         "S266",
         "S308",
-        "S313"
+        "S313",
+        "S537"
       ],
       "events": [
         {
@@ -2779,6 +2841,15 @@
           "status": "documented",
           "source": "S313",
           "note": "Lead named caveator ('Thomas Allison & oths') prevailing in Burke County Court of Pleas & Quarter Sessions on Wednesday, January 25, 1832 (DGS 007842216, Image 644, 3:1:3Q9M-CSQ7-2XKW, full_read, crop test-01.jpg) against propounders 'Francis Allison & oths', with jury finding the 1810 will of Benjamin Allison revoked by testator in his lifetime."
+        },
+        {
+          "type": "residence",
+          "date": "1800",
+          "place": "Burke County, North Carolina, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S537",
+          "note": "Actual original 1800 US Federal Census schedule (NARA M32 Roll 29 leaf 144, p. 721, Line 9, full_read): 'Thomas Allison' — 2-1-1-0-1 / 2-1-0-1-0 / 0-0 (1M 45+, 1F 26-45, 7 children)."
         }
       ]
     },
@@ -3019,7 +3090,8 @@
         "S324",
         "S325",
         "S326",
-        "S355"
+        "S355",
+        "S537"
       ],
       "events": [
         {
@@ -3102,6 +3174,15 @@
           "basis": "indirect_records",
           "source": "S355",
           "note": "Primary original NARA M804 Roll 46 File S. 6493 (naId 53810971, full_read, crops test-01.jpg..test-05.jpg): Burch Allison (b. Feb. 24, 1764 in Montgomery [then Frederick] County, MD) and older brother Posey Allison (aged 83 in 1834) both swore in Burke County, NC in 1834 that they resided in Montgomery County, MD during the Revolutionary War, with Posey swearing Burch returned home from 1780-1781 Select Militia service to Montgomery County 'where he lived with his father & staid there a short time' and Burch testifying his father kept a family age record then held by his sister Mrs. Jarrett Smith. Held honestly at strongly_supported/indirect_records because S6493 refers to 'his father' / 'my father' without literally printing the forename 'Benjamin', though directly locked by Benjamin's 1760-1765 Frederick/Montgomery land deeds (S324/S325), 1777 Montgomery Co. will witness (S319), and 1805 Burke Co. Catawba road jury beside Posey & Thomas Allison (S266)."
+        },
+        {
+          "type": "residence",
+          "date": "1800",
+          "place": "Burke County, North Carolina, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S537",
+          "note": "Actual original 1800 US Federal Census schedule (NARA M32 Roll 29 leaf 145, p. 722, Line 13, full_read): 'Benjamin Allison' — 0-1-1-0-1 / 0-0-0-1-0 / 0-0 (1M 45+, 1M 16-26, 1M 10-16, 1F 26-45), grouped with Francis, Burch, Posey, & William Allison on the same page."
         }
       ]
     },
@@ -3186,7 +3267,8 @@
       "aliases": [],
       "sources": [
         "S44",
-        "S47"
+        "S47",
+        "S538"
       ],
       "events": [
         {
@@ -3203,6 +3285,15 @@
           "status": "candidate",
           "basis": "secondary_compilation",
           "source": "S44"
+        },
+        {
+          "type": "residence",
+          "date": "1810",
+          "place": "Burke County, North Carolina, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S538",
+          "note": "Actual original 1810 US Federal Census schedule (NARA M252 Roll 39 leaf 225, Sheet 35 / p. 334, Line 7, full_read): 'Benjamin Bird' — 0-0-0-0-1 / 0-0-0-0-1 / 0-6 (elder couple 45+, 6 enslaved), immediately clustered with Jonathan Bird (Line 10), Francis Allison (Line 14), Israel Whittaker (Line 15), George Allison (Line 16), & Posey Allison (Line 20)."
         }
       ]
     },
@@ -3263,7 +3354,8 @@
         "S355",
         "S366",
         "S461",
-        "S462"
+        "S462",
+        "S531"
       ],
       "events": [
         {
@@ -3381,7 +3473,8 @@
         "S77",
         "S317",
         "S314",
-        "S461"
+        "S461",
+        "S530"
       ],
       "events": [
         {
@@ -3422,7 +3515,8 @@
         "S77",
         "S317",
         "S314",
-        "S461"
+        "S461",
+        "S531"
       ],
       "events": [
         {
@@ -3458,7 +3552,9 @@
         "S171",
         "S172",
         "S173",
-        "S167"
+        "S167",
+        "S503",
+        "S528"
       ],
       "events": [
         {
@@ -3541,6 +3637,33 @@
           "basis": "indirect_records",
           "source": "S173",
           "note": "Served as sworn Provincial Court juror on 16 Feb 1679/80 in Steevens v. Skillington (Archives of Maryland Vol. 69 p. 141, Liber W. C. p. 127, visually inspected), following his 1 June 1678 sealed bond of 10,934 lbs tobacco to Charles County merchant Benjamin Rozer Esq. (Vol. 69 p. 35, visually inspected)."
+        },
+        {
+          "type": "residence",
+          "date": "1662-10-07",
+          "place": "London, England",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S503",
+          "note": "Archives of Maryland Vol. 49 p. 21 (Liber BB, Provincial Court 1663, official MSA PDF full_read): 'Thomas Allenson' witnessed Ralph Crouch's declaration in London on 7 October 1662 before Capt. Miles Cooke, Master of the ship 'Maryland Merchant' — just 19 days after marrying Mary Roberts at St. James, Clerkenwell (Sept. 18, 1662, S117), bridging his London wedding directly to his return voyage to Maryland."
+        },
+        {
+          "type": "residence",
+          "date": "1666-10",
+          "place": "Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S503",
+          "note": "Archives of Maryland Vol. 57 p. 128 (Liber FF, Provincial Court Oct. 1666, official MSA PDF full_read): Charles County planter Thomas Allanson summoned alongside Joseph Harrison, James Lindsey, and John Lewger for contempt against Capt. William Boarman's militia authority (£10 sterling recognizance; John Gittings security)."
+        },
+        {
+          "type": "residence",
+          "date": "1667-01",
+          "place": "Charles County, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S528",
+          "note": "Archives of Maryland Vol. 60 p. 55 (Liber C:114, Jan. 1666/7, official MSA PDF full_read): witnessed George Glosse indenture (Jan. 8, 1666/7) and brought wife Mary into Charles Co. Court to consent to Boyden & Montague ('French Lewis', Nangemy Creeke) conveyances. (Note: Vol. 66 p. 111 Feb. 8, 1675/6 writ 'late of Charles County' returned non est inventus is attached via source only rather than as a 1676 residence.)"
         }
       ]
     },
@@ -3562,7 +3685,8 @@
         "S74",
         "S77",
         "S117",
-        "S126"
+        "S126",
+        "S528"
       ],
       "events": [
         {
@@ -3600,6 +3724,24 @@
           "basis": "indirect_records",
           "source": "S126",
           "note": "Signed and sealed deed and livery of seizin alongside husband Tho Allanson conveying 200-acre tract 'St Johns' to John Possey on 28 May 1673 (Archives of Maryland Vol. 60 pp. 465–466; last verified record alive)."
+        },
+        {
+          "type": "residence",
+          "date": "1667-01",
+          "place": "Charles County, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S528",
+          "note": "Archives of Maryland Vol. 60 p. 55 (Liber C:114, Jan. 1666/7, official MSA PDF full_read): 'Thomas Allanson bringeth his wife Mary in Court to consent' to conveyances to Wm. Boyden & Stephen Montague ('the French Lewis' at head of Nangemy Creeke)."
+        },
+        {
+          "type": "residence",
+          "date": "abt 1670",
+          "place": "Charles County, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S528",
+          "note": "Archives of Maryland Vol. 60 p. 277 (Liber D:73-74, running header 1668-1670, official MSA PDF full_read): Thomas Allanson deed to Richard Harrison warranting free of dower claims of 'Mary the Wife of the sd Thoms Allanson'."
         }
       ]
     },
@@ -3942,11 +4084,13 @@
       "aliases": [
         "Robert Alexander McIlwain"
       ],
-      "summary": "World War I casualty uncle after whom Col. Robert Alexander McIlwain (1920-2018) was named; brother of Charles David McIlwain and son of Jefferson Marlboro McIlwain and Mary Ann McIlwain. Tennessee State Library and Archives Gibson County WWI Roster (RG 36 p. 197) records him born 1895 in Pineville, Mecklenburg County, North Carolina ('Dead'); Ordway Ch. 35 p. 691 gives birth year 1888 in North Carolina and states he never married and died in WWI of pneumonia in England, whereas Soldiers of the Great War Vol. III (1920) lists 'McILWAIN, Robert A., Rutherford [TN]' under Killed in Action (the sole U.S. Army WWI fatality of this name nationwide). Col. Bob McIlwain's 2018 obituary states he was interred at Arlington National Cemetery joining this uncle of the same name (exact ANC section/grave pending NARA WWI burial case file).",
+      "summary": "World War I casualty uncle after whom Col. Robert Alexander McIlwain (1920-2018) was named; brother of Charles David McIlwain and son of Jefferson Marlboro McIlwain and Mary Ann McIlwain. Tennessee State Library and Archives Gibson County WWI Roster (RG 36 p. 197) records him born 1895 in Pineville, Mecklenburg County, North Carolina ('Dead'); Ordway Ch. 35 p. 691 gives birth year 1888 in North Carolina and states he never married and died in WWI of pneumonia in England. Original NARA RG 407 Adjutant General's Office AEF casualty ledger (NAID 34391651, Tennessee World War I Dead, A.E.F., Pages 32 & 49, full_read) resolves the S59 ('Killed in Action') vs. Ordway (pneumonia) discrepancy: he served as Private, Serial No. 4,000,935, Infantry, Camp Gordon September Replacement Draft, Company 17, and died of disease or other causes on October 4, 1918 (absent from KIA section Page 18). Col. Bob McIlwain's 2018 obituary states he was interred at Arlington National Cemetery joining this uncle of the same name (exact ANC plot & cause/location of death pending physical RG 92 WWI Burial Case File at NARA St. Louis, Series NAID 595318).",
       "sources": [
         "S59",
         "S54",
-        "S65"
+        "S65",
+        "S484",
+        "S485"
       ],
       "events": [
         {
@@ -3959,12 +4103,18 @@
           "note": "TSLA Record Group 36 Gibson County WWI Roster p. 197 (search snippet) gives Year of Birth 1895, Birthplace Pineville, NC; Ordway Ch. 35 p. 691 gives 1888, N Carolina. Discrepancy logged in hypothesis pending 1900/1910 census and WWI service/draft card."
         },
         {
+          "type": "military",
+          "date": "1918",
+          "status": "documented",
+          "source": "S485",
+          "note": "Inducted into National Army from Tennessee; served in American Expeditionary Forces as Private (Pvt), Serial No. 4,000,935, Inf Camp Gordon Sept Repl Draft Co 17 (NARA RG 407, NAID 34391651, Page 49, full_read)."
+        },
+        {
           "type": "death",
-          "date": "abt 1918",
-          "status": "strongly_supported",
-          "basis": "indirect_records",
-          "source": "S59",
-          "note": "World War I U.S. Army casualty from Rutherford, Gibson County, TN (Soldiers of the Great War Vol. III 1920 under Killed in Action; TSLA RG 36 p. 197 'Dead'; Ordway Ch. 35 p. 691 says 'died in World War I of pneumonia in England'). Exact date/cause and Arlington burial section pending NARA WWI burial file."
+          "date": "1918-10-04",
+          "status": "documented",
+          "source": "S485",
+          "note": "Original NARA RG 407 Tennessee AEF casualty ledger (NAID 34391651, Page 32 section header 'DIED OF DISEASE OR OTHER CAUSES' & Page 49 Line 4, full_read): 'McIlwain, Robert A. | 4,000,935 | Pvt | Inf Camp Gordon Sept Repl Draft Co 17 | Oct 4/18'. Absent from KIA Page 18 — corroborates Ordway Ch. 35 p. 691 ('died in WWI of pneumonia in England') over S59's KIA miscategorization. Exact place of death and Arlington burial plot await physical RG 92 WWI Burial Case File (NAID 595318, NARA St. Louis)."
         }
       ]
     },
@@ -4194,7 +4344,8 @@
         "S64",
         "S65",
         "S146",
-        "S149"
+        "S149",
+        "S499"
       ],
       "events": [
         {
@@ -4231,6 +4382,14 @@
           "status": "documented",
           "source": "S146",
           "note": "Original 1860 US Federal Census, Union County, NC, Post Office Walkersville, Page 28, Dwelling 212, Family 212, Line 1: William McIlwain, 40, M, Phisician, $1,300 real estate, $5,000 personal estate, b. S.C., with wife Levicy (33, Nursing, N.C.) and six children."
+        },
+        {
+          "type": "residence",
+          "date": "1850-08-30",
+          "place": "Union County, North Carolina, USA",
+          "status": "documented",
+          "source": "S499",
+          "note": "Primary original 1850 US Federal Census, Union Co., NC, Stamped p. 31 (31A), handwritten 61, M432 Roll 647 leaf 65, Dwelling 445, Family 445, Lines 1-4 (full_read, crop test-01.jpg): 'Wm McElwaine', 30, M, Physician, S Carolina, with wife Levicy (26, N Carolina) and sons C. W. (3, NC) & W. (2, NC) — 11 dwellings from father-in-law Wm Potts (Dw. 456, p. 31B). Note age 30 in 1850 aligns with age 40 in 1860 (S146, b. ~1819-1820 vs. Ordway June 18, 1818) and proves marriage occurred by ~1846-47 rather than 1848."
         }
       ]
     },
@@ -4255,7 +4414,8 @@
         "S65",
         "S66",
         "S146",
-        "S149"
+        "S149",
+        "S499"
       ],
       "events": [
         {
@@ -4283,6 +4443,14 @@
           "status": "documented",
           "source": "S146",
           "note": "Original 1860 US Federal Census, Union County, NC, Post Office Walkersville, Page 28, Dwelling 212, Family 212, Line 2: Levicy [McIlwain], 33, F, Nursing, b. N.C., with husband Dr. William McIlwain (40) and children Charles (14), William (13), Jefferson (8), John (6), Levena (4), and Robert J. (4/12)."
+        },
+        {
+          "type": "residence",
+          "date": "1850-08-30",
+          "place": "Union County, North Carolina, USA",
+          "status": "documented",
+          "source": "S499",
+          "note": "Primary original 1850 US Federal Census, Union Co., NC, Stamped p. 31 (31A), M432 Roll 647 leaf 65, Dwelling 445, Family 445, Line 2 (full_read, crop test-01.jpg): 'Levicy [McElwaine]', 26, F, b. N Carolina, with husband Dr. Wm McElwaine (30, SC) and sons C. W. (3, NC) & W. (2, NC), 11 dwellings from father Wm Potts (63, Dw. 456, p. 31B)."
         }
       ]
     },
@@ -4408,17 +4576,20 @@
         "S280",
         "S281",
         "S287",
-        "S292"
+        "S292",
+        "S468",
+        "S501",
+        "S500"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "1782",
-          "place": "South Carolina, USA",
-          "status": "likely",
-          "basis": "secondary_compilation",
-          "source": "S63",
-          "note": "York County SCGenWeb transcription of McIlwain/McAllum Family Graveyard stone reads: 'Charles Mcilwain was born 1782 died 1854'; Ordway Ch. 35 p. 689 confirms 'B South Carolina'. Note 1782 birth conflicts with Ordway's claim that father John arrived in 1795."
+          "date": "abt 1782",
+          "place": "Ireland",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S500",
+          "note": "Resolves HYP-018 (1782 birth vs. ~1795 immigration): visually verified original Aug. 2, 1850 US Federal Census (York District, SC, p. 170B, M432 Roll 860 leaf 113, Dwelling 100, Line 39, full_read, crop test-04.jpg) records 'Charles McElwain', age 67 (b. ~1782-1783, matching Rock Hill family monument 'born 1782', S63), Farmer, $2250, explicitly born in 'Ireland' — independently corroborated one page earlier on Aug. 1, 1850 (p. 169A, leaf 110, Dwelling 77, crop test-03.jpg) by older brother 'David McElwain' (age 69, born 'Ireland', DIS-057). Proves Charles was born in Ireland rather than South Carolina (correcting Ordway S65 'B South Carolina') and emigrated with father John McIlwain between ~1783 and 1800 (S147)."
         },
         {
           "type": "death",
@@ -4461,6 +4632,23 @@
           "status": "documented",
           "source": "S292",
           "note": "York Real Estate Records 1841-1867 p. 66 (3:1:939L-JJ3M-XJ, full_read): Nov. 21, 1844 petition of Elijah A. Faris, Admr. of Henry Youngblood dec'd, describes Youngblood's 133-acre tract 'on the waters of Tools fork of Fishing Creek adjoining lands of P. Sandefer, Eliz Douglas, John Fewell & Chas McIlwaine', and Charles McElwaine personally appeared with Thos. Simpson before Ordinary J. M. Ross O.Y.D. on Nov. 21, 1844 to swear valuation of the Youngblood plantation."
+        },
+        {
+          "type": "residence",
+          "date": "1840",
+          "place": "York District, South Carolina, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S501",
+          "note": "Primary original 1840 US Federal Census, York District, SC (NARA M704 Roll 516, Stamped p. 280, handwritten 21, leaves 219-220, Line 22, allotted to S. B. Fulton; full_read, pixel-aligned crop test-07.jpg): 'Charles McElwain' — Free White Males: 1 (5-10), 1 (10-15), 2 (15-20), 1 (20-30), 1 (50-60 [age ~58]); Free White Females: 1 (5-10), 1 (10-15), 1 (15-20), 1 (50-60 [Margaret ~52]); 5 enslaved persons (4 M, 1 F); total 15; 9 employed in agriculture. Enumerated two doors from Jas. M. McCaw (appraiser of John McIlwain's 1828 will S287). Held at strongly_supported because pre-1850 schedules name only the household head."
+        },
+        {
+          "type": "residence",
+          "date": "1850-08-02",
+          "place": "York District, South Carolina, USA",
+          "status": "documented",
+          "source": "S500",
+          "note": "Primary original 1850 US Federal Census, York District, SC, p. 170B (handwritten 340, M432 Roll 860 leaf 113, Dwelling 100, Family 100, Lines 39-42, enumerated Aug. 2, 1850; full_read, crop test-04.jpg): 'Charles McElwain', 67, M, Farmer, $2250, Ireland; 'Margaret', 62, F, York Dist; 'Letecia', 22, F, York Dist; 'Margaret', 20 [2x], F, York Dist."
         }
       ]
     },
@@ -4482,16 +4670,19 @@
         "S107",
         "S222",
         "S223",
-        "S281"
+        "S281",
+        "S501",
+        "S500"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "abt 1785",
-          "status": "candidate",
-          "basis": "estimated",
-          "source": "S63",
-          "note": "Estimated c. 1785 based on husband born 1782 and children born 1811-1832; exact birth/death dates and Ardrey parents pending 1850 US Census and York/Mecklenburg probate records."
+          "date": "abt 1788",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S500",
+          "note": "Upgraded from candidate/estimated (abt 1785) to strongly_supported/indirect_records via two converging original York District, SC censuses: visually verified Aug. 2, 1850 census (p. 170B, M432 Roll 860 leaf 113, Dwelling 100, Line 40, full_read, crop test-04.jpg: 'Margaret [McElwain]', age 62 -> b. ~1787-1788, Place of Birth 'York Dist') corroborated by 1840 York District census (p. 280 Line 22, female 50-60 -> b. 1780-1790). Held at strongly_supported/indirect_records rather than documented/original_record because birth year is calculated from census age rather than a birth/baptismal record.",
+          "place": "York District, South Carolina, USA"
         },
         {
           "type": "residence",
@@ -4501,6 +4692,14 @@
           "basis": "indirect_records",
           "source": "S281",
           "note": "Charles McIlwain's Oct. 18, 1854 York District will (p. 337, 3:1:939L-JKSQ-K, full_read) bequeaths a 140-acre homestead life estate, household/kitchen furniture, one year's provisions, and mare Dandy to 'my beloved wife' (unnamed by given name; identified as Margaret Ardrey via Rock Hill family monument S63 & Ordway S65), confirming Charles's wife was still living in York District, SC on October 18, 1854."
+        },
+        {
+          "type": "residence",
+          "date": "1850-08-02",
+          "place": "York District, South Carolina, USA",
+          "status": "documented",
+          "source": "S500",
+          "note": "Primary original 1850 US Federal Census, York District, SC, p. 170B (M432 Roll 860 leaf 113, Dwelling 100, Family 100, Line 40, full_read, crop test-04.jpg): 'Margaret' [McElwain], age 62, F, b. York Dist, enumerated with husband Charles McElwain (67, Farmer, $2250, Ireland) and daughters Letecia (22, York Dist) & Margaret (20 [2x], York Dist)."
         }
       ]
     },
@@ -4520,7 +4719,8 @@
         "S64",
         "S66",
         "S224",
-        "S226"
+        "S226",
+        "S499"
       ],
       "events": [
         {
@@ -4558,6 +4758,14 @@
           "basis": "indirect_records",
           "source": "S226",
           "note": "Worth S. Ray (1946, p. 400, full_read) transcribes the Providence Presbyterian Churchyard monument for William Potts of Union County (born Sept 10, 1788; monument prints died Jan 22, 1856, conflicting with Potts 1901 p. 392 June 22, 1856), explicitly erected by the Potts families and the McIlwaine family of Union County, NC as his descendants."
+        },
+        {
+          "type": "residence",
+          "date": "1850-08-31",
+          "place": "Union County, North Carolina, USA",
+          "status": "documented",
+          "source": "S499",
+          "note": "Primary original 1850 US Federal Census, Union Co., NC, p. 31B, M432 Roll 647 leaf 66, Dwelling 456, Family 456, Lines 3-5 (full_read, crop test-02.jpg): 'Wm Potts', 63, M, Farmer, $3000 real estate, b. N Carolina, with Leander Kerr [or Renn] (14, M, NC, school) and Wm M. Potts (5, M, NC) — 11 dwellings from daughter Levicy & son-in-law Dr. Wm McElwaine (Dw. 445, p. 31A)."
         }
       ]
     },
@@ -4631,7 +4839,9 @@
         "S222",
         "S223",
         "S280",
-        "S287"
+        "S287",
+        "S468",
+        "S500"
       ],
       "events": [
         {
@@ -4728,7 +4938,8 @@
         "S66",
         "S104",
         "S107",
-        "S226"
+        "S226",
+        "S536"
       ],
       "events": [
         {
@@ -4765,6 +4976,15 @@
           "basis": "indirect_records",
           "source": "S226",
           "note": "Worth S. Ray (1946, p. 400, full_read) transcribes the Providence Presbyterian Churchyard stone for John Potts, died May 28, 1809 (Ray prints aged 33 — an evident weathered-stone misread of 53, since wife Nancy Potts was born 1760 and son William Potts was born Sept 10, 1788)."
+        },
+        {
+          "type": "residence",
+          "date": "1800",
+          "place": "Mecklenburg County, North Carolina, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S536",
+          "note": "Actual original 1800 US Federal Census schedule (NARA M32 Roll 33 leaf 147, p. 602, Line 17, full_read): 'John Potts' — 1-0-0-1-0 / 1-2-0-1-0 / 0-7 (1M 26-45, 1F 26-45, children, 7 enslaved), immediately preceding John McCulloh (p. 603 Line 1) and within two pages of William Potts, William McKee, & Archibald Crocket."
         }
       ]
     },
@@ -4785,7 +5005,8 @@
         "S104",
         "S107",
         "S224",
-        "S226"
+        "S226",
+        "S536"
       ],
       "events": [
         {
@@ -4822,6 +5043,15 @@
           "basis": "indirect_records",
           "source": "S226",
           "note": "Worth S. Ray (1946, p. 400, full_read) transcribes the Providence Presbyterian Churchyard stone for Nancy Potts, died April 3, 1830 aged 70 years (born 1760), directly beside John Potts (d. May 28, 1809)."
+        },
+        {
+          "type": "residence",
+          "date": "1800",
+          "place": "Mecklenburg County, North Carolina, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S536",
+          "note": "Unnamed female age 26-45 in husband John Potts's 1800 Mecklenburg Co., NC household (M32 Roll 33 leaf 147, p. 602, Line 17, full_read)."
         }
       ]
     },
@@ -4838,7 +5068,8 @@
         "S104",
         "S107",
         "S225",
-        "S226"
+        "S226",
+        "S539"
       ],
       "events": [
         {
@@ -4935,7 +5166,8 @@
         "S107",
         "S225",
         "S228",
-        "S226"
+        "S226",
+        "S536"
       ],
       "events": [
         {
@@ -4991,6 +5223,15 @@
           "basis": "indirect_records",
           "source": "S226",
           "note": "Worth S. Ray (1946, p. 402, full_read) transcribes the Providence Presbyterian Churchyard stone for James Houston, died Jan 4, 1802 aged 73 (born ca. 1729), beside wife Grizzy Houston."
+        },
+        {
+          "type": "residence",
+          "date": "1800",
+          "place": "Mecklenburg County, North Carolina, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S536",
+          "note": "Actual original 1800 US Federal Census schedule (NARA M32 Roll 33 leaf 123, p. 578, Line 15, full_read): 'James Houston' — 0-0-0-0-1 / 0-0-0-0-1 / 0-0 (elder couple age 45+ shortly before 1802 burials at Providence Presbyterian Churchyard S226), immediately beside Hugh Houston Senr & William Houston Esq."
         }
       ]
     },
@@ -5009,7 +5250,8 @@
       "sources": [
         "S66",
         "S107",
-        "S226"
+        "S226",
+        "S536"
       ],
       "events": [
         {
@@ -5038,11 +5280,20 @@
           "basis": "indirect_records",
           "source": "S226",
           "note": "Worth S. Ray (1946, p. 402, full_read) transcribes the Providence Presbyterian Churchyard stone for Grizzy Houston, died Aug 15, 1802 aged 63 (born ca. 1739), directly beside husband James Houston."
+        },
+        {
+          "type": "residence",
+          "date": "1800",
+          "place": "Mecklenburg County, North Carolina, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S536",
+          "note": "Unnamed female age 45+ in husband James Houston's 1800 Mecklenburg Co., NC household (M32 Roll 33 leaf 123, p. 578, Line 15, full_read)."
         }
       ]
     },
     {
-      "id": "living_82",
+      "id": "living_99",
       "name": "Samantha McIlwain",
       "living": true,
       "sex": "F",
@@ -5058,7 +5309,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_32",
+      "id": "living_35",
       "name": "Debra McIlwain",
       "living": true,
       "sex": "F",
@@ -5117,7 +5368,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_75",
+      "id": "living_91",
       "name": "Phillip Fishman",
       "living": true,
       "sex": "M",
@@ -5128,7 +5379,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_62",
+      "id": "living_76",
       "name": "Mary Pack",
       "living": true,
       "sex": "F",
@@ -5139,7 +5390,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_81",
+      "id": "living_98",
       "name": "Sam Fishman",
       "living": true,
       "sex": "M",
@@ -5150,7 +5401,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_56",
+      "id": "living_69",
       "name": "Luke Fishman",
       "living": true,
       "sex": "M",
@@ -5175,7 +5426,8 @@
         "S76",
         "S77",
         "S350",
-        "S364"
+        "S364",
+        "S530"
       ],
       "events": [
         {
@@ -5202,6 +5454,15 @@
           "status": "documented",
           "source": "S350",
           "note": "Original probate entry on Charles County Wills Vol. 3 p. 222 (full_read, paired with opening p. 221 SRC_W8B2_BURCH_1729_WILL_P221): 'May the 27th 1729 Then Came George Brett and made Oath on the holy Evangelist...' sworn before S. Hanson DComy, with separate declaration by James Phillips that he and wife Ann subscribed afterward outside the testator's presence."
+        },
+        {
+          "type": "probate",
+          "date": "1730",
+          "place": "Charles County, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S530",
+          "note": "MSA SE4 Colonial Probate Index cards SE4-2 #05070 & #05071 (visually read at high resolution): 'ACCOUNTS | Birch, Oliver | 1730 | Charles | Accounts 1708-1738, p. 366 (COUNTY)' & 'Birch, Oliver * | 1730 | Charles | Liber 10, folio 246' (companion to Barbara Birch Liber 10:246; queued under 'Birch' spelling via proposed FS-L1-247)."
         }
       ]
     },
@@ -5222,7 +5483,8 @@
         "S75",
         "S76",
         "S77",
-        "S350"
+        "S350",
+        "S530"
       ],
       "events": [
         {
@@ -5242,6 +5504,15 @@
           "basis": "secondary_compilation",
           "source": "S77",
           "note": "Alive at 16 Aug 1729 Oliver Burch inventory (MD Inv. 15:76–78); deceased by 14 Jun 1743 deed of son Justinian Burch reserving 1 acre on Lumley where 'his father and mother is enterred' (CCLR X2:20–22)."
+        },
+        {
+          "type": "residence",
+          "date": "1730",
+          "place": "Charles County, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S530",
+          "note": "MSA SE4 Colonial Probate Index card SE4-2 #05063 (visually read at high resolution): 'ACCOUNTS | Birch, Barbara | 1730 | Charles | Liber 10, folio 246' — surviving widow/accountant on late husband Oliver Birch's 1730 Charles Co. estate account (SE4-2 #05071 Liber 10:246; Barbara lived until bef. June 14, 1743; queued via proposed FS-L1-248)."
         }
       ]
     },
@@ -5261,7 +5532,9 @@
         "S75",
         "S77",
         "S126",
-        "S171"
+        "S171",
+        "S528",
+        "S531"
       ],
       "events": [
         {
@@ -5299,6 +5572,15 @@
           "basis": "indirect_records",
           "source": "S171",
           "note": "Adult resident and juror in Charles County Court, November 1672 session (Archives of Maryland Vol. 60 p. 419, Liber E, visually inspected: attachment of 700 lbs tobacco of Edward Salmon's estate in hands of John Posey, alongside his service on three Charles County civil juries that session)."
+        },
+        {
+          "type": "residence",
+          "date": "1674",
+          "place": "Charles County, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S528",
+          "note": "Archives of Maryland Vol. 60 pp. 587 & 611 (Liber F:11 & 34, late 1674, official MSA PDFs full_read): 'John Posie' registers horse/cattle brand figure '3' on near buttock with both ears underkeeled (p. 587) and testifies under oath in Charles Co. Court in Adam v. Thomas Bradley (p. 611)."
         }
       ]
     },
@@ -5316,7 +5598,8 @@
       ],
       "sources": [
         "S75",
-        "S77"
+        "S77",
+        "S530"
       ],
       "events": [
         {
@@ -5334,6 +5617,15 @@
           "basis": "secondary_compilation",
           "source": "S77",
           "note": "Administration bond on Susanna Ashton's estate granted 13 Oct 1716 to son Humphrey Posey (MD Test. Proc. 23:66)."
+        },
+        {
+          "type": "probate",
+          "date": "1717",
+          "place": "Charles County, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S530",
+          "note": "MSA SE4 Colonial Probate Index card SE4-1 #03282 (visually read at high resolution): 'INVENTORIES & ACCOUNTS | Austin, Susannah | 1717 | Charles | Liber 39 C, folio 131 (inventory), folio 131 (account)' — exact Prerogative Court citation for Bottleneck #37 (original Liber 39C f. 131 queued via proposed FS-L1-246)."
         }
       ]
     },
@@ -5353,7 +5645,9 @@
         "S75",
         "S71",
         "S77",
-        "S174"
+        "S174",
+        "S530",
+        "S529"
       ],
       "events": [
         {
@@ -5574,7 +5868,8 @@
         "S127",
         "S128",
         "S170",
-        "S173"
+        "S173",
+        "S528"
       ],
       "events": [
         {
@@ -5630,7 +5925,8 @@
         "S74",
         "S77",
         "S125",
-        "S127"
+        "S127",
+        "S528"
       ],
       "events": [
         {
@@ -5656,6 +5952,15 @@
           "basis": "indirect_records",
           "source": "S125",
           "note": "Appeared in Charles County Court on 3 Nov 1663 as 'Elisabeth the Relict of John Belayne' to swear witnesses (including future third husband Alexander Smith) to John Belaine's will (Archives of Maryland Vol. 53 p. 407)."
+        },
+        {
+          "type": "residence",
+          "date": "1663-04",
+          "place": "Charles County, Maryland, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S528",
+          "note": "Archives of Maryland Vol. 53 pp. 352 & 423 (Liber B:110 & 212, official MSA PDFs full_read): warrant against 'John and Elisabeth belaine' (spring 1663, just before John Bolayn's May 23, 1663 will S74) and widow 'Elisabeth Belaine' caveat against David Prichard's estate (Dec. 1663, 595 lb tobacco)."
         }
       ]
     },
@@ -5882,7 +6187,8 @@
         "S77",
         "S121",
         "S123",
-        "S168"
+        "S168",
+        "S504"
       ],
       "events": [
         {
@@ -5900,6 +6206,15 @@
           "status": "candidate",
           "basis": "secondary_compilation",
           "source": "S77"
+        },
+        {
+          "type": "residence",
+          "date": "1608-08",
+          "place": "Woolstone, Gloucestershire, England",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S504",
+          "note": "John Smyth, Men and Armour for Gloucestershire in 1608 (1902 ed. via coaley.net/glos1608/, full_read): Woolstone muster return lists 'John Roberts husbandman. A40 [about 40]. tallest stature. trained' alongside brother 'Edward Roberts husbandman. A40. middle stature. trained. subsidy man' (1617 PCC testator 44 Weldon S121), Edward's adult son 'John Roberts son of the said Edward Roberts. A20. middle stature' (confirming DIS-054 / 1628 Milton IPM S168), and 'William Mylton husbandman. A20. tallest stature'."
         }
       ]
     },
@@ -6659,7 +6974,8 @@
         "S344",
         "S348",
         "S458",
-        "S459"
+        "S459",
+        "S478"
       ],
       "events": [
         {
@@ -7067,14 +7383,16 @@
       "branch": "fishman",
       "aliases": [
         "Eileen Lieber",
-        "Ilene Lieber Kersh"
+        "Ilene Lieber Kersh",
+        "Ilene Barbara Lieber"
       ],
       "summary": "Deceased maternal first cousin of Ann Fishman (daughter of Bernard & Diane [Fishman] Lieber). Born in 1945 in the Bronx, New York (enumerated as 'Eileen', age 4, b. N.Y., in her parents' 1950 US Federal Census household at 1458 Minford Place); grew up in Glen Oaks, Queens (Martin Van Buren High School), worked as a Manhattan legal stenographer, home daycare operator in Manalapan, NJ, and home health aide. Died October 23, 2015 at age 70 at Monmouth Medical Center, Lakewood, New Jersey.",
       "sources": [
         "S88",
         "S90",
         "S89",
-        "S273"
+        "S273",
+        "S496"
       ],
       "events": [
         {
@@ -7095,6 +7413,15 @@
           "note": "Directly observed on primary NARA 1950 U.S. Federal Census (Bronx ED 3-813, Sheet 72, Line 4) as 'Eileen', Daughter, W, F, 4, Nev, b. N.Y."
         },
         {
+          "type": "marriage",
+          "date": "1970",
+          "place": "Queens, Queens County, New York, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S496",
+          "note": "Corroborated across Reclaim The Records NYC Marriage Index 1950-1995 CSV (Queens 1970 License #2085: 'ILENE BARBARA LIEBER' x 'NORMAN LESLIE KERSH', index_only) and Oct. 2015 obituary (S90: 45 yrs married at Oct. 23, 2015 death)."
+        },
+        {
           "type": "death",
           "date": "2015-10-23",
           "place": "Lakewood, Ocean County, New Jersey, USA",
@@ -7102,14 +7429,6 @@
           "basis": "obituary",
           "source": "S90",
           "note": "Died Friday, October 23, 2015, age 70, at Monmouth Medical Center, Lakewood, NJ; funeral Sunday Oct 25, 2015 at Jackson Dubow Funeral Home, Jackson, NJ."
-        },
-        {
-          "type": "marriage",
-          "source": "S90",
-          "status": "likely",
-          "basis": "obituary",
-          "date": "abt 1970",
-          "note": "Married abt 1970 (45 yrs married at Oct. 23, 2015 death per S90, index_only)."
         }
       ]
     },
@@ -7168,7 +7487,7 @@
       ]
     },
     {
-      "id": "living_68",
+      "id": "living_84",
       "name": "Norman Hirsch",
       "living": true,
       "sex": "M",
@@ -7678,17 +7997,19 @@
         "S250",
         "S271",
         "S288",
-        "S302"
+        "S302",
+        "S497",
+        "S498"
       ],
       "events": [
         {
           "type": "birth",
-          "date": "abt 1849",
+          "date": "1842-12-04",
           "place": "Marshall County, Tennessee, USA",
           "status": "strongly_supported",
           "basis": "indirect_records",
-          "source": "S160",
-          "note": "Original 1860 Hickman Co., TN Census (age 11 on June 15, 1860 -> b. June 1848-June 1849, S160) and original 1880 Hickman Co., TN Census (age 31 on June 10, 1880 -> b. June 1848-June 1849, S155) converge tightly on c. 1848-1849 (before mother Sarah Stacy's July 5, 1849 death in Marshall Co., TN, S216). Original Nov. 2, 1932 TN Death Certificate #24676 (3:1:S3HY-6M4Q-2B7, full_read, SRC_W7B5_TN_1932_CERT24676_CAROLINE_SUTTON_DEATH) directly specifies birthplace 'Marshall Co. Tenn.', while informant Frances Anderson stated a conflicting DOB of 'Dec. 4, 1842' (age 89y 10m 28d — the source of Find a Grave 1:1:6KQ8-MZLK), ~6-7 years older than both contemporaneous 1860 & 1880 census ages (tracked in active reconciliation hypothesis)."
+          "source": "S497",
+          "note": "Resolves HYP-089 (Dec. 4, 1842 vs. abt 1849): visually verified original Sept. 12, 1850 US Federal Census (District No. 15, Marshall Co., TN, p. 108A, M432 Roll 890 leaf 213, Dwelling 186, Line 17, full_read, crop test-06.jpg) contemporaneously enumerates 'Louisa C.' [Stephens] at age 8, Female, born Tennessee, attending school (older sister of James P. age 6 TN & George S. age 4 TN, immediately following Virginia-born sister Sarah E. age 10) — converging directly with original Nov. 2, 1932 TN Death Certificate #24676 (S302: DOB 'Dec. 4, 1842', birthplace 'Marshall Co. Tenn.', age 7y 6m on June 1, 1850 census day rounded to 8 in Sept. 1850). Proves Louiza Caroline was born 6.5 years before biological mother Sarah Stacy's July 5, 1849 death (S216) and 7.7 years before William A. Stephens's Sept. 1, 1850 remarriage to Elizabeth J. Manire, while explaining her later 6-7 year age understatement on the 1860 (age 11, S160) & 1880 (age 31, S155) censuses (she was ~3.5 years older than husband Joseph Martin Sutton, b. 1846)."
         },
         {
           "type": "residence",
@@ -7721,6 +8042,14 @@
           "status": "documented",
           "source": "S302",
           "note": "Upgraded from likely/secondary_compilation (1932-11, S271) to documented/original_record via Box 18 of visually verified original TN Death Certificate #24676 (3:1:S3HY-6M4Q-2B7, full_read): burial place 'Trenton Tenn.', date 'Nov. 4, 1932', Undertaker Regen, Bethurum & Padgett of Franklin, TN (specific cemetery name Oakland Cemetery from Find a Grave Index 1:1:6KQ8-MZLK / S271)."
+        },
+        {
+          "type": "residence",
+          "date": "1850-09-12",
+          "place": "District No. 15, Marshall County, Tennessee, USA",
+          "status": "documented",
+          "source": "S497",
+          "note": "Primary original 1850 US Federal Census, District No. 15, Marshall Co., TN, Stamped p. 108 (108A), handwritten 215, M432 Roll 890 leaf 213, Dwelling 186, Family 186, Line 17 (full_read, crop test-06.jpg): 'Louisa C.' [Stephens], age 8, F, b. Tenn, attended school within the year, in household of father William A. Stephens (48, Carpenter, Va) & brand-new stepmother Elizabeth [Manire] (32, Tenn, m. Sept. 1, 1850)."
         }
       ]
     },
@@ -8061,7 +8390,8 @@
         "S102",
         "S103",
         "S107",
-        "S227"
+        "S227",
+        "S535"
       ],
       "events": [
         {
@@ -8099,6 +8429,15 @@
           "basis": "indirect_records",
           "source": "S227",
           "note": "Chalkley Vol. III p. 455 (full_read, abstracting Augusta Co., VA Deed Book 13 p. 392, dated Aug 6, 1766): Robert Crocket and wife Jennet, of Mecklenburg County, NC, joined brother James Crocket & Martha of Augusta Co. in conveying 370 acres on Great River of Calfpasture to William Thompson for 60 pounds."
+        },
+        {
+          "type": "residence",
+          "date": "1800",
+          "place": "Lancaster District, South Carolina, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S535",
+          "note": "First primary original Lancaster SC census record (NARA M32 Roll 50 leaf 17, p. 12 / stamped 184, Line 13, full_read): 'Robert Crocket' — 0-0-0-0-1 / 0-1-0-0-1 / 0-0 (1M 45+, 1F 45+, 1F 10-16 matching Levica Jane Crockett age ~14; 0 enslaved), next door to Isaac Crocket."
         }
       ]
     },
@@ -8117,7 +8456,8 @@
       "summary": "Candidate paternal 5th great-grandmother of Benjamin McIlwain (Generation 7, Crockett/McCulloh line). Identified in Waxhaw genealogical compilations (WikiTree Crockett-405) as wife of Robert Crockett Jr. (married before 1764) and mother of Archibald (1764-1797), Isaac, Agnes, Margaret, Eleanor 'Nellie' (1782-1843), and Levica Jane Crockett (abt 1786-1827). Graded candidate pending primary Waxhaw/Lancaster/Mecklenburg probate records.",
       "sources": [
         "S107",
-        "S227"
+        "S227",
+        "S535"
       ],
       "events": [
         {
@@ -8136,6 +8476,15 @@
           "basis": "indirect_records",
           "source": "S227",
           "note": "Chalkley Vol. III p. 455 (full_read, abstracting Augusta Co., VA Deed Book 13 p. 392, dated Aug 6, 1766): names Jennet as wife of Robert Crocket, of Mecklenburg County, NC, joining in the Calfpasture conveyance to William Thompson. Maiden surname McCulloh remains unverified in primary deeds."
+        },
+        {
+          "type": "residence",
+          "date": "1800",
+          "place": "Lancaster District, South Carolina, USA",
+          "status": "likely",
+          "basis": "indirect_records",
+          "source": "S535",
+          "note": "Unnamed female age 45+ in husband Robert Crocket's 1800 Lancaster District, SC household (M32 Roll 50 leaf 17, p. 12 / stamped 184, Line 13, full_read)."
         }
       ]
     },
@@ -8340,7 +8689,8 @@
       ],
       "sources": [
         "S113",
-        "S327"
+        "S327",
+        "S468"
       ],
       "summary": "Maternal 2x-great-grandmother of Benjamin McIlwain (mother of Sarah / Sura [Elkis] Elkins). Documented on her daughter Sura Elkis's original July 29, 1920 S.S. Noordam Ellis Island arrival manifest (NARA T715 Roll 2805, List 14, Line 30, Col. 11) as 'Mother Ch. Reisel, Krylow Lublin Poland' (Kryłów, Hrubieszów County, Lublin Voivodeship, Poland, on the Bug River). Alive in Kryłów in July 1920 when Sura departed Rotterdam to rejoin husband Phillip Elkins in Detroit, Michigan. Naming note: across List 14, the Rotterdam manifest clerk uniformly entered left-behind relatives as [given-name initial] [surname] (e.g., 'Mother Ch. Blanka', 'Mother E. Gewertz'), supporting 'Ch[aja/ana] Reisel' (maiden surname Reisel/Rajzel/Reizel); however, because 'Chaje Reisel' was also a frequent Ashkenazi double female given name, confirmation of whether 'Reisel' was Sarah's maiden surname or a middle given name awaits inspection of the Kryłów Jewish vital registers (Archiwum Państwowe w Zamościu, Fond 88/778/0, 1874-1925).",
       "events": [
@@ -8682,7 +9032,9 @@
         "S213",
         "S216",
         "S217",
-        "S302"
+        "S302",
+        "S497",
+        "S498"
       ],
       "events": [
         {
@@ -8734,6 +9086,23 @@
           "basis": "indirect_records",
           "source": "S213",
           "note": "Marriage bond dated Nov. 4, 1823 in Henry County, VA Marriage Register p. 50 ('Stephens, William A., and Salley Stacy, consent of Thomas Stacy', full_read scan); solemnized Nov. 11, 1823 per Nashville Christian Advocate 1849 obituary of Sally F. (Stacy) Stephens (S_W4_TNGENWEB_NCA_STEPHENS_OBITS)."
+        },
+        {
+          "type": "marriage",
+          "date": "1850-09-01",
+          "place": "Marshall County, Tennessee, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S498",
+          "note": "Second marriage after 1st wife Sarah Stacy's July 5, 1849 death (S216): Marshall County Marriage Bonds Vol. 2 (1850, TNGenWeb): 'William A. Stephens m. Elizabeth J. Manire, Aug 31,1850, Executed Sept. 1,1850 By John A. Manire, Minister', directly corroborated 11 days later by original Sept. 12, 1850 Marshall Co., TN Census enumerating William A. Stephens (48, Va) with wife Elizabeth (32, Tenn) and by 1860-1880 Hickman Co., TN censuses (Eliza / E. J., b. TN)."
+        },
+        {
+          "type": "residence",
+          "date": "1850-09-12",
+          "place": "District No. 15, Marshall County, Tennessee, USA",
+          "status": "documented",
+          "source": "S497",
+          "note": "Primary original 1850 US Federal Census, District No. 15, Marshall Co., TN, Stamped p. 108 (108A), handwritten 215, M432 Roll 890 leaf 213, Dwelling 186, Family 186, Lines 9-19 (full_read, crop test-06.jpg): 'William A. Stephens', 48, M, Carpenter, $400, Va, with 2nd wife Elizabeth [Manire] (32, Tenn) and nine children: Hardin (20, Carpenter, Va), Monroe (18, Carpenter, Va), Julia A. (16, Va), William F. (14, Va), John R. (12, Va), Sarah E. (10, Va), Louisa C. (8, Tenn), James P. (6, Tenn), George S. (4, Tenn)."
         }
       ]
     },
@@ -8755,7 +9124,9 @@
         "S165",
         "S213",
         "S216",
-        "S302"
+        "S302",
+        "S497",
+        "S498"
       ],
       "events": [
         {
@@ -9980,10 +10351,19 @@
           "basis": "indirect_records",
           "source": "S216",
           "note": "Nashville Christian Advocate (Feb. 1857, TNGenWeb abstract nca2-02.htm)."
+        },
+        {
+          "type": "residence",
+          "date": "1850-09-12",
+          "place": "District No. 15, Marshall County, Tennessee, USA",
+          "status": "documented",
+          "source": "S497",
+          "note": "Primary original 1850 US Federal Census, District No. 15, Marshall Co., TN, p. 108A, Dwelling 186, Line 11 (full_read, crop test-06.jpg): 'Hardin' [Stephens], age 20 (matching exact DOB Feb. 1, 1830 VA in S216), M, Carpenter, b. Va, in household of father William A. Stephens (48, Carpenter, Va)."
         }
       ],
       "sources": [
-        "S216"
+        "S216",
+        "S497"
       ],
       "aliases": []
     },
@@ -10402,7 +10782,7 @@
       ]
     },
     {
-      "id": "living_71",
+      "id": "living_87",
       "name": "Patricia McIlwain",
       "living": true,
       "sex": "F",
@@ -10418,7 +10798,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_44",
+      "id": "living_52",
       "name": "Jack Denyer",
       "living": true,
       "sex": "M",
@@ -10429,7 +10809,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_26",
+      "id": "living_28",
       "name": "Dana Denyer",
       "living": true,
       "sex": "U",
@@ -10440,7 +10820,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_58",
+      "id": "living_71",
       "name": "Marcie Denyer",
       "living": true,
       "sex": "U",
@@ -10451,7 +10831,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_92",
+      "id": "living_114",
       "name": "Teddy McIlwain",
       "living": true,
       "sex": "M",
@@ -10467,7 +10847,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_90",
+      "id": "living_111",
       "name": "Sue McIlwain",
       "living": true,
       "sex": "F",
@@ -10478,7 +10858,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_24",
+      "id": "living_25",
       "name": "Connie McIlwain",
       "living": true,
       "sex": "F",
@@ -10489,7 +10869,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_84",
+      "id": "living_102",
       "name": "Scarlet McIlwain",
       "living": true,
       "sex": "U",
@@ -10500,7 +10880,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_94",
+      "id": "living_116",
       "name": "Tracey McIlwain",
       "living": true,
       "sex": "U",
@@ -10533,7 +10913,7 @@
       ]
     },
     {
-      "id": "living_48",
+      "id": "living_56",
       "name": "Jefferson McIlwain",
       "living": true,
       "sex": "M",
@@ -10638,7 +11018,7 @@
       ]
     },
     {
-      "id": "living_16",
+      "id": "living_17",
       "name": "Carolyn Uptegraft",
       "living": true,
       "sex": "F",
@@ -10790,7 +11170,7 @@
       ]
     },
     {
-      "id": "living_86",
+      "id": "living_104",
       "name": "Sharon Uptegraft",
       "living": true,
       "sex": "F",
@@ -10801,7 +11181,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_60",
+      "id": "living_73",
       "name": "Mark Uptegraft",
       "living": true,
       "sex": "M",
@@ -10812,7 +11192,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_59",
+      "id": "living_72",
       "name": "Marcie Gaston",
       "living": true,
       "sex": "F",
@@ -10834,7 +11214,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_50",
+      "id": "living_61",
       "name": "Kaylee Gaston",
       "living": true,
       "sex": "U",
@@ -10845,7 +11225,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_33",
+      "id": "living_36",
       "name": "Delanie Gaston",
       "living": true,
       "sex": "U",
@@ -10856,7 +11236,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_46",
+      "id": "living_54",
       "name": "Jacob Gaston",
       "living": true,
       "sex": "M",
@@ -10945,7 +11325,7 @@
       ]
     },
     {
-      "id": "living_15",
+      "id": "living_16",
       "name": "Brooke Smith",
       "living": true,
       "sex": "F",
@@ -10956,7 +11336,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_20",
+      "id": "living_21",
       "name": "Chris",
       "living": true,
       "sex": "M",
@@ -10989,7 +11369,7 @@
       ]
     },
     {
-      "id": "living_52",
+      "id": "living_63",
       "name": "Landon Cargill",
       "living": true,
       "sex": "M",
@@ -11000,7 +11380,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_64",
+      "id": "living_80",
       "name": "Michael Howell",
       "living": true,
       "sex": "M",
@@ -11011,7 +11391,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_27",
+      "id": "living_30",
       "name": "Darla",
       "living": true,
       "sex": "F",
@@ -11022,7 +11402,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_40",
+      "id": "living_47",
       "name": "Henry Howell",
       "living": true,
       "sex": "M",
@@ -11033,7 +11413,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_57",
+      "id": "living_70",
       "name": "Maddie Roach",
       "living": true,
       "sex": "F",
@@ -11130,7 +11510,7 @@
       ]
     },
     {
-      "id": "living_61",
+      "id": "living_75",
       "name": "Mary Deaton",
       "living": true,
       "sex": "F",
@@ -11152,7 +11532,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_18",
+      "id": "living_19",
       "name": "Chad Deaton",
       "living": true,
       "sex": "M",
@@ -11174,7 +11554,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_39",
+      "id": "living_45",
       "name": "Harris Deaton",
       "living": true,
       "sex": "M",
@@ -11185,7 +11565,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_22",
+      "id": "living_23",
       "name": "Colin Deaton",
       "living": true,
       "sex": "M",
@@ -11196,7 +11576,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_91",
+      "id": "living_113",
       "name": "Taylor Deaton",
       "living": true,
       "sex": "M",
@@ -11207,7 +11587,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_49",
+      "id": "living_60",
       "name": "Katie",
       "living": true,
       "sex": "F",
@@ -11218,7 +11598,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_95",
+      "id": "living_117",
       "name": "Tucker Deaton",
       "living": true,
       "sex": "M",
@@ -11303,7 +11683,7 @@
       ]
     },
     {
-      "id": "living_19",
+      "id": "living_20",
       "name": "Cheryl Hunter",
       "living": true,
       "sex": "F",
@@ -11336,7 +11716,7 @@
       ]
     },
     {
-      "id": "living_79",
+      "id": "living_95",
       "name": "Richard McGlamery",
       "living": true,
       "sex": "M",
@@ -11347,7 +11727,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_25",
+      "id": "living_27",
       "name": "Cynthia Harper",
       "living": true,
       "sex": "F",
@@ -11358,7 +11738,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_80",
+      "id": "living_96",
       "name": "Robert Harper",
       "living": true,
       "sex": "M",
@@ -11369,7 +11749,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_37",
+      "id": "living_41",
       "name": "Emily",
       "living": true,
       "sex": "F",
@@ -11380,7 +11760,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_21",
+      "id": "living_22",
       "name": "Christin",
       "living": true,
       "sex": "F",
@@ -11391,7 +11771,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_72",
+      "id": "living_88",
       "name": "Patricia",
       "living": true,
       "sex": "F",
@@ -11402,7 +11782,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_34",
+      "id": "living_37",
       "name": "Derek",
       "living": true,
       "sex": "M",
@@ -11413,7 +11793,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_55",
+      "id": "living_68",
       "name": "Luca",
       "living": true,
       "sex": "M",
@@ -11424,7 +11804,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_38",
+      "id": "living_44",
       "name": "Gianni",
       "living": true,
       "sex": "M",
@@ -11435,7 +11815,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_42",
+      "id": "living_50",
       "name": "Hunter",
       "living": true,
       "sex": "M",
@@ -11446,7 +11826,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_53",
+      "id": "living_64",
       "name": "Levi",
       "living": true,
       "sex": "M",
@@ -11457,7 +11837,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_17",
+      "id": "living_18",
       "name": "Cathy McGlamery",
       "living": true,
       "sex": "F",
@@ -11468,7 +11848,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_23",
+      "id": "living_24",
       "name": "Connie McGlamery",
       "living": true,
       "sex": "F",
@@ -11479,7 +11859,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_96",
+      "id": "living_118",
       "name": "Living",
       "living": true,
       "sex": "F",
@@ -11556,7 +11936,7 @@
       ]
     },
     {
-      "id": "living_73",
+      "id": "living_89",
       "name": "Paul McGlamery",
       "living": true,
       "sex": "M",
@@ -11567,7 +11947,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_78",
+      "id": "living_94",
       "name": "Rebecca",
       "living": true,
       "sex": "F",
@@ -11578,7 +11958,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_89",
+      "id": "living_108",
       "name": "Steve McGlamery",
       "living": true,
       "sex": "M",
@@ -11589,7 +11969,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_51",
+      "id": "living_62",
       "name": "Kim",
       "living": true,
       "sex": "F",
@@ -11600,7 +11980,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_35",
+      "id": "living_39",
       "name": "Ellie McGlamery",
       "living": true,
       "sex": "F",
@@ -11622,7 +12002,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_76",
+      "id": "living_92",
       "name": "Rachel McGlamery",
       "living": true,
       "sex": "F",
@@ -11633,7 +12013,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_47",
+      "id": "living_55",
       "name": "Jacob McGlamery",
       "living": true,
       "sex": "M",
@@ -11644,7 +12024,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_87",
+      "id": "living_105",
       "name": "Shawn McGlamery",
       "living": true,
       "sex": "M",
@@ -11655,7 +12035,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_69",
+      "id": "living_85",
       "name": "Norman Kersh",
       "living": true,
       "sex": "M",
@@ -11671,7 +12051,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_88",
+      "id": "living_107",
       "name": "Stefanie Kersh",
       "living": true,
       "sex": "F",
@@ -11682,7 +12062,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_77",
+      "id": "living_93",
       "name": "Ralph",
       "living": true,
       "sex": "M",
@@ -11704,7 +12084,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_29",
+      "id": "living_32",
       "name": "David Kersh",
       "living": true,
       "sex": "M",
@@ -11726,7 +12106,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_45",
+      "id": "living_53",
       "name": "Jack",
       "living": true,
       "sex": "M",
@@ -11737,7 +12117,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_67",
+      "id": "living_83",
       "name": "Nicholas",
       "living": true,
       "sex": "M",
@@ -11748,7 +12128,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_43",
+      "id": "living_51",
       "name": "Isabella",
       "living": true,
       "sex": "F",
@@ -11759,7 +12139,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_14",
+      "id": "living_15",
       "name": "Brady",
       "living": true,
       "sex": "M",
@@ -11852,7 +12232,7 @@
       ]
     },
     {
-      "id": "living_83",
+      "id": "living_101",
       "name": "Sarah Ziegler",
       "living": true,
       "sex": "F",
@@ -11863,7 +12243,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_97",
+      "id": "living_119",
       "name": "William Ziegler",
       "living": true,
       "sex": "M",
@@ -11874,7 +12254,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_70",
+      "id": "living_86",
       "name": "Oliver",
       "living": true,
       "sex": "M",
@@ -11885,7 +12265,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_54",
+      "id": "living_65",
       "name": "Linda Kohn",
       "living": true,
       "sex": "F",
@@ -11896,7 +12276,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_74",
+      "id": "living_90",
       "name": "Peter Kohn",
       "living": true,
       "sex": "M",
@@ -11907,7 +12287,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_63",
+      "id": "living_79",
       "name": "Max Kohn",
       "living": true,
       "sex": "M",
@@ -11918,7 +12298,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_28",
+      "id": "living_31",
       "name": "David Bialock",
       "living": true,
       "sex": "M",
@@ -11929,7 +12309,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_93",
+      "id": "living_115",
       "name": "Tomoko",
       "living": true,
       "sex": "F",
@@ -11940,7 +12320,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_36",
+      "id": "living_40",
       "name": "Emily Bialock",
       "living": true,
       "sex": "F",
@@ -12102,7 +12482,7 @@
       ]
     },
     {
-      "id": "living_85",
+      "id": "living_103",
       "name": "Seth Faulk",
       "living": true,
       "sex": "M",
@@ -12113,7 +12493,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_41",
+      "id": "living_48",
       "name": "Howard Hirsch",
       "living": true,
       "sex": "M",
@@ -12124,7 +12504,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_66",
+      "id": "living_82",
       "name": "Molly",
       "living": true,
       "sex": "F",
@@ -12135,7 +12515,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_65",
+      "id": "living_81",
       "name": "Mitchell Hirsch",
       "living": true,
       "sex": "M",
@@ -12146,7 +12526,7 @@
       "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     },
     {
-      "id": "living_31",
+      "id": "living_34",
       "name": "Debrah Forester",
       "living": true,
       "sex": "F",
@@ -12307,7 +12687,8 @@
         "S410",
         "S411",
         "S347",
-        "S432"
+        "S432",
+        "S475"
       ],
       "events": [
         {
@@ -12385,7 +12766,8 @@
         "S429",
         "S408",
         "S410",
-        "S411"
+        "S411",
+        "S475"
       ],
       "events": [
         {
@@ -12449,7 +12831,9 @@
         "Jonas H. Lieber",
         "Hyman Lieber",
         "Hyman J. Lieber",
-        "ר׳ יונה ב״ר ישראל"
+        "ר׳ יונה ב״ר ישראל",
+        "Hi Lieber",
+        "Hy Lieber"
       ],
       "summary": "Eldest brother of Bernard A. 'Ben' Lieber (1919-2006) and eldest American-born son of Israel ('Isie') and Anna Lieber; buried immediately beside Bernard A. Lieber in the LIEBER / FISHMAN plot at Cedar Park & Beth El Cemeteries, Paramus, NJ (S347, Hebrew 'פ״נ ר׳ יונה ב״ר ישראל' — Reb Yonah son of Reb Yisrael). Born Dec. 19, 1904 in New York, NY (verified across S347 headstone and wife Sadie's 1937 EDNY Petition #240943 S406; enumerated as Hyman, age 15, NY on Jan. 6, 1920 Census at 91 Willett St., Manhattan, SRC_W8LE_1920_ED381_SH5A). Married Sadie (Gittel Fischhandler / 'Sadie Fisher') on Dec. 22, 1925 in Richmond, Staten Island, NY (as Hyman J. Lieber, S406/S411), worked as a commercial artist for an advertising firm residing at 592 Greene Ave. (1937-38, S406) and 117 Van Buren St., Ground Floor Right (1950, S407), Brooklyn; post-1950 Queens 1959 #2041 remarriage-vs.-namesake test tracked in HYP-124. Died July 28, 1969 (S347).",
       "sources": [
@@ -12458,7 +12842,9 @@
         "S407",
         "S411",
         "S428",
-        "S429"
+        "S429",
+        "S475",
+        "S486"
       ],
       "events": [
         {
@@ -12516,6 +12902,15 @@
           "basis": "indirect_records",
           "source": "S347",
           "note": "Buried immediately beside brother Bernard A. Lieber beneath upright LIEBER / FISHMAN monument in Cedar Park & Beth El Cemeteries, Paramus, NJ (S344/S347; official interment card queued in LEAD-097)."
+        },
+        {
+          "type": "residence",
+          "date": "1944",
+          "place": "117 Van Buren Street, Brooklyn, Kings County, New York, USA",
+          "status": "strongly_supported",
+          "basis": "indirect_records",
+          "source": "S486",
+          "note": "Listed verbatim 'Lieber Jonas H 117 VanBuren ST ering 3-6084' in Winter-Spring 1944 Brooklyn Telephone Directory (p. 417, leaf n211, full_read; absent from Aug. 1942 Brooklyn Telephone Directory p. 392) and corroborated by the exact same 117 Van Buren St. address on the April 16, 1950 Census (S407), proving relocation from 592 Greene Ave. occurred by early 1944."
         }
       ]
     },
@@ -12590,7 +12985,8 @@
       "summary": "Older brother of Bernard A. Lieber (1919-2006) and younger brother of Jonas Hyman Lieber (1904-1969); son of Israel ('Isie') and Anna Lieber. Born abt 1905-1906 in New York; enumerated age 14, Single, attending school at 91 Willett Street, Manhattan on Jan. 6, 1920 U.S. Federal Census (SRC_W8LE_1920_ED381_SH5A; born <=1906 -> over 110-year threshold).",
       "sources": [
         "S428",
-        "S429"
+        "S429",
+        "S475"
       ],
       "events": [
         {
@@ -12610,7 +13006,9 @@
           "note": "Enumerated as Son 'Louis', 14, S, school yes, b. NY, in Isie & Anna Lieber's household (ED 381, Sheet 5A, Line 45)."
         }
       ],
-      "aliases": []
+      "aliases": [
+        "Lou Lieber"
+      ]
     },
     {
       "id": "josephLieber1908",
@@ -12621,7 +13019,8 @@
       "summary": "Older brother of Bernard A. Lieber (1919-2006); son of Israel ('Isie') and Anna Lieber. Born abt 1907-1908 in New York; enumerated age 12, Single, attending school at 91 Willett Street, Manhattan on Jan. 6, 1920 U.S. Federal Census (SRC_W8LE_1920_ED381_SH5A; born <=1908 -> over 110-year threshold).",
       "sources": [
         "S428",
-        "S429"
+        "S429",
+        "S475"
       ],
       "events": [
         {
@@ -12641,7 +13040,9 @@
           "note": "Enumerated as Son 'Joseph', 12, S, school yes, b. NY, in Isie & Anna Lieber's household (ED 381, Sheet 5A, Line 46)."
         }
       ],
-      "aliases": []
+      "aliases": [
+        "Joe Lieber"
+      ]
     },
     {
       "id": "jennyLieber1912",
@@ -12649,10 +13050,11 @@
       "sex": "F",
       "living": false,
       "branch": "fishman",
-      "summary": "Older sister of Bernard A. Lieber (1919-2006); daughter of Israel ('Isie') and Anna Lieber. Born abt 1911-1912 in New York; enumerated age 8, Single, attending school at 91 Willett Street, Manhattan on Jan. 6, 1920 U.S. Federal Census (SRC_W8LE_1920_ED381_SH5A; born <=1912 -> over 110-year threshold).",
+      "summary": "Older sister of Bernard A. Lieber (1919-2006); daughter of Israel ('Isie') and Anna Lieber. Born abt 1911-1912 in New York; enumerated age 8, Single, attending school at 91 Willett Street, Manhattan on Jan. 6, 1920 U.S. Federal Census (S428; born <=1912 -> over 110-year threshold). Known as 'Jean' with married surname Hochman (alternate handwriting reading Hockman; spouse marked '?') and two children (Sammy and Howie) on David Kersh's hand-drawn Lieber family chart (SRC_W8DK_CHART2_LIEBER, family_memory).",
       "sources": [
         "S428",
-        "S429"
+        "S429",
+        "S475"
       ],
       "events": [
         {
@@ -12672,7 +13074,14 @@
           "note": "Enumerated as Daughter 'Jenny', 8, S, school yes, b. NY, in Isie & Anna Lieber's household (ED 381, Sheet 5A, Line 47)."
         }
       ],
-      "aliases": []
+      "aliases": [
+        "Jean Lieber",
+        "Jean Hochman",
+        "Jenny Hochman",
+        "Jenny (Lieber) Hochman",
+        "Jean Hockman",
+        "Jenny Hockman"
+      ]
     },
     {
       "id": "nathanLieber1915",
@@ -12683,7 +13092,8 @@
       "summary": "Older brother of Bernard A. Lieber (1919-2006); son of Israel ('Isie') and Anna Lieber. Born abt 1914-1915 in New York; enumerated on original Jan. 6, 1920 U.S. Federal Census at 91 Willett Street, Manhattan (ED 381, Sheet 5A, Line 48 '[M/N]athan', age 5, immediately followed by apparent enumerator duplication Line 49 'Nathan', age 4 — reconciled in open hypothesis awaiting 1925/1930 census; born <=1915 -> over 110-year threshold).",
       "sources": [
         "S428",
-        "S429"
+        "S429",
+        "S475"
       ],
       "events": [
         {
@@ -12703,13 +13113,262 @@
           "note": "Enumerated as Son '[M/N]athan', age 5, in Isie & Anna Lieber's household at 91 Willett St., Manhattan (ED 381, Sheet 5A, Line 48)."
         }
       ],
-      "aliases": []
+      "aliases": [
+        "Nat Lieber"
+      ]
+    },
+    {
+      "id": "living_78",
+      "name": "Maureen",
+      "living": true,
+      "sex": "F",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_43",
+      "name": "Erik Hirsch",
+      "living": true,
+      "sex": "M",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_42",
+      "name": "Emma Hirsch",
+      "living": true,
+      "sex": "F",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_57",
+      "name": "Jenny",
+      "living": true,
+      "sex": "F",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_29",
+      "name": "Danie Hirsch",
+      "living": true,
+      "sex": "U",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_38",
+      "name": "Devin Hirsch",
+      "living": true,
+      "sex": "U",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_106",
+      "name": "Sid Lieber",
+      "living": true,
+      "sex": "M",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_112",
+      "name": "Suzanne Myers",
+      "living": true,
+      "sex": "F",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_110",
+      "name": "Steven Lieber",
+      "living": true,
+      "sex": "M",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_74",
+      "name": "Marty Myers",
+      "living": true,
+      "sex": "M",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_26",
+      "name": "Corie Myers",
+      "living": true,
+      "sex": "U",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_77",
+      "name": "Matt Myers",
+      "living": true,
+      "sex": "M",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_100",
+      "name": "Sammy Hochman",
+      "living": true,
+      "sex": "U",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_49",
+      "name": "Howie Hochman",
+      "living": true,
+      "sex": "M",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_58",
+      "name": "Jerry Lieber",
+      "living": true,
+      "sex": "M",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_46",
+      "name": "Harvey Lieber",
+      "living": true,
+      "sex": "M",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_109",
+      "name": "Steven Lieber",
+      "living": true,
+      "sex": "M",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_66",
+      "name": "Lori Lieber",
+      "living": true,
+      "sex": "F",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_59",
+      "name": "Julie Lieber",
+      "living": true,
+      "sex": "F",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_14",
+      "name": "Bobby Lieber",
+      "living": true,
+      "sex": "M",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_97",
+      "name": "Roy Lieber",
+      "living": true,
+      "sex": "M",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
+    },
+    {
+      "id": "living_67",
+      "name": "Louise Lieber",
+      "living": true,
+      "sex": "F",
+      "branch": "fishman",
+      "aliases": [],
+      "events": [
+        {
+          "type": "birth",
+          "date": "1926"
+        }
+      ],
+      "sources": [],
+      "summary": "Living individual — sensitive personal details omitted from the shareable edition."
     }
   ],
   "relationships": [
     {
       "type": "parent",
-      "parent": "living_30",
+      "parent": "living_33",
       "child": "living_01",
       "parent_kind": "biological",
       "status": "likely",
@@ -12734,7 +13393,7 @@
     {
       "type": "parent",
       "parent": "robertAlexanderMcilwain",
-      "child": "living_30",
+      "child": "living_33",
       "parent_kind": "biological",
       "status": "verified",
       "sources": [
@@ -12749,7 +13408,7 @@
     {
       "type": "parent",
       "parent": "loisEleanorMcglamery",
-      "child": "living_30",
+      "child": "living_33",
       "parent_kind": "biological",
       "status": "verified",
       "sources": [
@@ -12791,7 +13450,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_30",
+      "person1": "living_33",
       "person2": "living_09",
       "status": "likely",
       "basis": "family_memory",
@@ -14003,9 +14662,10 @@
         "S77",
         "S117",
         "S124",
-        "S126"
+        "S126",
+        "S503"
       ],
-      "note": "Upgraded to documented/parish_transcription via visually verified St. James, Clerkenwell parish marriage register (Harleian Society Register Vol. 13 p. 110: 'Sep. 18 [1662] Thomas Allison & Mary Roberts'), corroborated by 4 Mar 1661/2 Charles Co. court order for Thomas's 'intended voyage for England' (Archives of Maryland Vol. 53 p. 192), 16 Sep 1662 Vicar-General license (Harleian Vol. 33 p. 45), joint Charles Co. deeds 1664/5 (Vol. 53 pp. 562–568) and 28 May 1673 ('St Johns' to John Possey, Vol. 60 pp. 465–466), and brother Edward Roberts's 1676/7 will (MD Calendar of Wills Vol. I p. 198)."
+      "note": "Reinforced at documented/parish_transcription by official MSA PDF Archives of Maryland Vol. 49 p. 21 (full_read): 'Thomas Allenson' witnessed Ralph Crouch's declaration in London on Oct. 7, 1662 before Capt. Miles Cooke of ship 'Maryland Merchant' — just 19 days after marrying Mary Roberts at St. James, Clerkenwell (Sept. 18, 1662, S117), sealing the London-to-Maryland identity link alongside S73, S68, S74, S124, and S126."
     },
     {
       "type": "parent",
@@ -14353,9 +15013,10 @@
         "S64",
         "S65",
         "S146",
-        "S149"
+        "S149",
+        "S499"
       ],
-      "note": "Upgraded from strongly_supported to verified/original_record: visually verified original July 19, 1860 US Federal Census (Union Co., NC, Walkersville P.O., Page 28, Dwelling 212, Lines 1-2: William McIlwain 40 Physician S.C. & Levicy 33 Nursing N.C.), converging with NC HPO Report ER 19-2712 (S61), 1901 Potts Family pp. 393 & 395 (from nephew John Grier Potts), Curry Funeral Home ledger (S58), and Ordway Ch. 35 (S65)."
+      "note": "Reinforced at verified/original_record by a second independent original federal census: Aug. 30, 1850 Union County, NC p. 31A Dw. 445 (full_read, crop test-01.jpg: Wm McElwaine 30 Physician SC & Levicy 26 NC with sons C. W. 3 & W. 2, 11 dwellings from father Wm Potts), alongside 1860 Union Co., NC (S146) and S61/S64/S149."
     },
     {
       "type": "parent",
@@ -14431,13 +15092,15 @@
       "type": "spouse",
       "person1": "charlesMcilwain1782",
       "person2": "margaretArdrey1785",
-      "status": "likely",
-      "basis": "secondary_compilation",
+      "status": "strongly_supported",
+      "basis": "indirect_records",
       "sources": [
         "S63",
-        "S65"
+        "S65",
+        "S501",
+        "S500"
       ],
-      "note": "York County SCGenWeb transcription of McIlwain/McAllum Family Graveyard monument explicitly names 'Charles McIlwain and his wife Margaret Ardrey'; corroborated by Ordway Ch. 35 p. 689 ('Charles McIlwain & Marguerite Ardrey', though Ordway's 'M 1820' is an error given eldest child born 1811)."
+      "note": "Upgraded from likely/secondary_compilation to strongly_supported/indirect_records via converging primary original York District, SC records: (1) original Aug. 2, 1850 York District Census p. 170B Dw. 100 (full_read, crop test-04.jpg) explicitly enumerating 'Charles McElwain' (67, Farmer, $2250, Ireland) and 'Margaret' (62, York Dist) with daughters Letecia (22) & Margaret (20 [2x]); (2) original 1840 York District Census p. 280 Line 22 (crop test-07.jpg: male 50-60 & female 50-60); (3) Charles's original Oct. 18, 1854 York District will (S281, life estate to 'my beloved wife' then to son Charles & daughter Margaret); and (4) Rock Hill family graveyard monument naming 'Charles McIlwain and his wife Margaret Ardrey' (S63). Honestly held below verified pending a primary York deed/probate naming Margaret's maiden surname Ardrey."
     },
     {
       "type": "parent",
@@ -14445,12 +15108,14 @@
       "child": "williamMauriceMcilwain1818",
       "parent_kind": "biological",
       "status": "likely",
-      "basis": "secondary_compilation",
+      "basis": "indirect_records",
       "sources": [
         "S65",
-        "S63"
+        "S63",
+        "S501",
+        "S499"
       ],
-      "note": "Ordway Ch. 35 p. 689 lists '008 William, B 1818 06-18 Rockhill SC, m. Lavicia Potts' as son of Charles McIlwain & Marguerite Ardrey; corroborated by FamilySearch (LBJK-PS6) and Rock Hill SC family origin. Pending York County SC probate/deed primary record."
+      "note": "Basis upgraded from secondary_compilation to indirect_records while honestly holding #4 bottleneck status at likely (caveat: neither census nor Charles's 1854 will S281 explicitly names William Maurice as his son; unproven without York SC estate/deed linkage): original 1820 York SC (S223, male <10), 1840 York SC (p. 280 Line 22, 1 male 20-30 & 2 males 15-20), and 1850 Union NC (p. 31A Dw. 445 Dr. Wm McElwaine 30 SC naming eldest son 'C. W.' [Charles], right across the York-Union border) form a converging indirect demographic web alongside Ordway Ch. 35 (S65)."
     },
     {
       "type": "parent",
@@ -14458,12 +15123,14 @@
       "child": "williamMauriceMcilwain1818",
       "parent_kind": "biological",
       "status": "likely",
-      "basis": "secondary_compilation",
+      "basis": "indirect_records",
       "sources": [
         "S65",
-        "S63"
+        "S63",
+        "S501",
+        "S499"
       ],
-      "note": "Ordway Ch. 35 p. 689 & FamilySearch (LBJK-PS6); pending York County SC primary probate/census record."
+      "note": "Basis upgraded from secondary_compilation to indirect_records while honestly holding #16 bottleneck status at likely (caveat: no primary York SC deed/probate explicitly names William Maurice as Margaret's son): original 1840 York SC (p. 280 Line 22: male 20-30 & female 50-60) and 1850 Union NC (p. 31A Dw. 445 Dr. Wm McElwaine 30 SC across the York-Union border) corroborate Ordway Ch. 35 (S65) alongside Margaret's newly documented 1850 York SC residence."
     },
     {
       "type": "parent",
@@ -14471,12 +15138,14 @@
       "child": "davidMcilwain1820",
       "parent_kind": "biological",
       "status": "likely",
-      "basis": "secondary_compilation",
+      "basis": "indirect_records",
       "sources": [
         "S65",
-        "S63"
+        "S63",
+        "S501",
+        "S500"
       ],
-      "note": "Ordway Ch. 35 p. 689 lists '007 David, B 1820 Rockhill SC, m. Sarah Presley' as son of Charles McIlwain & Marguerite Ardrey (younger brother of William Maurice McIlwain). Pending York County SC primary probate/census record."
+      "note": "Basis upgraded from secondary_compilation to indirect_records while honestly holding #3 bottleneck status at likely (caveat: neither census nor Charles's 1854 will S281 explicitly names David b. 1820 as his son; unproven without York SC estate/deed linkage): original 1840 York SC (p. 280 Line 22: 2 males 15-20 & 1 male 20-30 in Charles McElwain's household) and 1850 York SC (p. 169A Dw. 77 naming Charles's older brother David McElwain 69 Ireland & nephew Charles 19 — establishing the exact familial given-name pattern) corroborate Ordway Ch. 35 (S65) and David's SC nativity (S145)."
     },
     {
       "type": "parent",
@@ -14484,12 +15153,14 @@
       "child": "davidMcilwain1820",
       "parent_kind": "biological",
       "status": "likely",
-      "basis": "secondary_compilation",
+      "basis": "indirect_records",
       "sources": [
         "S65",
-        "S63"
+        "S63",
+        "S501",
+        "S500"
       ],
-      "note": "Ordway Ch. 35 p. 689; pending York County SC primary probate/census record."
+      "note": "Basis upgraded from secondary_compilation to indirect_records while honestly holding #14 bottleneck status at likely (caveat: no primary York SC estate/deed explicitly names David b. 1820 as Margaret's son): original 1840 & 1850 York District, SC censuses document Margaret (62, York Dist) as Charles McElwain's wife across the full childbearing span matching David (b. 1820 SC, S145)."
     },
     {
       "type": "spouse",
@@ -14515,9 +15186,10 @@
         "S61",
         "S64",
         "S66",
-        "S226"
+        "S226",
+        "S499"
       ],
-      "note": "Reinforced at strongly_supported/indirect_records by Ray 1946 p. 400 (full_read): William Potts's Providence Presbyterian Churchyard monument explicitly states it was erected by the Potts families and the McIlwaine family of Union County, NC, his descendants — directly corroborating S61, S64, S146, and S149."
+      "note": "Reinforced at strongly_supported/indirect_records: original Aug. 30-31, 1850 Union Co., NC Census (pp. 31A-31B, crops test-01.jpg & test-02.jpg) enumerates Wm Potts (63, Farmer, $3000, NC, Dw. 456) literally 11 dwellings from Levicy & Dr. Wm McElwaine (Dw. 445), converging with Providence Presbyterian Churchyard monument (S226), NC HPO ER 19-2712 (S61), and Potts 1901 (S64)."
     },
     {
       "type": "parent",
@@ -14691,8 +15363,8 @@
     },
     {
       "type": "parent",
-      "parent": "living_30",
-      "child": "living_82",
+      "parent": "living_33",
+      "child": "living_99",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -14705,7 +15377,7 @@
     {
       "type": "parent",
       "parent": "living_09",
-      "child": "living_82",
+      "child": "living_99",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -14718,7 +15390,7 @@
     {
       "type": "parent",
       "parent": "robertAlexanderMcilwain",
-      "child": "living_32",
+      "child": "living_35",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -14732,7 +15404,7 @@
     {
       "type": "parent",
       "parent": "loisEleanorMcglamery",
-      "child": "living_32",
+      "child": "living_35",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -14745,7 +15417,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_32",
+      "person1": "living_35",
       "person2": "living_11",
       "status": "likely",
       "basis": "family_memory",
@@ -14757,7 +15429,7 @@
     },
     {
       "type": "parent",
-      "parent": "living_32",
+      "parent": "living_35",
       "child": "living_06",
       "parent_kind": "biological",
       "status": "likely",
@@ -14783,7 +15455,7 @@
     },
     {
       "type": "parent",
-      "parent": "living_32",
+      "parent": "living_35",
       "child": "living_13",
       "parent_kind": "biological",
       "status": "likely",
@@ -14810,7 +15482,7 @@
     {
       "type": "parent",
       "parent": "samuelFishman",
-      "child": "living_75",
+      "child": "living_91",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "obituary",
@@ -14823,7 +15495,7 @@
     {
       "type": "parent",
       "parent": "dorisElkins",
-      "child": "living_75",
+      "child": "living_91",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "obituary",
@@ -14835,8 +15507,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_75",
-      "person2": "living_62",
+      "person1": "living_91",
+      "person2": "living_76",
       "status": "likely",
       "basis": "obituary",
       "sources": [
@@ -14847,8 +15519,8 @@
     },
     {
       "type": "parent",
-      "parent": "living_75",
-      "child": "living_81",
+      "parent": "living_91",
+      "child": "living_98",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -14859,8 +15531,8 @@
     },
     {
       "type": "parent",
-      "parent": "living_75",
-      "child": "living_56",
+      "parent": "living_91",
+      "child": "living_69",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -15655,7 +16327,7 @@
     {
       "type": "spouse",
       "person1": "shirleyFishmanHirsch",
-      "person2": "living_68",
+      "person2": "living_84",
       "status": "verified",
       "sources": [
         "S93",
@@ -16337,9 +17009,10 @@
         "S160",
         "S155",
         "S158",
-        "S302"
+        "S302",
+        "S497"
       ],
-      "note": "Upgraded from strongly_supported/indirect_records to verified/original_record via three independent primary original documentary records: (1) original Nov. 2, 1932 Tennessee Certificate of Death #24676 for Mrs. Caroline Sutton (DGS 004184137 Img 2196, 3:1:S3HY-6M4Q-2B7, full_read, crop test-02.jpg) explicitly naming father 'William A. Stephens' (b. Virginia) and birthplace 'Marshall Co. Tenn.'; (2) original June 15, 1860 10th Civil District, Hickman Co., TN Census p. 30 Dwelling 221 (S160, full_read) enumerating 'Louiza C. Stephens' (age 11, b. TN) in William A. Stephens's (55, b. VA) household 4 doors from Caleb C. Sutton and 20 doors from Joseph R. & Joseph M. Sutton; and (3) original June 10-11, 1880 11th Civil District, Hickman Co., TN Census (S155, full_read) enumerating Louisa Sutton (31, father b. Virginia, mother b. Virginia) with Texas-born nephew R. T. Stephens (20)."
+      "note": "Reinforced at verified/original_record across FOUR independent primary original records: (1) original Sept. 12, 1850 Marshall Co., TN Census p. 108A Dw. 186 (SRC_W9PO_1850_TN_MARSHALL_WM_A_STEPHENS, full_read, crop test-06.jpg) enumerating 'Louisa C.' (8, F, Tenn, school) in William A. Stephens's (48, Carpenter, Va) household; (2) original June 15, 1860 Hickman Co., TN Census p. 30 Dw. 221 (S160); (3) original June 10-11, 1880 Hickman Co., TN Census (S155); and (4) original Nov. 2, 1932 TN Certificate of Death #24676 (S302) explicitly naming father 'William A. Stephens' (VA) and birthplace 'Marshall Co. Tenn.'."
     },
     {
       "type": "parent",
@@ -16355,9 +17028,11 @@
         "S213",
         "S216",
         "S215",
-        "S302"
+        "S302",
+        "S497",
+        "S498"
       ],
-      "note": "Significantly reinforced by visually verified Nov. 2, 1932 TN Death Certificate #24676 (3:1:S3HY-6M4Q-2B7, full_read, crop test-02.jpg) while held honestly at strongly_supported/indirect_records: Cert #24676 directly proves BOTH Louiza Caroline's birthplace 'Marshall Co. Tenn.' (exact county where Sarah Stacy died July 5, 1849 per Nashville Christian Advocate obituary S216) AND her mother's Virginia-born maiden surname 'Stacey' (Box 15: 'Eelezabeth Stacey', Box 16: 'Verginia'), confirming the Stephens x Stacy parentage established by the 1823 Henry Co., VA marriage register (S213; corroborated by S216/S164), 1860 & 1880 censuses (S160 age 11, S155 age 31 & mother b. VA), and Sarah's sister Louisa W. (Stacy) Davis. Held at strongly_supported (not yet verified) strictly because informant Frances Anderson wrote the given name 'Eelezabeth' rather than 'Sarah' — reflecting natural conflation of stepmother Eliza (William A. Stephens's 2nd wife, b. TN, who raised Louiza from infancy) with biological mother Sarah Stacy (b. VA)."
+      "note": "Decisively reinforced at strongly_supported/indirect_records: original Sept. 12, 1850 Marshall Co., TN Census (p. 108A Dw. 186, crop test-06.jpg) proves 'Louisa C.' was already age 8 (b. ~1842 TN, directly confirming S302 DOB Dec. 4, 1842) — 6.5 years BEFORE biological mother Sarah Stacy's July 5, 1849 Marshall Co. death (S216) and 7.7 years BEFORE William A. Stephens married 2nd wife Elizabeth J. Manire on Sept. 1, 1850 (Marshall Co. Marriage Bonds Vol. 2, 11 days before the census!). Converges with 1880 Hickman TN ('mother b. Virginia', S155) and S302 ('Eelezabeth Stacey', 'Verginia', 'Marshall Co. Tenn.' — naturally conflating stepmother Elizabeth Manire's given name with birth mother Sarah Stacy's maiden surname). Honestly held below verified solely because no single original document literally writes 'Louiza Caroline, daughter of Sarah Stacy' without indirect synthesis."
     },
     {
       "type": "spouse",
@@ -16988,26 +17663,28 @@
       "parent": "williamAndersonStephens1802",
       "child": "hardinStephens1830",
       "parent_kind": "biological",
-      "status": "likely",
+      "status": "strongly_supported",
       "basis": "indirect_records",
       "sources": [
         "S216",
-        "S213"
+        "S213",
+        "S497"
       ],
-      "note": "Nashville Christian Advocate (Feb. 1857, TNGenWeb abstract nca2-02.htm): 'HARDIN STEPHENS born Va., Feb. 1, 1830; died Jan. 10, 1857; s/o William A. Stephens.' Conservatively graded likely/indirect_records pending original 1857 newspaper microfilm inspection."
+      "note": "Upgraded from likely/indirect_records to strongly_supported/indirect_records via two independent primary records: (1) original Sept. 12, 1850 Marshall Co., TN Census p. 108A Dw. 186 Line 11 (full_read, crop test-06.jpg) enumerating 'Hardin' (age 20, M, Carpenter, Va) in William A. Stephens's (48, Carpenter, Va) household; and (2) Feb. 1857 Nashville Christian Advocate death notice (S216: 'HARDIN STEPHENS born Va., Feb. 1, 1830; died Jan. 10, 1857; s/o William A. Stephens'). Held below verified because 1850 lacks a relationship column and S216 is a published abstract."
     },
     {
       "type": "parent",
       "parent": "sarahStacy1804",
       "child": "hardinStephens1830",
       "parent_kind": "biological",
-      "status": "likely",
+      "status": "strongly_supported",
       "basis": "indirect_records",
       "sources": [
         "S216",
-        "S213"
+        "S213",
+        "S497"
       ],
-      "note": "Born Feb. 1, 1830 in Virginia during William A. Stephens & Sarah Stacy's documented Nov. 1823 - July 1849 marriage (graded likely/indirect_records pending original 1857 newspaper microfilm inspection)."
+      "note": "Upgraded from likely/indirect_records to strongly_supported/indirect_records: original Sept. 12, 1850 Marshall Co., TN Census p. 108A Dw. 186 Line 11 (crop test-06.jpg) confirms 'Hardin' (age 20, b. Va) alongside full-siblings Monroe (18 Va), Julia A. (16 Va), William F. (14 Va), John R. (12 Va), Sarah E. (10 Va), and Louisa C. (8 Tenn), born during William A. Stephens & Sarah Stacy's documented Nov. 11, 1823 - July 5, 1849 marriage (S213, S216)."
     },
     {
       "type": "parent",
@@ -17189,7 +17866,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "williamJMcilwain1910",
-      "child": "living_71",
+      "child": "living_87",
       "status": "documented",
       "sources": [
         "S52",
@@ -17201,7 +17878,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "euniceLDoverMcilwain1914",
-      "child": "living_71",
+      "child": "living_87",
       "status": "documented",
       "sources": [
         "S52",
@@ -17211,8 +17888,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_71",
-      "person2": "living_44",
+      "person1": "living_87",
+      "person2": "living_52",
       "status": "likely",
       "sources": [
         "S65"
@@ -17223,8 +17900,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_71",
-      "child": "living_26",
+      "parent": "living_87",
+      "child": "living_28",
       "status": "likely",
       "sources": [
         "S65"
@@ -17235,8 +17912,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_44",
-      "child": "living_26",
+      "parent": "living_52",
+      "child": "living_28",
       "status": "likely",
       "sources": [
         "S65"
@@ -17247,8 +17924,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_71",
-      "child": "living_58",
+      "parent": "living_87",
+      "child": "living_71",
       "status": "likely",
       "sources": [
         "S65"
@@ -17259,8 +17936,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_44",
-      "child": "living_58",
+      "parent": "living_52",
+      "child": "living_71",
       "status": "likely",
       "sources": [
         "S65"
@@ -17272,7 +17949,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "williamJMcilwain1910",
-      "child": "living_92",
+      "child": "living_114",
       "status": "documented",
       "sources": [
         "S52",
@@ -17284,7 +17961,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "euniceLDoverMcilwain1914",
-      "child": "living_92",
+      "child": "living_114",
       "status": "documented",
       "sources": [
         "S52",
@@ -17294,8 +17971,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_92",
-      "person2": "living_90",
+      "person1": "living_114",
+      "person2": "living_111",
       "status": "likely",
       "sources": [
         "S65"
@@ -17305,8 +17982,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_92",
-      "person2": "living_24",
+      "person1": "living_114",
+      "person2": "living_25",
       "status": "likely",
       "sources": [
         "S65"
@@ -17317,8 +17994,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_92",
-      "child": "living_84",
+      "parent": "living_114",
+      "child": "living_102",
       "status": "likely",
       "sources": [
         "S65"
@@ -17329,8 +18006,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_90",
-      "child": "living_84",
+      "parent": "living_111",
+      "child": "living_102",
       "status": "likely",
       "sources": [
         "S65"
@@ -17341,8 +18018,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_92",
-      "child": "living_94",
+      "parent": "living_114",
+      "child": "living_116",
       "status": "likely",
       "sources": [
         "S65"
@@ -17353,8 +18030,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_90",
-      "child": "living_94",
+      "parent": "living_111",
+      "child": "living_116",
       "status": "likely",
       "sources": [
         "S65"
@@ -17365,7 +18042,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_92",
+      "parent": "living_114",
       "child": "aubraMcilwain",
       "status": "likely",
       "sources": [
@@ -17377,7 +18054,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_90",
+      "parent": "living_111",
       "child": "aubraMcilwain",
       "status": "likely",
       "sources": [
@@ -17389,8 +18066,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_92",
-      "child": "living_48",
+      "parent": "living_114",
+      "child": "living_56",
       "status": "likely",
       "sources": [
         "S65"
@@ -17401,8 +18078,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_90",
-      "child": "living_48",
+      "parent": "living_111",
+      "child": "living_56",
       "status": "likely",
       "sources": [
         "S65"
@@ -17451,7 +18128,7 @@
     {
       "type": "spouse",
       "person1": "rogerKreeUptegraft1938",
-      "person2": "living_16",
+      "person2": "living_17",
       "status": "likely",
       "sources": [
         "S65"
@@ -17487,7 +18164,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_16",
+      "parent": "living_17",
       "child": "nathanKreeUptegraft1964",
       "status": "disputed",
       "sources": [
@@ -17513,7 +18190,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_16",
+      "parent": "living_17",
       "child": "living_07",
       "status": "likely",
       "sources": [
@@ -17551,7 +18228,7 @@
     {
       "type": "spouse",
       "person1": "larryKentUptegraft1940",
-      "person2": "living_86",
+      "person2": "living_104",
       "status": "likely",
       "sources": [
         "S273"
@@ -17563,7 +18240,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "larryKentUptegraft1940",
-      "child": "living_60",
+      "child": "living_73",
       "status": "likely",
       "sources": [
         "S273"
@@ -17574,8 +18251,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_86",
-      "child": "living_60",
+      "parent": "living_104",
+      "child": "living_73",
       "status": "likely",
       "sources": [
         "S273"
@@ -17587,7 +18264,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "larryKentUptegraft1940",
-      "child": "living_59",
+      "child": "living_72",
       "status": "likely",
       "sources": [
         "S273"
@@ -17598,8 +18275,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_86",
-      "child": "living_59",
+      "parent": "living_104",
+      "child": "living_72",
       "status": "likely",
       "sources": [
         "S273"
@@ -17609,7 +18286,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_59",
+      "person1": "living_72",
       "person2": "living_08",
       "status": "likely",
       "sources": [
@@ -17621,8 +18298,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_59",
-      "child": "living_50",
+      "parent": "living_72",
+      "child": "living_61",
       "status": "likely",
       "sources": [
         "S273"
@@ -17634,7 +18311,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "living_08",
-      "child": "living_50",
+      "child": "living_61",
       "status": "likely",
       "sources": [
         "S273"
@@ -17645,32 +18322,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_59",
-      "child": "living_33",
-      "status": "likely",
-      "sources": [
-        "S273"
-      ],
-      "note": "Relationship recorded in private family archive (details redacted for living privacy).",
-      "basis": "obituary"
-    },
-    {
-      "type": "parent",
-      "parent_kind": "biological",
-      "parent": "living_08",
-      "child": "living_33",
-      "status": "likely",
-      "sources": [
-        "S273"
-      ],
-      "note": "Relationship recorded in private family archive (details redacted for living privacy).",
-      "basis": "obituary"
-    },
-    {
-      "type": "parent",
-      "parent_kind": "biological",
-      "parent": "living_59",
-      "child": "living_46",
+      "parent": "living_72",
+      "child": "living_36",
       "status": "likely",
       "sources": [
         "S273"
@@ -17682,7 +18335,31 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "living_08",
-      "child": "living_46",
+      "child": "living_36",
+      "status": "likely",
+      "sources": [
+        "S273"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy).",
+      "basis": "obituary"
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "living_72",
+      "child": "living_54",
+      "status": "likely",
+      "sources": [
+        "S273"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy).",
+      "basis": "obituary"
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "living_08",
+      "child": "living_54",
       "status": "likely",
       "sources": [
         "S273"
@@ -17731,7 +18408,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "maryAnneUptegraftSmith1941",
-      "child": "living_15",
+      "child": "living_16",
       "status": "likely",
       "sources": [
         "S273"
@@ -17743,7 +18420,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "donaldCliffordSmithJr",
-      "child": "living_15",
+      "child": "living_16",
       "status": "likely",
       "sources": [
         "S273"
@@ -17753,8 +18430,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_15",
-      "person2": "living_20",
+      "person1": "living_16",
+      "person2": "living_21",
       "status": "likely",
       "sources": [
         "S273"
@@ -17765,7 +18442,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_15",
+      "parent": "living_16",
       "child": "oliviaGraceCargill",
       "status": "candidate",
       "sources": [
@@ -17777,8 +18454,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_15",
-      "child": "living_52",
+      "parent": "living_16",
+      "child": "living_63",
       "status": "candidate",
       "sources": [
         "S273"
@@ -17789,8 +18466,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_15",
-      "child": "living_64",
+      "parent": "living_16",
+      "child": "living_80",
       "status": "candidate",
       "sources": [
         "S273"
@@ -17800,8 +18477,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_64",
-      "person2": "living_27",
+      "person1": "living_80",
+      "person2": "living_30",
       "status": "likely",
       "sources": [
         "S273"
@@ -17812,8 +18489,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_64",
-      "child": "living_40",
+      "parent": "living_80",
+      "child": "living_47",
       "status": "candidate",
       "sources": [
         "S273"
@@ -17824,8 +18501,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_27",
-      "child": "living_40",
+      "parent": "living_30",
+      "child": "living_47",
       "status": "candidate",
       "sources": [
         "S273"
@@ -17878,7 +18555,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "rebeccaCarolynMcilwain1926",
-      "child": "living_61",
+      "child": "living_75",
       "status": "likely",
       "sources": [
         "S55",
@@ -17892,7 +18569,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "raymondEdmondGregory1921",
-      "child": "living_61",
+      "child": "living_75",
       "status": "likely",
       "sources": [
         "S55",
@@ -17904,7 +18581,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_61",
+      "person1": "living_75",
       "person2": "living_03",
       "status": "likely",
       "sources": [
@@ -17918,8 +18595,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_61",
-      "child": "living_18",
+      "parent": "living_75",
+      "child": "living_19",
       "status": "likely",
       "sources": [
         "S55",
@@ -17933,7 +18610,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "living_03",
-      "child": "living_18",
+      "child": "living_19",
       "status": "likely",
       "sources": [
         "S55",
@@ -17945,7 +18622,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_18",
+      "person1": "living_19",
       "person2": "living_04",
       "status": "likely",
       "sources": [
@@ -17958,8 +18635,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_18",
-      "child": "living_39",
+      "parent": "living_19",
+      "child": "living_45",
       "status": "likely",
       "sources": [
         "S55",
@@ -17972,7 +18649,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "living_04",
-      "child": "living_39",
+      "child": "living_45",
       "status": "likely",
       "sources": [
         "S55",
@@ -17984,8 +18661,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_18",
-      "child": "living_22",
+      "parent": "living_19",
+      "child": "living_23",
       "status": "likely",
       "sources": [
         "S55",
@@ -17998,7 +18675,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "living_04",
-      "child": "living_22",
+      "child": "living_23",
       "status": "likely",
       "sources": [
         "S55",
@@ -18010,8 +18687,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_61",
-      "child": "living_91",
+      "parent": "living_75",
+      "child": "living_113",
       "status": "likely",
       "sources": [
         "S55",
@@ -18025,7 +18702,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "living_03",
-      "child": "living_91",
+      "child": "living_113",
       "status": "likely",
       "sources": [
         "S55",
@@ -18037,8 +18714,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_91",
-      "person2": "living_49",
+      "person1": "living_113",
+      "person2": "living_60",
       "status": "likely",
       "sources": [
         "S55",
@@ -18050,8 +18727,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_91",
-      "child": "living_95",
+      "parent": "living_113",
+      "child": "living_117",
       "status": "likely",
       "sources": [
         "S55",
@@ -18063,8 +18740,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_49",
-      "child": "living_95",
+      "parent": "living_60",
+      "child": "living_117",
       "status": "likely",
       "sources": [
         "S55",
@@ -18076,7 +18753,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_91",
+      "parent": "living_113",
       "child": "living_12",
       "status": "likely",
       "sources": [
@@ -18089,7 +18766,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_49",
+      "parent": "living_60",
       "child": "living_12",
       "status": "likely",
       "sources": [
@@ -18126,7 +18803,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "robertGeneMcglamery1926",
-      "child": "living_19",
+      "child": "living_20",
       "status": "likely",
       "sources": [
         "S38",
@@ -18139,7 +18816,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "patriciaJeanKinserMcglamery1929",
-      "child": "living_19",
+      "child": "living_20",
       "status": "likely",
       "sources": [
         "S38",
@@ -18150,7 +18827,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_19",
+      "person1": "living_20",
       "person2": "jamesHunter",
       "status": "likely",
       "sources": [
@@ -18163,7 +18840,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "robertGeneMcglamery1926",
-      "child": "living_79",
+      "child": "living_95",
       "status": "likely",
       "sources": [
         "S38",
@@ -18176,7 +18853,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "patriciaJeanKinserMcglamery1929",
-      "child": "living_79",
+      "child": "living_95",
       "status": "likely",
       "sources": [
         "S38",
@@ -18189,7 +18866,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "robertGeneMcglamery1926",
-      "child": "living_25",
+      "child": "living_27",
       "status": "likely",
       "sources": [
         "S38",
@@ -18202,7 +18879,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "patriciaJeanKinserMcglamery1929",
-      "child": "living_25",
+      "child": "living_27",
       "status": "likely",
       "sources": [
         "S38",
@@ -18213,8 +18890,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_25",
-      "person2": "living_80",
+      "person1": "living_27",
+      "person2": "living_96",
       "status": "likely",
       "sources": [
         "S273"
@@ -18224,8 +18901,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_72",
-      "person2": "living_34",
+      "person1": "living_88",
+      "person2": "living_37",
       "status": "likely",
       "sources": [
         "S273"
@@ -18237,7 +18914,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "rogerMarionMcglamery1930",
-      "child": "living_17",
+      "child": "living_18",
       "status": "likely",
       "sources": [
         "S272"
@@ -18249,7 +18926,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "rogerMarionMcglamery1930",
-      "child": "living_23",
+      "child": "living_24",
       "status": "likely",
       "sources": [
         "S272"
@@ -18261,7 +18938,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "rogerMarionMcglamery1930",
-      "child": "living_96",
+      "child": "living_118",
       "status": "candidate",
       "sources": [
         "S272"
@@ -18310,46 +18987,6 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "marshalDeanMcglamery1932",
-      "child": "living_73",
-      "status": "strongly_supported",
-      "sources": [
-        "S35",
-        "S36",
-        "S273"
-      ],
-      "note": "Relationship recorded in private family archive (details redacted for living privacy).",
-      "basis": "indirect_records"
-    },
-    {
-      "type": "parent",
-      "parent_kind": "biological",
-      "parent": "marilynHudsonMcglamery1934",
-      "child": "living_73",
-      "status": "strongly_supported",
-      "sources": [
-        "S35",
-        "S36",
-        "S273"
-      ],
-      "note": "Relationship recorded in private family archive (details redacted for living privacy).",
-      "basis": "indirect_records"
-    },
-    {
-      "type": "spouse",
-      "person1": "living_73",
-      "person2": "living_78",
-      "status": "likely",
-      "sources": [
-        "S36",
-        "S273"
-      ],
-      "note": "Relationship recorded in private family archive (details redacted for living privacy).",
-      "basis": "obituary"
-    },
-    {
-      "type": "parent",
-      "parent_kind": "biological",
-      "parent": "marshalDeanMcglamery1932",
       "child": "living_89",
       "status": "strongly_supported",
       "sources": [
@@ -18377,7 +19014,47 @@
     {
       "type": "spouse",
       "person1": "living_89",
-      "person2": "living_51",
+      "person2": "living_94",
+      "status": "likely",
+      "sources": [
+        "S36",
+        "S273"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy).",
+      "basis": "obituary"
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "marshalDeanMcglamery1932",
+      "child": "living_108",
+      "status": "strongly_supported",
+      "sources": [
+        "S35",
+        "S36",
+        "S273"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy).",
+      "basis": "indirect_records"
+    },
+    {
+      "type": "parent",
+      "parent_kind": "biological",
+      "parent": "marilynHudsonMcglamery1934",
+      "child": "living_108",
+      "status": "strongly_supported",
+      "sources": [
+        "S35",
+        "S36",
+        "S273"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy).",
+      "basis": "indirect_records"
+    },
+    {
+      "type": "spouse",
+      "person1": "living_108",
+      "person2": "living_62",
       "status": "likely",
       "sources": [
         "S36",
@@ -18389,7 +19066,7 @@
     {
       "type": "spouse",
       "person1": "ileneLieber1945",
-      "person2": "living_69",
+      "person2": "living_85",
       "status": "likely",
       "sources": [
         "S90"
@@ -18401,7 +19078,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "ileneLieber1945",
-      "child": "living_88",
+      "child": "living_107",
       "status": "likely",
       "sources": [
         "S90"
@@ -18412,8 +19089,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_69",
-      "child": "living_88",
+      "parent": "living_85",
+      "child": "living_107",
       "status": "likely",
       "sources": [
         "S90"
@@ -18423,8 +19100,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_88",
-      "person2": "living_77",
+      "person1": "living_107",
+      "person2": "living_93",
       "status": "likely",
       "sources": [
         "S90"
@@ -18448,7 +19125,7 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_69",
+      "parent": "living_85",
       "child": "living_02",
       "status": "likely",
       "sources": [
@@ -18462,7 +19139,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "ileneLieber1945",
-      "child": "living_29",
+      "child": "living_32",
       "status": "likely",
       "sources": [
         "S90",
@@ -18474,8 +19151,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_69",
-      "child": "living_29",
+      "parent": "living_85",
+      "child": "living_32",
       "status": "likely",
       "sources": [
         "S90",
@@ -18486,7 +19163,7 @@
     },
     {
       "type": "spouse",
-      "person1": "living_29",
+      "person1": "living_32",
       "person2": "living_05",
       "status": "likely",
       "sources": [
@@ -18540,7 +19217,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "sashaBialock1955",
-      "child": "living_83",
+      "child": "living_101",
       "status": "likely",
       "sources": [
         "S20",
@@ -18551,8 +19228,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_83",
-      "person2": "living_97",
+      "person1": "living_101",
+      "person2": "living_119",
       "status": "likely",
       "sources": [
         "S273"
@@ -18563,8 +19240,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_83",
-      "child": "living_70",
+      "parent": "living_101",
+      "child": "living_86",
       "status": "candidate",
       "sources": [
         "S20",
@@ -18576,8 +19253,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_97",
-      "child": "living_70",
+      "parent": "living_119",
+      "child": "living_86",
       "status": "candidate",
       "sources": [
         "S20",
@@ -18590,7 +19267,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "sadieElkins",
-      "child": "living_54",
+      "child": "living_65",
       "status": "likely",
       "sources": [
         "S20",
@@ -18603,7 +19280,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "theodoreBialock",
-      "child": "living_54",
+      "child": "living_65",
       "status": "likely",
       "sources": [
         "S20",
@@ -18614,8 +19291,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_54",
-      "person2": "living_74",
+      "person1": "living_65",
+      "person2": "living_90",
       "status": "likely",
       "sources": [
         "S20",
@@ -18627,8 +19304,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_54",
-      "child": "living_63",
+      "parent": "living_65",
+      "child": "living_79",
       "status": "likely",
       "sources": [
         "S20",
@@ -18640,8 +19317,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_74",
-      "child": "living_63",
+      "parent": "living_90",
+      "child": "living_79",
       "status": "likely",
       "sources": [
         "S20",
@@ -18654,7 +19331,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "sadieElkins",
-      "child": "living_28",
+      "child": "living_31",
       "status": "likely",
       "sources": [
         "S20",
@@ -18667,7 +19344,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "theodoreBialock",
-      "child": "living_28",
+      "child": "living_31",
       "status": "likely",
       "sources": [
         "S20",
@@ -18678,8 +19355,8 @@
     },
     {
       "type": "spouse",
-      "person1": "living_28",
-      "person2": "living_93",
+      "person1": "living_31",
+      "person2": "living_115",
       "status": "likely",
       "sources": [
         "S20",
@@ -18691,8 +19368,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_28",
-      "child": "living_36",
+      "parent": "living_31",
+      "child": "living_40",
       "status": "likely",
       "sources": [
         "S20",
@@ -18704,8 +19381,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_93",
-      "child": "living_36",
+      "parent": "living_115",
+      "child": "living_40",
       "status": "likely",
       "sources": [
         "S20",
@@ -18729,7 +19406,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "oscarKersh1914",
-      "child": "living_69",
+      "child": "living_85",
       "status": "documented",
       "sources": [
         "S336",
@@ -18741,7 +19418,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "ednaBloomKersh1919",
-      "child": "living_69",
+      "child": "living_85",
       "status": "documented",
       "sources": [
         "S336",
@@ -18788,7 +19465,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "robertaKershFaulk1942",
-      "child": "living_85",
+      "child": "living_103",
       "status": "likely",
       "basis": "obituary",
       "sources": [
@@ -18801,7 +19478,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "charlieFaulk",
-      "child": "living_85",
+      "child": "living_103",
       "status": "candidate",
       "basis": "obituary",
       "sources": [
@@ -18813,7 +19490,7 @@
       "type": "parent",
       "parent_kind": "biological",
       "parent": "shirleyFishmanHirsch",
-      "child": "living_41",
+      "child": "living_48",
       "status": "likely",
       "basis": "obituary",
       "sources": [
@@ -18824,8 +19501,8 @@
     {
       "type": "parent",
       "parent_kind": "biological",
-      "parent": "living_68",
-      "child": "living_41",
+      "parent": "living_84",
+      "child": "living_48",
       "status": "likely",
       "basis": "obituary",
       "sources": [
@@ -18837,7 +19514,7 @@
     {
       "type": "parent",
       "parent": "shirleyFishmanHirsch",
-      "child": "living_65",
+      "child": "living_81",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -18848,8 +19525,8 @@
     },
     {
       "type": "parent",
-      "parent": "living_68",
-      "child": "living_65",
+      "parent": "living_84",
+      "child": "living_81",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -18861,7 +19538,7 @@
     {
       "type": "parent",
       "parent": "martinPackSr",
-      "child": "living_62",
+      "child": "living_76",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -18873,7 +19550,7 @@
     {
       "type": "parent",
       "parent": "martinPackSr",
-      "child": "living_31",
+      "child": "living_34",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "family_memory",
@@ -18935,7 +19612,7 @@
     {
       "type": "parent",
       "parent": "sandraUnknownPack",
-      "child": "living_62",
+      "child": "living_76",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "obituary",
@@ -18948,7 +19625,7 @@
     {
       "type": "parent",
       "parent": "sandraUnknownPack",
-      "child": "living_31",
+      "child": "living_34",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "obituary",
@@ -18973,8 +19650,8 @@
     },
     {
       "type": "parent",
-      "parent": "living_62",
-      "child": "living_81",
+      "parent": "living_76",
+      "child": "living_98",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "obituary",
@@ -18986,8 +19663,8 @@
     },
     {
       "type": "parent",
-      "parent": "living_62",
-      "child": "living_56",
+      "parent": "living_76",
+      "child": "living_69",
       "parent_kind": "biological",
       "status": "likely",
       "basis": "obituary",
@@ -19166,6 +19843,363 @@
         "S428"
       ],
       "note": "Directly enumerated as Son '[M/N]athan' (5, NY) in Isie & Wife Anna Lieber's household on original Jan. 6, 1920 U.S. Federal Census (Manhattan ED 381, Sheet 5A, Line 48)."
+    },
+    {
+      "type": "spouse",
+      "person1": "living_48",
+      "person2": "living_78",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S474"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_48",
+      "child": "living_43",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S474"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_78",
+      "child": "living_43",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S474"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_48",
+      "child": "living_42",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S474"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_78",
+      "child": "living_42",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S474"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "spouse",
+      "person1": "living_81",
+      "person2": "living_57",
+      "status": "candidate",
+      "basis": "family_memory",
+      "sources": [
+        "S474"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_81",
+      "child": "living_29",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S474"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_57",
+      "child": "living_29",
+      "parent_kind": "biological",
+      "status": "candidate",
+      "basis": "family_memory",
+      "sources": [
+        "S474"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_81",
+      "child": "living_38",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S474"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_57",
+      "child": "living_38",
+      "parent_kind": "biological",
+      "status": "candidate",
+      "basis": "family_memory",
+      "sources": [
+        "S474"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "israelLieber1878",
+      "child": "living_106",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "annaLieber1883",
+      "child": "living_106",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_106",
+      "child": "living_112",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_106",
+      "child": "living_110",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "spouse",
+      "person1": "living_112",
+      "person2": "living_74",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_112",
+      "child": "living_26",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_74",
+      "child": "living_26",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_112",
+      "child": "living_77",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_74",
+      "child": "living_77",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "jennyLieber1912",
+      "child": "living_100",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "jennyLieber1912",
+      "child": "living_49",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "louisLieber1906",
+      "child": "living_58",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "louisLieber1906",
+      "child": "living_46",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_58",
+      "child": "living_109",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_58",
+      "child": "living_66",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "living_58",
+      "child": "living_59",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "josephLieber1908",
+      "child": "living_14",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "josephLieber1908",
+      "child": "living_97",
+      "parent_kind": "biological",
+      "status": "likely",
+      "basis": "family_memory",
+      "sources": [
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "jonasHymanLieber1904",
+      "child": "living_67",
+      "parent_kind": "biological",
+      "status": "documented",
+      "sources": [
+        "S406",
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
+    },
+    {
+      "type": "parent",
+      "parent": "sadieFischhandlerLieber1906",
+      "child": "living_67",
+      "parent_kind": "biological",
+      "status": "documented",
+      "sources": [
+        "S406",
+        "S475"
+      ],
+      "note": "Relationship recorded in private family archive (details redacted for living privacy)."
     }
   ]
 }

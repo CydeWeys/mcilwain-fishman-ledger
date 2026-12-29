@@ -90,6 +90,7 @@ def load_redaction_rules(archive_dir: Path, rules_path: Path | None = None) -> d
             [r"/home/[^\s\"'<>)]+", "[owner-local archive]"],
             [r"documents/contributions/[^\s\"'<>),;]+", "[archived locally]"],
             [r"documents/inbox/?[^\s\"'<>),;]*", "[owner-local inbox]"],
+            [r"notes/[a-zA-Z0-9._/-]+\.md", "[owner-local notes]"],
         ],
         "anonymous_phrase_subs": [],
         "doc_phrase_subs": [],
@@ -810,7 +811,7 @@ def build_redacted_dataset(
 
     new_leads = []
     for ld in data["leads"]:
-        origin = run_id_renames.get(ld["origin"], ld["origin"])
+        origin = scrub(run_id_renames.get(ld["origin"], ld["origin"]))
         lov = lead_overrides.get(ld["id"])
         if lov:
             new_leads.append(
@@ -5745,7 +5746,7 @@ def render_draft_letters_md(data: dict[str, Any]) -> str:
     """Owner-local ready-to-send email/postal request templates with exact citations."""
     today = dt.date.today().isoformat()
     title = data["config"].get("archive", {}).get("title", "Family Archive")
-    return f"""# {title} — Ready-to-Send Archive Request Letters
+    text = f"""# {title} — Ready-to-Send Archive Request Letters
 
 *Generated {today} (OWNER-LOCAL ONLY — review and add your contact details/signature before sending).*
 
@@ -5888,6 +5889,18 @@ def render_draft_letters_md(data: dict[str, Any]) -> str:
 - **South Carolina & North Carolina (`LEAD-064`, `LEAD-065`):** *SCDAH / York & Lancaster Probate* (`John McIlwain` c. 1829, `Charles McIlwain` 1854, `William/Alexander Ardrey` 1831, `Robert Crockett Jr.` 1801) & *NC State Archives / UNCC Special Collections (`MS0341` Box 1 F.52)* (`James Potts` **Feb. 16, 1781** Mecklenburg Will Book F pp. 6–8, `James Houston` 1802, `John Potts` 1809, `Agnes Potts` 1830, `William Potts` 1856).
 - **United Kingdom (`LEAD-051`, `LEAD-052`, `LEAD-053`):** *The National Archives (Kew)* (`PROB 11/194` George Reade 1645, `PROB 11/238` George Roberts 1654, `PROB 11/129` Edward Roberts 1617, `E 179` lay subsidies 1522–1545); *Gloucestershire Archives* (`GDR 1554:11` Catherine Smythe, `1550:45` Nicholas Clevely, `1557:425` Thomas Roberts, Woolstone manor court rolls 1462–1559); *Cumbria Archive Centre (Carlisle)* (St. Andrew's Penrith `PR 110` & Carlisle Consistory Wills 1564–1660 for Britch/Readhead).
 """
+    archive_dir = data.get("archive_dir")
+    if isinstance(archive_dir, Path):
+        extras_dir = archive_dir / "notes" / "draft-letters"
+        if extras_dir.is_dir():
+            extra_parts = []
+            for p in sorted(extras_dir.glob("*.md")):
+                body = p.read_text(encoding="utf-8").strip()
+                if body:
+                    extra_parts.append(body)
+            if extra_parts:
+                return text + "\n---\n\n" + "\n\n---\n\n".join(extra_parts) + "\n"
+    return text
 
 
 # ARCHIVE-SPECIFIC TEMPLATE: Non-leading interview prompts tailored to the

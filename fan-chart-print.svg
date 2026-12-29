@@ -22,7 +22,7 @@
 <rect x="16" y="16" width="1920" height="1965" fill="none" stroke="#c9c3b6" stroke-width="1"/>
 <text class="hdr-title" x="976.0" y="58" text-anchor="middle">The McIlwain–Fishman Ledger — Fan Chart</text>
 <text class="hdr-sub" x="976.0" y="80" text-anchor="middle">McIlwain, McGlamery, Fishman &amp; Elkins Family Archive — Redacted Shareable Edition</text>
-<text class="hdr-meta" x="976.0" y="99" text-anchor="middle">Gen 0–17 · 152 unique ancestors · 4 shared (collapse) · Built 2026-12-28</text>
+<text class="hdr-meta" x="976.0" y="99" text-anchor="middle">Gen 0–17 · 152 unique ancestors · 4 shared (collapse) · Built 2026-12-29</text>
 <circle cx="976.0" cy="1006.0" r="862.0" fill="none" stroke="#c9c3b6" stroke-width="0.9"/>
 <text class="w-lbl" fill="#3875a9"><textPath href="#warc-s3" startOffset="50%" text-anchor="middle">MCILWAIN LINE</textPath></text>
 <text class="w-lbl" fill="#24908b"><textPath href="#warc-s70" startOffset="50%" text-anchor="middle">MCGLAMERY LINE</textPath></text>
@@ -60,10 +60,10 @@
 <text x="1024.7" y="686.0" text-anchor="middle" dominant-baseline="central" transform="rotate(8.42 1024.7 676.6)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">1818–1894</text>
 </g>
 <g id="fan-s7">
-<title>Charles McIlwain (1782–1854) — Gen 6 — Likely</title>
-<path d="M 985.21 600.10 A 406.00 406.00 0 0 1 1052.01 607.18 L 1043.02 654.33 A 358.00 358.00 0 0 0 984.12 648.09 Z" fill="#d3e8fa" stroke="#9a630b" stroke-width="2.1"/>
+<title>Charles McIlwain (abt 1782–1854) — Gen 6 — Strongly Supported</title>
+<path d="M 985.21 600.10 A 406.00 406.00 0 0 1 1052.01 607.18 L 1043.02 654.33 A 358.00 358.00 0 0 0 984.12 648.09 Z" fill="#c1def8" stroke="#9a630b" stroke-width="2.1"/>
 <text x="1016.2" y="622.5" text-anchor="middle" dominant-baseline="central" transform="rotate(-83.95 1016.2 626.1)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">C. McIlwain</text>
-<text x="1016.2" y="630.9" text-anchor="middle" dominant-baseline="central" transform="rotate(-83.95 1016.2 626.1)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1782–1854</text>
+<text x="1016.2" y="630.9" text-anchor="middle" dominant-baseline="central" transform="rotate(-83.95 1016.2 626.1)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1782–1854</text>
 <polygon points="1037.6,608.3 1041.6,612.3 1037.6,616.3 1033.6,612.3" fill="#9a630b" stroke="#fff" stroke-width="0.8"/>
 </g>
 <g id="fan-s8">
@@ -81,10 +81,10 @@
 <polygon points="1052.0,564.0 1056.0,568.0 1052.0,572.0 1048.0,568.0" fill="#9a630b" stroke="#fff" stroke-width="0.8"/>
 </g>
 <g id="fan-s10">
-<title>Margaret Ardrey (b. abt 1785) — Gen 6 — Candidate</title>
-<path d="M 1052.01 607.18 A 406.00 406.00 0 0 1 1084.74 614.83 L 1071.88 661.08 A 358.00 358.00 0 0 0 1043.02 654.33 Z" fill="#ebf4fc" stroke="#9a630b" stroke-width="2.1" stroke-dasharray="4,2.5"/>
+<title>Margaret Ardrey (b. abt 1788) — Gen 6 — Strongly Supported</title>
+<path d="M 1052.01 607.18 A 406.00 406.00 0 0 1 1084.74 614.83 L 1071.88 661.08 A 358.00 358.00 0 0 0 1043.02 654.33 Z" fill="#c1def8" stroke="#9a630b" stroke-width="2.1"/>
 <text x="1063.0" y="630.4" text-anchor="middle" dominant-baseline="central" transform="rotate(-76.84 1063.0 634.0)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">M. Ardrey</text>
-<text x="1063.0" y="638.8" text-anchor="middle" dominant-baseline="central" transform="rotate(-76.84 1063.0 634.0)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. c. 1785</text>
+<text x="1063.0" y="638.8" text-anchor="middle" dominant-baseline="central" transform="rotate(-76.84 1063.0 634.0)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. c. 1788</text>
 <polygon points="1076.4,616.3 1080.4,620.3 1076.4,624.3 1072.4,620.3" fill="#9a630b" stroke="#fff" stroke-width="0.8"/>
 </g>
 <g id="fan-s11">
@@ -197,10 +197,10 @@
 <text x="1266.2" y="852.0" text-anchor="middle" dominant-baseline="central" transform="rotate(60.61 1266.2 842.6)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">1820–1901</text>
 </g>
 <g id="fan-s29">
-<title>Charles McIlwain (1782–1854) — Gen 6 — Likely</title>
-<path d="M 1302.35 764.48 A 406.00 406.00 0 0 1 1337.71 821.60 L 1294.94 843.40 A 358.00 358.00 0 0 0 1263.77 793.04 Z" fill="#d3e8fa" stroke="#9a630b" stroke-width="2.1"/>
+<title>Charles McIlwain (abt 1782–1854) — Gen 6 — Strongly Supported</title>
+<path d="M 1302.35 764.48 A 406.00 406.00 0 0 1 1337.71 821.60 L 1294.94 843.40 A 358.00 358.00 0 0 0 1263.77 793.04 Z" fill="#c1def8" stroke="#9a630b" stroke-width="2.1"/>
 <text x="1300.8" y="801.3" text-anchor="middle" dominant-baseline="central" transform="rotate(-31.76 1300.8 804.9)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">C. McIlwain</text>
-<text x="1300.8" y="809.7" text-anchor="middle" dominant-baseline="central" transform="rotate(-31.76 1300.8 804.9)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1782–1854</text>
+<text x="1300.8" y="809.7" text-anchor="middle" dominant-baseline="central" transform="rotate(-31.76 1300.8 804.9)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1782–1854</text>
 <polygon points="1324.8,809.3 1328.8,813.3 1324.8,817.3 1320.8,813.3" fill="#9a630b" stroke="#fff" stroke-width="0.8"/>
 </g>
 <g id="fan-s30">
@@ -218,10 +218,10 @@
 <polygon points="1368.6,793.6 1372.6,797.6 1368.6,801.6 1364.6,797.6" fill="#9a630b" stroke="#fff" stroke-width="0.8"/>
 </g>
 <g id="fan-s32">
-<title>Margaret Ardrey (b. abt 1785) — Gen 6 — Candidate</title>
-<path d="M 1337.71 821.60 A 406.00 406.00 0 0 1 1351.72 852.15 L 1307.30 870.34 A 358.00 358.00 0 0 0 1294.94 843.40 Z" fill="#ebf4fc" stroke="#9a630b" stroke-width="2.1" stroke-dasharray="4,2.5"/>
+<title>Margaret Ardrey (b. abt 1788) — Gen 6 — Strongly Supported</title>
+<path d="M 1337.71 821.60 A 406.00 406.00 0 0 1 1351.72 852.15 L 1307.30 870.34 A 358.00 358.00 0 0 0 1294.94 843.40 Z" fill="#c1def8" stroke="#9a630b" stroke-width="2.1"/>
 <text x="1323.2" y="843.1" text-anchor="middle" dominant-baseline="central" transform="rotate(-24.64 1323.2 846.7)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">M. Ardrey</text>
-<text x="1323.2" y="851.5" text-anchor="middle" dominant-baseline="central" transform="rotate(-24.64 1323.2 846.7)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. c. 1785</text>
+<text x="1323.2" y="851.5" text-anchor="middle" dominant-baseline="central" transform="rotate(-24.64 1323.2 846.7)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. c. 1788</text>
 <polygon points="1342.2,844.9 1346.2,848.9 1342.2,852.9 1338.2,848.9" fill="#9a630b" stroke="#fff" stroke-width="0.8"/>
 </g>
 <g id="fan-s33">
@@ -382,10 +382,10 @@
 <text x="1315.2" y="1273.4" text-anchor="middle" dominant-baseline="central" transform="rotate(37.75 1315.2 1268.6)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1793–1859</text>
 </g>
 <g id="fan-s59">
-<title>Louiza Caroline Stephens (abt 1849–1932-11-02) — Gen 5 — Documented</title>
+<title>Louiza Caroline Stephens (1842-12-04–1932-11-02) — Gen 5 — Documented</title>
 <path d="M 1249.77 1236.69 A 358.00 358.00 0 0 1 1159.85 1313.19 L 1134.17 1270.28 A 308.00 308.00 0 0 0 1211.53 1204.47 Z" fill="#b1d6f6" stroke="#3875a9" stroke-width="1.0"/>
 <text x="1191.8" y="1257.6" text-anchor="middle" dominant-baseline="central" transform="rotate(319.61 1191.8 1259.6)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Louiza Caroline Step…</text>
-<text x="1191.8" y="1269.0" text-anchor="middle" dominant-baseline="central" transform="rotate(319.61 1191.8 1259.6)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">c. 1849–1932</text>
+<text x="1191.8" y="1269.0" text-anchor="middle" dominant-baseline="central" transform="rotate(319.61 1191.8 1259.6)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">1842–1932</text>
 </g>
 <g id="fan-s60">
 <title>William Anderson Stephens (1802-03-15–aft 1880-06-17) — Gen 6 — Documented</title>
