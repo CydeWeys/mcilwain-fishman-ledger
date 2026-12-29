@@ -3804,6 +3804,309 @@
       "contradicting_sources": [],
       "discriminating_test": "Retrieve Arolsen Archives T/D 483554 / DocID 100522889 ('GLASER Jack', b. 28-NOV-1902 Husiatyn) via online retry once Arolsen SSR 503 clears or via free Tier-3 Arolsen inquiry (and check Arolsen 6.3.3.1 WASERMAN JAKOB A12-212/A12-697), plus query Mount Hebron Cemetery's free online interment registry for Jacob Glasser (d. 1976-12-04) & Jacob Wasserman (d. 1969-10-29) alongside FamilySearch postwar DP arrivals & NUMIDENT for Jakob/Jacob Glaser/Wasserman (b. 1901-08-19).",
       "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-183",
+      "branch": "fishman",
+      "status": "active",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "claim": "Settled-Spelling Confirmation via Daughter Mary (Morochnick) Gerringer NUMIDENT (FS-L1-256 #01, 1:1:6K97-QFP9) & Adjacent United Hebrew Cemetery Staten Island Pair for Joseph Morochnick (d. Mar. 24, 1974, FAG 279675967) and Sadie Morochnick (d. Aug. 30, 1961, FAG 279675968) — Advancing HYP-138, HYP-146, HYP-155, & HYP-172 (Strictly Unlinked): Two newly mined FamilySearch receipts plus 1940 Census full_read FS-L2-049 converge dramatically on Joseph & Sadie (Wasserman) Mirocznik/Marotznik/Morochnack's settled New York spelling 'Morochnick'. First, FS-L1-256 #01 (duplicated in FS-L1-257 #03, NUMIDENT 1:1:6K97-QFP9 / 1:2:HSJX-H3KN, index_only) records Mary Gerringer (AKA Mary Morochnick), born March 8, 1914 in New York NY and died January 24, 2000, explicitly naming Father 'Joseph Morochnick' (1:1:6K97-QFPS) and Mother 'Saide Wasserman' (1:1:6K97-QFP3) — locking onto S476 (dau. Mary b. Mar. 19, 1914 NY), S515 (1920 Census 77 Ave. C, Mary age 7 NY), and S481 (Nov. 12, 1932 Manhattan Bride #24455 'Morochnick, Mary'), proving the family's settled NYC surname spelling was 'Morochnick', and uncovering married surname 'Gerringer'. Second, FS-L1-257 #01 (Find a Grave Index 1:1:X39Y-H9TF / 1:2:HHLD-W4RG, ExtRecordId 279675967, externalId 15002456096379, index_only) records Joseph Morochnick, died March 24, 1974, buried at United Hebrew Cemetery, Staten Island, Richmond, NY — forming an exact adjacent memorial pair with FS-L1-229 #01 Sadie Morochnick (S591: 1:1:X39Y-4BMM / 1:2:HHLD-W4RY, ExtRecordId 279675968, externalId 15002456096380, died August 30, 1961, United Hebrew Cemetery, Staten Island). Together these make United Hebrew Cemetery memorials #279675967 & #279675968 the leading post-1948 burial candidate for Podolian Joseph (age 93 in 1974) & Sadie (age 78 in 1961), clearly outranking rival Candidate A (East Farmingdale Sarah Marotznik FAG 114390857, d. 1969) while remaining strictly unlinked pending human inspection of Person-only Find a Grave pages and SSDI/death confirmation. What would prove this wrong: Human inspection of Find a Grave memorials #279675967 & #279675968, 1961/1974 SSDI or NY death records, or Mary Gerringer's obituary/NY marriage record showing (a) United Hebrew Cemetery Joseph & Sadie Morochnick had birth years conflicting with Jan. 26, 1881 & Mar. 15, 1883 (e.g., matching Austrian-born Brooklyn namesake DIS-153 Sadie b. ~1894), (b) Sadie's headstone Hebrew patronymic names a father other than Abraham HaKohen (ruling out full sisterhood with yettaUnknownFishman1902 S345, though cousinhood via Husiatyn Wassermans would remain open), or (c) Mary (Morochnick) Gerringer's parents were a separate NYC Joseph Morochnick & Sadie Wasserman.",
+      "supporting_sources": [
+        "S631",
+        "S632",
+        "S629",
+        "S476",
+        "S481",
+        "S515",
+        "S591"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Have the user inspect Person-only Find a Grave memorials #279675967 (Joseph Morochnick, d. Mar. 24, 1974) & #279675968 (Sadie Morochnick, d. Aug. 30, 1961) at United Hebrew Cemetery, Staten Island (plus rival #114390857 East Farmingdale) for ages, birth years, society/gate section, and headstone Hebrew patronymics (testing 'bat Avraham HaKohen' vs. S345); pair with enqueued zero-wildcard Lane 1 queries FS-L1-277 (Joseph Morochnick d. 1973-1975), FS-L1-273 (Sadie Morochnick d. 1960-1962), and FS-L1-278 (Mary Gerringer b. 1913-1915 NY).",
+      "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-184",
+      "branch": "fishman",
+      "status": "active",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "claim": "Full-Read 1940 Bronx Census Household Lock (FS-L2-049 Verbatim 'Morochnick, Charles', 3:1:3QS7-89MY-X7DL) & Three-Pronged Parental Proof Path (Coll 2143225 NYC Marriage FS-L1-275, Coll 3288447 WWII Draft FS-L1-276, & Uncaptured NUMIDENT 1:1:6K3L-DTKF FS-L1-274) for Candidate Eldest Son Charles Morochnick — Advancing HYP-155 & HYP-172 (Strictly Unlinked): Full-resolution visual reading of FS-L2-049 (1940 US Census, Bronx AD 4 ED 3-531 Block F Sheet 6B, April 6, 1940, Lines 77-80, House 1176, Rent $34) proves the enumerator wrote verbatim 'Morochnick, Charles' (-ck, matching daughter Mary's NUMIDENT FS-L1-256 #01 and correcting FamilySearch's misindexing 'Morochuik'), age 35 (exact fit for S476 DOB June 15, 1904!), Russia, Na, H-4, 1935 Same House, Salesman Wholesale Bakery ($1,400/41 wks), with wife Ray (32, Poland, Na) and NY-born sons Sydney (12) and Harold (7) — locking 1-for-1 onto 1950 Bronx Census S519 (1422 Nelson Ave.). While FS-L1-254 exhaustively disambiguates all 6 '-nik' NUMIDENT rows (separating older NYC couple Charles Mirotznik x Mary Eisenhart with children b. 1909 & 1917), its 92 global facets pinpoint three uncollected primary sources already enqueued zero-wildcard: 1 NYC Marriage Record (Coll 2143225, FS-L1-275 — likely Charles x Ray c. 1926-1927, naming both sets of parents!), 1 NYC WWII Draft Card (Coll 3288447, FS-L1-276 — exact DOB & Podolian shtetl!), and 7 NY Passenger Book Indexes (Coll 2299396, FS-L1-279). Meanwhile, FS-L1-255's meta.json HTTP 200 /match/resolutions/match/bulk?ids=6K3L-DTKF reveals an uncaptured '-nick' NUMIDENT record (1:1:6K3L-DTKF) lost to a blank-DOM capture failure and re-queued as FS-L1-274. Kept strictly unlinked to family/tree.json pending parental verification. What would prove this wrong: Harvested Coll 2143225 NYC marriage (FS-L1-275), Coll 3288447 WWII Draft (FS-L1-276), or re-queued FS-L1-274 NUMIDENT (1:1:6K3L-DTKF) showing that Bronx Charles Morochnick (husband of Ray) had parents other than Joseph & Sadie (Wasserman) Mirocznik, a different DOB than June 15, 1904 (S476), or a birthplace outside Podolia/Husiatyn.",
+      "supporting_sources": [
+        "S629",
+        "S630",
+        "S476",
+        "S515",
+        "S519",
+        "S593"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Mine the four zero-wildcard Lane 1 follow-ups already enqueued in project/fs-trickle-queue.json: FS-L1-274 (re-queued FS-L1-255 NUMIDENT recovering 1:1:6K3L-DTKF), FS-L1-275 (Coll 2143225 NYC Marriage, 1 facet hit), FS-L1-276 (Coll 3288447 NYC WWII Draft, 1 facet hit), and FS-L1-279 (Coll 2299396 NY Book Indexes, 7 facet hits), plus pull any resulting Lane 2 original scans to verify parents Joseph & Sadie (Wasserman) Morochnick.",
+      "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-185",
+      "branch": "fishman",
+      "claim": "HUSIATYN-KOPYCZYŃCE-BUCZACZ 'STOLARZ' (CARPENTER) MARRIAGE NETWORK & RESIDENT HUSIATYN GOLDRING ORIGIN (Advancing HYP-163, HYP-166, & HYP-176 — Strictly Unlinked Pending HaKohen & U.S. Brother Proof): Three new full-read Buczacz AGAD Fond 300 scans reveal that Chaim Stein's Buczacz Pick/Stein family was anchored in the exact same carpenter ('stolarz') guild and Buczacz-Husiatyn corridor as Abraham Glaser & Beila Wasserman (S557-S559): (1) Chaim Stein's sister Henia Feiga Pick (YV 1641698) was married to Buczacz carpenter ('stolarz') Izrael Abraham Branner (d. May 22, 1926, age 51, ul. Podhajecka, Sygn. 3334 #30), and their daughter Ida Braner (b. ~1907 Buczacz) married Husiatyn carpenter's journeyman ('czeladnik stolarski') Jakób Kaniuk (b. Oct. 6, 1905 Husiatyn, Sygn. 4074 #27) on Oct. 18, 1931 — Remark #3 simultaneously proves post-1876 Husiatyn birth extracts (1905) were administered by the Kopyczyńce Jewish metrical office (L. 104/31), while Remark #4 (Tarnopol dispensation from presenting Ida's ~1907 birth certificate) corroborates missing Buczacz birth records alongside 1932 M #18 Remark #2 ('protokołu sporządzonego z matką w sprawie rekonstrukcji zniszczonych ksiąg metrykalnych', explicitly attesting destroyed Buczacz birth books and proving mother Ettie Pick was alive in 1932); (2) Ettie Pick (m. late Schaja Lieblein, mother of Nataniel b. 1900 & Regina b. 1908) is a prime unlinked candidate for one of Perel Pik née Shtein's 5 children (S617); (3) Husiatyn AGAD 300/255 Folio 25 (Jan. 26, 1873 M: A. Hersch Goldring x Sara Ekstein, witness Salomon Goldring) establishes a resident Austrian-Husiatyn Goldring family matching Sima Glazer's marriage to Moshe Goldring (S568). What would prove this wrong: Primary Buczacz/Yad Vashem/Przemyśl Fond 154 records showing Ettie Pick had parents other than Nuchim Pick & Perel Stein, showing Moshe Goldring originated outside the Husiatyn Goldring line, or proving Abraham Wasserman HaKohen (S229/S345) was distinct from Abraham Glaser.",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "status": "active",
+      "supporting_sources": [
+        "S634",
+        "S635",
+        "S636",
+        "S637",
+        "S643",
+        "S557",
+        "S558",
+        "S559",
+        "S568",
+        "S605",
+        "S617"
+      ],
+      "contradicting_sources": [
+        "S345"
+      ],
+      "discriminating_test": "Check Yad Vashem & Gesher Galicia AGD for Ettie Pick/Lieblein, Ida Braner/Kaniuk (Husiatyn), & Aron Hersch Goldring's sons; inspect Arolsen T/D 483554 (GLASER Jack b. 28-NOV-1902 Husiatyn) and Przemyśl Fond 154/70/26 to test the surviving brother Jakób Glaser & HaKohen link.",
+      "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-186",
+      "branch": "fishman",
+      "claim": "ZBRUCH RIVER CROSS-BORDER MIGRATION CORRIDOR FOR STAROKOSTIANTYNIV/PODOLIA GROSSMANN & FISCHMAN FAMILIES (Advancing HYP-180 — Strictly Unlinked FAN Context): Three new full-read AGAD Fond 300 primary scans along the Zbruch border prove active pre-1923 Jewish migration directly from Russian Podolia/Volhynia into Austrian Galicia: Podwołoczyska 1907 B #86 (ladies' tailor Josel Fischman b. 1880 'z Rosyi' [from Russia]), Podwołoczyska 1922 M #28 (merchant Eljukim Grossmann b. 1882 in Stary Konstantynów [exact uyezd of Ozhyhivtsi], s/o Meier & Mała Grossmann), and Borszczów 1923 M #4 (glazier Chaim Schloma Glaser b. 1879 in 'ros. Husiatyn, gub. Kamieniecka'). While 16 Wave 15 border-town queries confirm Samuel Fishman & Diana (Sataniv) and Moische Fischman (Ozhyhivtsi, S613) do NOT appear in Austrian-side JRI-Poland registers, Eljukim Grossmann (Stary Konstantynów -> Podwołoczyska) establishes a concrete Starokostiantyniv Grossmann FAN household to test alongside S613 brother-in-law 'M. Grossmann' (170 Rivington St.) and Mount Hebron Satanover Ben. Society Grossman burials. What would prove this wrong: Starokostiantyniv/Ozhyhivtsi/Sataniv revision lists or U.S. naturalization/death records for Morris/M. Grossmann showing parents unrelated to Meier & Mała Grossmann and no kinship to Leib Fischmann or Samuel Fishman.",
+      "person_ids": [
+        "samuelFishmanSr",
+        "dianaUnknownFishman",
+        "harryFishman1895"
+      ],
+      "status": "active",
+      "supporting_sources": [
+        "S639",
+        "S640",
+        "S638",
+        "S644",
+        "S613"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Cross-check Meier & Mała Grossmann (Starokostiantyniv) and Josel Fischman (b. 1880 Russia) in JewishGen Ukraine Revision Lists (Starokostiantyniv / Ozhyhivtsi / Sataniv) and pull NYC death/naturalization records for Morris Grossman (d. Oct. 7, 1964, Mount Hebron Satanover Ben. Society) to test relationship to S613 Leib Fischmann & M. Grossmann.",
+      "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-187",
+      "branch": "fishman",
+      "claim": "POLANA-CHMIEL-BYSTRE-LUTOWISKA (<7 KM) MICRO-CORRIDOR FOR LIEBER & CANDIDATE MAIDEN SURNAME 'ANNA AMES' (Advancing HYP-171 & HYP-177 — STRICTLY Gen+2 Capped, Zero Upward Expansion Above Immediate Parents): Two new full-read AGAD Fond 300 primary scans tighten the Bieszczady micro-geography surrounding israelLieber1878's birthplace Polana (S408) and candidate maiden surname Anna Ames (S592): (1) Stary Sambor AGAD 300/3834 p. 38 (Nov. 4, 1915 M #3) proves Samuel Stark false Ames (b. ~1882 Bystre, s/o Hersch Ames & Sara Stark — exact peer cohort of annaLieber1883 b. ~1883) married Gitla Manner recte Stark of Chmiel (literally 3 km from Polana & 5 km from Lutowiska!), while same-page Akt #4 (Nov. 15, 1915) documents Lutowiska tailor Leib Penner x Ustrzyki bride Beila Beer; (2) Drohobycz AGAD 300/2397 Karta 68 (Nov. 26, 1904 M #136) proves resident Lutowiska merchant Abraham Lieber & late Roisy Lieber (matching the 1891 Lutowiska Business Directory 'LIEBER, Abraham' right beside 'AMES, Moses', S625). Strictly capped at Gen+2 (contemporary cohort & immediate parents only; zero ancestors older than parents of israelLieber1878 & annaLieber1883 traced). What would prove this wrong: Anna Lieber's Feb. 1, 1943 SDNY Petition #427297 (S411), Nathan Lieber's Aug. 31, 1914 NYC birth certificate, or Przemyśl Fond 154/70/188 Lutowiska registers showing a maiden surname other than Ames or parents outside the Lutowiska/Polana district.",
+      "person_ids": [
+        "israelLieber1878",
+        "annaLieber1883",
+        "nathanLieber1915"
+      ],
+      "status": "active",
+      "supporting_sources": [
+        "S641",
+        "S642",
+        "S645",
+        "S408",
+        "S592",
+        "S607",
+        "S608",
+        "S625"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Inspect Anna Lieber's Feb. 1, 1943 SDNY Petition #427297 (S411), Israel Lieber's SDNY Petition #73143 & 1943 NYC Death #11688, and Przemyśl State Archives Fond 154/70/188 Lutowiska births/marriages (1877-1904, strictly capped at immediate parents only) to verify exact parents of israelLieber1878 & annaLieber1883.",
+      "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-188",
+      "branch": "mcilwain",
+      "status": "active",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782"
+      ],
+      "claim": "FTDNA Y-DNA x 2024 Ordway 35-File Synthesis — R-S900 Cookstown/Aughnacloy Co. Tyrone Grimmet Colony vs. R-BY76372 Belfast/Antrim Ch. 32 Corridor (Advancing HYP-109 & HYP-139; Grimmet Kept Strictly Unbridged): Full ingestion of Andrew Gregory McIlvaine's 35-file July 2024 corpus plus the March 2024 FTDNA Y-DNA chart narrows johnMcilwain1750's pre-1750 patrilineal origin sharply to two concrete Ulster corridors while ruling out Lancaster SC neighbors (Group 4 I-M223 = Ch. 34) and Courtbane McElveens (Group 3 R-M222): (1) GROUP 2 (R-S900, Grimmet/Thomaston Castle) is now genetically proven to have been established in Cookstown / Drumnaglough, County Tyrone by 1735 (UKN McElwain b. 1735 -> Erwin ~1762 -> Kits B103456, 413951, B245932) AND connected to Ch. 33 Kortright NY (David b. abt 1750 -> Kit 1008545) — directly overlapping HYP-109's 1740-1796 Artrea/Derryloran Cookstown Presbyterian McIlwain + sole-Tyrone Hutton cluster! Crucially, however, Andrew McIlvaine's July 2024 FTM paper bridge connecting Cookstown & Ch. 33 back to Grimmet (synthetic James 1697 -> David ~1670-1730 -> Gilbert >1633-1668) is strictly UNPROVEN secondary conjecture containing 3 internal defects (posthumous 1670 births after Gilbert's Aug. 11, 1668 testament; copy-pasted mother Janet Schaw as David's wife; James 1697 absent from the 1993/2024 Introduction), whereas Ordway's Introduction (para 151-152) also documents an alternative 1660s-1670s Grimmet Covenanter colony directly in Aughnacloy, County Tyrone (~22 mi SW of Cookstown) via Alexander McIlvane and untraced son David; (2) GROUP 1 (R-BY76372) maps directly to Ch. 32 (James McIlwain b. 1745 Ayrshire x Caty Scott -> near Belfast, Co. Antrim -> Charleston -> Long Cane Creek, Abbeville SC in 1790 & 1798, Kit N93216), mirroring johnMcilwain1750's exact 1783-1799 Ulster -> Charleston -> Upcountry SC migration window (HYP-152). What would prove this wrong: (a) A targeted YSEQ R-L21 panel or FTDNA Big Y-700 test on a direct patrilineal male descendant returning negative for BOTH R-S900 and R-BY76372 (placing johnMcilwain1750 on a third unrelated R-L21 subclade); or (b) primary pre-1800 Irish Registry of Deeds, PRONI, or South Carolina naturalization/estate records placing johnMcilwain1750's birth parish outside East Tyrone/South Londonderry and Belfast/Antrim (e.g., in an unrelated Irish county or directly in Scotland).",
+      "supporting_sources": [
+        "S647",
+        "S648",
+        "S468",
+        "S361",
+        "S153",
+        "S500",
+        "S106"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Run YSEQ R-L21 SNP panel (DF13/Z253/S885/S900/BY76372) or FTDNA Big Y-700 on a direct patrilineal male descendant (settling Group 2 vs. Group 1 immediately), paired with Irish Registry of Deeds (1708-1799) & PRONI searches for McIlwain/McElwain/Hutton across Artrea, Derryloran/Cookstown, Lissan, Aughnacloy (Co. Tyrone/Londonderry), and Belfast/Antrim.",
+      "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-189",
+      "branch": "mcilwain",
+      "status": "active",
+      "person_ids": [
+        "johnMcilwain1750",
+        "charlesMcilwain1782",
+        "maryHutton1755"
+      ],
+      "claim": "Three High-Value Secondary Leads From 1993/2024 Ordway Audit Pending Primary SC/NY Verification (Kept Strictly Unlinked): (1) 1993 Ch. 35 p. 692 appends 'James McIlwain (b. 1712) x Jean (b. 1713) -> Jane McElwain (1745-1824) x James Mayes' of adjacent Union County, SC ('could belong to this group of families'), warranting a primary Union/York SC deed & probate FAN check (could James b. 1712 be an older kinsman/uncle or an unrelated Union Co. McElwain?); (2) Ancestors of Ch. 33 (para 11) records Jane Maharg (b. 03 Apr 1816 Rathfriland, Co. Down, wife of Kortright NY R-S900 Dean F. McIlwain) as dying '03 Mar 1896 in York, York, South Carolina' — if primary York SC records confirm Jane Maharg actually relocated to York SC, that would provide a remarkable physical/kinship bridge between R-S900 Ch. 33 and York SC (whereas if she died in Kortright NY, it exposes an FTM death-place error explaining Ch. 35's unverified 'County Down' birthplace claim); (3) 1993 Ch. 44 Updates p. 741 records Charles McIlwaine Jr. (b. ca 1831) marrying Violet Jane McCallum on 2 June 1853 (sons James & John McD McIlwaine), directly explaining the 'McIlwain / McAllum Family Graveyard' name in S63 and resolving the 2024 Ch. 35 .docx error giving Charles C. McIlwain his father's 1854 probate date. What would prove this wrong: Primary York/Union SC deeds, censuses (1860-1900), and estate/burial records showing (1) zero kin/witness overlap between Union Co. Mayes/McElwain and York Co. johnMcilwain1750, (2) Jane Maharg died/was buried in Delaware County, NY (not York SC), or (3) Charles C. McIlwain died unmarried in 1854 and the Rock Hill McAllum graveyard name came from an unrelated marriage or adjacent landowner.",
+      "supporting_sources": [
+        "S649",
+        "S647",
+        "S63",
+        "S65",
+        "S500"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Check 1860-1900 US Federal Censuses & York Co., SC / Delaware Co., NY probate & cemetery records for Jane (Maharg) McIlwain (d. 1896) and Charles C. McIlwain x Violet Jane McCallum (m. 1853), plus Union & York County SC deeds/probate (1770-1830) for James McIlwain (1712) / James & Jane Mayes.",
+      "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-190",
+      "branch": "fishman",
+      "status": "active",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "claim": "SATANIV GROYSMAN–POVERSHTEYN–FISHMAN CORRIDOR & POST-1870 OZHIGOVTSY MIGRATION REFINEMENT (Advancing HYP-180 & Resolving LEAD-168 — Strictly Unlinked): Exhausting 100% (306/306 records / 149 households) of JewishGen's Ozhigovtsy Ukraine Revision Lists Group 2 (DAZhO 118/3d/48, 1834-1870) and visually proving on archived original scans p. 695 & p. 734 that consecutive families #34-#35 were Fiksman/Fikhsman ('Фиксманъ'/'Фихсманъ', NOT Fishman) proves ZERO Fishman and ZERO Grossmann households resided in Ozhigovtsy during 1834-1870. By stark contrast, Sataniv holds EVERY SINGLE ONE of Leib/Louis Fishman's Dec. 1911 S.S. Noordam (S613) network anchors simultaneously: (1) Sataniv 1875 Revision Lists (DAKhO 226/80/1184 & 1186) document 13 GROYSMAN households including 'Moshko Groysman s/o Ios' (age 3, b. ~1872) plus 4 Sataniv Shoah Grosman victims on Yad Vashem; (2) Sataniv 1875 Revision List (DAKhO 226/80/1184 p. 99) documents 'Shmul Povershteyn' & sons Zeylik (19) & Mortko Leybish (13), anchoring shipmate Selig Powerstein (f. Modje Powerstein); and (3) Mount Hebron Cemetery's 'SATANOVER BEN SOCIETY' plot (28-3-D-F) buries NINE GROSSMAN individuals — notably MORRIS GROSSMAN (28-3-D-F-6-21, d. Oct. 7, 1964) & GUSSIE GROSSMAN (28-3-D-F-6-20, d. Mar. 9, 1984) in Row 6 directly behind LOUIS & IDA FISHMAN (28-3-D-F-5-1..2) in Row 5 — providing a smoking-gun FAN identification for S613's Lower East Side cousin 'Mr M Grossmann' (170 Rivington St.)! Taken together, this strengthens the hypothesis that Moische Fischman was a Sataniv-corridor kinsman who relocated north along the Zbruch into Ozhigovtsy after 1870 (while son Leib lived in Sataniv and rejoined Sataniv cousin Morris Grossman in NYC). Kept strictly unlinked pending primary NYC/Sataniv linkage between Morris Grossman, Moische Fischman, and Samuel Fishman Sr. What would prove this wrong: Tracing Mount Hebron's Morris Grossman (d. 1964) and Louis Fishman (d. 1976) in NYC naturalizations/censuses/death certificates and proving Morris Grossman was unrelated to 170 Rivington St. (or related solely through Louis's wife Ida rather than Fishman blood) AND locating post-1870 Ozhigovtsy civil records showing Moische Fischman belonged to a non-Sataniv Volhynian Fishman line with zero shared ancestor with samuelFishmanSr.",
+      "supporting_sources": [
+        "S655",
+        "S656",
+        "S657",
+        "S658",
+        "S661",
+        "S659",
+        "S613",
+        "S594",
+        "S341"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Trace Mount Hebron Satanover neighbor Morris Grossman (d. Oct. 7, 1964, wife Gussie d. Mar. 9, 1984) in 1910-1950 NYC censuses, WWI/WWII draft cards, and NY naturalizations to test whether he lived at 170 Rivington St. in Dec. 1911, confirm his exact Sataniv parents (e.g., Ios Groysman from 1875 DAKhO 226/80/1184!), and determine how he was cousin to Leib/Louis Fishman (and whether he links to Harry Fishman or Samuel Fishman Sr.).",
+      "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-191",
+      "branch": "elkins",
+      "status": "active",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "sarahUnknownElkins"
+      ],
+      "claim": "HRUBIESZÓW <-> WŁODZIMIERZ WOŁYŃSKI INTERLOCKED 'ELKIS' KINSHIP CORRIDOR (Bridging 1858 Ustyluh Yelkis to 1890-1942 Hrubieszów/Włodzimierz — Strictly Unlinked): Cross-portal Wave 15 triangulation solves Wave 12 COV-363's Yad Vashem spelling-gap zero and documents a continuous Bug-River-crossing ELKIS family spanning Hrubieszów (~14 km north of Kryłów) and Włodzimierz Wołyński (Ludmir, uyezd seat of Ustyluh, ~12 km east of Ustyluh): (1) JewishGen's Arolsen Red Line Cards (DocIDs 119085862-63, T/D 1444792) document Chaja ELKIS nee FAJL (b. 1910 Hrubieszów, parents Szyja Leiba Fajl & Rachela Gardian, wartime Włodzimierz on YV 9147677); (2) archived pre-1958 Yad Vashem Pages of Testimony (full_read: 485599 Isral-Mosze Elkis b. [1890] Hrubieszów, merchant, w. Ester Rubinstein; and 1988799 Shlomo Elkis b. ~1900, f. Israel-Moshe, res. Hrubieszów, merchant, w. Sheindl Amper, wartime Volhynia/Włodzimierz, murdered 1942) directly match Pinkas Hrubieszow martyrs 'ELKIS — Sheyndl, Shloyme, Sore, and Efroyim' (COV-103); and (3) Yad Vashem index records Leib Elkis (721981, b. 1910 Ludmir, father Iche/Yitzkhak, w. Sheindl/Yafa nee Bourla) — directly echoing Ustyluh's 1858 revision cluster (S371/S372: brothers Leyb Moshko Yelkis & Mordko Moshko Yelkis + nephew Itska Moshko Yelkis!). Kept strictly unlinked to phillipElkins ('Shraga Feivel bar Aryeh Leib') pending direct civil proof connecting leibElkins to either the 1858 Ustyluh Yelkis household or Hrubieszów/Włodzimierz Elkis branches. What would prove this wrong: Retrieving unindexed AP Zamość 88/778/0 Kryłów (1870-1910) or Hrubieszów Jewish vital scans and proving that Phillip Elkins's father Aryeh Leib Elkis belonged to an unrelated family with zero genealogical connection to either Ustyluh's 1858 Moshko Yelkis cluster or Hrubieszów's Israel-Mosze Elkis branch.",
+      "supporting_sources": [
+        "S652",
+        "S653",
+        "S658",
+        "S659",
+        "S371",
+        "S372",
+        "S543"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Retrieve Arolsen T/D 1444792 (DocIDs 119085862-63, Chaja Elkis nee Fajl) once Arolsen's HTTP 503 outage clears (or via Tier-3 inquiry), plus check unindexed AP Zamość 88/778/0 Kryłów (1870-1910) and Hrubieszów marriage/birth books (AP Zamość 88/772/0) for Shraga Feivel / Leib Elkis and Israel-Mosze Elkis.",
+      "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-192",
+      "branch": "fishman",
+      "status": "active",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902",
+        "annaLieber1883",
+        "israelLieber1878"
+      ],
+      "claim": "BUCZACZ BLENDED HOUSEHOLD ('PEREL — STEPMOTHER' OF CARPENTER JONA & HENIA PIK) & COMPLETED 75/75 LUTOWISKA 'AMES' CIVIL-GAP DIAGNOSTIC (Advancing HYP-176 & HYP-177 — STRICTLY Gen+2 Lieber Capped & Unlinked): Two Wave 15 primary/index completions tighten key Galician structures: (1) Full-read visual verification of Chaim Stein's June 28, 1957 Buczacz Pages of Testimony #588,282 & #588,284 (1017293 Jona Pik b. 1882 carpenter & 1641698 Henia Braner nee Pik b. 1884) uncovers verbatim ink 'פרל אם חורגת' ('Perel — stepmother', omitted from Yad Vashem's index!) and 'ישראל-אברהם מת לפני המלחמה' — resolving the 20-year gap between Jona/Henia (1882-1884) and Chaim Stein (b. 1903, son of Perel Stein!) while proving Buczacz's Pick–Braner circle shared the exact stolarz/carpenter trade; and (2) completing 75/75 exact Lutowiska AMES rows in Przemyśl 154/70/188 (pp. 4-5, STRICTLY Gen+2 Lieber capped!) reveals surviving 1878 Vol. III births (#716:38 Sprinca, #716:41 Hersz), an 1886-1891 Vol. IV gap, and ZERO civil 'Chana'/'Anna AMES' birth under father's surname AMES in 1878-1893 — pointing directly to Galician maternal-surname registration (cf. Stark recte Ames) or a neighboring Lutowiska-district village for candidate maiden surname 'Anna Ames' (S592). Kept strictly unlinked. What would prove this wrong: (a) Buczacz civil records showing Perel Stein was actually Jona/Henia's biological mother despite Chaim Stein's explicit 1957 'stepmother' handwriting; and (b) Anna Lieber's Feb. 1, 1943 SDNY Naturalization Petition (#427297, S411) or Nathan Lieber's Aug. 31, 1914 NYC birth certificate naming a maiden surname other than Ames or origin outside the Lutowiska/Lesko district.",
+      "supporting_sources": [
+        "S650",
+        "S651",
+        "S660",
+        "S617",
+        "S618",
+        "S558",
+        "S605",
+        "S592",
+        "S627"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Pull Anna Lieber's Feb. 1, 1943 SDNY Petition #427297 (S411) and Nathan Lieber's Aug. 31, 1914 NYC birth certificate to verify Anna's maiden surname and immediate parents ONLY (strictly Gen+2 capped!), and check whether Lutowiska's Przemyśl 154/70/188 maternal-surname indexes (e.g., Stark, Landau, Beer) hold an ~1882-1884 Chana/Hene birth recte Ames.",
+      "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-193",
+      "branch": "mcilwain",
+      "status": "active",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782"
+      ],
+      "claim": "1791-1799 Transatlantic Emigration Tightening & Sole 1790 York County 'John Hutton' (p. 189, 1-0-0-0-0) Chain-Migration Hypothesis (Advancing HYP-018, HYP-109, & HYP-152 — Strictly Unlinked): Combining 100% visual full_read of original 1790 York County, SC Federal Census (NARA M637 Roll 11, all 7 leaves 119-125, pp. 188-200, 6,604 souls — proving ZERO McIlwain/McElwain households in York County and zero John McIlwain anywhere in statewide 1790 SC) with the 1850 York District Census (S500: both sons David age 69 and Charles age 67 born in Ireland) and the 1800 York County Census (S147: John McIlwain 45+) strictly narrows johnMcilwain1750's arrival in York County, SC from ~1783-1799 to 1791-1799 — directly matching Ordway's ~1795 immigration tradition (S65) and keeping the 1796 Artrea Parish Flax Grower 'John M'Ilwain' (4 wheels, S361) chronologically open as a potential direct match if he sailed 1796-1799. Simultaneously, M637 p. 189 Col. 1 uncovers the ONLY Hutton in 1790 York County — a single adult male 'John Hutton' (1-0-0-0-0, correcting 1908 print 1-1-1) living in the exact Carroll/Bratton/Alexr Moore/Philr Sandiford neighborhood where johnMcilwain1750 later settled and executed his 1821 will (S280/S287) — proposing a concrete chain-migration kinsman hypothesis (brother or close relative of wife Mary Hutton, already scouted in York County by 1790, whom John & Mary joined between 1791 and 1799). Kept strictly unlinked to family/tree.json pending York County deed/probate proof. What would prove this wrong: York County deeds, equity records, or probate packets showing (a) johnMcilwain1750 purchased or patented York land prior to August 1790 (proving a 1790 census omission rather than 1791-1799 arrival), or (b) 1790 York County 'John Hutton' belonged to an unrelated English/Colonial Hutton family with no kinship, land adjacency, or witness link to Mary Hutton or johnMcilwain1750.",
+      "supporting_sources": [
+        "S662",
+        "S63",
+        "S65",
+        "S147",
+        "S280",
+        "S287",
+        "S361",
+        "S500"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Mine enqueued zero-wildcard FamilySearch Lane 1 York County SC Deeds Catalog (FS-L1-281), Leonardo Andrea SC Genealogical Folders Catalog (FS-L1-282), and SC/York record searches for John McElwain (FS-L1-286), John Hutton (FS-L1-287), & son-in-law Robert Kerr (FS-L1-288) to locate (1) John McIlwain's earliest York County land deed or naturalization (pinning exact arrival year within 1791-1799) and (2) any land transaction, Tools Fork adjacency, or estate bond connecting 1790 York 'John Hutton' to John McIlwain or Mary Hutton.",
+      "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-194",
+      "branch": "mcilwain",
+      "status": "active",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "claim": "Cluster A (Leading Unlinked Pre-1800 Ancestral Cluster) — 134-Year East Tyrone / South Londonderry Presbyterian Chain (Moneymore/Artrea 1697-1831) & Prime Elder-Generation Father Candidates: William McElwain/McIlwaine (Cookstown-Dungannon Surveyor 1762/1776 & Ballymulligan Farmer, Armagh Admon 1780), John & James M'Elwain (1766 Artrea), & Hugh McElwain (1740 Artrea/Desertlyn), ~3 Miles from Tullywiggan, Derryloran Huttons (Advancing HYP-042 & HYP-109 — Strictly Unlinked): Wave 15 PRONI and Synod of Ulster breakthroughs transform HYP-109 from a bare surname-list coincidence into a multi-source 1697-1796 local documentary web centered on Salters' Company townlands Ballymulligan, Ballyneill Beg/More, and Ballyriff (Artrea Parish) immediately adjoining Moneymore (Desertlyn) and Cookstown/Tullywiggan (Derryloran): (1) June 2, 1697 Ruling Elder 'Wm M‘Elwayan' for Minister Henry Crooks of Moneymore (Synod of Ulster Vol. 1 p. 17, full_read; Bolton p. 361); (2) 1740 Householders Hugh McElwain (Artrea & Desertlyn/Moneymore) & Widow McElwain (Artrea), beside Richard Hutton (Derryloran); (3) 1762 Cookstown/Aughlish survey (PRONI D847/24/17) & June 1776 Desertcreat/Clonoe Dungannon Barony survey (PRONI DIO/4/22/4/35) by 'William McElwain'; (4) 1766 Artrea Protestant Dissenters 'John M'Elwain' (#2741 Ballyneill Beg & More), 'Wm M'Elwain' (#2683) & 'James M'Elwain' (#2684 Ballyriff & Ballymulligan), beside 1766 Drumglass & 1775 Dungannon Dissenter Robert Hutton; (5) 1780 Armagh Diocesan Administration Bond for 'William McIlwaine, Farmer, Ballymulligan' (PRONI Name Search — chronologically fitting an elder/father-generation figure b. ~1715-1735, d. 1780); and (6) May 3, 1796 PRONI Freeholders original scan TYR/5/3/1 pinning Derryloran's 'John Hutton' to Tullywiggan (~3 miles from Ballymulligan/Ballyneill; same D847 solicitor collection D847/24/48A!), alongside 1796 Artrea John/Alexander/Robert/Rose M'Ilwain and UK TNA WO 119/63/270 Robert Hutton (b. ~1782 Derryloran). Strongly aligns with FTDNA Group 2 R-S900 (Cookstown/Grimmet, HYP-139) while remaining strictly unlinked pending transatlantic/deed proof — note that surviving local Cookstown/Derryloran church registers do not begin until 1797-1836, making Irish Registry of Deeds memorials (1708-1810) and PRONI estate rentals (D3300/5/1 1752 Ballymulligan Rental, D4108 Salters' Co., D3167 Killymoon) the decisive documentary bridge. What would prove this wrong: (a) A Big Y-700 / YSEQ R-L21 SNP test placing our patrilineal line OUTSIDE FTDNA Group 2 R-S900 (e.g., into Group 1 R-BY76372 or an unrelated R-L21 branch) combined with documentary proof that the Artrea McIlwains belonged to a different subclade; (b) Irish Registry of Deeds memorials or PRONI estate/probate papers showing 1780 William McIlwaine of Ballymulligan and 1766 John/James M'Elwain of Artrea had no son John who emigrated to SC (e.g., all sons remained documented in Artrea past 1800); or (c) primary SC naturalization/deed/obituary proof placing johnMcilwain1750's Irish origin in Co. Down (Cluster B) or another Irish county.",
+      "supporting_sources": [
+        "S663",
+        "S664",
+        "S665",
+        "S666",
+        "S668",
+        "S361",
+        "S468"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Execute three parallel discriminating tests: (1) Human browser sweep of robots-restricted irishdeedsindex.net + FamilySearch Registry of Deeds films (FS-L1-280/289/290) for 1708-1810 Artrea/Ballymulligan/Ballyneill/Derryloran/Tullywiggan deeds naming William/John/James/Hugh McElwain & Hutton marriage settlements; (2) PRONI archival copy inquiry for newly discovered call numbers D3300/5/1 (1752 Ballymulligan Rental), D847/24/17 (1762 Cookstown survey), DIO/4/22/4/35 (1776 Dungannon survey), D4108 (Salters' Co.), and D3167 (Stewart of Killymoon); and (3) Big Y-700 or YSEQ R-L21 SNP test checking derived/ancestral status at R-S900 (Cookstown/Grimmet Group 2) vs. R-BY76372 (Group 1).",
+      "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-195",
+      "branch": "mcilwain",
+      "status": "active",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "claim": "Cluster B (Competing Pre-1800 Ulster Ancestral Origin Hypothesis) — Mid-County Down 'McIlwain + Hutton' Co-Location Cluster (Dunbeg / Drumgavelin / Crossgar / Killarn / Ballynafern / Tullynacree / Annacloy) Preventing Premature Closure on East Tyrone (Advancing HYP-060, HYP-109, & HYP-139 — Strictly Unlinked): Live PRONI Freeholders (D/654/A3/1B-1U, T/2771/8A, DOW/5/3/1-2), PRONI eCatalogue (D1954/4/404 8 July 1802 lease to Robert McIlwain of Drumgavlin, Crossgar; T1376/9 June 1802 Crossgar plan surveyed by Robert McIlwain; D778/246 1793/1800 Decomed survey; D1948/2/3-11), PRONI Name Search, and Phillimore Vol. 4 Dromore Wills p. 93 (John McIlwain 1803; Robert, Drumgelin 1833; Alexander, Dumbeg 1843) unexpectedly surfaced a SECOND dense 1770s-1820s Ulster co-location of McIlwain and Hutton families — centered around Crossgar, Dunbeg, Drumgavelin, Ballynafern, Killarn, Tullynacree, Magheracranmony, and Annacloy in Mid-County Down (where James, John, and Robert Hutton account for ~90% of all Ulster Hutton freeholders in PRONI's database, right beside the largest freeholder concentration of McIlwains in Ulster!). Notably, BOTH Cluster A (William McElwain 1762/1776 Cookstown-Dungannon) and Cluster B (Robert McIlwain 1800-1821 Crossgar-Drumgavelin) even share land-surveying occupations and the exact given-name pool (John, Robert, Alexander, James, David). Because no primary document yet bridges johnMcilwain1750's York SC household across the Atlantic, Cluster B MUST remain an active rival hypothesis alongside Cluster A (Artrea/Derryloran) until Registry of Deeds, SC records, or Y-DNA Big Y-700/SNP testing discriminates them. What would prove this wrong: (a) Y-DNA Big Y-700 / SNP testing proving our direct patrilineal male shares a tight post-1500 terminal SNP specifically with Cookstown/East Tyrone R-S900 (Cluster A) rather than Mid-Down McIlwains; or (b) primary Irish Registry of Deeds, PRONI estate records, or York SC/Charleston passenger/naturalization records pinpointing johnMcilwain1750 and Mary Hutton to East Tyrone/Artrea (or another county outside Co. Down).",
+      "supporting_sources": [
+        "S663",
+        "S665",
+        "S667",
+        "S468"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Include Co. Down parishes (Kilmore/Crossgar, Ballynahinch/Magheradrool, Annahilt, Drumgooland, Seapatrick, Dromara) alongside Artrea/Derryloran in the human browser irishdeedsindex.net sweep and FamilySearch Registry of Deeds / Ulster Historical Foundation searches (hunting 1770-1799 McIlwain x Hutton marriage settlements or American-emigrant powers of attorney), and test R-S900 vs. R-BY76372 via Y-DNA Big Y-700 / YSEQ R-L21 panel.",
+      "updated_date": "2026-12-29"
     }
   ]
 }

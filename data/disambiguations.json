@@ -3424,6 +3424,343 @@
       ],
       "run_id": "wave14-jg-arolsen",
       "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-198",
+      "run_id": "wave15-fs-receipts",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Non-Sataniv Ellis Island Gersh / Gerschon / Gershon / Gerson Fishman Namesakes (FS-L1-252, All 19/19 Hits): 1913 Dombrowitza Married Gerschon Fischman (b. 1885, JN1J-SPT), 1913 Kishinev Gershen Fisksman/Fuksman (b. 1892, JN5L-7NT), Sept. 5, 1912 S.S. Uranium Fobrawice Gerschon Fischmann (b. 1893, JVMH-3PF/JVMH-7ZC), & 15 Pre-1910 Arrivals",
+      "locality": "Ellis Island, Port of New York, NY, USA; Dubrovytsia (Dombrowitza), Ukraine; Chișinău (Kishinev), Moldova; & Eastern/Central Europe",
+      "years": "1892-1913",
+      "distinct_from_person_ids": [
+        "harryFishman1895"
+      ],
+      "proven_identity": "FamilySearch Coll 1368704 extract FS-L1-252 (index_only, 19/19 hits) documents: (1) #01 Gerschon Fischman (b. 1885, age 28, Married, res. Dombrowitza Russia, arr. 30 Mar 1913 S.S. Saint Paul, 1:1:JN1J-SPT, contacts Perla Fischman & M Perlmueter); (2) #02 Gershen Fisksman (b. 1892, age 21, Single, res. Kishanow Russia, arr. 26 Nov 1913 S.S. Finland, 1:1:JN5L-7NT, contacts Feb & H Fuksman — surname Fuksman); (3) #03/#04 Sept. 5, 1912 S.S. Uranium companion rows on DGS 007677439 — Gerschon Fischmann (b. 1893, age 19, Single, res. Fobrawice Russia, 1:1:JVMH-3PF & 1:1:JVMH-7ZC, contacts Chaic & Wolf Fischmann); and (4) #05-#19 fifteen 1892-1909 arrivals from unrelated origins or surnames (1895 Fabermann, 1893 Boreslaw Fastmann, 1906 Ravomsk Fichman, 1899 Plock, 1904 Warshan, 1906 Ostwjest, 1900 Zloczow, 1894 Russia, 1892 Faghmann, 1907 Hungary Fishermann, 1899 Doczow, 1909 Gothland, 1899 Berlin Fachmann, 1906 Chrzanord).",
+      "reason_excluded": "Every entry conflicts with harryFishman1895 (b. 1891-1894 Sataniv/Sotonof, Podolia, arr. March 1914 from Hamburg, single until Oct. 26, 1920 marriage S229, parents Samuel & Diana Fishman, S253) on arrival date/year, marital status, European town, surname (Fuksman/Fabermann/Fastmann/Faghmann/Fachmann), or relative names (Perla, Chaic & Wolf).",
+      "source_ids": [
+        "S628",
+        "S229",
+        "S253"
+      ]
+    },
+    {
+      "id": "DIS-199",
+      "run_id": "wave15-fs-receipts",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Older NYC Couple Charles Mirotznik / Mirotzwik x Mary Eisenhart (Children b. 1909 & 1917, FS-L1-254 #01-#02) & Non-Target Mironick / Mironowich NUMIDENT Namesakes (#03-#06)",
+      "locality": "New York City & St. Johnsville, NY; New Haven, CT; & Tokyo, Japan",
+      "years": "1909-2006",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "FamilySearch NUMIDENT extract FS-L1-254 (index_only, 6/6 hits) documents: (1) Older NYC couple Charles Mirotznik/Mirotzwik x Mary Eisenhart via children #02 Lillie Flum / Mirotznik / Strudler (b. 25 Sep 1909 New York NY, d. Nov 1996, 1:1:6K97-L9G2) and #01 Irving Richard Mirotznik (b. 14 May 1917 NYC, d. 1 Apr 1988, 1:1:6KMB-TFM1); (2) #03-#05 Carl Mironick x Kathrine Halko children (John b. 1913 St. Johnsville NY 6KM2-LDP6, Fred E b. 1919 6KMX-X8VC & Carl Jr b. 1922 6KML-MWWK New Haven CT); and (3) #06 Michael Patrick Lynch (b. 1955 Tokyo, parents Everett J Lynch & Anna C Mironowich, 6KM9-P37F).",
+      "reason_excluded": "High-value NYC trap guard: Charles Mirotznik (x Mary Eisenhart) was already fathering children in New York City in September 1909 — when Joseph & Sadie (Wasserman) Mirocznik's eldest son Charles (b. June 15, 1904 Russia, imm. 1912, S476/S515; candidate wife Ray, S519/FS-L2-049) was a 5-year-old child still living in Podolia. Mironick and Mironowich rows are unrelated surnames.",
+      "source_ids": [
+        "S630",
+        "S476",
+        "S515",
+        "S519"
+      ]
+    },
+    {
+      "id": "DIS-200",
+      "run_id": "wave15-fs-receipts",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Earlier 1908 Brooklyn Decedent Joseph Morochnick / Jos. Morotchnick (d. Apr. 24, 1908; Kings Co. Estate July 1908, FS-L2-050 [Provisional Bleed-Through: Sarah & Lena Morochnick]) & NY/PA/OH/MN Joseph Mondock / Modock / Mornack / Morrack / Morkcki / Moredeck Namesakes (FS-L1-256 #02-#08 & FS-L1-257 #04, #06-#20)",
+      "locality": "Brooklyn (Kings County), Schenectady, & Broome County, NY; Philadelphia & West Hazleton, PA; Piney Fork, OH; & Melrose, MN, USA",
+      "years": "1888-2007",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Primary original scan FS-L2-050 (full_read front cover) paired with FamilySearch extracts FS-L1-256 & FS-L1-257 (index_only) documents: (1) Earlier Brooklyn decedent Joseph Morochnick / Jos. Morotchnick — NYC Municipal Death 24 Apr 1908 in Brooklyn, Kings Co. NY (FS-L1-257 #05, 1:1:2WV4-VWL, Film 1435704 / DGS 004007238) and Kings Co. Surrogate's Court Letters of Administration (FS-L2-050, 3:1:S3G9-DNL9-M7, DGS 004240812 i=0, Petition filed July 7, 1908, Decree made July 11, 1908, Attorneys Frank & Wolfson 69 Rivington St. Man.; provisional mirror bleed-through names Administratrices Sarah Morochnick & Lena Morochnick); (2) Joseph Mondock (d. 29 Dec 1927 Glenville/Schenectady NY QGLS-2RSP & FAG 275683949 XMSD-DYKD; 1938 Broome Co. land deeds with Theodore/Sophia Smyk 6QDY-MJPZ/MVMM/6D1G-B732; 1928-1931 US Army muster rolls HPHP-1GZM/V2MM/BDZM/JTPZ/112M/V4MM); (3) US Army muster rolls Joseph A Morrack (8J4B-T6MM), Joseph Morkcki (H5SM-372M), & Joseph Moredeck (4Y3T-L4T2); (4) 1888 Brooklyn German birth Teresa Modock (parents Josef Modock & Apolonia Wobschleger, 2WQ5-PYM); and (5) PA/OH/MN NUMIDENT rows for Elizabeth Mornack McDevitt (Phila., 6K9R-BFC4), Gene & Dominic Modock (OH), Gerald Joseph Thomas (MN, Josephine Morodick), Elizabeth Leanna Moredock (PA), George E Mondock Jr (PA), and Mary Ire Kroger (Anna J Moekedick).",
+      "reason_excluded": "The April 24, 1908 Brooklyn decedent Jos. Morotchnick / Joseph Morochnick died 3 years before Podolian Joseph Mirocznik's Feb. 3, 1911 S.S. Ryndam arrival (S479) and 10+ years before Joseph's 1918 NY County naturalization (S476/S477) and 1920 77 Avenue C census (S515) — and establishes an important trap guard against conflating his 1908 widow/administratrix Sarah Morochnick (provisional bleed-through) with Sadie (Wasserman) Mirocznik/Morochnick. All Mondock, Modock, Mornack, Morrack, Morkcki, and Moredeck entries are unrelated surnames/families.",
+      "source_ids": [
+        "S633",
+        "S631",
+        "S632",
+        "S476",
+        "S479",
+        "S515"
+      ]
+    },
+    {
+      "id": "DIS-201",
+      "run_id": "wave15-port9224-jripoland",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Chaim Schloma Glaser (b. 1879, Russian Husiatyn, gub. Kamieniecka; Glazier 'szklarz'; s/o Chaskel Glaser & Sara — Borszczów 1923 M #4, AGAD 300/3291 p. 5)",
+      "locality": "Husiatyn, Podolia Governorate (Russian Empire) & Borshchiv (Borszczów), Ternopil Oblast, Ukraine",
+      "years": "1879-1923",
+      "proven_identity": "Chaim Schloma Glaser, glazier ('szklarz'), born 1879 in Russian-side Husiatyn ('ros. Husiatyn, gub. Kamieniecka' = Podolia across the Zbruch), son of glazier Chaskel Glaser & Sara, married Gittel Karlik (b. 1871 Borszczów) on Feb. 9, 1923 in Borszczów (AGAD 300/3291 p. 5, Akt #4, full_read).",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "reason_excluded": "Full-read primary verification proves different parents (Chaskel & Sara vs. Yaakov & Feiga), different occupation (glazier 'szklarz' vs. carpenter 'stolarz'), and Russian-side Husiatyn ('gub. Kamieniecka') birth rather than Austrian-Galician Husiatyn/Kopyczyńce. Logged as an important border-town Glaser namesake rather than a brother of Abraham Glaser.",
+      "source_ids": [
+        "S638",
+        "S557",
+        "S565"
+      ]
+    },
+    {
+      "id": "DIS-202",
+      "run_id": "wave15-port9224-jripoland",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Josel Fischman (b. 1880, Ladies' Tailor 'z Rosyi' [from Russia], Residing Podwołoczyska — Podwołoczyska 1907 B #86 Riwen [Fischmann], AGAD 300/2661 pp. 481-482)",
+      "locality": "Pidvolochysk (Podwołoczyska), Ternopil Oblast, Ukraine (Galician-Podolian Zbruch border)",
+      "years": "1880-1910",
+      "proven_identity": "Josel Fischman (b. 1880, ladies' tailor 'krawiec damski' from the Russian Empire residing in Podwołoczyska), acknowledged ritual father of Riwen (b. July 9, 1907, d. Sept. 22, 1907) and Sara Male (1910 B #77) by mother Sime Golde Steger (b. 1884, d/o late Riwen & Machle Steger of Podwołoczyska).",
+      "distinct_from_person_ids": [
+        "samuelFishmanSr",
+        "harryFishman1895"
+      ],
+      "reason_excluded": "Given name Josel (b. 1880) and wife/partner Sime Golde Steger (Podwołoczyska) are completely distinct from Samuel Fishman & Diana of Sataniv (parents of Harry Fishman b. ~1895, S228/S229) and from Moische Fischman of Ozhyhivtsi (S613); retained purely as cross-border Zbruch context.",
+      "source_ids": [
+        "S640",
+        "S644"
+      ]
+    },
+    {
+      "id": "DIS-203",
+      "run_id": "wave15-port9224-jripoland",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Lutowiska / Sanok / Drohobycz Contemporary Lieber Namesakes: Izrael Lieber (b. Sept. 28, 1862, Sanok, s/o Naftali Hersch Lieber of Lutowiska), Borysław 1880 D #41 Chane Lieber (d/o Israel), & Drohobycz 1904 M #136 Juda Lieber (b. ~1868, Lutowiska, s/o Abraham & Roisy) [STRICTLY Gen+2 Capped]",
+      "locality": "Lutowiska, Brzozów, & Sanok, Subcarpathian Voivodeship, Poland; Drohobych & Boryslav, Lviv Oblast, Ukraine",
+      "years": "1831-1904",
+      "proven_identity": "Three distinct contemporary Lutowiska-linked Lieber records surfaced by LW AnyField='Lutowiska' (W15_32): (1) Brzozów 1880 Census (AP Sanok 60/71 p. 118) widower Naftali Hersch Lieber (b. 1831 Lutowiska) & son Izrael Lieber (b. Sept. 28, 1862 Sanok); (2) Borysław 1880 D #41 Chane Lieber (d/o an older Israel Lieber, married to Wolf Gänsel); (3) Drohobycz 1904 M #136 merchant Juda Lieber (b. ~1868 Lutowiska, s/o Abraham & late Roisy Lieber, AGAD 300/2397, full_read).",
+      "distinct_from_person_ids": [
+        "israelLieber1878",
+        "annaLieber1883"
+      ],
+      "reason_excluded": "Izrael Lieber (b. Sept. 28, 1862 Sanok) is 16 years too old and wrong birthplace vs. israelLieber1878 (b. Sept. 15, 1878 Polana, S408); Chane Lieber (d. 1880 married to Wolf Gänsel) died 75 years before annaLieber1883 (d. 1955); Juda Lieber (b. ~1868, m. Manie Lautner in Drohobycz Nov. 1904) is an older contemporary Lutowiska resident (strictly Gen+2 capped; not linked as a sibling without parental proof).",
+      "source_ids": [
+        "S642",
+        "S645",
+        "S408"
+      ]
+    },
+    {
+      "id": "DIS-204",
+      "run_id": "wave15-port9224-jripoland",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Galician/Lublin/Volhynia Border Namesakes: Grabowiec Mirocznik (Szaia x Cipa Zysla Blasser 1859-1894; Chaim Ber b. 1889), Skałat 1860 Mirocznik, & Podwołoczyska Mühlmann/Grauman",
+      "locality": "Grabowiec, Lublin Voivodeship, Poland; Skalat & Pidvolochysk, Ternopil Oblast; Volhynia, Ukraine",
+      "years": "1816-1930",
+      "proven_identity": "Distinct regional families sharing surnames Mirocznik/Morochnick (Grabowiec AP Zamość 88/770/0 Szaia Mirocznik x Cipa Zysla Blasser, incl. 1889 B #16 Chaim Ber Mirocznik matching #24 Arolsen Red Line; Skałat 1860 B Aron Mirocznik s/o Jacob & Sara; 1816-1905 Volhynia Mirochnik) and Mühlmann/Melman (Podwołoczyska Salomon Grauman x Sure Mühlmann 1891-1895).",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "samuelFishmanSr",
+        "phillipElkins"
+      ],
+      "reason_excluded": "None of these Lublin, Volhynia, or Austrian-Galician households match Joseph Morochnick (Podolian Husiatyn -> NYC, S479/S480) or Uyda Milman (Sataniv -> SF) on >=2 corroborating details; logged to prevent conflation across the Zbruch and Bug rivers.",
+      "source_ids": [
+        "S644"
+      ]
+    },
+    {
+      "id": "DIS-205",
+      "namesake_name": "Ordway Ch. 32 (James McIlwain b. 1745 Ayrshire x Caty Scott -> Long Cane Creek, Abbeville SC 1790/1798; John Oliver 1762-1806) & Ch. 40 (Samuel McElvany b. ~1710 Banagher, Co. Londonderry -> John 1751-1817 Abbeville SC) + 5 Non-SC Johns (b. 1742-1763)",
+      "locality": "Abbeville County, South Carolina (ex-Belfast/Antrim & Banagher/Londonderry); Windham NH; Sussex DE; Chester/York PA; Augusta VA; Craven NC",
+      "years": "1710-1834",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782"
+      ],
+      "proven_identity": "All 7 contemporary Johns born 1735-1765 outside Ch. 35 in the 35-file 2024 Ordway corpus are distinct families: (1) Ch. 32 John Oliver McIlwain (b. 1762 Scotland/Antrim, d. 21 Nov 1806 Abbeville SC, m. Jenny Houston & Ann Logan, s/o James b. 1745 Ayrshire x Caty Scott — confirmed FTDNA Group 1 R-BY76372 via Kit N93216; siblings William/James arrived Charleston -> Long Cane Creek 1790, John/Andy 1798); (2) Ch. 40 John McElvaney (b. 1751 Co. Derry, d. 27 Oct 1817 Abbeville SC, m. ~1784 Elizabeth McElhenney, s/o Samuel b. ~1710 Banagher, Co. Londonderry); (3) Ch. 11 John (1751-1834 Windham/Francestown NH) & uncle John (b. <1720 Ireland, d. 1784 'Southern USA' without family); (4) Ch. 1 John (b. 1756, m. Elizabeth Donaldson); (5) Ch. 9 John (1763-1815, m. Nancy Pennock 1788 PA); (6) Ch. 4 John Stringer Mackilwean (~1754-1796 Craven NC); (7) Ch. 7 John (~1742-1813 Augusta VA) & Ch. 5 John (1742-1833 York/Adams PA).",
+      "reason_excluded": "Different spouses, children, counties, and death dates (e.g., 1806 & 1817 Abbeville SC vs. johnMcilwain1750's Oct. 1821 York District SC will S280 naming wife Jane and sons Charles & David). Note: Ch. 32's Group 1 R-BY76372 remains genetically IN PLAY as a possible broader patrilineal clan relative of johnMcilwain1750 pending Big Y-700/SNP testing.",
+      "source_ids": [
+        "S647",
+        "S648",
+        "S280",
+        "S500"
+      ],
+      "run_id": "wave15-ordway",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-206",
+      "namesake_name": "Ordway Ch. 34 / Lancaster County SC I-M223 Line (Andrew McIlwain ca 1753/1758-1829 Washington AL x Margaret E. Douglas & Andrew McIlwain 1770-1854 Lancaster SC) — Exposing 2024 FTM Merge Contamination in Ch. 3 & Ch. 32",
+      "locality": "Lancaster County, South Carolina & Washington County, Alabama (erroneously grafted onto Cumberland Co. PA Ch. 3 & Belfast/Abbeville Ch. 32)",
+      "years": "1753-1859",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "charlesMcilwain1782"
+      ],
+      "proven_identity": "FTDNA McIlwain Project Group 4 confirms that BOTH Lancaster County SC Andrew McIlwain lines belong to Haplogroup I-M223 / I-Y4751 (Kit 59412 Andrew ca 1758-1829 AL/SC; Kit 563463 Andrew 1770-1854 Lancaster SC), genetically unrelated by >45,000 years to our R-L21 patrilineal line (S468) and to Grimmet R-S900 (Group 2). Forensic inspection of the 2024 .docx corpus catches two FTM merge errors: (a) Descendants of Andrew MCELWAINand Mary Mickey.docx (Ch. 3, paras 7 & 33) wrongly attaches Ch. 34's 'Andrew J. McIlwain Junior' (b. 14 May 1753, d. May 1829 Washington AL, m. Margaret E. Douglas 1777 SC; son James M. b. 1780 Lancaster SC) as a son of Grimmet-linked Cumberland PA Andrew (1720-1770) alongside his real son Andrew (1754-1820 PA, para 43); (b) Ch. 32 (paras 33 & 83) similarly shows a Lancaster SC wife/death spillover on Andrew (b. 1770 Belfast, m. Jennie Todd).",
+      "reason_excluded": "100% genetically excluded by I-M223- vs. R-L21+ (S468 / HYP-139) and exposes cross-chapter FTM merge contamination so neighboring Lancaster SC McIlwains are never conflated with York District SC johnMcilwain1750.",
+      "source_ids": [
+        "S647",
+        "S648",
+        "S468"
+      ],
+      "run_id": "wave15-ordway",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-207",
+      "namesake_name": "2024 Ch. 35 .docx FTM Merge Artifacts (4x Mary Hutton d. 1878; Dean F. McIlwain x Jane Maharg [Ch. 33] merged onto Jane Jennie McIlwain; Duplicate Dr. William Maurice; Charles C. McIlwain 1854 Death Bug vs. 1993 Ch. 44 p. 741 Violet Jane McCallum)",
+      "locality": "York County, South Carolina & Kortright, Delaware County, New York",
+      "years": "1750-1896",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782",
+        "williamMauriceMcilwain1818"
+      ],
+      "proven_identity": "Side-by-side audit of July 14, 2024 'Chapter 35 Charles McIlwain and Maguerite Ardrey.docx' against 1993 print Ch. 35 (pp. 689-692), 1993 Ch. 44 Updates (p. 741), Ancestors of Ch. 33 (para 11), and primary 1850 York SC Census (S500) isolates 5 FTM merge corruptions that must NEVER be imported: (1) johnMcilwain1750 duplicated across 4 Mary Hutton wives all dying 16 Dec 1878 (para 2); (2) Dr. William Maurice (1818-1894) duplicated under both John1 (para 9) and Charles2 (para 20); (3) Charles2 (1782) mislocated as born in 'Yorkville, Gibson, Tennessee' (para 4 — refuted by S500 'Ireland'); (4) Kortright NY Dean F. McIlwain (1813-1876, grandson of R-S900 David 1750 in Ch. 33) wrongly attached to Charles's daughter Jane Jennie McIlwain (1815-1858, para 18/38) instead of his actual Ch. 33 wife Jane Maharg (b. 03 Apr 1816 Rathfriland, Co. Down, d. 03 Mar 1896 York, York Co., SC per Ancestors of Ch. 33 para 11); (5) youngest son Charles C. McIlwain (b. 1832) wrongly assigned father Charles's probate date (29 Nov 1854) as his death date (para 27), refuted by 1993 Ch. 44 p. 741 showing Charles McIlwaine Jr. married Violet Jane McCallum on 2 June 1853 and had sons James & John McD McIlwaine.",
+      "reason_excluded": "Documents exact FTM merge bugs inside the 2024 Ch. 35 .docx so future waves never import corrupted dates, duplicate spouses, or mismerged Ch. 33 spouses into the canonical tree.",
+      "source_ids": [
+        "S647",
+        "S649",
+        "S65",
+        "S500"
+      ],
+      "run_id": "wave15-ordway",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-208",
+      "namesake_name": "Ozhigovtsy 1845-1852 Fiksman/Fikhsman Households (DAZhO 118/3d/48 #34 Ber Itska Fiksman [indexed 'FINSMAN'], #35 Manus Leibovich Fikhsman, Iosif Duvid Fiksman, Moshko Leib Fikeman) & Starokonstantinov Chudnov-Merchant Fishman Cluster (Shulim Fishman b. 1885 s/o Berko Meylakh)",
+      "locality": "Ozhigovtsy & Starokonstantinov (Volhynia) and Kamianets-Podilskyi (Podolia), Ukraine",
+      "years": "1834-1941",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr"
+      ],
+      "proven_identity": "Full-read visual verification of original Russian Cyrillic revision scans DAZhO 118/3d/48 p. 695 (Dec. 15, 1850, Family #34 'Беръ Ицка Фиксмана сынъ Дувидъ' age 15) and p. 734 (Apr. 13, 1851, Family #35 'Манусъ Лейбовичъ Фихсманъ' age 27 & son Iosif Gersh 11) proves both consecutive households bear the surname Fiksman/Fikhsman ('Фиксманъ'/'Фихсманъ', distinct from 'Фишманъ' Fishman — verified directly against Cyrillic 'ш' in Entry #1 'Фишеліовичъ' on p. 734!). Separately, JewishGen Starokonstantinov births (1878-1911) combined with Yad Vashem Item 1806202 (Shulim/Shalom Fishman b. Feb. 14, 1885 Starokonstantinov, murdered 1941 Kamianets-Podilskyi, submitted 1994 by son Meilekh Fishman) identify the Starokonstantinov Fishman births as merchants registered in Chudnov (Berko Meylakh & Khaim Ber Volko Fishman), Kornitsa, and Krasilov — distinct from Sataniv/Ozhigovtsy Moische Fischman (S613) and Samuel Fishman Sr.",
+      "reason_excluded": "Prevents misreading JewishGen's indexed Ozhigovtsy 'FINSMAN'/'FIKHSMAN'/'FIKEMAN' rows or Starokonstantinov Chudnov-merchant Fishman households as ancestors of Moische Fischman or samuelFishmanSr.",
+      "source_ids": [
+        "S655",
+        "S656",
+        "S657",
+        "S659"
+      ],
+      "run_id": "wave15-port9223-bigfour",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-209",
+      "namesake_name": "Podwołoczyska Musician Moshe Goldring (YV 789951, Age ~73, Parents Misl & Tova, 2 Children) & Non-Kopyczyńce Moshe Goldring / Husiatyn Regina Stein (YV 1655603) / Buczacz Wolfstein Red Line Namesakes",
+      "locality": "Podwołoczyska (Skałat), Zaleszczyki/Husiatyn, & Buczacz, Tarnopol Voivodeship (Poland/Ukraine)",
+      "years": "1868-1945",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Full-read visual verification of May 1, 1957 Yad Vashem Page of Testimony #508454 (Item 789951) proves Moshe Goldring of Podwołoczyska was approx. age 73 (~b. 1868), a musician, son of Misl & Tova, with 2 children — roughly 25-30 years older than Sima Goldring nee Glazer (~b. 1898-1906, Kopyczyńce, 1 child on S568) and residing in Skałat district. Wave 15 Yad Vashem & JewishGen Red Line audits further separate Regina Stein (YV 1655603, b. 1899 Husiatyn, res. Zaleszczyki), Buczacz Wolfstein Red Line cards (Dora Chalfen & Pepi Goldapper — compound surname), and 24 other Polish/Hungarian Moshe Goldring victims.",
+      "reason_excluded": "Prevents conflating elder Podwołoczyska musician Moshe Goldring (b. ~1868) with Kopyczyńce Sima Goldring's husband Moshe Goldring (S568), or compound Wolfstein entries with Chaim Stein's Buczacz family.",
+      "source_ids": [
+        "S654",
+        "S659",
+        "S658"
+      ],
+      "run_id": "wave15-port9223-bigfour",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-210",
+      "namesake_name": "United Hebrew Cemetery Staten Island '1ST NEW KONSTANTINER' Morochnick Burials (Esther d. 1932 & Max d. 1938, Block 27) & Boston/Lithuania/Podolia Exact 'Morochnick' Namesakes",
+      "locality": "Staten Island (NY), Boston/MA, Illinois, Maryland (USA); Novokonstantinov & Horodkivka (Podolia, Ukraine); Lithuania",
+      "years": "1900-1974",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "United Hebrew Cemetery's official online interment registry places Joseph Morochnick (d. 3/24/1974, Block 47 Row 7 Grave 8) & Sadie Morochnick (d. 8/30/1961, Block 47 Row 7 Grave 7) side-by-side in 'BUKOWINER BESS U' (Bukowiner & Bessarabian Union), cleanly separating Esther Morochnick (d. 2/22/1932, Block 27 Row 15 Grave 6) & Max Morochnick (d. 7/2/1938, Block 27 Row 19 Grave 5) in the unrelated '1ST NEW KONSTANTINER' society. JewishGen's exact 'Morochnick' catalog (29 hits) likewise documents distinct Lithuanian/Massachusetts families, while JOWBR Mary Gerringer returns 1 unrelated Québec burial (0 NY/USA).",
+      "reason_excluded": "Prevents conflating 1st New Konstantiner or Boston/Lithuanian Morochnick families with Yetta Wasserman's Husiatyn cousin/sponsor Joseph & Sadie (Wasserman) Morochnick.",
+      "source_ids": [
+        "S661",
+        "S658"
+      ],
+      "run_id": "wave15-port9223-bigfour",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-211",
+      "namesake_name": "Mount Hebron Non-Kopyczyner Plot Assignments for Jacob Wasserman (d. 1969, Workmens Circle Beside Rose d. 1953) & Jacob Glasser (d. 1976, Non-Society Beside Sylvia d. 2013)",
+      "locality": "Mount Hebron Cemetery, Flushing, Queens, New York, USA",
+      "years": "1953-2013",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Mount Hebron's online interment registry proves neither Wave 14 JOWBR candidate sits in '1ST KOPYCZYNER KUV' (Block 22-8-E, which has 0 Glaser/Glasser/Wasserman/Goldring/Stein/Sperber/Altschuler burials): Jacob Wasserman (J_NY_0486695, d. 10/29/1969, 113-2-8-2-3) lies in 'WORKMENS CIRCLE' beside Rose Wasserman (d. 11/16/1953, 113-2-8-2-4 — implying pre-1953 NY marriage to Rose, lowering odds for postwar arrival Jakob Glaser though not yet strictly falsifying without DOB/headstone!), while Jacob Glasser (J_NY_0336107, d. 12/4/1976, 104-15-860-1) lies in a non-society private family plot beside Sylvia Glasser (d. 1/13/2013, 104-15-860-2; remains an unverified candidate pending DOB/death cert).",
+      "reason_excluded": "Records exact society/plot/spouse metadata so neither burial is prematurely linked to surviving brother 'Yaakov in America' (S566) without primary DOB, parental, or Hebrew headstone corroboration.",
+      "source_ids": [
+        "S661"
+      ],
+      "run_id": "wave15-port9223-bigfour",
+      "checked_date": "2026-12-29"
+    },
+    {
+      "id": "DIS-212",
+      "run_id": "wave15-patrilineal-mcilwain",
+      "checked_date": "2026-12-29",
+      "namesake_name": "1790 South Carolina Non-York McIlwain/McElwain/McIlveen Lines (Lancaster Co. M'Lwain, Clarendon Co. John McIlveen, Abbeville Co. Wm M'Elwane & James McIlwain x Caty Scott, Union Co. James M'Elwean) & 1790 York County Lookalikes (Wm/James McElwee & Richd Hutson)",
+      "locality": "Lancaster, Clarendon, Abbeville, Union, & York Counties, South Carolina, USA",
+      "years": "1790-1820",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "proven_identity": "Statewide 1790 SC Heads of Families (headsoffamiliesa00unit_3) paired with 100% visual full_read of original 1790 York County M637 Roll 11 (pp. 188-200) and IA mc-ilwain (Singing River McIlwain Family File) documents: (1) Lancaster Co. p. 23 Henry M'Lwain, Robt M'Lwain, and Widow M'Lwain (documented FTDNA Group 4 I-M223 Waxhaws lineage, ruled out by Y-DNA R-L21 S468/HYP-139); (2) Clarendon Co. John McIlveen (documented FTDNA Group 3 R-M222 lineage, ruled out by R-M222- S468/HYP-139); (3) Abbeville Co. p. 58 Wm M'Elwane and the Belfast-to-Abbeville immigrant line of James McIlwain x Caty Scott (son Andy McIlwain x Jenny Todd); (4) Union Co. Ninety-Six District p. 93 James M'Elwean; and (5) 1790 York County phonetic lookalikes Wm & James McElwee (distinct Scotch-Irish surname McElwee) and Richd Hutson (distinct from sole York Hutton, John Hutton p. 189).",
+      "reason_excluded": "Every 1790 SC McIlwain/McElwain/McIlveen household belongs to a distinct county, given name, or Y-DNA haplogroup — proving johnMcilwain1750 (R-L21, York District 1800 S147, sons David b. ~1781 & Charles b. ~1782/83 both born Ireland S500) was NOT yet enumerated in South Carolina in 1790.",
+      "source_ids": [
+        "S662",
+        "S668",
+        "S147",
+        "S468",
+        "S500"
+      ]
+    },
+    {
+      "id": "DIS-213",
+      "run_id": "wave15-patrilineal-mcilwain",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Non-Artrea Pre-1800 Ulster McIlwain/McElwain Lines (1710-1718 Braid Antrim Elder John M'Elwayne; 1737 Slavan Fermanagh Thomas & Alexr. McIlwain; 1749 Ballymena Archibald McElwain; 1765 Badoney Tyrone Andrew McIlwain; 1767-1800 Culmore/Lisfannan/Coshquin Donegal-Derry McElwaines; 1767-1788 Belfast/Antrim Thomas, James, & Hugh McIlwain; 1780 Derry Atty. Andrew Makilwaine; 1793 Templepatrick & 1811 Limavady James McIlwaine)",
+      "locality": "Counties Antrim, Donegal, Londonderry (NW/Coleraine), Tyrone (West/Badoney), Fermanagh, & Armagh, Ireland",
+      "years": "1710-1855",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "Visually verified scans of Synod of Ulster Vols. 1-3, Phillimore Vols. 4-5 (Derry pp. 89, 92), Vicars (1897 pp. 305, 313), PRONI Name Search, PRONI Freeholders, and PRONI eCatNI document distinct non-Artrea Ulster branches: (1) 1710/1712/1718 Antrim Presbytery (Braid) Ruling Elder John M'Elwayne; (2) 8 Feb. 1737 Slavan, Co. Fermanagh lease (PRONI D580/56) to Thomas McIlwain & son Alexr. McIlwain; (3) 1740 Ballymenagh & 1749 lease (D929/HA12/F2/1/99) Archibald McElwain, carpenter; (4) 1765 Lislea, p. Badoney (West Tyrone) Andrew McIlwain (Derry Will) & Q/APE/1/1/127,138 Upper Badoney appeals; (5) 1767-1800 Culmore/Lisfannan/Coshquin (p. Templemore, Donegal/Derry) John (1767, 1775), James (1778), Mathew (*1779), Robert (1800), William (1800), & Joseph McElwaine/McIlwaine; (6) 1767 Millfield St. lease (D509/300) & 1777 Prerog. will Thomas M'Ilwain, Belfast merchant, 1775 Ballyalbanagh draper James McIlwain (D971/42/B/7), 1788 Great Ballyhenry/Belfast Hugh McIlwain (D298/70), 1793 Templepatrick Connor Admon James McIlwaine, and Dunnemowey Antrim William McIlwaine (D/1364/L/1); (7) 1780 Derry attorney Andrew Makilwaine (Prerog. will) & 1811 Newtown Limavady James M'Ilwaine; and (8) Creggan/Cortamlet Co. Armagh 1766-1820s McElwaine/McIlwain line (ARM/5/2/17).",
+      "reason_excluded": "Each entry is anchored by probate date, occupation, or geography to a distinct non-Artrea/non-York family (e.g., remaining in Donegal/Belfast/Antrim/West Tyrone past 1799 or predating johnMcilwain1750's generation without East Tyrone/Hutton co-location).",
+      "source_ids": [
+        "S664",
+        "S665",
+        "S666",
+        "S667",
+        "S663"
+      ]
+    },
+    {
+      "id": "DIS-214",
+      "run_id": "wave15-patrilineal-mcilwain",
+      "checked_date": "2026-12-29",
+      "namesake_name": "Post-1800 Mid-County Down John, Robert, & Alexander McIlwain/McIlwaine Freeholders & Surveyors (1803 Dromore Will John McIlwain; 1818 Drumgavelin & 1822 Dunbeg Freeholder John McIlwain; 1801-1833 Drumgavlin/Crossgar Surveyor Robert McIlwain)",
+      "locality": "Dunbeg, Drumgavelin (Drumgavlin), Crossgar, Ballynafern, Killarn, & Tonaghmore, County Down, Ireland",
+      "years": "1793-1843",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "PRONI Freeholders (T/2771/8A, D/654/A3/1B-1U, DOW/5/3/1-2), PRONI eCatNI (D1954/4/404 8 July 1802 lease Lord Dungannon to Robert McIlwain of Drumgavlin, Crossgar; T1376/9 June 1802 Crossgar plan surveyed by Robert McIlwain; D778/246 1793/1800 Decomed survey; D1948/2/3-11 1801-1821 surveys by Robt. McIlwaine), PRONI Name Search (Alexander McIlwaine Junr., Farmer, Dunbeg, Dromore Admon 1842), and Phillimore Vol. 4 Dromore Wills p. 93 (John McIlwain 1803; Robert, Drumgelin 1833; Alexander, Dumbeg 1843) document a resident post-1800 Mid-County Down McIlwain family.",
+      "reason_excluded": "These specific 1803-1843 Co. Down individuals remained in Ireland after 1800 and cannot be johnMcilwain1750 himself (already enumerated in York District, SC in 1800, S147, and died there bef. Mar. 17, 1828, S287); however, because Mid-County Down also contains a dense 1770s-1820s Hutton freeholder cluster (Crossgar/Tullynacree/Annacloy), this Mid-Down lineage is retained separately as competing ancestral origin Cluster B for collateral testing.",
+      "source_ids": [
+        "S663",
+        "S665",
+        "S667",
+        "S147",
+        "S287"
+      ]
     }
   ]
 }
