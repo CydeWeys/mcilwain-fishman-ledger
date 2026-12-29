@@ -1332,6 +1332,8 @@ def _pack_column_1d(col_nodes: list[dict[str, Any]], ideal_y: dict[str, float], 
 
 def render_pedigree_print_svg(data: dict[str, Any], g: dict[str, Any], redacted: bool = False) -> str:
     """Standalone light-background printable horizontal pedigree DAG SVG (1 node per unique person)."""
+    import colorsys
+
     P = LIGHT_PALETTE
     dag = build_pedigree_dag(g)
     by_id = dag["by_id"]
@@ -1340,17 +1342,61 @@ def render_pedigree_print_svg(data: dict[str, Any], g: dict[str, Any], redacted:
     root_id = dag["root_id"]
     pby = g["pby"]
     NW, NH = 234, 56
-    CGAP, VGAP = 52, 14
+    VGAP_PAIR, VGAP_GROUP = 8, 24
+    LANE_PAD, LANE_STEP = 20, 12
     TOP_PAD = 128
     BOT_PAD = 128
     LEFT_PAD = 44
     RIGHT_PAD = 48
 
+    def _shade_hex(hx: str, variant_idx: int) -> str:
+        s = hx.lstrip("#")
+        if len(s) != 6:
+            return hx
+        r, gr, b = int(s[0:2], 16) / 255.0, int(s[2:4], 16) / 255.0, int(s[4:6], 16) / 255.0
+        h, l, sat = colorsys.rgb_to_hls(r, gr, b)
+        shifts = [(0.0, 0.0), (-0.045, -0.07), (0.045, 0.05), (0.02, -0.11)]
+        dh, dl = shifts[variant_idx % len(shifts)]
+        nh = (h + dh) % 1.0
+        nl = max(0.24, min(0.48, l + dl))
+        ns = max(0.32, min(0.85, sat))
+        nr, ng, nb = colorsys.hls_to_rgb(nh, nl, ns)
+        return f"#{int(round(nr * 255)):02x}{int(round(ng * 255)):02x}{int(round(nb * 255)):02x}"
+
+    def _rounded_elbow(x1: float, y1: float, x_lane: float, y2: float, x2: float) -> str:
+        if abs(y2 - y1) < 1.0:
+            return f"M {x1:.1f} {y1:.1f} H {x2:.1f}"
+        sy = 1.0 if y2 > y1 else -1.0
+        r = min(6.0, abs(y2 - y1) / 2.0, abs(x_lane - x1) / 2.0, abs(x2 - x_lane) / 2.0)
+        return (
+            f"M {x1:.1f} {y1:.1f} H {x_lane - r:.1f} "
+            f"Q {x_lane:.1f} {y1:.1f} {x_lane:.1f} {y1 + sy * r:.1f} "
+            f"V {y2 - sy * r:.1f} "
+            f"Q {x_lane:.1f} {y2:.1f} {x_lane + r:.1f} {y2:.1f} "
+            f"H {x2:.1f}"
+        )
+
+    def _shares_child(na: dict[str, Any], nb: dict[str, Any]) -> bool:
+        ca = na["children"]
+        cb = nb["children"]
+        return bool(ca and cb and (set(ca) & set(cb)))
+
+    def _pack_couple_aware(col_list: list[dict[str, Any]], ideal: dict[str, float]) -> None:
+        if not col_list:
+            return
+        ordered = sorted(col_list, key=lambda n: (ideal.get(n["person_id"], n.get("_y", 0.0)), n["_ord"]))
+        for idx, n in enumerate(ordered):
+            if idx + 1 < len(ordered) and _shares_child(n, ordered[idx + 1]):
+                n["_own_h"] = float(NH + VGAP_PAIR)
+            else:
+                n["_own_h"] = float(NH + VGAP_GROUP)
+        _pack_column_1d(col_list, ideal, float(VGAP_GROUP))
+
     # Deterministic DFS order per column (honors crossing-minimized parent ordering)
-    unit_h = float(NH + VGAP)
+    unit_h = float(NH + VGAP_GROUP)
     for n in dag_nodes:
         n["_own_h"] = unit_h
-        n["_x"] = LEFT_PAD + n["gen"] * (NW + CGAP)
+        n["_x"] = LEFT_PAD + n["gen"] * (NW + 56)
 
     max_gen = dag["max_gen"]
     col_nodes: list[list[dict[str, Any]]] = [[] for _ in range(max_gen + 1)]
@@ -1379,13 +1425,13 @@ def render_pedigree_print_svg(data: dict[str, Any], g: dict[str, Any], redacted:
             return weight_memo[pid]
         node = by_id[pid]
         if not node["parents"]:
-            weight_memo[pid] = node["_own_h"]
+            weight_memo[pid] = float(NH + VGAP_PAIR)
         else:
             tot = 0.0
             for par in node["parents"]:
                 ch_cnt = max(1, len(by_id[par]["children"]))
                 tot += weight_h(par) / ch_cnt
-            weight_memo[pid] = max(node["_own_h"], tot)
+            weight_memo[pid] = max(float(NH + VGAP_GROUP), tot)
         return weight_memo[pid]
 
     for n in dag_nodes:
@@ -1411,7 +1457,7 @@ def render_pedigree_print_svg(data: dict[str, Any], g: dict[str, Any], redacted:
                         break
                     cur_off += pw
             ideal[pid] = sum(pulls) / len(pulls) if pulls else node["_ord"] * unit_h
-        _pack_column_1d(col_nodes[gen], ideal, float(VGAP))
+        _pack_couple_aware(col_nodes[gen], ideal)
 
     # Alternating backward/forward 1D block-merging passes to center parents & merge diamonds
     for _ in range(8):
@@ -1423,7 +1469,7 @@ def render_pedigree_print_svg(data: dict[str, Any], g: dict[str, Any], redacted:
                     ideal[pid] = sum(by_id[p]["_y"] + NH / 2.0 for p in node["parents"]) / len(node["parents"]) - NH / 2.0
                 else:
                     ideal[pid] = node["_y"]
-            _pack_column_1d(col_nodes[gen], ideal, float(VGAP))
+            _pack_couple_aware(col_nodes[gen], ideal)
         for gen in range(1, max_gen + 1):
             ideal = {}
             for node in col_nodes[gen]:
@@ -1432,7 +1478,7 @@ def render_pedigree_print_svg(data: dict[str, Any], g: dict[str, Any], redacted:
                     ideal[pid] = sum(by_id[c]["_y"] + NH / 2.0 for c in node["children"]) / len(node["children"]) - NH / 2.0
                 else:
                     ideal[pid] = node["_y"]
-            _pack_column_1d(col_nodes[gen], ideal, float(VGAP))
+            _pack_couple_aware(col_nodes[gen], ideal)
 
     # Normalize Y so topmost card sits at TOP_PAD
     if dag_nodes:
@@ -1440,11 +1486,79 @@ def render_pedigree_print_svg(data: dict[str, Any], g: dict[str, Any], redacted:
         shift = TOP_PAD - min_y
         for n in dag_nodes:
             n["_y"] += shift
-        total_tree_h = max(n["_y"] + NH for n in dag_nodes) - TOP_PAD + VGAP
+        total_tree_h = max(n["_y"] + NH for n in dag_nodes) - TOP_PAD + VGAP_GROUP
     else:
         total_tree_h = 200.0
 
-    canvas_w = max(1360, int(LEFT_PAD + (max_gen + 1) * (NW + CGAP) - CGAP + RIGHT_PAD))
+    # Assign per-child bracket X-lanes in each gap (g -> g+1) and compute dynamic col_gap[g]
+    edges_by_child: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for edge in dag_edges:
+        cn = by_id[edge["child"]]
+        pn = by_id[edge["parent"]]
+        if len(pn["children"]) <= 1 and pn["gen"] - cn["gen"] == 1:
+            edges_by_child[edge["child"]].append(edge)
+
+    child_lane_idx: dict[str, int] = {}
+    child_variant: dict[str, int] = {}
+    col_gap: dict[int, int] = {}
+    brackets_by_gen: dict[int, list[dict[str, Any]]] = defaultdict(list)
+
+    for cid, elist in edges_by_child.items():
+        cn = by_id[cid]
+        cy = cn["_y"] + NH / 2.0
+        ys = [cy] + [by_id[e["parent"]]["_y"] + NH / 2.0 for e in elist]
+        s_min, s_max = min(ys), max(ys)
+        if s_max - s_min < 1.0:
+            child_lane_idx[cid] = 0
+            child_variant[cid] = 0
+            continue
+        brackets_by_gen[cn["gen"]].append({
+            "cid": cid,
+            "s_min": s_min,
+            "s_max": s_max,
+            "cy": cy,
+            "world": elist[0]["world"],
+        })
+
+    for gen in range(max_gen):
+        brs = brackets_by_gen.get(gen, [])
+        brs.sort(key=lambda b: (b["s_min"], b["s_max"] - b["s_min"]))
+        lane_bottom: list[float] = []
+        placed_brs: list[dict[str, Any]] = []
+        for b in brs:
+            placed = -1
+            for li, bot in enumerate(lane_bottom):
+                if bot + 6.0 < b["s_min"]:
+                    placed = li
+                    lane_bottom[li] = b["s_max"]
+                    break
+            if placed == -1:
+                placed = len(lane_bottom)
+                lane_bottom.append(b["s_max"])
+            child_lane_idx[b["cid"]] = placed
+            b["lane"] = placed
+            # Greedy 3-shade palette avoiding colliding neighbor brackets
+            used_v = {
+                o["variant"]
+                for o in placed_brs
+                if o["world"] == b["world"]
+                and abs(o["lane"] - placed) <= 1
+                and min(o["s_max"], b["s_max"]) - max(o["s_min"], b["s_min"]) >= -16.0
+            }
+            v = next((k for k in range(3) if k not in used_v), 0)
+            b["variant"] = v
+            child_variant[b["cid"]] = v
+            placed_brs.append(b)
+        n_lanes = len(lane_bottom)
+        col_gap[gen] = max(56, LANE_PAD * 2 + max(0, n_lanes - 1) * LANE_STEP)
+
+    col_x: dict[int, float] = {0: float(LEFT_PAD)}
+    for gen in range(max_gen):
+        col_x[gen + 1] = col_x[gen] + NW + col_gap.get(gen, 56)
+    for n in dag_nodes:
+        n["_x"] = col_x[n["gen"]]
+
+    canvas_w = max(1360, int(col_x.get(max_gen, LEFT_PAD) + NW + RIGHT_PAD))
     canvas_h = max(720, int(TOP_PAD + total_tree_h + BOT_PAD))
 
     title = data["config"].get("archive", {}).get("title", "Family Archive")
@@ -1483,16 +1597,24 @@ def render_pedigree_print_svg(data: dict[str, Any], g: dict[str, Any], redacted:
 
     # Subtle alternating generation column bands + headers
     for gen in range(max_gen + 1):
-        gx = LEFT_PAD + gen * (NW + CGAP)
+        gx = col_x[gen]
         if gen % 2 == 1:
             parts.append(
-                f'<rect x="{gx - 8}" y="94" width="{NW + 16}" height="{total_tree_h + 26}" fill="#f1eee5" opacity="0.55" rx="4"/>'
+                f'<rect x="{gx - 8:.1f}" y="94" width="{NW + 16}" height="{total_tree_h + 26}" fill="#f1eee5" opacity="0.55" rx="4"/>'
             )
         parts.append(f'<text class="gen-hdr" x="{gx + NW / 2:.1f}" y="109" text-anchor="middle">GEN {gen}</text>')
         parts.append(f'<text class="gen-sub" x="{gx + NW / 2:.1f}" y="122" text-anchor="middle">{esc(_gen_caption(gen))}</text>')
 
-    # Connectors first (behind cards) — smooth cubic Beziers for merge edges, crisp elbows otherwise
+    # Connectors: elbow lanes (#connectors), crossing halos + merge halos (#connectors-halos),
+    # merge Beziers (#connectors-merges), fork/entry dots (#connector-dots)
     conn_parts: list[str] = ['<g id="connectors">']
+    halo_parts: list[str] = ['<g id="connectors-halos">']
+    merge_parts: list[str] = ['<g id="connectors-merges">']
+    dot_parts: list[str] = ['<g id="connector-dots">']
+    v_segs_by_gen: dict[int, list[tuple[str, float, float, float]]] = defaultdict(list)
+    h_segs_by_gen: dict[int, list[tuple[str, float, float, float, str, float]]] = defaultdict(list)
+    child_fork_drawn: dict[str, tuple[float, float, str]] = {}
+
     for edge in dag_edges:
         cn = by_id[edge["child"]]
         pn = by_id[edge["parent"]]
@@ -1500,22 +1622,79 @@ def render_pedigree_print_svg(data: dict[str, Any], g: dict[str, Any], redacted:
         y1 = cn["_y"] + NH / 2.0
         x2 = pn["_x"]
         y2 = pn["_y"] + NH / 2.0
-        xm = (x1 + x2) / 2.0
         is_merge = len(pn["children"]) > 1
-        col = P["collapse"] if is_merge else g["world_color"](edge["world"], light=True)
         is_cand = edge["is_candidate"]
         dash = ' stroke-dasharray="5,4"' if is_cand else ""
-        sw = "2.1" if is_merge else ("1.4" if is_cand else "1.9")
-        op = "0.88" if is_merge else ("0.78" if is_cand else "0.92")
         if is_merge or pn["gen"] - cn["gen"] > 1:
+            xm = (x1 + x2) / 2.0
+            col = P["collapse"] if is_merge else _shade_hex(g["world_color"](edge["world"], light=True), 0)
+            sw = "2.1" if is_merge else "1.6"
+            op = "0.90" if is_merge else "0.80"
             d = f"M {x1:.1f} {y1:.1f} C {xm:.1f} {y1:.1f}, {xm:.1f} {y2:.1f}, {x2:.1f} {y2:.1f}"
+            halo_parts.append(
+                f'<path d="{d}" fill="none" stroke="{P["bg"]}" stroke-width="{float(sw) + 3.4:.1f}" stroke-linecap="round" stroke-opacity="0.95"/>'
+            )
+            merge_parts.append(
+                f'<path data-child="{esc(edge["child"])}" data-parent="{esc(edge["parent"])}" d="{d}" fill="none" stroke="{col}" stroke-width="{sw}" stroke-opacity="{op}"{dash}/>'
+            )
+            dot_parts.append(
+                f'<polygon points="{x2 - 5.2:.1f},{y2 - 3.0:.1f} {x2 - 5.2:.1f},{y2 + 3.0:.1f} {x2 - 0.6:.1f},{y2:.1f}" fill="{col}"/>'
+            )
         else:
-            d = f"M {x1:.1f} {y1:.1f} H {xm:.1f} V {y2:.1f} H {x2:.1f}"
-        conn_parts.append(
-            f'<path data-child="{esc(edge["child"])}" data-parent="{esc(edge["parent"])}" d="{d}" fill="none" stroke="{col}" stroke-width="{sw}" stroke-opacity="{op}"{dash}/>'
+            li = child_lane_idx.get(edge["child"], 0)
+            x_lane = col_x[cn["gen"]] + NW + LANE_PAD + li * LANE_STEP
+            col = _shade_hex(g["world_color"](edge["world"], light=True), child_variant.get(edge["child"], 0))
+            sw_f = 1.45 if is_cand else 1.9
+            op = "0.82" if is_cand else "0.94"
+            d = _rounded_elbow(x1, y1, x_lane, y2, x2)
+            conn_parts.append(
+                f'<path data-child="{esc(edge["child"])}" data-parent="{esc(edge["parent"])}" d="{d}" fill="none" stroke="{col}" stroke-width="{sw_f:.2f}" stroke-opacity="{op}"{dash}/>'
+            )
+            if abs(y2 - y1) >= 1.0:
+                v_segs_by_gen[cn["gen"]].append((edge["child"], x_lane, min(y1, y2), max(y1, y2)))
+                if edge["child"] not in child_fork_drawn:
+                    child_fork_drawn[edge["child"]] = (x_lane, y1, col)
+                h_segs_by_gen[cn["gen"]].append((edge["child"], y1, x1, x_lane - 5.0, col, sw_f))
+                h_segs_by_gen[cn["gen"]].append((edge["child"], y2, x_lane + 5.0, x2, col, sw_f))
+            else:
+                h_segs_by_gen[cn["gen"]].append((edge["child"], y1, x1, x2, col, sw_f))
+            dot_parts.append(
+                f'<polygon points="{x2 - 5.2:.1f},{y2 - 3.0:.1f} {x2 - 5.2:.1f},{y2 + 3.0:.1f} {x2 - 0.6:.1f},{y2:.1f}" fill="{col}"/>'
+            )
+
+    # Emit exact H-over-V overpass bridges between distinct children in each gap
+    for gen, hlist in h_segs_by_gen.items():
+        vlist = v_segs_by_gen.get(gen, [])
+        seen_bridge: set[tuple[str, float, float]] = set()
+        for (hc, hy, hx1, hx2, hcol, hsw) in hlist:
+            for (vc, vx, vy1, vy2) in vlist:
+                if hc == vc:
+                    continue
+                if hx1 + 2.0 < vx < hx2 - 2.0 and vy1 + 4.0 < hy < vy2 - 4.0:
+                    bk = (hc, round(vx, 1), round(hy, 1))
+                    if bk in seen_bridge:
+                        continue
+                    seen_bridge.add(bk)
+                    halo_parts.append(
+                        f'<path d="M {vx - 5.5:.1f} {hy:.1f} H {vx + 5.5:.1f}" fill="none" stroke="{P["bg"]}" stroke-width="{hsw + 3.8:.1f}" stroke-linecap="butt"/>'
+                    )
+                    halo_parts.append(
+                        f'<path d="M {vx - 6.5:.1f} {hy:.1f} H {vx + 6.5:.1f}" fill="none" stroke="{hcol}" stroke-width="{hsw:.2f}" stroke-linecap="butt"/>'
+                    )
+
+    for (fx, fy, fcol) in child_fork_drawn.values():
+        dot_parts.append(
+            f'<circle cx="{fx:.1f}" cy="{fy:.1f}" r="2.9" fill="{fcol}" stroke="{P["bg"]}" stroke-width="1.0"/>'
         )
+
     conn_parts.append("</g>")
+    halo_parts.append("</g>")
+    merge_parts.append("</g>")
+    dot_parts.append("</g>")
     parts.extend(conn_parts)
+    parts.extend(halo_parts)
+    parts.extend(merge_parts)
+    parts.extend(dot_parts)
 
     # Nodes (strictly 1 card per unique direct ancestor!)
     node_parts: list[str] = ['<g id="nodes">']
@@ -2169,8 +2348,37 @@ html,body{{margin:0;height:100%;background:var(--bg);color:var(--text);font:14px
 .fg-edge.edge-dimmed,.fg-spouse.edge-dimmed{{stroke-opacity:0.10 !important;}}
 .fg-dot.edge-dimmed{{opacity:0.15 !important;}}
 .fg-dot.edge-highlight{{fill:var(--collapse) !important;r:4.6;}}
+.fg-arrow.edge-dimmed,.ped-dot.edge-dimmed{{opacity:0.10 !important;}}
+.fg-arrow.edge-highlight,.ped-dot.edge-highlight{{fill:var(--collapse) !important;opacity:1 !important;}}
+.ped-bridge.edge-dimmed{{opacity:0.10 !important;stroke-opacity:0.10 !important;}}
+.ped-bridge.edge-highlight{{stroke:var(--collapse) !important;stroke-opacity:1 !important;stroke-width:2.8 !important;}}
 .node-g.is-root rect.card-bg{{stroke:var(--accent) !important;stroke-width:2.0 !important;}}
 .node-g.pulse-path rect.card-bg{{stroke:var(--collapse) !important;stroke-width:2.1 !important;}}
+.node-g.hover-self rect.card-bg{{stroke:#f0eadf !important;stroke-width:2.4 !important;filter:drop-shadow(0 0 8px rgba(214,178,119,0.42));}}
+.node-g.hover-parent rect.card-bg{{stroke:#62b0f0 !important;stroke-width:2.1 !important;}}
+.node-g.hover-child rect.card-bg{{stroke:#42c478 !important;stroke-width:2.1 !important;}}
+.node-g.hover-spouse rect.card-bg{{stroke:#d6b277 !important;stroke-width:2.1 !important;}}
+.node-g.hover-dimmed{{opacity:0.20 !important;}}
+.ped-edge.edge-hover-dimmed,.ped-bridge.edge-hover-dimmed,.fg-edge.edge-hover-dimmed,.fg-spouse.edge-hover-dimmed,.fg-dot.edge-hover-dimmed,.fg-arrow.edge-hover-dimmed,.ped-dot.edge-hover-dimmed{{opacity:0.08 !important;stroke-opacity:0.08 !important;}}
+.ped-edge.hover-edge-hi,.ped-bridge.hover-edge-hi,.fg-edge.hover-edge-hi,.fg-spouse.hover-edge-hi{{stroke-opacity:1 !important;stroke-width:2.8 !important;}}
+.ped-edge.hover-edge-parent,.ped-bridge.hover-edge-parent,.fg-edge.hover-edge-parent{{stroke:#62b0f0 !important;}}
+.ped-edge.hover-edge-child,.ped-bridge.hover-edge-child,.fg-edge.hover-edge-child{{stroke:#42c478 !important;}}
+.fg-spouse.hover-edge-spouse{{stroke:#d6b277 !important;}}
+.fg-arrow.hover-edge-hi,.ped-dot.hover-edge-hi,.fg-dot.hover-edge-hi{{opacity:1 !important;}}
+.fg-arrow.hover-edge-parent,.ped-dot.hover-edge-parent{{fill:#62b0f0 !important;}}
+.fg-arrow.hover-edge-child,.ped-dot.hover-edge-child{{fill:#42c478 !important;}}
+.hover-hint{{
+  position:absolute;top:12px;left:50%;transform:translateX(-50%);max-width:min(86vw,780px);
+  display:flex;flex-wrap:wrap;gap:.35rem .75rem;align-items:center;justify-content:center;
+  padding:.38rem .88rem;border-radius:999px;border:1px solid rgba(214,178,119,0.58);
+  background:rgba(16,19,25,.94);backdrop-filter:blur(7px);box-shadow:0 10px 28px rgba(0,0,0,.45);
+  font-size:.75rem;color:var(--text);z-index:15;pointer-events:none;
+  opacity:0;transition:opacity .14s ease;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}}
+.hover-hint.show{{opacity:1;}}
+.hh-name{{font:700 .79rem var(--serif);color:#f0eadf;}}
+.hh-item{{display:inline-flex;align-items:center;gap:.28rem;color:#c9d0dc;}}
+.hh-dot{{width:7px;height:7px;border-radius:50%;display:inline-block;flex:0 0 auto;}}
 .dimmed{{opacity:.22;}}
 .graph-controls{{display:none;}}
 .graph-controls.show{{display:inline-flex;align-items:center;gap:.4rem;flex-wrap:wrap;}}
@@ -2241,6 +2449,7 @@ html,body{{margin:0;height:100%;background:var(--bg);color:var(--text);font:14px
 
   <main class="stage-wrap">
     <svg id="viewport" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div id="hover-hint" class="hover-hint" aria-live="polite"></div>
     <div id="fan-collateral" class="fan-collateral"></div>
     <div id="legend" class="legend-float"></div>
   </main>
@@ -2304,6 +2513,49 @@ const ARCHIVE = {_safe_json_for_script(payload)};
   function worldColor(wid) {{
     if (worldById[wid]) return worldById[wid].color || "#4fa3eb";
     return ARCHIVE.neutralColors[wid] || "#8d99ae";
+  }}
+  const UNION_SHADES = [
+    [0.0, 0.0],
+    [-0.05, 0.11],
+    [0.05, -0.07],
+    [0.025, 0.18],
+  ];
+  function unionColor(wid, variantIdx=0) {{
+    const hx = String(worldColor(wid) || "#4fa3eb").replace(/^#/, "");
+    if (hx.length !== 6) return worldColor(wid);
+    const r = parseInt(hx.slice(0,2), 16) / 255;
+    const gr = parseInt(hx.slice(2,4), 16) / 255;
+    const b = parseInt(hx.slice(4,6), 16) / 255;
+    const mx = Math.max(r, gr, b), mn = Math.min(r, gr, b), d = mx - mn;
+    let h = 0, s = 0, l = (mx + mn) / 2;
+    if (d !== 0) {{
+      s = l > 0.5 ? d / (2 - mx - mn) : d / (mx + mn);
+      if (mx === r) h = ((gr - b) / d + (gr < b ? 6 : 0)) / 6;
+      else if (mx === gr) h = ((b - r) / d + 2) / 6;
+      else h = ((r - gr) / d + 4) / 6;
+    }}
+    const [dh, dl] = UNION_SHADES[Math.abs(variantIdx) % UNION_SHADES.length];
+    const nh = (h + dh + 1) % 1;
+    const nl = Math.max(0.46, Math.min(0.76, l + dl));
+    const ns = Math.max(0.40, Math.min(0.90, s));
+    const hue2rgb = (p, q, t) => {{
+      if (t < 0) t += 1;
+      if (t > 1) t -= 1;
+      if (t < 1/6) return p + (q - p) * 6 * t;
+      if (t < 1/2) return q;
+      if (t < 2/3) return p + (q - p) * (2/3 - t) * 6;
+      return p;
+    }};
+    const q = nl < 0.5 ? nl * (1 + ns) : nl + ns - nl * ns;
+    const p = 2 * nl - q;
+    const toH = v => Math.round(v * 255).toString(16).padStart(2, "0");
+    return "#" + toH(hue2rgb(p, q, nh + 1/3)) + toH(hue2rgb(p, q, nh)) + toH(hue2rgb(p, q, nh - 1/3));
+  }}
+  function roundedElbow(x1, y1, xLane, y2, x2) {{
+    if (Math.abs(y2 - y1) < 1.0) return `M ${{x1.toFixed(1)}} ${{y1.toFixed(1)}} H ${{x2.toFixed(1)}}`;
+    const sy = y2 > y1 ? 1 : -1;
+    const r = Math.min(6, Math.abs(y2 - y1) / 2, Math.abs(xLane - x1) / 2, Math.abs(x2 - xLane) / 2);
+    return `M ${{x1.toFixed(1)}} ${{y1.toFixed(1)}} H ${{(xLane - r).toFixed(1)}} Q ${{xLane.toFixed(1)}} ${{y1.toFixed(1)}} ${{xLane.toFixed(1)}} ${{(y1 + sy * r).toFixed(1)}} V ${{(y2 - sy * r).toFixed(1)}} Q ${{xLane.toFixed(1)}} ${{y2.toFixed(1)}} ${{(xLane + r).toFixed(1)}} ${{y2.toFixed(1)}} H ${{x2.toFixed(1)}}`;
   }}
   function worldName(wid) {{
     if (worldById[wid]) return worldById[wid].name || wid;
@@ -2679,10 +2931,25 @@ const ARCHIVE = {_safe_json_for_script(payload)};
     state.occByPid = occByPid;
     if (!rootId) return;
 
-    const NW = 234, NH = 56, CGAP = 52, VGAP = 14;
+    const NW = 234, NH = 56, VGAP_PAIR = 8, VGAP_GROUP = 24;
+    const LANE_PAD = 20, LANE_STEP = 12;
     const COL_NW = 208, COL_NH = 34, COL_GAP = 6, KID_INDENT = 16;
     const PAD_X = 48, PAD_Y = 74;
     const directSet = new Set(dagNodes.map(s => s.personId));
+
+    function sharesChild(na, nb) {{
+      if (!na.children.length || !nb.children.length) return false;
+      return na.children.some(c => nb.children.includes(c));
+    }}
+    function packCoupleAware(colList, ideal) {{
+      if (!colList.length) return;
+      const ordered = [...colList].sort((a,b) => (ideal[a.personId] ?? a._y ?? 0) - (ideal[b.personId] ?? b._y ?? 0) || (a._ord - b._ord));
+      ordered.forEach((n, idx) => {{
+        const gap = (idx + 1 < ordered.length && sharesChild(n, ordered[idx + 1])) ? VGAP_PAIR : VGAP_GROUP;
+        n._ownH = NH + gap + n.colH;
+      }});
+      packColumn1D(colList, ideal);
+    }}
 
     // Attach collateral siblings directly on each unique node (guaranteed once per person)
     dagNodes.forEach(s => {{
@@ -2698,8 +2965,8 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         }});
       }}
       s.colH = chH;
-      s._ownH = NH + VGAP + chH;
-      s._x = PAD_X + s.gen * (NW + CGAP);
+      s._ownH = NH + VGAP_GROUP + chH;
+      s._x = PAD_X + s.gen * (NW + 56);
     }});
 
     // Deterministic DFS order per column honoring crossing-minimized parent ordering
@@ -2722,10 +2989,10 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       if (weightMemo[pid] !== undefined) return weightMemo[pid];
       const node = byId[pid];
       if (!node.parents.length) {{
-        weightMemo[pid] = node._ownH;
+        weightMemo[pid] = NH + VGAP_PAIR + node.colH;
       }} else {{
         const tot = node.parents.reduce((acc, par) => acc + weightH(par) / Math.max(1, byId[par].children.length), 0);
-        weightMemo[pid] = Math.max(node._ownH, tot);
+        weightMemo[pid] = Math.max(NH + VGAP_GROUP + node.colH, tot);
       }}
       return weightMemo[pid];
     }}
@@ -2751,9 +3018,9 @@ const ARCHIVE = {_safe_json_for_script(payload)};
             curOff += pw;
           }}
         }});
-        ideal[pid] = pulls.length ? pulls.reduce((a,b) => a+b, 0) / pulls.length : node._ord * (NH + VGAP);
+        ideal[pid] = pulls.length ? pulls.reduce((a,b) => a+b, 0) / pulls.length : node._ord * (NH + VGAP_GROUP);
       }});
-      packColumn1D(colNodes[g], ideal);
+      packCoupleAware(colNodes[g], ideal);
     }}
 
     // Alternating backward/forward 1D block-merging passes to center parents & merge diamonds
@@ -2765,7 +3032,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
             ? node.parents.reduce((a,p) => a + byId[p]._y + NH/2, 0) / node.parents.length - NH/2
             : node._y;
         }});
-        packColumn1D(colNodes[g], ideal);
+        packCoupleAware(colNodes[g], ideal);
       }}
       for (let g = 1; g <= maxGen; g++) {{
         const ideal = Object.create(null);
@@ -2774,21 +3041,71 @@ const ARCHIVE = {_safe_json_for_script(payload)};
             ? node.children.reduce((a,c) => a + byId[c]._y + NH/2, 0) / node.children.length - NH/2
             : node._y;
         }});
-        packColumn1D(colNodes[g], ideal);
+        packCoupleAware(colNodes[g], ideal);
       }}
     }}
 
     const minY = Math.min(...dagNodes.map(n => n._y));
     const shift = PAD_Y - minY;
     dagNodes.forEach(n => {{ n._y += shift; }});
-    const totalH = Math.max(...dagNodes.map(n => n._y + NH + n.colH)) - PAD_Y + VGAP;
-    const totalW = PAD_X * 2 + (maxGen + 1) * (NW + CGAP) - CGAP;
+    const totalH = Math.max(...dagNodes.map(n => n._y + NH + n.colH)) - PAD_Y + VGAP_GROUP;
+
+    // Per-child bracket X-lanes and dynamic column gap
+    const edgesByChild = Object.create(null);
+    dagEdges.forEach(edge => {{
+      const cn = byId[edge.child], pn = byId[edge.parent];
+      if (pn.children.length <= 1 && pn.gen - cn.gen === 1) {{
+        (edgesByChild[edge.child] ||= []).push(edge);
+      }}
+    }});
+    const childLaneIdx = Object.create(null);
+    const childVariant = Object.create(null);
+    const colGap = Object.create(null);
+    const bracketsByGen = Object.create(null);
+    Object.entries(edgesByChild).forEach(([cid, elist]) => {{
+      const cn = byId[cid];
+      const cy = cn._y + NH / 2;
+      const ys = [cy, ...elist.map(e => byId[e.parent]._y + NH / 2)];
+      const sMin = Math.min(...ys), sMax = Math.max(...ys);
+      if (sMax - sMin < 1.0) {{
+        childLaneIdx[cid] = 0;
+        childVariant[cid] = 0;
+        return;
+      }}
+      (bracketsByGen[cn.gen] ||= []).push({{cid, sMin, sMax, world: elist[0].world}});
+    }});
+    for (let g = 0; g < maxGen; g++) {{
+      const brs = (bracketsByGen[g] || []).sort((a,b) => (a.sMin - b.sMin) || ((a.sMax - a.sMin) - (b.sMax - b.sMin)));
+      const laneBot = [];
+      const placedBrs = [];
+      brs.forEach(b => {{
+        let placed = -1;
+        for (let k = 0; k < laneBot.length; k++) {{
+          if (laneBot[k] + 6 < b.sMin) {{ placed = k; laneBot[k] = b.sMax; break; }}
+        }}
+        if (placed === -1) {{ placed = laneBot.length; laneBot.push(b.sMax); }}
+        childLaneIdx[b.cid] = placed;
+        b.lane = placed;
+        const usedV = new Set(placedBrs.filter(o => o.world === b.world && Math.abs(o.lane - placed) <= 1 && Math.min(o.sMax, b.sMax) - Math.max(o.sMin, b.sMin) >= -16).map(o => o.variant));
+        let v = 0;
+        while (usedV.has(v) && v < 4) v++;
+        b.variant = v % 4;
+        childVariant[b.cid] = b.variant;
+        placedBrs.push(b);
+      }});
+      colGap[g] = Math.max(56, LANE_PAD * 2 + Math.max(0, laneBot.length - 1) * LANE_STEP);
+    }}
+    const colX = {{0: PAD_X}};
+    for (let g = 0; g < maxGen; g++) colX[g + 1] = colX[g] + NW + (colGap[g] ?? 56);
+    dagNodes.forEach(n => {{ n._x = colX[n.gen]; }});
+
+    const totalW = (colX[maxGen] ?? PAD_X) + NW + PAD_X;
     const totalCanvasH = PAD_Y + totalH + 64;
     state.contentBounds = {{w: totalW, h: totalCanvasH}};
 
     // Column bands + headers
     for (let g = 0; g <= maxGen; g++) {{
-      const gx = PAD_X + g * (NW + CGAP);
+      const gx = colX[g];
       if (g % 2 === 1) {{
         rootG.appendChild(el("rect", {{x:gx-8, y:36, width:NW+16, height:totalH+52, rx:6, fill:"rgba(255,255,255,0.018)"}}));
       }}
@@ -2796,27 +3113,98 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       rootG.appendChild(el("text", {{x:gx+NW/2, y:62, "text-anchor":"middle", fill:"#6c7687", "font-size":9.5}}, genCaption(g)));
     }}
 
-    // Connectors layer — smooth cubic Beziers for merge edges, crisp elbows otherwise
+    // Layered connectors: elbows (#ped-connectors), crossing/merge halos (#ped-halos),
+    // merge Beziers (#ped-merges), fork & entry dots (#ped-dots)
     const connG = el("g", {{id:"ped-connectors"}});
+    const haloG = el("g", {{id:"ped-halos"}});
+    const mergeG = el("g", {{id:"ped-merges"}});
+    const dotG = el("g", {{id:"ped-dots"}});
     rootG.appendChild(connG);
+    rootG.appendChild(haloG);
+    rootG.appendChild(mergeG);
+    rootG.appendChild(dotG);
+
+    const vSegsByGen = Object.create(null);
+    const hSegsByGen = Object.create(null);
+    const forkDrawn = Object.create(null);
     dagEdges.forEach(edge => {{
       const cn = byId[edge.child], pn = byId[edge.parent];
       const x1 = cn._x + NW, y1 = cn._y + NH/2;
       const x2 = pn._x, y2 = pn._y + NH/2;
-      const xm = (x1 + x2) / 2;
       const isMerge = pn.children.length > 1;
-      const col = isMerge ? "#f0c36d" : worldColor(edge.world);
-      const d = (isMerge || pn.gen - cn.gen > 1)
-        ? `M ${{x1}} ${{y1}} C ${{xm}} ${{y1}}, ${{xm}} ${{y2}}, ${{x2}} ${{y2}}`
-        : `M ${{x1}} ${{y1}} H ${{xm}} V ${{y2}} H ${{x2}}`;
-      connG.appendChild(el("path", {{
-        class: "ped-edge",
-        "data-child": edge.child,
-        "data-parent": edge.parent,
-        d, fill:"none", stroke:col,
-        "stroke-width": isMerge ? 2.1 : (edge.isCandidate ? 1.5 : 2.0),
-        "stroke-opacity": isMerge ? 0.88 : (edge.isCandidate ? 0.65 : 0.85),
-        "stroke-dasharray": edge.isCandidate ? "5,4" : null
+      if (isMerge || pn.gen - cn.gen > 1) {{
+        const xm = (x1 + x2) / 2;
+        const col = isMerge ? "#f0c36d" : unionColor(edge.world, 0);
+        const sw = isMerge ? 2.1 : 1.65;
+        const d = `M ${{x1.toFixed(1)}} ${{y1.toFixed(1)}} C ${{xm.toFixed(1)}} ${{y1.toFixed(1)}}, ${{xm.toFixed(1)}} ${{y2.toFixed(1)}}, ${{x2.toFixed(1)}} ${{y2.toFixed(1)}}`;
+        haloG.appendChild(el("path", {{d, fill:"none", stroke:"#0f1116", "stroke-width":sw+3.6, "stroke-linecap":"round", "stroke-opacity":0.95}}));
+        mergeG.appendChild(el("path", {{
+          class:"ped-edge", "data-child":edge.child, "data-parent":edge.parent,
+          d, fill:"none", stroke:col, "stroke-width":sw,
+          "stroke-opacity": isMerge ? 0.90 : 0.78,
+          "stroke-dasharray": edge.isCandidate ? "5,4" : null
+        }}));
+        dotG.appendChild(el("polygon", {{
+          class:"ped-dot", "data-child":edge.child, "data-parent":edge.parent,
+          points:`${{(x2-5.2).toFixed(1)}},${{(y2-3.0).toFixed(1)}} ${{(x2-5.2).toFixed(1)}},${{(y2+3.0).toFixed(1)}} ${{(x2-0.6).toFixed(1)}},${{y2.toFixed(1)}}`,
+          fill:col
+        }}));
+      }} else {{
+        const li = childLaneIdx[edge.child] ?? 0;
+        const xLane = colX[cn.gen] + NW + LANE_PAD + li * LANE_STEP;
+        const col = unionColor(edge.world, childVariant[edge.child] ?? 0);
+        const sw = edge.isCandidate ? 1.5 : 1.95;
+        const d = roundedElbow(x1, y1, xLane, y2, x2);
+        connG.appendChild(el("path", {{
+          class:"ped-edge", "data-child":edge.child, "data-parent":edge.parent,
+          d, fill:"none", stroke:col, "stroke-width":sw,
+          "stroke-opacity": edge.isCandidate ? 0.72 : 0.92,
+          "stroke-dasharray": edge.isCandidate ? "5,4" : null
+        }}));
+        if (Math.abs(y2 - y1) >= 1.0) {{
+          (vSegsByGen[cn.gen] ||= []).push({{c:edge.child, x:xLane, y1:Math.min(y1,y2), y2:Math.max(y1,y2)}});
+          if (!forkDrawn[edge.child]) forkDrawn[edge.child] = {{x:xLane, y:y1, col, p:edge.parent}};
+          (hSegsByGen[cn.gen] ||= []).push({{c:edge.child, p:edge.parent, y:y1, x1, x2:xLane-5, col, sw, isCand:edge.isCandidate}});
+          (hSegsByGen[cn.gen] ||= []).push({{c:edge.child, p:edge.parent, y:y2, x1:xLane+5, x2, col, sw, isCand:edge.isCandidate}});
+        }} else {{
+          (hSegsByGen[cn.gen] ||= []).push({{c:edge.child, p:edge.parent, y:y1, x1, x2, col, sw, isCand:edge.isCandidate}});
+        }}
+        dotG.appendChild(el("polygon", {{
+          class:"ped-dot", "data-child":edge.child, "data-parent":edge.parent,
+          points:`${{(x2-5.2).toFixed(1)}},${{(y2-3.0).toFixed(1)}} ${{(x2-5.2).toFixed(1)}},${{(y2+3.0).toFixed(1)}} ${{(x2-0.6).toFixed(1)}},${{y2.toFixed(1)}}`,
+          fill:col
+        }}));
+      }}
+    }});
+    Object.entries(hSegsByGen).forEach(([gKey, hlist]) => {{
+      const vlist = vSegsByGen[gKey] || [];
+      const seenBr = new Set();
+      hlist.forEach(h => {{
+        vlist.forEach(v => {{
+          if (h.c === v.c) return;
+          if (h.x1 + 2 < v.x && v.x < h.x2 - 2 && v.y1 + 4 < h.y && h.y < v.y2 - 4) {{
+            const bk = `${{h.c}}|${{v.x.toFixed(1)}}|${{h.y.toFixed(1)}}`;
+            if (seenBr.has(bk)) return;
+            seenBr.add(bk);
+            haloG.appendChild(el("path", {{
+              d:`M ${{(v.x-5.5).toFixed(1)}} ${{h.y.toFixed(1)}} H ${{(v.x+5.5).toFixed(1)}}`,
+              fill:"none", stroke:"#0f1116", "stroke-width":h.sw+3.8, "stroke-linecap":"butt"
+            }}));
+            haloG.appendChild(el("path", {{
+              class:"ped-bridge", "data-child":h.c, "data-parent":h.p,
+              d:`M ${{(v.x-6.5).toFixed(1)}} ${{h.y.toFixed(1)}} H ${{(v.x+6.5).toFixed(1)}}`,
+              fill:"none", stroke:h.col, "stroke-width":h.sw, "stroke-linecap":"butt"
+            }}));
+          }}
+        }});
+      }});
+    }});
+    Object.entries(forkDrawn).forEach(([cid, f]) => {{
+      dotG.appendChild(el("circle", {{
+        class:"ped-dot", "data-child":cid, "data-parent":"",
+        "data-parents": (byId[cid]?.parents || []).join(","),
+        cx:f.x.toFixed(1), cy:f.y.toFixed(1), r:3.0,
+        fill:f.col, stroke:"#0f1116", "stroke-width":1.0
       }}));
     }});
 
@@ -2881,6 +3269,8 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         badgeG.appendChild(el("rect", {{x:bx-bw, y:node._y+4, width:bw, height:13, rx:3, fill:"rgba(240,195,109,0.16)", stroke:"#f0c36d", "stroke-width":0.9}}));
         badgeG.appendChild(el("text", {{x:bx-bw/2, y:node._y+13.3, "text-anchor":"middle", fill:"#f0c36d", "font-size":7.8, "font-weight":700}}, `⇄ ${{node.pathCount}}× PATHS`));
         badgeG.addEventListener("click", ev => {{ ev.stopPropagation(); toggleSharedHighlight(node.personId, true); openDrawer(node.personId); }});
+        badgeG.addEventListener("mouseenter", ev => {{ ev.stopPropagation(); clearHoverClasses(); pulseTemp(node.personId, true); }});
+        badgeG.addEventListener("mouseleave", ev => {{ ev.stopPropagation(); if (state.sharedPid !== node.personId) pulseTemp(node.personId, false); }});
         g.appendChild(badgeG);
         bx -= bw + 4;
       }}
@@ -2890,8 +3280,8 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       }}
 
       g.addEventListener("click", () => openDrawer(node.personId));
-      g.addEventListener("mouseenter", () => {{ if (isCol) pulseTemp(node.personId, true); }});
-      g.addEventListener("mouseleave", () => {{ if (isCol && state.sharedPid !== node.personId) pulseTemp(node.personId, false); }});
+      g.addEventListener("mouseenter", () => highlightImmediateFamily(node.personId));
+      g.addEventListener("mouseleave", () => clearHoverClasses());
       nodesG.appendChild(g);
 
       // Draw optional Collateral Siblings / Spouses / Cousins cleanly beneath node._y
@@ -2915,6 +3305,8 @@ const ARCHIVE = {_safe_json_for_script(payload)};
           sg.appendChild(el("text", {{x:cx+9, y:cy+14, fill:"#dfd8cc", "font-family":"Georgia,serif", "font-size":10.2, "font-weight":700}}, trunc(sib.name, 26)));
           sg.appendChild(el("text", {{x:cx+9, y:cy+26, fill:"#8c96a7", "font-size":8.8}}, sib.lifespan + " · sibling"));
           sg.addEventListener("click", () => openDrawer(fam.id));
+          sg.addEventListener("mouseenter", () => highlightImmediateFamily(fam.id));
+          sg.addEventListener("mouseleave", () => clearHoverClasses());
           nodesG.appendChild(sg);
           cy += COL_NH + 4;
 
@@ -2928,6 +3320,8 @@ const ARCHIVE = {_safe_json_for_script(payload)};
             ppg.appendChild(el("rect", {{class:"card-bg", x:cx+KID_INDENT, y:cy, width:COL_NW-KID_INDENT, height:24, rx:4, fill:"#131720", stroke:"#353e50", "stroke-width":0.9}}));
             ppg.appendChild(el("text", {{x:cx+KID_INDENT+7, y:cy+15, fill:"#c8c1b5", "font-size":9.1}}, "× " + trunc(sp.name, 22) + (sp.living?" (Living)":"")));
             ppg.addEventListener("click", () => openDrawer(spId));
+            ppg.addEventListener("mouseenter", () => highlightImmediateFamily(spId));
+            ppg.addEventListener("mouseleave", () => clearHoverClasses());
             nodesG.appendChild(ppg);
             cy += 28;
           }});
@@ -2942,6 +3336,8 @@ const ARCHIVE = {_safe_json_for_script(payload)};
             kg.appendChild(el("rect", {{class:"card-bg", x:cx+KID_INDENT, y:cy, width:COL_NW-KID_INDENT, height:24, rx:4, fill:"#12161f", stroke:"#2b3343", "stroke-width":0.9}}));
             kg.appendChild(el("text", {{x:cx+KID_INDENT+7, y:cy+15, fill:"#bfc6d2", "font-size":9.0}}, "↳ " + trunc(kid.name, 22) + (kid.living?" (Living)":"")));
             kg.addEventListener("click", () => openDrawer(kidId));
+            kg.addEventListener("mouseenter", () => highlightImmediateFamily(kidId));
+            kg.addEventListener("mouseleave", () => clearHoverClasses());
             nodesG.appendChild(kg);
             cy += 28;
           }});
@@ -3552,10 +3948,12 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       }}
     }});
 
-    // 7. Helper sync & 10 alternating top-down / bottom-up 1D packing passes
+    // 7. Helper sync, 4 Sugiyama barycenter crossing-reduction passes (with dynamic spouse flipping)
+    //    & 10 alternating top-down / bottom-up 1D packing passes
     function syncMemberX(unit) {{
       unit.members.forEach((m, idx) => {{
         const n = nodesById[m];
+        n._uIdx = idx;
         n._x = unit._x + idx * (NW + SPOUSE_GAP);
         n._cx = n._x + NW / 2;
       }});
@@ -3572,6 +3970,102 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       }}
       return u.parents.reduce((a, p) => a + nodesById[p]._cx, 0) / u.parents.length;
     }}
+    function baryOfNode(pid, dir) {{
+      const xs = [];
+      if (dir === "up" || dir === "both") {{
+        (fgParents[pid] || []).forEach(p => {{ if (included.has(p)) xs.push(nodesById[p]._cx); }});
+      }}
+      if (dir === "down" || dir === "both") {{
+        (fgChildren[pid] || []).forEach(c => {{ if (included.has(c)) xs.push(nodesById[c]._cx); }});
+      }}
+      return xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null;
+    }}
+    function reorientUnitMembers(unit, dir) {{
+      if (unit.members.length === 2) {{
+        const [a, b] = unit.members;
+        const ba = baryOfNode(a, dir) ?? baryOfNode(a, "both");
+        const bb = baryOfNode(b, dir) ?? baryOfNode(b, "both");
+        const uMid = unit._x + unit.width / 2;
+        if (ba !== null && bb !== null) {{
+          if (Math.abs(ba - bb) > 12 && ba > bb) {{
+            unit.members = [b, a];
+            syncMemberX(unit);
+          }}
+        }} else if (ba !== null && Math.abs(ba - uMid) > 24 && ba > uMid) {{
+          unit.members = [b, a];
+          syncMemberX(unit);
+        }} else if (bb !== null && Math.abs(bb - uMid) > 24 && bb < uMid) {{
+          unit.members = [b, a];
+          syncMemberX(unit);
+        }}
+      }} else if (unit.members.length === 3) {{
+        const [o0, hub, o1] = unit.members;
+        const b0 = baryOfNode(o0, dir) ?? baryOfNode(o0, "both");
+        const b1 = baryOfNode(o1, dir) ?? baryOfNode(o1, "both");
+        if (b0 !== null && b1 !== null && b0 > b1 + 12) {{
+          unit.members = [o1, hub, o0];
+          syncMemberX(unit);
+        }}
+      }}
+    }}
+    function sortUnionChildrenForCrossings(u) {{
+      if (u.children.length <= 1) return;
+      const anchor = unionAnchorX(u);
+      const info = Object.create(null);
+      u.children.forEach(cid => {{
+        const unit = nodesById[cid]._unit;
+        const extXs = [];
+        if (unit && unit.members.length > 1) {{
+          unit.members.forEach(om => {{
+            if (om === cid) return;
+            const b = baryOfNode(om, "up");
+            if (b !== null) extXs.push(b);
+          }});
+        }}
+        const extBary = extXs.length ? extXs.reduce((a, b) => a + b, 0) / extXs.length : null;
+        let bucket = 0;
+        if (extBary !== null && extBary < anchor - 20) bucket = -1;
+        else if (extBary !== null && extBary > anchor + 20) bucket = 1;
+        info[cid] = {{bucket, extBary}};
+      }});
+      u.children.sort((a, b) => {{
+        const ia = info[a], ib = info[b];
+        if (ia.bucket !== ib.bucket) return ia.bucket - ib.bucket;
+        if (ia.bucket !== 0) return ia.extBary - ib.extBary;
+        return sortByBirthName(a, b);
+      }});
+    }}
+    function reorderRowByBarycenter(g, dir) {{
+      const units = rowUnits[g];
+      if (units.length <= 1) return;
+      const scores = Object.create(null);
+      units.forEach(u => {{
+        const pulls = [];
+        if (dir === "up") {{
+          u.members.forEach((m, mIdx) => {{
+            const pu = parentUnionOf[m];
+            if (pu) {{
+              const si = pu.children.indexOf(m);
+              const sc = pu.children.length;
+              const tCx = unionAnchorX(pu) + (si - (sc - 1) / 2) * (NW + UGAP);
+              pulls.push(tCx - (mIdx * (NW + SPOUSE_GAP) + NW / 2));
+            }}
+          }});
+        }} else {{
+          (unionsByUnit[u.id] || []).forEach(un => {{
+            if (!un.children.length) return;
+            const avgC = un.children.reduce((a, c) => a + nodesById[c]._cx, 0) / un.children.length;
+            const allInUnit = un.parents.every(p => nodesById[p]._unit === u);
+            const rel = allInUnit ? (unionAnchorX(un) - u._x) : (nodesById[un.parents.find(p => nodesById[p]._unit === u)]._uIdx * (NW + SPOUSE_GAP) + NW / 2);
+            for (let k = 0; k < un.children.length; k++) pulls.push(avgC - rel);
+          }});
+        }}
+        scores[u.id] = pulls.length ? pulls.reduce((a, b) => a + b, 0) / pulls.length : u._x;
+      }});
+      units.sort((a, b) => scores[a.id] - scores[b.id] || a._x - b._x || a._seed - b._seed);
+      packRow1D(units, scores);
+      units.forEach(syncMemberX);
+    }}
 
     // Initial seeded placement per row
     for (let g = minRow; g <= maxRow; g++) {{
@@ -3587,9 +4081,21 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       units.forEach(syncMemberX);
     }}
 
-    // 10 alternating top-down and bottom-up sweeps
+    // 4 Sugiyama crossing-reduction passes (barycenter row sort + dynamic spouse flipping)
+    for (let spass = 0; spass < 4; spass++) {{
+      for (let g = maxRow - 1; g >= minRow; g--) {{
+        (unionsByRow[g + 1] || []).forEach(sortUnionChildrenForCrossings);
+        reorderRowByBarycenter(g, "up");
+        rowUnits[g].forEach(u => reorientUnitMembers(u, "up"));
+      }}
+      for (let g = minRow + 1; g <= maxRow; g++) {{
+        reorderRowByBarycenter(g, "down");
+        rowUnits[g].forEach(u => reorientUnitMembers(u, "down"));
+      }}
+    }}
+
+    // 10 alternating top-down and bottom-up centering sweeps
     for (let pass = 0; pass < 10; pass++) {{
-      // Top-down: align children units under their parent unions
       for (let g = maxRow - 1; g >= minRow; g--) {{
         const ideal = Object.create(null);
         rowUnits[g].forEach(u => {{
@@ -3608,7 +4114,6 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         packRow1D(rowUnits[g], ideal);
         rowUnits[g].forEach(syncMemberX);
       }}
-      // Bottom-up: center parent units over their children
       for (let g = minRow + 1; g <= maxRow; g++) {{
         const ideal = Object.create(null);
         rowUnits[g].forEach(u => {{
@@ -3635,7 +4140,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
     }}
 
     // Shift all units/nodes so minX = PAD_X (leaves room for left-margin generation badges)
-    const PAD_X = 116, PAD_Y = 54, LANE_STEP = 11;
+    const PAD_X = 116, PAD_Y = 54, LANE_STEP = 16;
     let minX = Infinity, maxX = -Infinity;
     incArr.forEach(pid => {{
       const n = nodesById[pid];
@@ -3651,12 +4156,40 @@ const ARCHIVE = {_safe_json_for_script(payload)};
     }}
     maxX += shiftX;
 
-    // 8. Dynamic Row Y-Coordinates + Interval-Packed Horizontal Bus Lanes
+    // 8. Staggered non-adjacent spouse bridges + dynamic row Y + interval-packed bus lanes + 4-shade colorVariant
+    const spouseYByKey = Object.create(null);
+    const spZoneByRow = Object.create(null);
+    for (let g = maxRow; g >= minRow; g--) {{
+      const nonAdj = spousePairs.filter(sp => {{
+        if (sp.row !== g) return false;
+        const pA = nodesById[sp.a], pB = nodesById[sp.b];
+        return !(pA._unit === pB._unit && Math.abs(pA._uIdx - pB._uIdx) === 1);
+      }}).map(sp => {{
+        const x1 = nodesById[sp.a]._cx, x2 = nodesById[sp.b]._cx;
+        return {{sp, sMin: Math.min(x1, x2), sMax: Math.max(x1, x2)}};
+      }}).sort((a, b) => a.sMin - b.sMin || (a.sMax - a.sMin) - (b.sMax - b.sMin));
+      const spRight = [];
+      nonAdj.forEach(item => {{
+        let pl = -1;
+        for (let k = 0; k < spRight.length; k++) {{
+          if (spRight[k] + 14 < item.sMin) {{ pl = k; spRight[k] = item.sMax; break; }}
+        }}
+        if (pl === -1) {{ pl = spRight.length; spRight.push(item.sMax); }}
+        item.sp.spLane = pl;
+      }});
+      spZoneByRow[g] = spRight.length ? (10 + spRight.length * 8 + 10) : 20;
+    }}
+
     const rowY = Object.create(null);
     const rowGap = Object.create(null);
     let curY = PAD_Y;
     for (let g = maxRow; g >= minRow; g--) {{
       rowY[g] = curY;
+      spousePairs.forEach(sp => {{
+        if (sp.row === g && sp.spLane !== undefined) {{
+          spouseYByKey[sp.key] = curY + NH + 10 + sp.spLane * 8;
+        }}
+      }});
       const rUnions = unionsByRow[g].filter(u => u.children.length > 0);
       rUnions.forEach(u => {{
         u.anchorX = unionAnchorX(u);
@@ -3668,13 +4201,21 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         }});
         u.spanMin = sMin;
         u.spanMax = sMax;
+        // Majority child world keeps each couple's bracket visually cohesive
+        const wc = Object.create(null);
+        u.children.forEach(cid => {{
+          const w = nodesById[cid].world || "self";
+          wc[w] = (wc[w] || 0) + 1;
+        }});
+        u.busWorld = Object.entries(wc).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
       }});
       rUnions.sort((a, b) => a.spanMin - b.spanMin || (a.spanMax - a.spanMin) - (b.spanMax - b.spanMin));
       const laneRight = [];
+      const placedU = [];
       rUnions.forEach(u => {{
         let placed = -1;
         for (let k = 0; k < laneRight.length; k++) {{
-          if (laneRight[k] + 14 < u.spanMin) {{
+          if (laneRight[k] + 22 < u.spanMin) {{
             placed = k;
             laneRight[k] = u.spanMax;
             break;
@@ -3685,8 +4226,18 @@ const ARCHIVE = {_safe_json_for_script(payload)};
           laneRight.push(u.spanMax);
         }}
         u.lane = placed;
+        const usedV = new Set(placedU.filter(o =>
+          o.busWorld === u.busWorld &&
+          Math.abs(o.lane - placed) <= 1 &&
+          Math.min(o.spanMax, u.spanMax) - Math.max(o.spanMin, u.spanMin) >= -36
+        ).map(o => o.colorVariant));
+        let cv = 0;
+        while (usedV.has(cv) && cv < 4) cv++;
+        u.colorVariant = cv % 4;
+        placedU.push(u);
       }});
-      const gap = Math.max(58, 28 + laneRight.length * LANE_STEP + 22);
+      const spZ = spZoneByRow[g];
+      const gap = Math.max(76, spZ + laneRight.length * LANE_STEP + 26);
       rowGap[g] = gap;
       curY += NH + (g > minRow ? gap : 0);
     }}
@@ -3701,7 +4252,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
 
     return {{
       rootId, focusPid, included, nodes: incArr.map(id => nodesById[id]), nodesById,
-      unions, spousePairs, rowUnits, rowOf, rowY, rowGap, minRow, maxRow,
+      unions, spousePairs, spouseYByKey, spZoneByRow, rowUnits, rowOf, rowY, rowGap, minRow, maxRow,
       fgParents, fgChildren, fgSpouses, parentEdgeStatus, spouseEdgeStatus,
       totalW, totalH, PAD_X, LANE_STEP,
     }};
@@ -3726,7 +4277,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
     }});
     state.occByPid = occByPid;
 
-    const {{rootId, nodesById, unions, spousePairs, rowY, rowGap, minRow, maxRow, totalW, totalH, LANE_STEP}} = fg;
+    const {{rootId, nodesById, unions, spousePairs, spouseYByKey, spZoneByRow, rowY, rowGap, minRow, maxRow, totalW, totalH, LANE_STEP}} = fg;
 
     // Layer 1: Generation Row Bands & Left-Margin Labels
     const bandsG = el("g", {{id:"fg-bands"}});
@@ -3760,8 +4311,22 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       }}, genSub));
     }}
 
-    // Layer 2: Spouse Marriage Bars, Staggered Family Buses & Union Dots
+    // Layer 2: Layered Edges inside #fg-edges: spouses -> buses -> crossing halos -> drops -> arrows -> dots
     const edgesG = el("g", {{id:"fg-edges"}});
+    const spG = el("g", {{id:"fg-spouses"}});
+    const busesG = el("g", {{id:"fg-buses"}});
+    const halosG = el("g", {{id:"fg-halos"}});
+    const dropsG = el("g", {{id:"fg-drops"}});
+    const hoverOvG = el("g", {{id:"fg-hover-overlay"}});
+    const arrowsG = el("g", {{id:"fg-arrows"}});
+    const dotsG = el("g", {{id:"fg-dots"}});
+    edgesG.appendChild(spG);
+    edgesG.appendChild(busesG);
+    edgesG.appendChild(halosG);
+    edgesG.appendChild(dropsG);
+    edgesG.appendChild(hoverOvG);
+    edgesG.appendChild(arrowsG);
+    edgesG.appendChild(dotsG);
     rootG.appendChild(edgesG);
 
     const parentPairWithUnion = new Set();
@@ -3771,6 +4336,9 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       }}
     }});
 
+    const hSegs = [];
+    const vSegs = [];
+
     spousePairs.forEach(sp => {{
       const pA = nodesById[sp.a], pB = nodesById[sp.b];
       const pL = pA._x <= pB._x ? pA : pB;
@@ -3778,7 +4346,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       const isAdj = (pL._unit === pR._unit && Math.abs(pL._uIdx - pR._uIdx) === 1);
       if (isAdj) {{
         const yBar = pL._y + NH / 2;
-        edgesG.appendChild(el("line", {{
+        spG.appendChild(el("line", {{
           class: "fg-spouse",
           "data-edge-key": sp.key,
           x1: pL._x + NW, y1: yBar, x2: pR._x, y2: yBar,
@@ -3786,21 +4354,22 @@ const ARCHIVE = {_safe_json_for_script(payload)};
           "stroke-dasharray": sp.isCandidate ? "4,3" : null
         }}));
         if (!parentPairWithUnion.has(sp.key)) {{
-          edgesG.appendChild(el("circle", {{
+          dotsG.appendChild(el("circle", {{
             class: "fg-dot",
-            cx: (pL._x + NW + pR._x) / 2, cy: yBar, r: 2.5,
+            cx: (pL._x + NW + pR._x) / 2, cy: yBar, r: 2.6,
             fill: "#181d27", stroke: "#d6b277", "stroke-width": 1.3
           }}));
         }}
       }} else {{
-        const yBridge = pL._y + NH + 10;
-        edgesG.appendChild(el("path", {{
+        const yBridge = spouseYByKey[sp.key] ?? (pL._y + NH + 10);
+        spG.appendChild(el("path", {{
           class: "fg-spouse",
           "data-edge-key": sp.key,
-          d: `M ${{pL._cx}} ${{pL._y + NH}} V ${{yBridge}} H ${{pR._cx}} V ${{pR._y + NH}}`,
+          d: `M ${{pL._cx.toFixed(1)}} ${{(pL._y + NH).toFixed(1)}} V ${{yBridge.toFixed(1)}} H ${{pR._cx.toFixed(1)}} V ${{(pR._y + NH).toFixed(1)}}`,
           fill: "none", stroke: "#d6b277", "stroke-width": 1.6, "stroke-opacity": 0.65,
           "stroke-dasharray": sp.isCandidate ? "4,3" : null
         }}));
+        hSegs.push({{u: sp.key, y: yBridge, x1: pL._cx, x2: pR._cx}});
       }}
     }});
 
@@ -3811,36 +4380,129 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       if (u.parents.length === 2) {{
         const pA = nodesById[u.parents[0]], pB = nodesById[u.parents[1]];
         const isAdj = (pA._unit === pB._unit && Math.abs(pA._uIdx - pB._uIdx) === 1);
-        uy = isAdj ? (yRow + NH / 2) : (yRow + NH + 10);
+        const sk = "sp:" + [...u.parents].sort().join("|");
+        uy = isAdj ? (yRow + NH / 2) : (spouseYByKey[sk] ?? (yRow + NH + 10));
       }} else {{
         uy = yRow + NH;
       }}
-      const yBus = yRow + NH + 18 + u.lane * LANE_STEP;
+      const yBus = yRow + NH + (spZoneByRow[u.row] ?? 20) + u.lane * LANE_STEP;
+      u._ux = ux;
+      u._uy = uy;
+      u._yBus = yBus;
       const pAttr = u.parents.join(",");
-      u.children.forEach(cid => {{
-        const cn = nodesById[cid];
-        const col = worldColor(cn.world);
-        const isCandEdge = u.parents.every(p => fg.parentEdgeStatus[p + "->" + cid] === "candidate");
-        edgesG.appendChild(el("path", {{
+      const busCol = unionColor(u.busWorld || "self", u.colorVariant || 0);
+      const busOp = u.isCandidate ? 0.68 : 0.90;
+      const busSw = u.isCandidate ? 1.45 : 1.9;
+      const busDash = u.isCandidate ? "5,4" : null;
+
+      // Single crisp horizontal bus spanning [spanMin, spanMax] (only if span > 1px)
+      if (u.spanMax - u.spanMin > 1.0) {{
+        busesG.appendChild(el("path", {{
           class: "fg-edge",
           "data-parents": pAttr,
-          "data-child": cid,
+          "data-children": u.children.join(","),
           "data-union": u.id,
-          d: `M ${{ux.toFixed(1)}} ${{uy.toFixed(1)}} V ${{yBus.toFixed(1)}} H ${{cn._cx.toFixed(1)}} V ${{cn._y.toFixed(1)}}`,
-          fill: "none", stroke: col,
-          "stroke-width": isCandEdge ? 1.4 : 1.75,
-          "stroke-opacity": isCandEdge ? 0.65 : 0.86,
+          d: `M ${{u.spanMin.toFixed(1)}} ${{yBus.toFixed(1)}} H ${{u.spanMax.toFixed(1)}}`,
+          fill: "none", stroke: busCol, "stroke-width": busSw,
+          "stroke-opacity": busOp, "stroke-dasharray": busDash, "stroke-linecap": "round"
+        }}));
+        hSegs.push({{u: u.id, y: yBus, x1: u.spanMin, x2: u.spanMax}});
+      }}
+
+      // Single vertical parent stem from union dot (ux, uy) down to bus (ux, yBus)
+      if (u.children.length === 1 && Math.abs(nodesById[u.children[0]]._cx - ux) <= 1.0) {{
+        const cn = nodesById[u.children[0]];
+        const isCandEdge = u.parents.every(p => fg.parentEdgeStatus[p + "->" + cn.personId] === "candidate");
+        dropsG.appendChild(el("path", {{
+          class: "fg-edge",
+          "data-parents": pAttr,
+          "data-child": cn.personId,
+          "data-union": u.id,
+          d: `M ${{ux.toFixed(1)}} ${{uy.toFixed(1)}} V ${{(cn._y - 5.2).toFixed(1)}}`,
+          fill: "none", stroke: busCol,
+          "stroke-width": isCandEdge ? 1.45 : 1.9,
+          "stroke-opacity": isCandEdge ? 0.68 : 0.92,
           "stroke-dasharray": isCandEdge ? "5,4" : null
         }}));
-      }});
-      if (u.parents.length === 2) {{
-        edgesG.appendChild(el("circle", {{
+        vSegs.push({{u: u.id, x: ux, y1: Math.min(uy, cn._y - 5.2), y2: Math.max(uy, cn._y - 5.2)}});
+        arrowsG.appendChild(el("polygon", {{
+          class: "fg-arrow",
+          "data-parents": pAttr,
+          "data-child": cn.personId,
+          "data-union": u.id,
+          points: `${{(cn._cx - 4.3).toFixed(1)}},${{(cn._y - 7.4).toFixed(1)}} ${{(cn._cx + 4.3).toFixed(1)}},${{(cn._y - 7.4).toFixed(1)}} ${{cn._cx.toFixed(1)}},${{(cn._y - 0.6).toFixed(1)}}`,
+          fill: busCol
+        }}));
+      }} else {{
+        dropsG.appendChild(el("path", {{
+          class: "fg-edge",
+          "data-parents": pAttr,
+          "data-children": u.children.join(","),
+          "data-union": u.id,
+          "data-stem": "1",
+          d: `M ${{ux.toFixed(1)}} ${{uy.toFixed(1)}} V ${{yBus.toFixed(1)}}`,
+          fill: "none", stroke: busCol, "stroke-width": busSw,
+          "stroke-opacity": busOp, "stroke-dasharray": busDash
+        }}));
+        vSegs.push({{u: u.id, x: ux, y1: Math.min(uy, yBus), y2: Math.max(uy, yBus)}});
+        dotsG.appendChild(el("circle", {{
           class: "fg-dot",
           "data-union": u.id,
-          cx: ux.toFixed(1), cy: uy.toFixed(1), r: 3.6,
+          cx: ux.toFixed(1), cy: yBus.toFixed(1), r: 2.3,
+          fill: busCol, stroke: "#0f1116", "stroke-width": 0.9
+        }}));
+        u.children.forEach(cid => {{
+          const cn = nodesById[cid];
+          const isCandEdge = u.parents.every(p => fg.parentEdgeStatus[p + "->" + cid] === "candidate");
+          dropsG.appendChild(el("path", {{
+            class: "fg-edge",
+            "data-parents": pAttr,
+            "data-child": cid,
+            "data-union": u.id,
+            d: `M ${{cn._cx.toFixed(1)}} ${{yBus.toFixed(1)}} V ${{(cn._y - 5.2).toFixed(1)}}`,
+            fill: "none", stroke: busCol,
+            "stroke-width": isCandEdge ? 1.45 : 1.9,
+            "stroke-opacity": isCandEdge ? 0.68 : 0.92,
+            "stroke-dasharray": isCandEdge ? "5,4" : null
+          }}));
+          vSegs.push({{u: u.id, x: cn._cx, y1: Math.min(yBus, cn._y - 5.2), y2: Math.max(yBus, cn._y - 5.2)}});
+          arrowsG.appendChild(el("polygon", {{
+            class: "fg-arrow",
+            "data-parents": pAttr,
+            "data-child": cid,
+            "data-union": u.id,
+            points: `${{(cn._cx - 4.3).toFixed(1)}},${{(cn._y - 7.4).toFixed(1)}} ${{(cn._cx + 4.3).toFixed(1)}},${{(cn._y - 7.4).toFixed(1)}} ${{cn._cx.toFixed(1)}},${{(cn._y - 0.6).toFixed(1)}}`,
+            fill: busCol
+          }}));
+        }});
+      }}
+
+      if (u.parents.length === 2) {{
+        dotsG.appendChild(el("circle", {{
+          class: "fg-dot",
+          "data-union": u.id,
+          cx: ux.toFixed(1), cy: uy.toFixed(1), r: 3.8,
           fill: "#d6b277", stroke: "#0f1116", "stroke-width": 1.2
         }}));
       }}
+    }});
+
+    // Exact per-crossing [vy - 5.5, vy + 5.5] bridge halos placed between #fg-buses and #fg-drops
+    const seenHalo = new Set();
+    vSegs.forEach(v => {{
+      hSegs.forEach(h => {{
+        if (v.u === h.u) return;
+        if (v.x > h.x1 + 1.0 && v.x < h.x2 - 1.0 && h.y > v.y1 + 1.0 && h.y < v.y2 - 1.0) {{
+          const hk = `${{v.x.toFixed(1)}}|${{h.y.toFixed(1)}}`;
+          if (seenHalo.has(hk)) return;
+          seenHalo.add(hk);
+          halosG.appendChild(el("path", {{
+            class: "fg-halo",
+            d: `M ${{v.x.toFixed(1)}} ${{(h.y - 5.5).toFixed(1)}} V ${{(h.y + 5.5).toFixed(1)}}`,
+            fill: "none", stroke: "#0f1116", "stroke-width": 6.2, "stroke-linecap": "butt"
+          }}));
+        }}
+      }});
     }});
 
     // Layer 3: Full Person Cards (strictly 1 card per person)
@@ -3907,6 +4569,8 @@ const ARCHIVE = {_safe_json_for_script(payload)};
           syncToolbarForView();
           openDrawer(node.personId);
         }});
+        badgeG.addEventListener("mouseenter", ev => {{ ev.stopPropagation(); clearHoverClasses(); pulseTemp(node.personId, true); }});
+        badgeG.addEventListener("mouseleave", ev => {{ ev.stopPropagation(); if (state.sharedPid !== node.personId && state.tracePid !== node.personId) pulseTemp(node.personId, false); }});
         g.appendChild(badgeG);
         bx -= bw + 4;
       }}
@@ -3916,8 +4580,8 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       }}
 
       g.addEventListener("click", () => openDrawer(node.personId));
-      g.addEventListener("mouseenter", () => {{ if (isCol) pulseTemp(node.personId, true); }});
-      g.addEventListener("mouseleave", () => {{ if (isCol && state.sharedPid !== node.personId && state.tracePid !== node.personId) pulseTemp(node.personId, false); }});
+      g.addEventListener("mouseenter", () => highlightImmediateFamily(node.personId));
+      g.addEventListener("mouseleave", () => clearHoverClasses());
       nodesG.appendChild(g);
     }});
 
@@ -4058,6 +4722,119 @@ const ARCHIVE = {_safe_json_for_script(payload)};
     return {{nodeSet, edgeSet}};
   }}
 
+  const hoverHint = document.getElementById("hover-hint");
+  function updateHoverHint(pid) {{
+    if (!hoverHint) return;
+    if (!pid || !pby[pid]) {{
+      hoverHint.classList.remove("show");
+      hoverHint.innerHTML = "";
+      return;
+    }}
+    const p = pby[pid];
+    const pars = (parentsOf[pid] || []).map(r => pby[r.parent]?.name).filter(Boolean);
+    const sps = (spousesOf[pid] || []).map(r => pby[r.other]?.name).filter(Boolean);
+    const chs = (childrenOf[pid] || []).length;
+    const chunks = [`<span class="hh-name">${{escHtml(p.name)}}</span>`];
+    chunks.push(`<span class="hh-item"><span class="hh-dot" style="background:#62b0f0"></span>Parents: ${{escHtml(pars.length ? pars.join(" & ") : "Unknown")}}</span>`);
+    if (sps.length) chunks.push(`<span class="hh-item"><span class="hh-dot" style="background:#d6b277"></span>Spouse: ${{escHtml(sps.join(", "))}}</span>`);
+    if (chs > 0) chunks.push(`<span class="hh-item"><span class="hh-dot" style="background:#42c478"></span>Children: ${{chs}}</span>`);
+    hoverHint.innerHTML = chunks.join("");
+    hoverHint.classList.add("show");
+  }}
+  function clearHoverClasses() {{
+    updateHoverHint(null);
+    const ov = document.getElementById("fg-hover-overlay");
+    if (ov) ov.innerHTML = "";
+    viewport.querySelectorAll(".hover-self,.hover-parent,.hover-child,.hover-spouse,.hover-dimmed").forEach(n => {{
+      n.classList.remove("hover-self", "hover-parent", "hover-child", "hover-spouse", "hover-dimmed");
+    }});
+    viewport.querySelectorAll(".edge-hover-dimmed,.hover-edge-hi,.hover-edge-parent,.hover-edge-child,.hover-edge-spouse").forEach(e => {{
+      e.classList.remove("edge-hover-dimmed", "hover-edge-hi", "hover-edge-parent", "hover-edge-child", "hover-edge-spouse");
+    }});
+  }}
+  function highlightImmediateFamily(pid) {{
+    if (!pid || !pby[pid]) return;
+    updateHoverHint(pid);
+    if (state.sharedPid || state.tracePid || state.view === "fan") return;
+    const parSet = new Set((parentsOf[pid] || []).map(r => r.parent));
+    const chSet = new Set((childrenOf[pid] || []).map(r => r.child));
+    const spSet = new Set((spousesOf[pid] || []).map(r => r.other));
+
+    viewport.querySelectorAll(".node-g").forEach(n => {{
+      const np = n.getAttribute("data-pid");
+      if (np === pid) n.classList.add("hover-self");
+      else if (parSet.has(np)) n.classList.add("hover-parent");
+      else if (chSet.has(np)) n.classList.add("hover-child");
+      else if (spSet.has(np)) n.classList.add("hover-spouse");
+      else n.classList.add("hover-dimmed");
+    }});
+
+    if (state.view === "pedigree") {{
+      viewport.querySelectorAll(".ped-edge,.ped-bridge,.ped-dot").forEach(e => {{
+        const c = e.getAttribute("data-child") || "";
+        const p = e.getAttribute("data-parent") || "";
+        const pars = (e.getAttribute("data-parents") || "").split(",").filter(Boolean);
+        if (c === pid) e.classList.add("hover-edge-hi", "hover-edge-parent");
+        else if (p === pid || pars.includes(pid)) e.classList.add("hover-edge-hi", "hover-edge-child");
+        else e.classList.add("edge-hover-dimmed");
+      }});
+      return;
+    }}
+
+    if (state.view === "graph") {{
+      const parUnions = new Set();
+      const chUnions = new Set();
+      const fg = state.lastGraph;
+      const ov = document.getElementById("fg-hover-overlay");
+      if (ov) ov.innerHTML = "";
+      if (fg && fg.unions) {{
+        fg.unions.forEach(u => {{
+          if (u.children.includes(pid)) {{
+            parUnions.add(u.id);
+            const cn = fg.nodesById[pid];
+            if (ov && cn && typeof u._ux === "number") {{
+              const d = Math.abs(cn._cx - u._ux) <= 1.0
+                ? `M ${{u._ux.toFixed(1)}} ${{u._uy.toFixed(1)}} V ${{(cn._y - 5.2).toFixed(1)}}`
+                : `M ${{u._ux.toFixed(1)}} ${{u._uy.toFixed(1)}} V ${{u._yBus.toFixed(1)}} H ${{cn._cx.toFixed(1)}} V ${{(cn._y - 5.2).toFixed(1)}}`;
+              ov.appendChild(el("path", {{
+                class: "fg-hover-seg", d, fill: "none", stroke: "#62b0f0",
+                "stroke-width": 2.8, "stroke-linecap": "round", "stroke-linejoin": "round"
+              }}));
+            }}
+          }}
+          if (u.parents.includes(pid)) chUnions.add(u.id);
+        }});
+      }}
+      viewport.querySelectorAll(".fg-edge").forEach(e => {{
+        const uid = e.getAttribute("data-union") || "";
+        const ps = (e.getAttribute("data-parents") || "").split(",").filter(Boolean);
+        const isStem = e.getAttribute("data-stem") === "1";
+        const isBus = Boolean(e.getAttribute("data-children")) && !isStem;
+        if (ps.includes(pid) && !isBus) e.classList.add("hover-edge-hi", "hover-edge-child");
+        else if (isBus && chUnions.has(uid)) e.classList.add("hover-edge-hi", "hover-edge-child");
+        else e.classList.add("edge-hover-dimmed");
+      }});
+      viewport.querySelectorAll(".fg-arrow").forEach(e => {{
+        const cid = e.getAttribute("data-child") || "";
+        const ps = (e.getAttribute("data-parents") || "").split(",").filter(Boolean);
+        if (cid === pid) e.classList.add("hover-edge-hi", "hover-edge-parent");
+        else if (ps.includes(pid)) e.classList.add("hover-edge-hi", "hover-edge-child");
+        else e.classList.add("edge-hover-dimmed");
+      }});
+      viewport.querySelectorAll(".fg-spouse").forEach(e => {{
+        const key = (e.getAttribute("data-edge-key") || "").replace(/^sp:/, "");
+        const parts = key.split("|");
+        if (parts.includes(pid)) e.classList.add("hover-edge-hi", "hover-edge-spouse");
+        else e.classList.add("edge-hover-dimmed");
+      }});
+      viewport.querySelectorAll(".fg-dot").forEach(e => {{
+        const uid = e.getAttribute("data-union") || "";
+        if (uid && (parUnions.has(uid) || chUnions.has(uid))) e.classList.add("hover-edge-hi");
+        else e.classList.add("edge-hover-dimmed");
+      }});
+    }}
+  }}
+
   function pulseTemp(pid, on) {{
     if (state.view === "graph") {{
       const pathInfo = on ? computeKinshipPath(pid) : null;
@@ -4069,8 +4846,18 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       }});
       viewport.querySelectorAll(".fg-edge").forEach(e => {{
         if (!on) {{ e.classList.remove("edge-highlight"); return; }}
-        const cid = e.getAttribute("data-child");
-        const ps = (e.getAttribute("data-parents") || "").split(",");
+        const uid = e.getAttribute("data-union") || "";
+        const cid = e.getAttribute("data-child") || "";
+        const ps = (e.getAttribute("data-parents") || "").split(",").filter(Boolean);
+        const hit = pathInfo && (cid
+          ? ps.some(p => pathInfo.parentEdgeSet.has(p + "->" + cid))
+          : (uid && pathInfo.unionSet.has(uid)));
+        if (hit) e.classList.add("edge-highlight");
+      }});
+      viewport.querySelectorAll(".fg-arrow").forEach(e => {{
+        if (!on) {{ e.classList.remove("edge-highlight"); return; }}
+        const cid = e.getAttribute("data-child") || "";
+        const ps = (e.getAttribute("data-parents") || "").split(",").filter(Boolean);
         if (pathInfo && ps.some(p => pathInfo.parentEdgeSet.has(p + "->" + cid))) e.classList.add("edge-highlight");
       }});
       viewport.querySelectorAll(".fg-spouse").forEach(e => {{
@@ -4091,9 +4878,11 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         if (np === pid) n.classList.add("pulse-shared");
         else if (nodeSet.has(np)) n.classList.add("pulse-path");
       }});
-      viewport.querySelectorAll(".ped-edge").forEach(e => {{
-        const ek = e.getAttribute("data-child") + "->" + e.getAttribute("data-parent");
-        if (edgeSet.has(ek)) e.classList.add("edge-highlight");
+      viewport.querySelectorAll(".ped-edge,.ped-bridge,.ped-dot").forEach(e => {{
+        const c = e.getAttribute("data-child") || "";
+        const p = e.getAttribute("data-parent") || "";
+        const pars = (e.getAttribute("data-parents") || "").split(",").filter(Boolean);
+        if (edgeSet.has(c + "->" + p) || (!p && pars.some(par => edgeSet.has(c + "->" + par)))) e.classList.add("edge-highlight");
       }});
       return;
     }}
@@ -4105,7 +4894,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       }}
     }});
     if (!on) {{
-      viewport.querySelectorAll(".ped-edge").forEach(e => e.classList.remove("edge-highlight"));
+      viewport.querySelectorAll(".ped-edge,.ped-bridge,.ped-dot").forEach(e => e.classList.remove("edge-highlight"));
     }}
   }}
 
@@ -4123,8 +4912,18 @@ const ARCHIVE = {_safe_json_for_script(payload)};
         n.classList.toggle("dimmed", Boolean(pathInfo && !onPath));
       }});
       viewport.querySelectorAll(".fg-edge").forEach(e => {{
-        const cid = e.getAttribute("data-child");
-        const ps = (e.getAttribute("data-parents") || "").split(",");
+        const uid = e.getAttribute("data-union") || "";
+        const cid = e.getAttribute("data-child") || "";
+        const ps = (e.getAttribute("data-parents") || "").split(",").filter(Boolean);
+        const hit = Boolean(pathInfo && (cid
+          ? ps.some(p => pathInfo.parentEdgeSet.has(p + "->" + cid))
+          : (uid && pathInfo.unionSet.has(uid))));
+        e.classList.toggle("edge-highlight", hit);
+        e.classList.toggle("edge-dimmed", Boolean(pathInfo && !hit));
+      }});
+      viewport.querySelectorAll(".fg-arrow").forEach(e => {{
+        const cid = e.getAttribute("data-child") || "";
+        const ps = (e.getAttribute("data-parents") || "").split(",").filter(Boolean);
         const hit = Boolean(pathInfo && ps.some(p => pathInfo.parentEdgeSet.has(p + "->" + cid)));
         e.classList.toggle("edge-highlight", hit);
         e.classList.toggle("edge-dimmed", Boolean(pathInfo && !hit));
@@ -4169,11 +4968,13 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       n.classList.toggle("pulse-shared", Boolean(state.sharedPid && pid === state.sharedPid));
       const onPath = Boolean(activePaths && activePaths.nodeSet.has(pid));
       n.classList.toggle("pulse-path", onPath && pid !== state.sharedPid);
-      n.classList.toggle("dimmed", Boolean(state.sharedPid && pid !== state.sharedPid && !onPath));
+      n.classList.toggle("dimmed", Boolean(activePaths && pid !== state.sharedPid && !onPath));
     }});
-    viewport.querySelectorAll(".ped-edge").forEach(e => {{
-      const ek = e.getAttribute("data-child") + "->" + e.getAttribute("data-parent");
-      const hit = Boolean(activePaths && activePaths.edgeSet.has(ek));
+    viewport.querySelectorAll(".ped-edge,.ped-bridge,.ped-dot").forEach(e => {{
+      const c = e.getAttribute("data-child") || "";
+      const p = e.getAttribute("data-parent") || "";
+      const pars = (e.getAttribute("data-parents") || "").split(",").filter(Boolean);
+      const hit = Boolean(activePaths && (activePaths.edgeSet.has(c + "->" + p) || (!p && pars.some(par => activePaths.edgeSet.has(c + "->" + par)))));
       e.classList.toggle("edge-highlight", hit);
       e.classList.toggle("edge-dimmed", Boolean(activePaths && !hit));
     }});
@@ -4252,6 +5053,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
   function openDrawer(pid) {{
     const p = pby[pid];
     if (!p) return;
+    clearHoverClasses();
     state.selectedPid = pid;
     applyActiveHighlights();
 
@@ -4421,16 +5223,27 @@ const ARCHIVE = {_safe_json_for_script(payload)};
     drawer.classList.remove("open");
     drawer.setAttribute("aria-hidden", "true");
     state.selectedPid = null;
+    clearHoverClasses();
     applyActiveHighlights();
     syncUrlHash();
   }}
 
-  function renderCurrent(shouldFit=true) {{
+  function renderCurrent(shouldFit=true, initialMode=false) {{
+    clearHoverClasses();
     if (state.view === "pedigree") renderPedigree();
     else if (state.view === "fan") renderFan();
     else renderFamilyGraph();
     syncToolbarForView();
-    if (shouldFit) fitView();
+    if (shouldFit) {{
+      if (initialMode && state.view === "graph" && !state.graphFocusPid && state.lastGraph) {{
+        const focusNode = state.lastGraph.nodesById[state.selectedPid || ARCHIVE.meta.root];
+        if (focusNode && typeof focusNode._cx === "number") {{
+          centerOnWorldPoint(focusNode._cx, focusNode._cy, 0.72);
+          return;
+        }}
+      }}
+      fitView();
+    }}
   }}
 
   function setView(viewName, shouldFit=true) {{
@@ -4441,7 +5254,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       btn.setAttribute("aria-selected", v === viewName ? "true" : "false");
     }});
     renderLegend();
-    renderCurrent(shouldFit);
+    renderCurrent(shouldFit, true);
     syncUrlHash();
   }}
 
@@ -4544,6 +5357,15 @@ const ARCHIVE = {_safe_json_for_script(payload)};
     clone.setAttribute("style", "background:#0f1116");
     const rg = clone.querySelector("#scene-root");
     if (rg) rg.removeAttribute("transform");
+    const ov = clone.querySelector("#fg-hover-overlay");
+    if (ov) ov.innerHTML = "";
+    const transientCls = [
+      "hover-self", "hover-parent", "hover-child", "hover-spouse", "hover-dimmed",
+      "edge-hover-dimmed", "hover-edge-hi", "hover-edge-parent", "hover-edge-child", "hover-edge-spouse",
+    ];
+    clone.querySelectorAll("." + transientCls.join(",.")).forEach(elNode => {{
+      transientCls.forEach(c => elNode.classList.remove(c));
+    }});
     const xml = '<?xml version="1.0" encoding="UTF-8"?>\\n' + new XMLSerializer().serializeToString(clone);
     const blob = new Blob([xml], {{type:"image/svg+xml;charset=utf-8"}});
     const url = URL.createObjectURL(blob);
@@ -4615,7 +5437,7 @@ const ARCHIVE = {_safe_json_for_script(payload)};
       btn.setAttribute("aria-selected", tab === viewName ? "true" : "false");
     }});
     renderLegend();
-    renderCurrent(true);
+    renderCurrent(true, true);
     if (person && pby[person]) {{
       jumpToPerson(person, true);
     }} else {{
