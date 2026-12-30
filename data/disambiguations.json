@@ -4506,6 +4506,365 @@
         "S755",
         "S754"
       ]
+    },
+    {
+      "id": "DIS-255",
+      "run_id": "wave19-patrilineal",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Irish Diocesan McElwain / McIlwaine Clusters Outside Ballymulligan (Armagh): Connor / Belfast Co. Antrim Wills (1737–1839), Prerogative 1797 Hugh McIlwaine (Belfast Merchant), & Raphoe Co. Donegal MLBs (1733–1734)",
+      "locality": "Carrickfergus, Rashee, Ballynure, Templepatrick, & Belfast (Co. Antrim); Diocese of Raphoe (Co. Donegal), Ulster, Ireland",
+      "years": "1733-1839",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "Original pre-1922-fire PROI ledgers visually full_read: (1) Diocese of Connor Wills Index (Bay 1B Tray 90, FS-L2-073) maps 7 Southeast Co. Antrim testators (1737 Charles McElwayn Templepatrick, 1766 Hugh Ballynure, 1772 John Carrickfergus, 1777 Ann Carrickfergus, 1777 James Rashee [fixing index 'Raskee'], 1793 Andw., 1839 James Ballynure — aligning with Group 1 R-BY76372 Belfast/Antrim); (2) Prerogative Armagh Grant Book 1797 (FS-L2-074) documents urban Belfast merchant Hugh McIlwaine (Intestate); (3) Diocese of Raphoe MLB p. 57 (FS-L2-075) documents 1733-1734 Co. Donegal bonds (Ann x Andw Ferrell, Andw x Jane Fasset, Eliz. x Jno. Kinkead).",
+      "reason_excluded": "Cleanly separates Southeast Antrim (Connor), urban Belfast (Prerogative), and Donegal (Raphoe) probate/marriage clusters from our prime Ballymulligan/Artrea (Armagh Diocese) cluster pending Y-DNA Big Y-700 tie-breaker (LEAD-177).",
+      "source_ids": [
+        "S761",
+        "S762",
+        "S763"
+      ]
+    },
+    {
+      "id": "DIS-256",
+      "run_id": "wave19-patrilineal",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Munster Diocese of Waterford and Lismore John Hutton Marriage Licence Bonds (1805, 1809) — Erroneously Indexed Under 'County Donegal' by FamilySearch",
+      "locality": "Diocese of Waterford and Lismore, Munster, Ireland (mis-tagged 'County Donegal' in FS metadata)",
+      "years": "1805-1819",
+      "distinct_from_person_ids": [
+        "maryHutton1755"
+      ],
+      "proven_identity": "Original PROI ledger scan (FS-L2-076, p. 236, full_read) bears printed/manuscript header 'Marriage Licence Bonds, Diocese of Waterford and Lismore' for Isabella Hutton x John Walsh (1819), John Hutton x Sarah Lindsay (1805), and John Hutton x Sarah Smith (1809).",
+      "reason_excluded": "Southern Munster diocese (not Ulster/Donegal) and post-1804 dates; refutes FamilySearch's automated Donegal collection tag.",
+      "source_ids": [
+        "S764"
+      ]
+    },
+    {
+      "id": "DIS-257",
+      "run_id": "wave19-patrilineal",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Abbeville / Upper Ninety-Six District SC Namesakes: 1800 Abbeville Andrew & John McIlwain (Group 1 R-BY76372) & 1779–1785 Rev. War Militia Veterans Capt. William & John Hutton",
+      "locality": "Abbeville District / Upper Ninety-Six District (Long Cane), South Carolina",
+      "years": "1779-1809",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "proven_identity": "(1) 1800 Abbeville SC Census (FS-L2-082, full_read via 1:1 crop) enumerates adjacent brothers Andrew McIlwain (26-45, 2 sons <10) and John McIlwain (26-45, 6 sons <16) — the Group 1 R-BY76372 Belfast-to-Abbeville line, distinct from 1800 York District John McElwane (45+, S147); (2) Salley's Stub Entries Lib O p. 86 & Book P p. 121 (FS-L2-077..079, full_read) plus SCDAH AA #3913 & IA Salley Kettle Creek / NC horse claims prove Messrs. William & John Hutton served in SC militia 1779-1783 under Col. Andrew Pickens's Upper Ninety-Six Regiment — distinct from the Ulster 1796 Tullywiggan, Derryloran freeholder John Hutton (S663).",
+      "reason_excluded": "Prevents conflating Abbeville/Ninety-Six McIlwains or 1779-1783 Ninety-Six militia Huttons with York District John McElwaine (S147) or 1796 Ulster John Hutton (S663).",
+      "source_ids": [
+        "S768",
+        "S765",
+        "S769"
+      ]
+    },
+    {
+      "id": "DIS-258",
+      "run_id": "wave19-patrilineal",
+      "checked_date": "2026-12-30",
+      "namesake_name": "1860 Tishomingo County, Mississippi Agricultural Census 'David McElwain' (p. 9)",
+      "locality": "Tishomingo County, Mississippi",
+      "years": "1860-1863",
+      "distinct_from_person_ids": [
+        "davidMcilwain1820"
+      ],
+      "proven_identity": "Tishomingo County Historical & Genealogical Society 1860 Agricultural Census index (p. 9, index_only) records farmer 'David McElwain', matching Tippah/Tishomingo Co. A 2nd MS State Cavalry soldier David Andrew McElwain (captured May 1863, NARA M269 S735) rather than physician Dr. David M. McIlwain.",
+      "reason_excluded": "Keeps Tishomingo/Tippah cavalry soldier David Andrew McElwain cleanly separated from direct ancestor Dr. David M. McIlwain while searching for Dr. David's missing 1860 MS residence.",
+      "source_ids": [
+        "S769"
+      ]
+    },
+    {
+      "id": "DIS-259",
+      "run_id": "wave19-jewish-bigfour",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Jacob (Jacob Wilhelm) Glaser (b. 1900 Breslau, Germany; SDNY Decl #465712 [1940] & Petition #512900 [Aug. 30, 1945])",
+      "locality": "Breslau, Germany & New York City, USA",
+      "years": "1900-1945",
+      "distinct_from_person_ids": [
+        "jakobGlaserWasserman1901"
+      ],
+      "proven_identity": "German-born refugee Jacob Wilhelm Glaser (b. 1900 Breslau, Germany; SDNY Decl #465712, Petition #512900 filed Apr. 3, 1945 / sworn Aug. 30, 1945, Cert. #6575470, witnesses Hertha Meyer & Dr. Herman David Godwin, residing NY since Apr. 1, 1940).",
+      "reason_excluded": "Born in Breslau, Germany (1900) rather than Husiatyn, Galicia (Aug. 19, 1901, S557), resolving Wave 18's GGG SDNY #512900/#465712 lead.",
+      "source_ids": [
+        "S774",
+        "S785"
+      ]
+    },
+    {
+      "id": "DIS-260",
+      "run_id": "wave19-jewish-bigfour",
+      "checked_date": "2026-12-30",
+      "namesake_name": "1937-1940 NARA T612 New York Arrivals: Single Jacob Glaser (Genoa 1940 -> Longmeadow MA), Dr. Jacob Glaser (1938), & Cabin Class Jacob Glaser (1937)",
+      "locality": "New York, Massachusetts, & Genoa",
+      "years": "1937-1940",
+      "distinct_from_person_ids": [
+        "jakobGlaserWasserman1901"
+      ],
+      "proven_identity": "Three distinct pre-war European cabin/single travelers visually full_read on NARA T612 book indexes: unmarried age-40 Jacob Glaser sailing from Genoa to Longmeadow, MA (1940, FS-L2-085); physician/academic 'Dr. Jacob Glaser' (1938, FS-L2-086); and Cabin Class passenger Jacob Glaser 6-5 (1937, FS-L2-087).",
+      "reason_excluded": "Unmarried status/Longmeadow MA destination (1940), 'Dr.' title (1938), and Cabin Class German-traveler profile (1937) conflict with married Kopyczyńce carpenter ('stolarz', S557) jakobGlaserWasserman1901.",
+      "source_ids": [
+        "S775",
+        "S776",
+        "S777"
+      ]
+    },
+    {
+      "id": "DIS-261",
+      "run_id": "wave19-jewish-bigfour",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Jacob / Jack Wasserman (EDNY Brooklyn Petition 307051-307100, Admitted June 16, 1942, Cert. #5327951)",
+      "locality": "Brooklyn, Kings County, New York, USA",
+      "years": "1935-1942",
+      "distinct_from_person_ids": [
+        "jakobGlaserWasserman1901"
+      ],
+      "proven_identity": "Brooklyn resident Jacob/Jack Wasserman (witnesses Max H. Reich & Etta Troshane; Cert. of Arrival 2-787292) residing continuously in New York since October 1935.",
+      "reason_excluded": "Chronologically impossible: continuously in the United States from October 1935, whereas jakobGlaserWasserman1901 witnessed Kopyczyńce marriage Akt #14 in person on Oct. 19, 1936 (S559).",
+      "source_ids": [
+        "S778"
+      ]
+    },
+    {
+      "id": "DIS-262",
+      "run_id": "wave19-jewish-bigfour",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Jakob Wasserman (b. Oct. 28, 1889 Kraków, SDNY Decl #403390 1937) & Yankel Gersh / Jacob Jack Wasserman (b. Jan. 12, 1904 Pohost, Minsker)",
+      "locality": "Kraków & Pohost, Poland / New York, USA",
+      "years": "1889-1945",
+      "distinct_from_person_ids": [
+        "jakobGlaserWasserman1901"
+      ],
+      "proven_identity": "Kraków-born Jakob Wasserman (b. Oct. 28, 1889, wife Shia/Helen, FS-L1-318 #01/#09 — resolving Wave 18 GGG SDNY Decl #403390) and Pohost-born Yankel Gersh / Jacob Jack Wasserman (b. Jan. 12, 1904, wife Helen, FS-L1-318 #11/#12).",
+      "reason_excluded": "Different birthplaces (Kraków / Pohost vs. Husiatyn), birth years (1889 / 1904 vs. Aug. 19, 1901 S557), and wives (Shia/Helen vs. Elka Polońska S557).",
+      "source_ids": [
+        "S785"
+      ]
+    },
+    {
+      "id": "DIS-263",
+      "run_id": "wave19-jewish-bigfour",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Brooklyn Morris Grossman x Gussie Vesole/Vasaly (b. 1888/1893, Children Hilda & Seymour) & Odessa Morris/Moische Grossman (b. May 15, 1889)",
+      "locality": "Brooklyn, NY & Odessa, Russia",
+      "years": "1888-1950",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr"
+      ],
+      "proven_identity": "Two distinct NYC 'Morris Grossman x Gussie' couples surfaced in FS-L1-305: (a) Brooklyn Morris Grossman (s/o Alexander & Anne Hoffman) x Gussie Vasaly/Vesole (1930/1940/1950 Brooklyn, children Hilda & Seymour); (b) Odessa-born Morris/Moische Grossman (b. May 15, 1889 Odessa) x Gussie (Warsaw, EDNY 1939/1944).",
+      "reason_excluded": "Distinct from Sataniv-born Morris Grossman (b. Apr. 15, 1889 Satanow, s/o Isidor & Pauline Braunstein, wife Gussie Pellenberg, Bronx 1447 Boston Rd. / 1016 Longfellow Ave., buried Mount Hebron SATANOVER BEN SOCIETY d. Oct. 7, 1964).",
+      "source_ids": [
+        "S770",
+        "S785"
+      ]
+    },
+    {
+      "id": "DIS-264",
+      "run_id": "wave19-jewish-bigfour",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Paris-Routed S.S. Rochambeau Miroschnik Family (Jan. 3, 1923: Chaskel, Meyer, Sonia, Annia, & 2 Children)",
+      "locality": "Paris, France & New York, USA",
+      "years": "1888-1923",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Six French-speaking/Paris-routed Miroschnik family passengers arriving New York on S.S. Rochambeau (FS-L2-091, matching FS-L1-260 #02-05 Jan. 3, 1923 Ellis Island arrivals Chaskel, Meyer, Sonia, & Annia Mirochnik).",
+      "reason_excluded": "Arrived in 1923 from Paris, distinct from Joseph Morochnick & Sadie Wasserman (already residing in NYC by March 8, 1914 birth of daughter Mary Morochnick).",
+      "source_ids": [
+        "S781",
+        "S785"
+      ]
+    },
+    {
+      "id": "DIS-265",
+      "run_id": "wave19-bottlenecks",
+      "checked_date": "2026-12-30",
+      "namesake_name": "John Tennison of St. Mary's County, MD (d. 1682/3, Liber 4:16 — Father of Justinian Tennison Jr. & Absalom Tennison; Primary-Derivative Proof for DIS-031)",
+      "locality": "St. Mary's County, Maryland, USA",
+      "years": "1682-1683",
+      "distinct_from_person_ids": [
+        "justinianTennison1629"
+      ],
+      "proven_identity": "Visually full_read Maryland Calendar of Wills Vol. I pp. 124-125 (Liber 4:16, dated 20 Dec. 1682, proved 8 Feb. 1682/3): Will of John Tennison of St. Mary's County naming eldest son John, Mary & William Cheshire, son Matthew, and sons Justinian and Absalom, witnessed by Vincent Mansell [Mansfield].",
+      "reason_excluded": "Supplies the missing primary-derivative probate citation behind DIS-031: proves that 'Justinian Tennison Jr.' of St. Mary's County (who died intestate ca. May 1699 leaving widow Elizabeth) was the son of St. Mary's testator John Tennison (d. 1682/3), and therefore distinct from Charles County ancestor Justinian Tennison (testate 23 Jan. - 8 July 1699, Liber 6:251, S75, leaving executrix widow Katherine Gresham).",
+      "source_ids": [
+        "S801"
+      ]
+    },
+    {
+      "id": "DIS-266",
+      "run_id": "wave19-bottlenecks",
+      "checked_date": "2026-12-30",
+      "namesake_name": "John Posey of Charles County, MD (d. 1717, Liber 14:270 — Son of Mary Posey, Brother of Francis, Benjamin ['Burlains Hill'], Bolaine, & Mary)",
+      "locality": "Charles County, Maryland, USA",
+      "years": "1716-1717",
+      "distinct_from_person_ids": [
+        "johnPosey1649"
+      ],
+      "proven_identity": "Visually full_read Maryland Calendar of Wills Vol. IV p. 80 (Liber 14:270, dated 21 March 1716, proved 28 April 1717): Will of John Posey of Charles County naming mother Mary, brothers Francis, Benjamin (devising 'Burlains Hill'), and Bolaine, and sister Mary.",
+      "reason_excluded": "Ancestor John Posey Sr. (johnPosey1649, husband of Susannah Belaine) died before 4 July 1689 — nearly twenty-eight years before this younger Charles County John Posey executed his 1716/17 will. The sibling name 'Bolaine' and tract 'Burlains Hill' show close collateral kinship within the Charles County Posey-Belaine family, but this 1717 testator is a younger generation and must not be conflated with johnPosey1649.",
+      "source_ids": [
+        "S801"
+      ]
+    },
+    {
+      "id": "DIS-267",
+      "run_id": "wave19-bottlenecks",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Ensign James Ball of Bedford County, Virginia (Revolutionary Bounty Land Warrant 1464-200, NARA naId=53877079 — Son William Ball)",
+      "locality": "Bedford County, Virginia, USA",
+      "years": "1776-1830",
+      "distinct_from_person_ids": [
+        "mosesBall1748",
+        "nancyAnnBall1796"
+      ],
+      "proven_identity": "NARA Catalog v3 RG 15 Revolutionary Bounty Land File B. L. Wt. 1464-200 (naId=53877079, visually verified in scratch): Ensign James Ball of Bedford County, Virginia, whose bounty-land claim passed to his son William Ball.",
+      "reason_excluded": "Distinct Revolutionary officer from Lt. James Ball of Fairfax County, Virginia (brother of Moses Ball Jr. of Fairfax Co. VA / Hawkins Co. TN, whose unclaimed Revolutionary bounty-land Warrants 256-262 were certified to his siblings/heirs — including Moses Ball Jr.'s 13 heirs — by Fairfax County Court on 17 Aug. 1835 per Ball 1933 pp. 16 & 18).",
+      "source_ids": [
+        "S799",
+        "S802"
+      ]
+    },
+    {
+      "id": "DIS-268",
+      "run_id": "wave19-bottlenecks",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Simon Stacy of Taunton, Somerset, England (PCC Will PROB 11/510/65, 1709) & Pvt. Simon Stacy Jr. of Sussex County, VA (d. ca. 1778, 15th VA Regt., Widow Sarah Certified Mar. 1787 — Resolving DIS-233)",
+      "locality": "Taunton, Somerset, England & Sussex County, Virginia, USA",
+      "years": "1709-1787",
+      "distinct_from_person_ids": [
+        "simonStacy1665",
+        "simonStacy1711"
+      ],
+      "proven_identity": "(1) UK TNA Discovery Open API (PROB 11/510/65, 1709): Simon Stacy of Taunton, Somerset, England. (2) Original Sussex Co., VA Order Book March Court 1787 p. 180 (full_read) + Will Book D p. 254 (1784) + Albemarle Vestry p. 218 (1768): Simon Stacy Jr. (son of simonStacy1711), freeholder 1768, soldier in Capt. Thomas Edmunds' Sussex Co. Co., 15th Virginia Regiment (1777, S712), died ca. 1778 leaving widow Sarah Stacy (b. ca. 1751, 'daughter in law Sarah Stacy' in 1784 will) and two daughters Caty & Martha Stacy.",
+      "reason_excluded": "(1) Taunton, Somerset testator Simon Stacy (PROB 11/510/65, 1709) lived and died in Somerset, England with no link to Charles Parish, York County, VA progenitor simonStacy1665. (2) Original March 1787 Sussex Court relief order conclusively proves Pvt. Simon Stacy of the 15th VA Regiment (DIS-233 / S712) was son Simon Stacy Jr. (husband of Sarah), NOT elderly father simonStacy1711 (husband of 1st wife Catherine & 2nd wife Mary, d. 1784).",
+      "source_ids": [
+        "S794",
+        "S790",
+        "S798",
+        "S802"
+      ]
+    },
+    {
+      "id": "DIS-269",
+      "run_id": "wave19-tna-wills",
+      "checked_date": "2026-12-30",
+      "namesake_name": "John Roberts, Husbandman of Beckford, Gloucestershire (PCC PROB 11/126/545, 1615) & William Roberts, Yeoman of Grafton/Beckford, Gloucestershire (PCC PROB 11/219/625, 1651)",
+      "locality": "Beckford & Grafton, Gloucestershire, England",
+      "years": "1615-1651",
+      "distinct_from_person_ids": [
+        "johnRoberts1559",
+        "georgeRoberts1601"
+      ],
+      "proven_identity": "Original PCC wills visually full_read: (1) PROB 11/126/545 (written 10 Oct. 1615, proved 30 Nov. 1615): John Roberts of Beckford, husbandman, buried Beckford churchyard, wife Mary (niece of John New), brothers Richard & Thomas Roberts, children Thomas, William, Christian ('Xpian'), & Elizabeth; (2) PROB 11/219/625 (written 29 July 1650, proved 4 Dec. 1651): William Roberts of Grafton (hamlet of Beckford), yeoman, buried Beckford churchyard, wife Ann, sons William (with children William, Marie, Sarah) & Thomas.",
+      "reason_excluded": "Eliminates the closest geographical and chronological namesake trap to johnRoberts1559 (Beckford lies 3 miles from Woolstone, and PROB 11/126/545 was proved 30 Nov. 1615 — 1 day after johnRoberts1559's compiled 'bef 29 Nov. 1615' Gloucester Act Book date): neither Beckford will names a son George Roberts or Woolstone brother Edward Roberts (1617 PCC testator S739). Confirms johnRoberts1559's estate was probated in the Gloucester Consistory Court, not PCC.",
+      "source_ids": [
+        "S803",
+        "S805"
+      ]
+    },
+    {
+      "id": "DIS-270",
+      "run_id": "wave19-tna-wills",
+      "checked_date": "2026-12-30",
+      "namesake_name": "John Roberts, Gentleman of Fiddington, Ashchurch, Gloucestershire (PCC PROB 11/214/484, 1650)",
+      "locality": "Fiddington, Ashchurch Parish, Gloucestershire, England",
+      "years": "1650",
+      "distinct_from_person_ids": [
+        "johnRoberts1559"
+      ],
+      "proven_identity": "Original PCC will PROB 11/214/484 (written 15 Apr. 1650, proved 27 Nov. 1650, full_read): John Roberts of Fiddington, gent., wife Isabell, daughters Alice (wife of Richard Baugh Esq.) & Elinor (wife of Seacole Chiver Esq.), brothers-in-law William/Thomas/John/Henry Browne gent., cousin Thomas Roberts of Cheltenham gent., and cousins Thomas Roberts gent. & George Roberts gent. (and their wives).",
+      "reason_excluded": "Distinct Ashchurch gentry testator from both Woolstone husbandman johnRoberts1559 (d. 1615) and Woolstone nephew John Roberts (PROB 11/216/504, d. 1650/1, wife Alice, S739). Note: his bequest of mourning rings to 'my Cosin George Roberts gent and his Wife' in 1650 is logged separately as an unverified candidate lead, not an exclusion of georgeRoberts1601.",
+      "source_ids": [
+        "S804"
+      ]
+    },
+    {
+      "id": "DIS-271",
+      "run_id": "wave19-tna-wills",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Adam Clevely of Over, County of the City of Gloucester (PCC PROB 11/121/163, 1612/3)",
+      "locality": "Over, Highnam, & Gloucester, Gloucestershire, England",
+      "years": "1612-1613",
+      "distinct_from_person_ids": [
+        "elizabethClevely1539",
+        "nicholasClevely1515"
+      ],
+      "proven_identity": "Original PCC will PROB 11/121/163 (written 12 Sept. 1612, proved 13 Feb. 1612/3, full_read): Adam Clevely of Over, wife Anne, sons William, Thomas, & John Clevely, daughters Joyce, Marie, & Anne (wife of Thomas Elridge), granddaughters Anne & Margaret Elridge, house in Gloucester.",
+      "reason_excluded": "While corroborating regional Gloucestershire presence of the rare surname Clevely (~10 miles SW of Woolstone), the will mentions zero Woolstone Roberts kin and cannot be attached to candidate ancestors elizabethClevely1539 or nicholasClevely1515.",
+      "source_ids": [
+        "S806"
+      ]
+    },
+    {
+      "id": "DIS-272",
+      "run_id": "wave19-tna-wills",
+      "checked_date": "2026-12-30",
+      "namesake_name": "William Alanson, Gentleman of Wem, Shropshire, Living in Clerkenwell, Middlesex (PCC PROB 11/350/594, 1676)",
+      "locality": "Wem, Shropshire & Clerkenwell, Middlesex, England",
+      "years": "1676",
+      "distinct_from_person_ids": [
+        "thomasAllanson1638"
+      ],
+      "proven_identity": "Original PCC will PROB 11/350/594 (written 21 Apr. 1676, proved 17 May 1676, full_read): William Alanson of Wem, Shropshire, gent. (residing in Clerkenwell), owning four free burgage messuages in Wem; eldest son & executor Francis Alanson, apprentice son Edward, daughters Elizabeth & Katherine, wife Sarah (1s), sisters Katherin ffinch & Mary Alanson, kinsman Thomas Bromhall.",
+      "reason_excluded": "Permanently eliminates the top Clerkenwell Allanson namesake trap (thomasAllanson1638 married Mary Roberts at St. James, Clerkenwell on 18 Sept. 1662): William Alanson was Shropshire gentry of Wem with zero son/brother Thomas and zero Maryland connection.",
+      "source_ids": [
+        "S807"
+      ]
+    },
+    {
+      "id": "DIS-273",
+      "run_id": "wave19-tna-wills",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Rev. John Allanson, Royal Navy Chaplain on HMS St. Andrew, Son of John Allanson of Norwood, Middlesex (PCC PROB 11/319/309, 1665/6 — Connects to DIS-052)",
+      "locality": "Norwood, Middlesex & Bedford, England",
+      "years": "1665-1666",
+      "distinct_from_person_ids": [
+        "thomasAllanson1638"
+      ],
+      "proven_identity": "Original PCC will PROB 11/319/309 (proved 10 Feb. 1665/6, full_read): John Allanson, Chaplain on HMS St. Andrew (Second Anglo-Dutch War, 1665), bequeathing naval pay and his share in 'the houses and lands in Norwood ... given by the last will of my father John Allanson to me ... and the rest of his younger Children' to natural & lawful brother and sole executor William Allanson.",
+      "reason_excluded": "Directly locks this testator to father John Allanson's Norwood, Middlesex armigerous estate (Visitation of London 1633-35, Harleian Vol. 15 p. 13, already disambiguated in DIS-052), naming zero brother Thomas or Maryland kin.",
+      "source_ids": [
+        "S808"
+      ]
+    },
+    {
+      "id": "DIS-274",
+      "run_id": "wave20-mdlandrec",
+      "checked_date": "2026-12-30",
+      "namesake_name": "Major Thomas Addison of Prince George's / Frederick County, MD (Frederick Co. Land Records Liber N f. 105 [2 Apr. 1770] & Liber O f. 29 [26 Jan. 1771])",
+      "locality": "Frederick County & Prince George's County, Maryland, USA",
+      "years": "1770-1771",
+      "distinct_from_person_ids": [
+        "thomasAllison1696",
+        "benjaminAllison1726"
+      ],
+      "proven_identity": "Visually verified at high resolution in Frederick County General Index CE 455-1 p. 10 and Liber O pp. 28-31: Major Thomas Addison (dealing with Eleanor Ann Addison and John Barnes et al.).",
+      "reason_excluded": "Cursive 'Addison' closely resembles 'Allison' at low magnification on CE 455-1 p. 10; high-resolution verification proves both 1770-1771 deeds belong to the prominent Addison family of Prince George's County, NOT childless brother Thomas Allison Jr. (d. 1774, S315) or Charles County father thomasAllison1696 (d. bef. 13 June 1733).",
+      "source_ids": [
+        "S817"
+      ]
+    },
+    {
+      "id": "DIS-275",
+      "run_id": "wave20-mdlandrec",
+      "checked_date": "2026-12-30",
+      "namesake_name": "John Posey Jr. & Wife Lydia Posey of Charles County, MD (Charles Co. Land Records Liber C#2 f. 253, 1711 — Conveyance to John Woodward)",
+      "locality": "Charles County, Maryland, USA",
+      "years": "1711",
+      "distinct_from_person_ids": [
+        "johnPosey1649",
+        "susannaPosey1650"
+      ],
+      "proven_identity": "Visually verified in Charles County General Index BGS 1 (MSA CE 83-2, pp. 378 & 382): 1711 conveyance by John Posey & wife Lydia Posey to John Woodward (Liber C#2 Folio 253).",
+      "reason_excluded": "Ancestor John Posey Sr. (johnPosey1649) died before 4 July 1689 (Liber P pp. 199-200) leaving widow Susanna (who remarried Thomas Austin by Jan. 1690/1, Liber Q pp. 22-26). This 1711 John Posey (wife Lydia) is the next-generation son John Posey named among the six children in the 10 Mar. 1690/1 distribution (Liber Q p. 26).",
+      "source_ids": [
+        "S809",
+        "S810"
+      ]
     }
   ]
 }

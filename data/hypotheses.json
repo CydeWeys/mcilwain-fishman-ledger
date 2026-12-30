@@ -4652,6 +4652,218 @@
       "contradicting_sources": [],
       "discriminating_test": "Review unindexed AP Zamość 88/778/0 Kryłów & 88/772/0 Hrubieszów scans (and user-approved Arolsen T/D 1.444.792) for Mania Elkis's parents and any kinship with Aryeh Leib Elkis; inspect AGAD 300/3461 Kopyczyńce 1921 D #19 & 1924 D #8 once agadd2.home.net.pl recovers.",
       "updated_date": "2026-12-29"
+    },
+    {
+      "id": "HYP-221",
+      "branch": "mcilwain",
+      "status": "supported",
+      "person_ids": [
+        "williamMauriceMcilwain1818",
+        "davidMcilwain1820",
+        "charlesMcilwain1782",
+        "margaretArdrey1785"
+      ],
+      "claim": "Dual-Brother 1880 Census Nativity Convergence Strengthens Bottlenecks #3 & #4 Without Premature Upgrade: Full 1:1 visual reading of 1880 Sandy Ridge Twp., Union Co., NC (NARA T9 Roll 983 ED 214 p. 41 Dw. 397, June 25, 1880) proves Dr. William Maurice McIlwain (age 60, Practicing Physician, born South Carolina) independently reported Father born 'Ireland' and Mother born 'SC' — replicating his brother Dr. David McIlwain's June 22, 1880 Gibson Co., TN return (S700: age 60, born S.C., Father 'Ireland', Mother 'S.C.') just three days earlier and matching 1850 York District SC Dw. 100 (S500: Charles McElwain born Ireland, Margaret Ardrey born York Dist SC). Adding York SC neighbor P. J. Sandifer right next door in Dw. 398, eldest son C. C. McIlwain (33, p. 40 Dw. 389, exact match to Dec. 8, 1846 DOB S733), and Union County Deed Book citations (UCDB 17/455-458 1870 Potts heirs 809-acre transfer & UCDB 29/404-409 1899 heirs' deed), this locks the demographic case to ~85-90%, while both #3 and #4 remain honestly held at likely/indirect_records until browse-only York SC estate loose papers (Coll. 1910765) or Winthrop Acc. 1488 Box 37 Folder 365 explicitly name William & David as heirs of Charles McIlwain (ruling out Ireland-born uncle David McElwain b. ~1781). What would prove this wrong: (a) Browse-only York County loose estate papers (Coll. 1910765) for Charles McIlwain (1854) and David McElwain (1856) showing William Maurice or David b. 1820 received distributive shares exclusively from uncle David McElwain (d. 1856) rather than Charles McIlwain (d. 1854); or (b) A primary York/Union SC record proving William Maurice McIlwain (1818-1894) was born to a different Ireland-born SC McIlwain father unrelated to Tools Fork.",
+      "supporting_sources": [
+        "S758",
+        "S759",
+        "S769",
+        "S700",
+        "S500",
+        "S727",
+        "S733"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Browse unindexed FamilySearch Collection 1910765 (York County loose estate packets for Charles McIlwain 1854, Margaret McIlwain 1862, and David McElwain 1856) + obtain Winthrop University Acc. 1488 Box 37 Folder 365 scan quote (Draft 06) + pull Union County NC Deeds UCDB 17/455-458 & 29/404-409.",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "HYP-222",
+      "branch": "mcilwain",
+      "status": "active",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "claim": "Original Pre-1922-Fire PROI Armagh Bonds Ledger p. 266 (1780 William McIlwaine, Ballymulligan, Farmer) Deepens the Ballymulligan/Artrea Ulster Origin Hypothesis While 1800 Union SC John Hutton & 1810 York SC Robert Kerr Anchor the SC Kin Network: Visually reading FS-L2-072 upgrades the 1780 Ballymulligan probate entry to an original surviving PROI manuscript ledger ('Class: Testamentary | Sub-Class: Armagh Bonds', p. 266: 'McIlwaine | William | Ballymulligan, farr. [farmer] | 1780'), directly synchronizing with Irish ROD Vol. 330 Mem. 224722 (S669: 1778/1780 Ballymulligan lease involving William, James, and Robert McElwain) and Coagh Presbyterian / Salters' Company tenancy records right on the eve of John McIlwain's migration to York District, SC. In SC, FS-L2-081 documents son-in-law Robert Kerr (26-45, wife 16-26 = Sarah McIlwain, 1 son <10) in 1810 York District, while FS-L2-080 surfaces a strong 1800 Union District demographic match for sole 1790 York SC John Hutton (S662), now cleanly separated from the 1779-1783 Upper Ninety-Six militia brothers William & John Hutton (FS-L2-077..079). What would prove this wrong: (a) Y-DNA Big Y-700 / YSEQ R-L21 testing (LEAD-177) placing our patrilineal line in Group 1 (R-BY76372, Co. Antrim / Connor Diocese) or a non-R-S900 clade rather than Group 2 (R-S900, Cookstown / Artrea / Ballymulligan); (b) Irish ROD Vol. 101 p. 321 (DGS 008088382) or PRONI Salters' Company rentals (D4108) proving all sons of 1780 intestate William McIlwaine of Ballymulligan stayed in Ireland; or (c) Union District SC deeds/probate proving 1800 Union SC John Hutton was the Ninety-Six militia veteran rather than 1790 York SC John Hutton.",
+      "supporting_sources": [
+        "S760",
+        "S767",
+        "S766",
+        "S765",
+        "S669",
+        "S280",
+        "S662"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Pull Irish ROD Vol. 101 p. 321 on confirmed DGS 008088382 (~img 167, LEAD-203) + expand FS-L1-306/307 Artrea & Derryloran 1766 Religious Census / Church catalog buckets + owner decision on YSEQ R-L21 / Big Y-700 tie-breaker (LEAD-177).",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "HYP-223",
+      "branch": "fishman",
+      "status": "active",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "dianaUnknownFishman"
+      ],
+      "claim": "SATANIV 'MORRIS GROSSMAN' BIOGRAPHY CRACKED (b. Apr. 15, 1889 Satanow, s/o Isidor & Pauline Braunstein; Arr. Dec. 17, 1908 S.S. Vaderland; 251 E. 7th St. -> 1447 Boston Rd. -> 1016 Longfellow Ave.; Wife Gussie Pellenberg of Jarosław/Kruhel Pawłosiowski) & KUZMIN FISHMAN HOLOCAUST CONVERGENCE (Advancing LEAD-179 & HYP-180 — Strictly Unlinked): Visually full_read-ing 1918 NY County Supreme Court Petition #81740 (FS-L2-083) + 1920/1930/1940 Bronx Censuses (FS-L2-107..109) + Manhattan Marriage 1:1:243Y-4N6 proves that Mount Hebron SATANOVER BEN SOCIETY neighbor Morris Grossman (d. Oct. 7, 1964, S661; SSDI 1:1:VS6Y-BY7 b. Apr. 15, 1889, S747) was 'Moische Grossmann', born April 15, 1889 in Satanow, Russia, son of Isidor Grossman & Pauline Braunstein, arriving NY Dec. 17, 1908 on S.S. Vaderland from Antwerp, residing at 251 E. 7th St. (5 blocks from S613's 170 Rivington St.!), marrying Gussie Pellenberg (b. July 15, 1893 Austria, d/o Joseph Pellenberg & Chana Cwancinger of Jarosław/Kruhel Pawłosiowski per JRI-Poland Port 9224), and moving to 1447 Boston Rd. (1919/1920) & 1016 Longfellow Ave. (1930/1940). Simultaneously, Yad Vashem Wave 19 surfaced 6 Fishman victims in Kuzmin vs. 0 in Sataniv, independently corroborating Wave 18's 1907 DAKhO 37/1/6 visual proof of Shmul Moshkovich Fishman in Kuzmin and 0 Fishman voters in Sataniv. What would prove this wrong: Completed FS-L1-319 (Dec. 17, 1908 S.S. Vaderland manifest for Moische Grossmann) or FS-L1-320 (narrowed 1888-1890 NUMIDENT) showing no kinship tie between Isidor Grossman / Pauline Braunstein of Sataniv and either samuelFishmanSr, dianaUnknownFishman, or Leib Fischmann's 1911 'Cousin Mr. M. Grossmann, 170 Rivington St.' (S613).",
+      "supporting_sources": [
+        "S613",
+        "S658",
+        "S661",
+        "S720",
+        "S770",
+        "S771",
+        "S772",
+        "S773",
+        "S785",
+        "S787",
+        "S788"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Mine queued FS-L1-319 (Dec. 17, 1908 S.S. Vaderland manifest for Moische Grossmann) to read Col. 11 (exact Hebrew/Yiddish name of father Isidor in Sataniv) & Col. 18 (exact NYC relative/address he joined in Dec. 1908 — testing 170 Rivington St. / Fishman / Grossman / Braunstein!), plus FS-L1-320 (1888-1890 NUMIDENT) and re-authenticated JewishGen Braunstein+Satanov & Fishman+Kuzmin sweeps.",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "HYP-224",
+      "branch": "fishman",
+      "status": "active",
+      "person_ids": [
+        "jakobGlaserWasserman1901",
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "claim": "ELIMINATION OF FIVE 1937-1945 GLASER/WASSERMAN CANDIDATES & CONVERGENCE ON POST-WAR DP ARRIVAL -> SDNY PETITION #664868 (JAN. 9, 1956) + AROLSEN T/D 483.554 (Advancing HYP-163, HYP-166, & HYP-211): Visually full_read-ing FS-L2-084..088 plus FS-L1-314..318 eliminates every pre-1946 SDNY/EDNY & T612 candidate: SDNY Petition #512900 / Decl #465712 belonged to Breslau-born Jacob Wilhelm Glaser (b. 1900), 1937-1940 T612 Glasers were unmarried/Dr./Cabin travelers, 1942 EDNY Jacob/Jack Wasserman was already in NY since Oct. 1935 (before S559 Oct. 19, 1936!), and 1937 SDNY Decl #403390 belonged to Kraków-born Jakob Wasserman (b. 1889). This sharpens the timeline for surviving brother jakobGlaserWasserman1901: he likely survived the Holocaust in Europe and immigrated post-war (1946-1951 DP era, directly matching Arolsen T/D 483.554 'GLASER, JACK b. 28.11.1902 Husiatyn', opened 1955-1965!) and naturalized right before Klara Stein's June 28, 1957 YV PoT (S566) — making GGG SDNY Petition #664868 (Jan. 9, 1956, queued FS-L1-321) and owner-approved Arolsen Tier-3 inquiry 06030302.0.483.554 the decisive remaining tests. What would prove this wrong: Completed FS-L1-321 (SDNY Petition #664868 Jan. 9, 1956) showing a non-Husiatyn birthplace or different parents, and Arolsen Tier-3 delivery of 06030302.0.483.554 showing non-Kohen lineage or parents other than Abraham Glaser & Beila Wasserman.",
+      "supporting_sources": [
+        "S557",
+        "S559",
+        "S566",
+        "S717",
+        "S774",
+        "S775",
+        "S776",
+        "S777",
+        "S778",
+        "S785",
+        "S789"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Mine queued FS-L1-321 (Jacob Glaser SDNY 1950-1957 targeting GGG Petition #664868 Jan. 9, 1956), pull its 3:1: original via Lane 2 if indexed, and execute owner-approved Arolsen Tier-3 inquiry 06030302.0.483.554 (LEAD-201).",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "HYP-225",
+      "branch": "elkins",
+      "status": "active",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "sarahUnknownElkins",
+        "yettaUnknownFishman1902"
+      ],
+      "claim": "BRONX NELSON AVENUE MOROCHNICK SIBLING BRIDGE & 1957 PRE-1958 HRUBIESZÓW/WŁODZIMIERZ ELKIS-BOURLA-AMPER UPGRADES (Advancing HYP-201 & Wasserman FAN — Strictly Unlinked): (1) Visually full_read-ing FS-L2-089 & FS-L2-090 reveals that NYC-born Charles Edward Morochnik (b. Oct. 29, 1904 NY, wife Ray Morochnik [SDNY #317934 Apr. 17, 1939], penciled address 1422 Nelson Ave., Bronx) and Mary (Morochnick) Gerringer (b. Mar. 8, 1914 NYC, d/o Joseph Morochnick & Sadie Wasserman, 1501 Nelson Ave., Bronx in 1940) lived 1 block apart on Nelson Avenue alongside NYC-born Harry Morochnick (b. ~1912 NY, Russian-Yiddish parents on 1940 Sample Line 14, FS-L2-092), pointing to an extended NYC Morochnick-Wasserman sibling/cousin network. (2) Visually full_read-ing two pre-1958 (1957) Hebrew Yad Vashem Pages of Testimony (#738211 Sayndel Elkis née Bourla x Leib Elkis b. 1910 Ludmir [s/o Yitzhak/Moshe per withheld 1978 PoT 721981] & #682587 Josef Amper b. 1889 Hrubieszów x Malka Gertl, father-in-law of Shlomo Elkis S653) plus JRI-Poland's 1904 Chełm Szimon Elkes (W19_R2_09) and 0 Elkis in Zamość/Tomaszów tightly bounds the Hrubieszów-Kryłów-Włodzimierz-Chełm Elkis corridor. What would prove this wrong: NYC DORIS marriage certificate #510 (Jan. 25, 1927 Bronx, Charles Morochnik) or FS-L1-322 (Ray Morochnik SDNY #317934) naming parents unrelated to Joseph Morochnick & Sadie Wasserman, and unindexed AP Zamość 88/778/0 Kryłów / 88/772/0 Hrubieszów scans proving no kinship between Josef Amper/Shlomo Elkis/Leib Elkis and Aryeh Leib Elkis of Kryłów.",
+      "supporting_sources": [
+        "S653",
+        "S659",
+        "S679",
+        "S680",
+        "S779",
+        "S780",
+        "S782",
+        "S783",
+        "S784",
+        "S786",
+        "S788"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Mine queued FS-L1-322 (Ray Morochnik SDNY #317934), pull NYC DORIS Bronx Marriage #510 (Jan. 25, 1927 Charles Morochnik) in user browser to verify Charles's parents, and inspect unindexed AP Zamość 88/778/0 Kryłów & 88/772/0 Hrubieszów scans for Aryeh Leib Elkis / Feiwel Elkis.",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "HYP-226",
+      "branch": "mcilwain",
+      "status": "active",
+      "person_ids": [
+        "thomasStacy1769",
+        "johnStacy1740",
+        "simonStacy1711",
+        "josephStacy1690"
+      ],
+      "claim": "Post-#2 Unlock — Tightening the Two Residual Colonial Virginia Stacy Links (Updates HYP-059 & HYP-209, Now PROVEN for Sussex Will Book D pp. 253-255): Original Sussex County, Virginia Will Book D pp. 253-255 (written 17 Mar., signed 22 Mar., proved 16 Sept. 1784, full_read) has conclusively proven simonStacy1711 -> johnStacy1740 (verified/original_record) and unlocked #2 bottleneck johnStacy1740 -> thomasStacy1769 (strongly_supported/original_record via verbatim bequest of enslaved woman 'Dilse' to 'my Son John Stacy ... during his life then to his son Thomas Stacy'), while original Surry County Deed Book 4 pp. 296-297 (20 Feb. 1744/5) proved 'Simon Stacy of the County of York' (upgrading josephStacy1690 -> simonStacy1711 to likely/original_record). Two specific primary scans now remain to raise the entire colonial Stacy chain to verified/documented: (a) the 28 Apr. 1807 Brunswick County, Virginia deed of trust (cited by S164 p. 260, queued via FS-L1-113/114) transferring Thomas Stacy's remainder interest in 'Dilse' after father John Stacy's death — which will raise johnStacy1740 -> thomasStacy1769 from strongly_supported to verified and test HYP-110's ~6-year 1820/1830 census age-cohort offset; and (b) original Charles Parish Register (29 Jan. 1711 birth) / York County probate records naming Joseph Stacy (d. 5 Jan. 1726) as father of Simon Stacy. What would prove this wrong: The 1807 Brunswick County deed book lacking a Thomas Stacy conveyance of 'Dilse' or proving Thomas Stacy of Brunswick/Henry Co. VA was a different individual from the 1784 Sussex remainderman, OR original York County / Charles Parish records proving 'Simon Stacy of the County of York' (1744/5) was son of a different York County Stacy than Joseph Stacy (d. 1726).",
+      "supporting_sources": [
+        "S790",
+        "S791",
+        "S795",
+        "S796",
+        "S164",
+        "S357",
+        "S358"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Pull and visually full_read (1) Brunswick County, Virginia Deed Book 20 (28 Apr. 1807 Thomas Stacy remainderman deed for Dilse, queued via FS-L1-113/114) and (2) original Charles Parish Register (York Co., VA) & York County Orders/Wills (1725-1726 Joseph Stacy estate).",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "HYP-227",
+      "branch": "mcglamery",
+      "status": "active",
+      "person_ids": [
+        "mosesBall1748",
+        "nancyAnnBall1796"
+      ],
+      "claim": "HYP-037 Reinforced by Second Independent Sworn Court Record (#6 Wallingsford -> Ball Disproof): In addition to Moses Ball Jr.'s 15 Dec. 1831 Hawkins County, TN will naming daughter 'Nancy Warren' (S144), net-new visual full_read of Palmer R. Ball (1933) pp. 16 & 18 (leaves 57 & 63) recovers the verbatim Fairfax County, Virginia Court 17 Aug. 1835 Revolutionary bounty-land heirship certificate of 'Moses Ball, Jr.', explicitly certifying '11, Nancy (who married Isaac Warren); 12, Bennett; 13, Polly (who married John Ball, son of George Ball)'. With two independent court records four years apart in Tennessee (1831) and Virginia (1835) agreeing verbatim on 'Nancy Warren (who married Isaac Warren)', the compiled online claim that Nancy (___) Wallingsford (wife of Isaac Levi Joseph Wallingsford in Gibson Co., TN) was Moses Ball Jr.'s daughter is almost certainly a surname conflation of Isaac Warren with Isaac Wallingsford. What would prove this wrong: Original Hawkins County, TN / Madison County, AL / Gibson County, TN marriage, probate, or equity records proving Nancy (Ball) Warren divorced/widowed Isaac Warren and later married Isaac Levi Joseph Wallingsford, OR proving Isaac Warren and Isaac Wallingsford were the same individual (which contradicts both men's concurrent families).",
+      "supporting_sources": [
+        "S799",
+        "S144"
+      ],
+      "contradicting_sources": [
+        "S79"
+      ],
+      "discriminating_test": "Inspect original Hawkins County, TN marriage/estate settlements (1810-1836) and Madison County, AL / Gibson County, TN probate & deed records for Isaac Levi Joseph Wallingsford to identify Nancy (___) Wallingsford's true maiden surname.",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "HYP-228",
+      "branch": "mcglamery",
+      "status": "active",
+      "person_ids": [
+        "georgeRoberts1601",
+        "johnRoberts1559"
+      ],
+      "claim": "Refining #1 Bottleneck (georgeRoberts1601 -> johnRoberts1559, 8 Gated Ancestors) After Eliminating Beckford 1615 PCC Will & Testing Fiddington 1650 'Cosin George Roberts gent': Original PCC wills PROB 11/126/545 (1615 Beckford husbandman John Roberts) and PROB 11/219/625 (1651 Grafton/Beckford yeoman William Roberts) prove that the neighboring Beckford Roberts family is completely distinct from Woolstone ancestor johnRoberts1559, confirming johnRoberts1559's estate lies strictly in the Gloucester Consistory Court (Act Book 1615-1625 p. 20, bef. 29 Nov. 1615) rather than PCC. Meanwhile, original PROB 11/214/484 (15 Apr. / 27 Nov. 1650, John Roberts, Gent. of Fiddington, Ashchurch — 3 miles from Woolstone) bequeaths mourning rings to 'my Cosin George Roberts gent and his Wife', raising an open secondary test of whether London draper George Roberts of St. Andrew Holborn (married to Anne Reade in 1650) was linked to the Ashchurch/Fiddington gentry Roberts cluster or whether that cousin was a local Gloucestershire gentleman. What would prove this wrong: (1) ROLLCO Drapers' Company apprenticeship records (LEAD-204) proving George Roberts of St. Andrew Holborn was apprenticed as son of a father outside Gloucestershire, OR (2) 1623 Gloucestershire Visitation / Ashchurch parish records proving 'Cosin George Roberts gent' of 1650 was a distinct Fiddington/Cheltenham gentleman residing in Gloucestershire rather than St. Andrew Holborn.",
+      "supporting_sources": [
+        "S803",
+        "S804",
+        "S805",
+        "S737",
+        "S739"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Run human-browser lookup on ROLLCO (londonroll.org, LEAD-204) for George Roberts in the Drapers' Company (~1615-1635) and inspect Gloucester Consistory Court Probate Act Book 1615-1625 p. 20 (FHL 0091373) + Woolstone Bishop's Transcripts (15 Jan. 1600/1) + 1623 Visitation of Gloucestershire (Roberts of Fiddington/Ashchurch).",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "HYP-229",
+      "branch": "mcglamery",
+      "status": "active",
+      "person_ids": [
+        "benjaminBird1725",
+        "cassandraBird1760",
+        "katherineGresham1640",
+        "barbaraTennison1660"
+      ],
+      "claim": "Zero Frederick Co., MD Land Deeds for Benjamin Bird (1748-1778, Updates HYP-034/LEAD-041) & Exact Court-Record Target for #11 Katherine Gresham (Charles Co. Court Liber Z pp. 278-279, 1703): (1) Complete visual inspection of Frederick County General Land Index CE 455-1 (1748-1778, main B+B pp. 14-15 & overflow pp. 413-414) proves ZERO land deeds for Benjamin Bird/Byrd were recorded in Frederick County across 1748-1778 — showing that if benjaminBird1725 (bondsman for daughter Cassandra Bird's 1779 Wilkes Co., NC marriage) resided in Frederick County around 1760 (Prince George's Parish, Rock Creek), he held no recorded freehold deed there (tenant/leaseholder or resident of adjacent Prince George's/Montgomery Co. prior to migrating to NC). (2) With #7 & #37 Posey (+ Gen 12->13) now verified (+4 strong ancestors), Charles County General Index CE 83-1 p. 439 pinpoints 'Tennis Christian her Deed of Gift from her Mother — Liber Z pp. 278 & 279' (1703, Charles Co. Court Proceedings series, unavailable in Land Records CE 82-19) as the highest-ROI original manuscript test for widow katherineGresham1640 and #11 (katherineGresham1640 -> barbaraTennison1660). What would prove this wrong: (a) A Prince George's County, MD or Montgomery County, MD (post-1776) land deed or Prince George's Parish register entry proving Benjamin Bird & wife Elizabeth held freehold land in Maryland, OR proving the 1760 Rock Creek Bird family was unrelated to Wilkes/Burke Co. NC Benjamin Bird; and (b) Charles County Court Proceedings Liber Z pp. 278-279 showing Christian Tennis's mother was someone other than Katherine (Gresham) Tennison or failing to corroborate her maternity of Barbara (Tennison) Burch.",
+      "supporting_sources": [
+        "S817",
+        "S818",
+        "S815"
+      ],
+      "contradicting_sources": [],
+      "discriminating_test": "Check (1) Prince George's County, MD Land Records (1745-1775) & Montgomery County, MD Land Records (1776-1785) on MDLANDREC + Prince George's Parish (Rock Creek) Register for Benjamin & Elizabeth Bird, and (2) Charles County Court Proceedings Liber Z (1703) pp. 278-279 ('Tennis Christian her Deed of Gift from her Mother') & Liber F#2 (1714) p. 8 ('Oliver Burch to son John Burch') via FamilySearch/MSA Court Records microfilm.",
+      "updated_date": "2026-12-30"
     }
   ]
 }
