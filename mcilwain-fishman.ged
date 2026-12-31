@@ -4,7 +4,7 @@
 1 SOUR GENEALOGY_HARNESS
 2 NAME Genealogy Harness
 2 VERS 0.2.1
-1 DATE 30 DEC 2026
+1 DATE 31 DEC 2026
 0 @I1@ INDI
 1 NAME Abigail /Donahue/
 2 GIVN Abigail
@@ -61,9 +61,9 @@
 2 DATE 1760
 2 SOUR @S314@
 1 DEAT
-2 DATE 1830
+2 DATE BET 3 MAR 1830 AND MAY 1830
 2 PLAC Mecklenburg County, North Carolina, USA
-2 SOUR @S7@
+2 SOUR @S424@
 1 RESI
 2 DATE 1820
 2 PLAC Mecklenburg County, North Carolina, USA
@@ -82,6 +82,12 @@
 1 SOUR @S131@
 1 SOUR @S133@
 1 SOUR @S291@
+1 SOUR @S423@
+1 SOUR @S424@
+1 SOUR @S425@
+1 SOUR @S429@
+1 SOUR @S431@
+1 SOUR @S432@
 1 NOTE Paternal 5th great-grandmother of Benjamin McIlwain (via Potts line). Scanned page 392 of Thomas Maxwell Potts's 1901 Potts Family book explicitly states Revolutionary War soldier John Potts of Six-Mile Run 'married Nancy Houston, who is said to have been ten years of age when her parents emigrated from Ireland' and notes 'The will of Agnes Potts, dated 1830, is on record in Mecklenburg County... In the will she mentions each of her eight children' (including William Potts 1788-1856). In 18th-century Scotch-Irish usage 'Nancy' is the standard diminutive of 'Agnes'. Collaborative genealogies (WikiTree / DAR #A057657) identify her (1760-1830) as daughter of Mecklenburg Provincial Congress delegate James Houston (1729-1802) and Grizelda 'Grace' Newell (1739-1802) — pending direct reading of her 1830 Mecklenburg will and James Houston's 1802 estate.
 1 FAMC @F27@
 2 PEDI birth
@@ -148,12 +154,12 @@
 1 BIRT
 2 DATE ABT 1650
 2 PLAC England
-2 SOUR @S405@
+2 SOUR @S455@
 1 DEAT
 2 DATE AFT 5 DEC 1713
 2 PLAC Middlesex County, New Jersey, USA
 2 SOUR @S346@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S346@
 1 NOTE Candidate paternal 9th great-grandmother (wife of Huguenot immigrant Vincent Runyon/Rongnion; mother of Sarah Runyon Sutton and Peter Runyon). Born c. 1650 (England/Hertfordshire); married Vincent Runyon July 17, 1668 in Elizabethtown, NJ; died c. 1723 in Piscataway, Middlesex Co., NJ.
 1 FAMS @F79@
@@ -284,6 +290,7 @@
 1 SOUR @S287@
 1 SOUR @S329@
 1 SOUR @S388@
+1 SOUR @S394@
 1 NOTE 7x great-grandmother of Lois Eleanor McGlamery; daughter of Justinian Tennison (S75, 1699 will) and Katherine Gresham (S77). Directly named 'my well beloved wife Barbery Burch' and appointed 'whole and sole Executrix' with life estate in the dwelling plantation in Oliver Burch's original Charles County, MD Wills Vol. 3 p. 222 (3:1:33S7-9YMZ-XFM, full_read, dated 15 Feb 1726/7, proved 27 May 1729). Died between 16 Aug 1729 and 14 Jun 1743 in Charles County, MD.
 1 FAMC @F50@
 2 PEDI birth
@@ -514,7 +521,7 @@
 2 SOUR @S118@
 1 SOUR @S60@
 1 SOUR @S70@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S118@
 1 SOUR @S124@
 1 NOTE Paternal 5th great-grandfather (father of Mary Minerva Cox Sutton and U.S. Representative Col. Nicholas Nichol Cox, 1837-1912). Born August 6, 1789 (South Carolina birthplace corroborated by daughter Mary Minerva Sutton's original 1880 Hickman County Census nativity column 'father b. S.C.'!); married Nancy Allen c. 1811 and settled near Unionville, Bedford County, Tennessee; died July 29, 1837 in Bedford County, TN (WikiTree Cox-15106, bjhughes.org, & Williamson Co. Historical Society sketch of Col. Nicholas N. Cox).
@@ -604,6 +611,10 @@
 2 DATE 1698
 2 PLAC Charles County, Maryland, USA
 2 SOUR @S350@
+1 RESI
+2 DATE 11 NOV 1684
+2 PLAC Charles County, Maryland, USA
+2 SOUR @S397@
 1 SOUR @S252@
 1 SOUR @S343@
 1 SOUR @S350@
@@ -612,6 +623,7 @@
 1 SOUR @S209@
 1 SOUR @S264@
 1 SOUR @S287@
+1 SOUR @S397@
 1 NOTE 7x great-grandfather of Lois Eleanor McGlamery; proved son of Thomas Allanson and Mary Roberts by maternal uncle Edward Roberts's 15 Jan 1676 – 22 Nov 1677 Charles County will ('To Thomas Allanson, ex., entire estate... for his child., Charles and Eliza:', MD Calendar of Wills Vol. I p. 198, Liber 5:321) and Charles's own 20 Feb 1697/8 – 1 Apr 1698 will naming sister 'Eliza: and her husband, Edward Ford' (MD Calendar of Wills Vol. II p. 140, Liber 7:393). Born ca. 1663–1670 in Charles County, MD (chose George Thompson guardian 11 Nov 1684, age 14–21, cited by Saunders); married a daughter of John Posey Sr. & Susanna (either Elizabeth or Mary Posey), placing his young son Thomas Allison under guardianship of stepfather-in-law Thomas Asten [Austin]. Died between 20 Feb 1697/8 and 1 Apr 1698 in Charles County, MD.
 1 FAMC @F70@
 2 PEDI birth
@@ -629,7 +641,7 @@
 1 RESI
 2 DATE 18 APR 1910
 2 PLAC Rutherford, Gibson County, Tennessee, USA
-2 SOUR @S403@
+2 SOUR @S452@
 1 RESI
 2 DATE 3 APR 1950
 2 PLAC 603 E. Fifth, Drumright, Creek County, Oklahoma, USA
@@ -652,7 +664,7 @@
 1 SOUR @S296@
 1 SOUR @S304@
 1 SOUR @S313@
-1 SOUR @S403@
+1 SOUR @S452@
 1 SOUR @S127@
 1 SOUR @S128@
 1 SOUR @S159@
@@ -671,8 +683,9 @@
 2 PLAC Ireland
 2 SOUR @S279@
 1 DEAT
-2 DATE 1854
-2 SOUR @S311@
+2 DATE BEF 29 NOV 1854
+2 PLAC York District, South Carolina, USA
+2 SOUR @S186@
 1 RESI
 2 DATE 1810
 2 PLAC Indian Land, York District, South Carolina, USA
@@ -701,6 +714,18 @@
 2 DATE 1830
 2 PLAC York District, South Carolina, USA
 2 SOUR @S318@
+1 RESI
+2 DATE 29 MAR 1831
+2 PLAC York District, South Carolina, USA
+2 SOUR @S411@
+1 RESI
+2 DATE 10 JAN 1837
+2 PLAC York District, South Carolina, USA
+2 SOUR @S400@
+1 PROB
+2 DATE 26 DEC 1854
+2 PLAC York District, South Carolina, USA
+2 SOUR @S406@
 1 SOUR @S311@
 1 SOUR @S313@
 1 SOUR @S129@
@@ -716,6 +741,19 @@
 1 SOUR @S324@
 1 SOUR @S337@
 1 SOUR @S351@
+1 SOUR @S399@
+1 SOUR @S400@
+1 SOUR @S402@
+1 SOUR @S403@
+1 SOUR @S404@
+1 SOUR @S405@
+1 SOUR @S406@
+1 SOUR @S407@
+1 SOUR @S408@
+1 SOUR @S409@
+1 SOUR @S411@
+1 SOUR @S413@
+1 SOUR @S414@
 1 NOTE Paternal 4th great-grandfather of Benjamin McIlwain along BOTH sides of the Generation 4 first-cousin marriage (father of both Dr. William Maurice McIlwain and __HIST_SHIELD_0__; patriarch of Ordway Chapter 35). Son of Irish immigrant John McIlwain (b. c. 1750 Ireland) and Mary Hutton; married Margaret ('Marguerite') Ardrey (c. 1810; Ordway p. 689 prints 'M 1820' despite first child born 1811). Born 1782 in South Carolina and died 1854 per family gravestone transcription at the McIlwain/McAllum Family Graveyard, Eastview St., Rock Hill, York County, SC ('Charles Mcilwain was born 1782 died 1854'); Ordway Ch. 35 p. 689 lists all 10 children born in Rock Hill, SC (Mary 1811, Jane 1815, Elizabeth 1816, William 1818, David 1820, Alexander, Letisha 1821, James 1826, Margaret 1828, Charles 1832) and states Charles & Margaret died in Mississippi (location discrepancy logged in hypothesis).
 1 FAMC @F33@
 2 PEDI birth
@@ -729,16 +767,16 @@
 1 BIRT
 2 DATE ABT 1646
 2 PLAC Plymouth Colony, Massachusetts, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 DEAT
 2 DATE 26 FEB 1683
 2 PLAC Piscataway, Middlesex County, New Jersey, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 RESI
 2 DATE 18 JUL 1676
 2 PLAC Piscataway, Middlesex County, New Jersey, USA
 2 SOUR @S346@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S346@
 1 NOTE Paternal 9th great-grandmother (1st wife of William Sutton of Eastham, MA & Piscataway, NJ; mother of Richard Sutton b. 1676). Born c. 1646 in Plymouth Colony (Eastham/Scituate, MA); married William Sutton July 11, 1666/67 in Eastham, Barnstable Co., MA; died February 26, 1682/83 in Piscataway, Middlesex County, New Jersey (bjhughes.org / Piscataway Register).
 1 FAMS @F88@
@@ -772,6 +810,10 @@
 2 DATE 22 JUN 1880
 2 PLAC Civil District 3, Gibson County, Tennessee, USA
 2 SOUR @S324@
+1 RESI
+2 DATE 15 JAN 1842
+2 PLAC York District, South Carolina, USA
+2 SOUR @S400@
 1 SOUR @S310@
 1 SOUR @S313@
 1 SOUR @S314@
@@ -781,6 +823,8 @@
 1 SOUR @S325@
 1 SOUR @S326@
 1 SOUR @S327@
+1 SOUR @S400@
+1 SOUR @S407@
 1 NOTE Paternal 3rd great-grandfather of Benjamin McIlwain; South Carolina-born physician and Cumberland Presbyterian minister (brother of Dr. William Maurice McIlwain). Visually verified in the original August 11, 1870 U.S. Federal Census of Township 4 Range 7, Prentiss County, Mississippi (Booneville P.O., Page 14, Dwelling 108) as 'McElwain, David', age 50, Physician ($1,000 real / $600 personal estate), born South Carolina, with SC-born wife Sarah (45) and six Mississippi-born children: Rachel (14), Mary (13), William L. (12), John A. (9), Sarah E. (4), and James W. (1). Pastored Rienzi and Booneville Cumberland Presbyterian churches (1868-1881, S62), later moved to Gibson County, Tennessee, and died in 1901.
 1 FAMC @F18@
 2 PEDI birth
@@ -855,6 +899,9 @@
 1 SOUR @S223@
 1 SOUR @S257@
 1 SOUR @S267@
+1 SOUR @S441@
+1 SOUR @S442@
+1 SOUR @S443@
 1 NOTE Maternal grandmother of Benjamin McIlwain. Born November 19, 1923, in Richmond, Macomb County, Michigan (twin sister of Sadie Elkins Bialock; exact birth date from family memory S001, corroborated by 1930 US Census age 6 b. Michigan and twin Sadie's obituary naming Richmond, MI). Daughter of Polish-born Yiddish-speaking Ashkenazi Jewish immigrants Phillip Elkins (c. 1886-1952) and Sarah Elkins (c. 1887-aft. 1950); younger sister of Harry Elkins (c. 1921-2017). Raised in Mount Clemens, Macomb County, Michigan (122 South Ave. in the 1930 US Census), graduating from Mount Clemens High School alongside twin Sadie in 1941. Married Detroit/Michigan labor leader Samuel ('Sam') Fishman (1923/1924-1986), living in Metro Detroit / Southfield, MI, where she was active in Pioneer Women and the Detroit Jewish community (Detroit Jewish News 1963, 1967). Died in late March 2012 (obituary published in The Detroit News on March 29, 2012; funeral at The Ira Kaufman Chapel, Southfield, MI); interred March 30, 2012, at Beth El Memorial Park, Livonia, Michigan (TBE Section 03, Lot 160, Grave 04, directly beside sister-in-law Astrid Irene Elkins and brother Harry Elkins).
 1 FAMC @F61@
 2 PEDI birth
@@ -1034,13 +1081,13 @@
 1 BIRT
 2 DATE ABT 1731
 2 PLAC Middlesex County, New Jersey, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 DEAT
 2 DATE AFT 25 MAR 1797
 2 PLAC Hunterdon County, New Jersey, USA
 2 SOUR @S67@
 1 SOUR @S67@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S70@
 1 SOUR @S346@
 1 NOTE 2nd wife of Jonas Sutton Sr. (1721-1797; married September 22, 1764 in Piscataway/Amwell, NJ) and candidate mother of Jonas Sutton (1764-1836). Explicitly named as 'Wife, Elizabeth' in Jonas Sutton Sr.'s March 25, 1797 Hunterdon Co., NJ will (NJ Archives Vol. XXXVIII p. 358). Traditional online trees attach her as daughter of Peter Runyon (1680-1755) & Providence Blackford, but Wave 3 audit confirms she is completely omitted from both Peter Runyon's 1750 will and Providence Runyon's 1759 will — so Peter & Providence are deliberately NOT attached pending primary proof.
@@ -1065,7 +1112,7 @@
 2 PLAC Dresden, Jefferson Township, Muskingum County, Ohio, USA
 2 SOUR @S111@
 1 SOUR @S3@
-1 SOUR @S402@
+1 SOUR @S447@
 1 SOUR @S58@
 1 SOUR @S70@
 1 SOUR @S112@
@@ -1265,7 +1312,7 @@
 1 DEAT
 2 DATE 1802
 2 PLAC Mecklenburg County, North Carolina, USA
-2 SOUR @S314@
+2 SOUR @S431@
 1 BURI
 2 DATE AUG 1802
 2 PLAC Providence Presbyterian Church Cemetery, Mecklenburg County, North Carolina, USA
@@ -1278,6 +1325,9 @@
 1 SOUR @S10@
 1 SOUR @S133@
 1 SOUR @S291@
+1 SOUR @S423@
+1 SOUR @S431@
+1 SOUR @S432@
 1 NOTE Candidate paternal 6th great-grandmother of Benjamin McIlwain (Generation 8, Newell/Houston/Potts line). Identified in collaborative genealogies and DAR #A057657 records as Grizelda ('Grace') Newell (b. 1739/1740 Belfast, Ireland; d. August 15, 1802 Mecklenburg Co., NC; buried Providence Presbyterian Church Cemetery Plot #1251 beside husband James Houston Plot #1250), candidate daughter of James Newell of Virginia (estate naming 'Nancy and Grizy'). Graded candidate pending primary probate and gravestone verification.
 1 FAMC @F29@
 2 PEDI birth
@@ -1307,7 +1357,7 @@
 1 RESI
 2 DATE 1922
 2 PLAC Philadelphia, Pennsylvania, USA
-2 SOUR @S399@
+2 SOUR @S418@
 1 NATU
 2 DATE 3 MAR 1924
 2 PLAC Philadelphia, Pennsylvania, USA
@@ -1327,7 +1377,7 @@
 1 RESI
 2 DATE 4 APR 1950
 2 PLAC 901 East 172nd Street, Apt 9, Bronx, Bronx County, New York, USA
-2 SOUR @S397@
+2 SOUR @S416@
 1 DEAT
 2 DATE 22 JAN 1966
 2 SOUR @S227@
@@ -1347,8 +1397,12 @@
 1 BURI
 2 PLAC Cedar Park & Beth El Cemeteries (LIEBER / FISHMAN Plot), Paramus, Bergen County, New Jersey, USA
 2 SOUR @S227@
-1 SOUR @S397@
-1 SOUR @S399@
+1 RESI
+2 DATE 1927
+2 PLAC 5527 Pemberton Street, Ward 46, Philadelphia, Pennsylvania, USA
+2 SOUR @S451@
+1 SOUR @S416@
+1 SOUR @S418@
 1 SOUR @S393@
 1 SOUR @S392@
 1 SOUR @S1@
@@ -1382,6 +1436,9 @@
 1 SOUR @S260@
 1 SOUR @S268@
 1 SOUR @S266@
+1 SOUR @S451@
+1 SOUR @S456@
+1 SOUR @S457@
 1 NOTE Maternal great-grandfather (Fishman branch); verified father of Samuel Fishman, Diane (Fishman) Lieber, and Shirley (Fishman) Hirsch; son of Samuel Fishman and Diana [Unknown] Fishman (both deceased in Russia before Oct. 26, 1920, S229). Born in Sataniv (Satanof / 'Sotoloff' / 'Sotonof' / 'Zatkonoff'), Podolia Governorate, Russian Empire — independently verified across FOUR primary original federal records (S234, S253, S233, S338). Canonical birth date disputed across 1891-03-20 to 1894-04-22 (1891-03-20 S253, 1892-04-22 S338, 1892-09 S234, 1892-09-02 VA Master Index SRC_W8B5_HARRY_VA_MASTER_INDEX, 1892-09-26 SSDI S452, 1893-03-26 S229, 1894-04-22 S233; FS-L2-036 proved SHA256-identical to S234). Immigrated from Hamburg in March 1914 (S233/S253), worked as a carpenter in Philadelphia at 2442 S. Marshall St. (1917-1918, S234 & VA Master Index), served in WWI as Pvt, 25 Co, 7 Tr Bn, 155 Depot Brigade (SN 2 666 872, Enl. 4/26/18, Dis. 7/13/18 [alt. 7/15/18 vs. 7/12/18 S253], Term Insurance T 2 099 317, VA Claim File XC22581030), married Yetta ('Ita'/'Yedy') Wasserman Oct. 26, 1920 in Philadelphia (#433859), and naturalized March 3, 1924 (Cert. #1953454). Owned a $4,200 home in West Philadelphia (1930) before moving to 255 East 7th St., Manhattan (1935-1942; WPA carpenter; listed as contact on son Samuel's June 30, 1942 draft card) and 901 East 172nd St., Apt 9, Bronx (1948-1950). Death date Jan. 22, 1966 verified across two independent primary originals: Paramus, NJ headstone ('AGED 74 YEARS', Hebrew 'פ״נ ר׳ צבי הירש ב״ר שמואל', S345) and VA Master Index Card ('Died 1/22/66', XC22581030).
 1 FAMC @F67@
 2 PEDI birth
@@ -1433,8 +1490,29 @@
 2 DATE 28 AUG 1850
 2 PLAC Civil District No. 1, Gibson County, Tennessee, USA
 2 SOUR @S107@
+1 RESI
+2 DATE 21 OCT 1834
+2 PLAC Gibson County, Tennessee, USA
+2 SOUR @S437@
+1 RESI
+2 DATE 6 FEB 1847
+2 PLAC Gibson County, Tennessee, USA
+2 SOUR @S439@
+1 RESI
+2 DATE 3 DEC 1849
+2 PLAC Gibson County, Tennessee, USA
+2 SOUR @S438@
+1 DEAT
+2 DATE BET 28 AUG 1850 AND 1851
+2 PLAC Gibson County, Tennessee, USA
+2 SOUR @S436@
 1 SOUR @S359@
 1 SOUR @S107@
+1 SOUR @S419@
+1 SOUR @S436@
+1 SOUR @S437@
+1 SOUR @S438@
+1 SOUR @S439@
 1 NOTE Candidate 3x great-grandfather of Lois Eleanor McGlamery (father of Martha B. Wallingsford per compiled TN/AL trees). Married Nancy Ann Ball ca. 1812 in Hawkins County, TN; resided Madison County, AL and Gibson County, TN.
 1 FAMS @F26@
 0 @I49@ INDI
@@ -1448,9 +1526,9 @@
 2 PLAC County Antrim, Ireland
 2 SOUR @S314@
 1 DEAT
-2 DATE 1802
+2 DATE BET 23 DEC 1800 AND JAN 1802
 2 PLAC Mecklenburg County, North Carolina, USA
-2 SOUR @S314@
+2 SOUR @S423@
 1 OCCU
 2 DATE 20 AUG 1775
 2 PLAC Hillsborough, Orange County, North Carolina, USA
@@ -1478,6 +1556,9 @@
 1 SOUR @S135@
 1 SOUR @S133@
 1 SOUR @S291@
+1 SOUR @S423@
+1 SOUR @S431@
+1 SOUR @S432@
 1 NOTE Candidate paternal 6th great-grandfather of Benjamin McIlwain (Generation 8, Houston/Potts line; DAR Ancestor #A057657). Directly verified in the published Colonial Records of North Carolina (Vol. 10, p. 165, DocSouth csr10-0089) as one of Mecklenburg County's six delegates to the Third North Carolina Provincial Congress at Hillsborough beginning August 20, 1775 (alongside Thomas Polk, John Phifer, Waightstill Avery, Samuel Martin, and John McNitt Alexander). Collaborative genealogies record him born 1729 in County Antrim, Ireland, died January 4, 1802 in Mecklenburg County, NC, buried at Providence Presbyterian Church Cemetery (Plot #1250) beside wife Grizelda 'Grace' Newell (Plot #1251), and father of Agnes 'Nancy' Houston (m. John Potts). Parent link to Agnes remains candidate pending Mecklenburg probate verification.
 1 FAMS @F27@
 0 @I50@ INDI
@@ -1490,15 +1571,16 @@
 2 DATE ABT 1705
 2 SOUR @S10@
 1 DEAT
-2 DATE BEF NOV 1762
+2 DATE BET 19 AUG 1757 AND 29 NOV 1762
 2 PLAC Derry Township, Lancaster County, Pennsylvania, USA
-2 SOUR @S10@
+2 SOUR @S421@
 1 RESI
 2 DATE 1751
 2 PLAC West End of Derry Township, Lancaster County, Pennsylvania, USA
 2 SOUR @S132@
 1 SOUR @S10@
 1 SOUR @S132@
+1 SOUR @S421@
 1 NOTE Candidate paternal 7th great-grandfather of Benjamin McIlwain (Generation 9, McKee/Potts line). Identified in Lancaster County, Pennsylvania probate summaries (WikiTree / Ross Genealogy) as James McKee of Derry Township, Lancaster County, PA, whose will proved November 1762 names wife Margaret, son Robert McKee, and sons-in-law James Potts (husband of daughter Margaret McKee), Moses Potts (husband of daughter Jane McKee), and Samuel Reed. Graded strictly candidate pending direct inspection of the original November 1762 Lancaster County will.
 1 FAMS @F28@
 0 @I51@ INDI
@@ -1530,7 +1612,7 @@
 1 DEAT
 2 DATE 1781
 2 PLAC Mecklenburg County, North Carolina, USA
-2 SOUR @S314@
+2 SOUR @S420@
 1 RESI
 2 DATE 26 SEP 1754
 2 PLAC Paxtang and Derry Townships, Lancaster County, Pennsylvania, USA
@@ -1543,12 +1625,21 @@
 2 DATE MAY 1781
 2 PLAC Providence Presbyterian Church Cemetery, Mecklenburg County, North Carolina, USA
 2 SOUR @S133@
+1 RESI
+2 DATE 9 JUN 1779
+2 PLAC Six Mile Creek, Mecklenburg County, North Carolina, USA
+2 SOUR @S427@
 1 SOUR @S314@
 1 SOUR @S7@
 1 SOUR @S10@
 1 SOUR @S132@
 1 SOUR @S133@
 1 SOUR @S294@
+1 SOUR @S420@
+1 SOUR @S427@
+1 SOUR @S428@
+1 SOUR @S421@
+1 SOUR @S432@
 1 NOTE Candidate paternal 6th great-grandfather of Benjamin McIlwain (Generation 8, Potts line). Thomas Maxwell Potts (1901, p. 392) noted Six-Mile Run John Potts was 'undoubtedly' a descendant of the Mecklenburg James Potts stock; collaborative genealogies (WikiTree / Brent Holcomb abstracts / UNC Charlotte Patterson Family Papers) identify him as James Potts (c. 1719 PA - May 8, 1781 Mecklenburg Co., NC; 443-acre tract 1763; will dated February 16, 1781 in Mecklenburg County Will Book F, pp. 6-8 naming wife Margaret, sons John & William, and daughter Jane Baxter; buried Providence Presbyterian Church Cemetery, Charlotte, NC) and son-in-law of James McKee (1762 Lancaster Co., PA will). Graded candidate pending primary inspection of Mecklenburg Will Book F pp. 6-8.
 1 FAMS @F30@
 0 @I53@ INDI
@@ -1586,6 +1677,7 @@
 1 SOUR @S52@
 1 SOUR @S56@
 1 SOUR @S320@
+1 SOUR @S454@
 1 NOTE Paternal 2nd great-grandfather of Benjamin McIlwain. Visually verified in the original July 19, 1860 U.S. Federal Census of Union County, North Carolina (Walkersville P.O., Page 28, Dwelling 212) as 'Jefferson', age 8 (b. N.C., attended school) in the household of SC-born physician William McIlwain (40) and NC-born Levicy (33) — directly corroborating a c. 1851-1852 birth year (matching FamilySearch July 1852 and Curry April 7 against Ordway/Rutherford stone 1853). Married first cousin Mary Ann McIlwain (Oct 7, 1879, Prentiss Co., MS per Ordway), wrote an October 5, 1881 letter to brother-in-law Benjamin Azariah Aldridge of Rienzi, MS (MDAH Z 1254.000), appeared in the 1899 Union County, NC heirs' deed for his parents' estate (UCDB 29/404-409), and died January 15, 1941 in District 13, Obion County, Tennessee (buried Rutherford Cemetery, Gibson County, TN).
 1 FAMC @F85@
 2 PEDI birth
@@ -1687,6 +1779,10 @@
 2 DATE 17 MAR 1828
 2 PLAC York District, South Carolina, USA
 2 SOUR @S190@
+1 PROB
+2 DATE 6 JUN 1828
+2 PLAC York District, South Carolina, USA
+2 SOUR @S414@
 1 SOUR @S311@
 1 SOUR @S313@
 1 SOUR @S9@
@@ -1701,6 +1797,9 @@
 1 SOUR @S315@
 1 SOUR @S354@
 1 SOUR @S355@
+1 SOUR @S403@
+1 SOUR @S405@
+1 SOUR @S414@
 1 NOTE Paternal 5th great-grandfather of Benjamin McIlwain (shared double ancestor via Gen 4 first-cousin marriage). Born about 1750 in Ireland; married Mary Hutton; memorialized at the McIlwain/McAllum Family Graveyard, Eastview St., Rock Hill, York County, SC (S63). A 100% full-read of all 14 pages of the original 1800 U.S. Federal Census of York County, South Carolina (NARA M32 Roll 49, leaves 197-210) locates the SOLE McIlwain household in the county on Page 954 (leaf 203): 'John McElwane' with 2 males 16-26 (matching son Charles b. 1782 age 18 + 1 brother), 1 male 45+ (John b. ~1750), 1 female 10-16, 1 female 26-45 (Mary Hutton b. ~1755), and 0 slaves (visually distinguished from three McSwaine households on p. 962). Note: Ulster open archives (VRTI 1766 Religious Census & 1796 Flax Growers Lists) document a notable McElwain/McIlwain + Hutton cluster in Artrea & adjacent Derryloran Parishes, Co. Tyrone/Londonderry, and Donegal, kept strictly unbridged pending transatlantic proof; Ordway p. 23 also confirms no proven link to the Ayrshire Lairds of Grimmet.
 1 FAMS @F33@
 0 @I57@ INDI
@@ -1768,7 +1867,7 @@
 2 PLAC Dresden, Jefferson Township, Muskingum County, Ohio, USA
 2 SOUR @S111@
 1 SOUR @S3@
-1 SOUR @S402@
+1 SOUR @S447@
 1 SOUR @S58@
 1 SOUR @S70@
 1 SOUR @S112@
@@ -1880,6 +1979,14 @@
 2 DATE 1800
 2 PLAC Mecklenburg County, North Carolina, USA
 2 SOUR @S291@
+1 RESI
+2 DATE 9 JUN 1779
+2 PLAC Six Mile Creek, Mecklenburg County, North Carolina, USA
+2 SOUR @S427@
+1 RESI
+2 DATE 9 APR 1791
+2 PLAC Six Mile Creek, Mecklenburg County, North Carolina, USA
+2 SOUR @S429@
 1 SOUR @S312@
 1 SOUR @S309@
 1 SOUR @S314@
@@ -1888,6 +1995,13 @@
 1 SOUR @S133@
 1 SOUR @S291@
 1 SOUR @S334@
+1 SOUR @S420@
+1 SOUR @S427@
+1 SOUR @S428@
+1 SOUR @S429@
+1 SOUR @S430@
+1 SOUR @S423@
+1 SOUR @S432@
 1 NOTE Paternal 5th great-grandfather of Benjamin McIlwain (Revolutionary War patriot ancestor via Levica Crockett Potts). Born c. 1756, settled on a plantation on Six-Mile Run in Mecklenburg County (now Union County), North Carolina; served in the American Revolution and fought in the Battle of Hanging Rock (August 6, 1780) per scanned page 392 of the 1901 Potts Family book (compiled from grandson John Grier Potts of Pineville, NC). Page 392 explicitly states he married Nancy [Agnes] Houston ('ten years of age when her parents emigrated from Ireland') and cites the recorded 1830 Mecklenburg County will of Agnes Potts naming all eight children (William, Jane, Gracie, Margaret, Susan, Elizabeth, Mary, Nancy). Died May 23, 1809 (WikiTree). Disambiguated from concurrent Mecklenburg John Pottses (son of Robert Potts & Elizabeth McKeown on p. 391 who removed to Bedford Co., TN, and a Revolutionary pensioner reported dying Apr 26, 1826). Candidate son of James Potts (c. 1719-1781, Mecklenburg Will Book F pp. 6-8) and Margaret McKee (1732-1795).
 1 FAMC @F30@
 2 PEDI birth
@@ -1994,7 +2108,7 @@
 2 PLAC Amwell Township, Hunterdon County, New Jersey, USA
 2 SOUR @S67@
 1 SOUR @S67@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S70@
 1 SOUR @S346@
 1 NOTE Paternal 7th great-grandfather (first Sutton settler in Amwell Twp., Hunterdon Co., NJ; father of Jonas Sutton 1764-1836). Born April 18, 1721 in Piscataway, Middlesex County, New Jersey (Piscataway 7th Day Baptist / Town Register via bjhughes.org & Goodspeed Histories; son of Richard Sutton & Sarah Runyon). Married 1st unknown wife (5 children) and 2nd Elizabeth Runyon on September 22, 1764 in Piscataway/Amwell, NJ. Left an official New Jersey will written March 25, 1797 and proved November 11, 1797 (Lib. 37, p. 171; File 1815J; visually verified in NJ Archives Vol. XXXVIII p. 358) naming wife Elizabeth, son Amos (executor), daughter Prudence, sons Jonathan & Jonas (£120 each), son Nathan (£75), grandchildren of deceased William, John & Sarah, and 'Grandson, Joshua, (son of son Jonas), £120, when 21.'
@@ -2011,16 +2125,16 @@
 1 BIRT
 2 DATE 1764
 2 PLAC Middlesex County, New Jersey, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 DEAT
 2 DATE 1836
 2 PLAC Lincoln County, Kentucky, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 RESI
 2 DATE 7 AUG 1820
 2 PLAC Lincoln County, Kentucky, USA
 2 SOUR @S117@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S67@
 1 SOUR @S70@
 1 SOUR @S117@
@@ -2040,11 +2154,11 @@
 1 BIRT
 2 DATE 22 SEP 1846
 2 PLAC Perry County, Tennessee, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 DEAT
 2 DATE 24 DEC 1899
 2 PLAC Trenton, Gibson County, Tennessee, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 RESI
 2 DATE 3 SEP 1850
 2 PLAC Perry County, Tennessee, USA
@@ -2062,7 +2176,7 @@
 2 DATE 1862
 2 PLAC Hickman County, Tennessee, USA
 2 SOUR @S123@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S66@
 1 SOUR @S63@
 1 SOUR @S59@
@@ -2082,11 +2196,11 @@
 1 BIRT
 2 DATE 4 JUL 1816
 2 PLAC Lincoln County, Kentucky, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 DEAT
 2 DATE 12 JUL 1908
 2 PLAC Dickson County, Tennessee, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 RESI
 2 DATE 3 SEP 1850
 2 PLAC Perry County, Tennessee, USA
@@ -2107,7 +2221,7 @@
 2 DATE 1900
 2 PLAC Dickson, Dickson County, Tennessee, USA
 2 SOUR @S123@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S66@
 1 SOUR @S63@
 1 SOUR @S62@
@@ -2148,16 +2262,16 @@
 1 BIRT
 2 DATE 1785
 2 PLAC Virginia, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 DEAT
 2 DATE 1860
 2 PLAC Perry County, Tennessee, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 RESI
 2 DATE 1 OCT 1850
 2 PLAC Perry County, Tennessee, USA
 2 SOUR @S114@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S67@
 1 SOUR @S60@
 1 SOUR @S70@
@@ -2302,6 +2416,8 @@
 1 SOUR @S339@
 1 SOUR @S351@
 1 SOUR @S356@
+1 SOUR @S415@
+1 SOUR @S426@
 1 NOTE Paternal 3rd great-grandmother of Benjamin McIlwain; daughter of William Erskine Potts and Levica Jane Crockett of Six-Mile Run (Mecklenburg/Union Co., NC). Her 19th-century portrait photograph is preserved in Potts (1901, plate facing p. 393, archived locally). Per p. 393 & p. 395 pedigree chart (from nephew John Grier Potts), she married first Jefferson Miller (no issue) and second Dr. William McIlwain (1848). Visually verified in the original July 19, 1860 U.S. Federal Census of Union County, NC (Walkersville P.O., Page 28, Dwelling 212) as 'Levicy', age 33, Nursing, born N.C., with husband Dr. William McIlwain (40, S.C.) and six children including Jefferson (8). Died 1897 in Union County, NC.
 1 FAMC @F83@
 2 PEDI birth
@@ -2468,7 +2584,7 @@
 2 DATE 12 SEP 1850
 2 PLAC District No. 15, Marshall County, Tennessee, USA
 2 SOUR @S274@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S65@
 1 SOUR @S59@
 1 SOUR @S69@
@@ -2503,7 +2619,7 @@
 1 RESI
 2 DATE 18 APR 1910
 2 PLAC Rutherford, Gibson County, Tennessee, USA
-2 SOUR @S403@
+2 SOUR @S452@
 1 RESI
 2 DATE 25 JUN 1900
 2 PLAC Walnut Street, Covington, Tipton County, Tennessee, USA
@@ -2513,10 +2629,10 @@
 1 SOUR @S296@
 1 SOUR @S304@
 1 SOUR @S313@
-1 SOUR @S403@
-1 SOUR @S402@
+1 SOUR @S452@
+1 SOUR @S447@
 1 SOUR @S3@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S110@
 1 SOUR @S109@
 1 NOTE Paternal great-grandmother of Benjamin McIlwain; mother of Col. Robert Alexander McIlwain. Born c. 1891 in Tennessee (age 19 on April 18, 1910 in Rutherford Town, Gibson Co., TN ED 49 Sh 6A; age 58 on April 3, 1950 in Drumright, Creek Co., OK ED 19-21 Sh 3; Ordway Ch. 35 p. 691 'Lutie Louise Murdock, B 1891 TN'). Wave 2 research strongly identifies her parents as William Root Murdock (1860 OH - 1941 TN, traveling cooper) and Lutie Sutton (1870 Hickman Co., TN - 1925-05-06 Gibson Co., TN; m. Dec 24, 1889 Gibson Co., TN): on April 18, 1910 in Rutherford Town, Will R. & Lutie Murdock (Sheet 5B, Dwelling 109) report 3 children born / 3 living with only 2 still at home (Bertha 11, Charles 7), while newlywed Charlie & Lutie McElwain (age 19, married 1 yr) live literally 6 households away on Sheet 6A (Dwelling 114), later naming their infant son Charles J. McIlwain (d. Jan 23, 1916, Rutherford Cemetery) after Lutie's younger brother Charles J. Murdock (1902-1921), and FamilySearch explicitly lists eldest child 'Ludy Louise Murdock (1891-1981)'. Migrated with husband Charles David McIlwain from Rutherford, TN to Drumright, OK between 1920 and 1926; died September 2, 1981 in Creek County, Oklahoma (OK2Explore).
@@ -2536,7 +2652,7 @@
 1 RESI
 2 DATE 18 APR 1910
 2 PLAC Rutherford, Gibson County, Tennessee, USA
-2 SOUR @S402@
+2 SOUR @S447@
 1 DEAT
 2 DATE 6 MAY 1925
 2 PLAC Rutherford, Gibson County, Tennessee, USA
@@ -2557,9 +2673,9 @@
 2 DATE 25 JUN 1900
 2 PLAC Walnut Street, Covington, Tipton County, Tennessee, USA
 2 SOUR @S110@
-1 SOUR @S402@
-1 SOUR @S404@
-1 SOUR @S405@
+1 SOUR @S447@
+1 SOUR @S453@
+1 SOUR @S455@
 1 SOUR @S3@
 1 SOUR @S58@
 1 SOUR @S59@
@@ -2635,6 +2751,10 @@
 2 DATE 30 JUN 1880
 2 PLAC Magazine Township, Yell County, Arkansas, USA
 2 SOUR @S38@
+1 RESI
+2 DATE 26 MAR 1853
+2 PLAC Gibson County, Tennessee, USA
+2 SOUR @S419@
 1 SOUR @S272@
 1 SOUR @S359@
 1 SOUR @S42@
@@ -2642,6 +2762,7 @@
 1 SOUR @S39@
 1 SOUR @S38@
 1 SOUR @S107@
+1 SOUR @S419@
 1 NOTE 2x great-grandmother of Lois Eleanor McGlamery (mother of Martha Elizabeth Cox). Born ~1845 in Tennessee; visually verified across FOUR consecutive original U.S. Federal Censuses in Wave 3: 1850 Henderson County, TN (Dist. 1 p. 111B, Dwelling 29/29, Mahala Gately age 5 in widowed father Henry Gately's household, resolving HYP-021 by proving brother Henry age 7 was two years older), 1860 Dardanelle Twp, Yell Co., AR (p. 26, Dwelling 192/192, Mahala J. Gately age 15, Domestic, TN, living 10 houses from future husband Macon Cox on June 15, 1860), 1870 Dardanelle Twp (p. 43, Jane Cox age 26, TN, with infant Martha E. 7/12 Nov), and 1880 Magazine Twp (ED 219 p. 42, Mahala Jane Cox age 35, TN/TN/TN). Died 1917.
 1 FAMC @F25@
 2 PEDI birth
@@ -2668,6 +2789,18 @@
 2 DATE 11 JUL 1860
 2 PLAC Rock Hill, York District, South Carolina, USA
 2 SOUR @S337@
+1 RESI
+2 DATE 18 JAN 1855
+2 PLAC York District, South Carolina, USA
+2 SOUR @S408@
+1 DEAT
+2 DATE BEF 17 JAN 1863
+2 PLAC York District, South Carolina, USA
+2 SOUR @S410@
+1 PROB
+2 DATE 17 JAN 1863
+2 PLAC York District, South Carolina, USA
+2 SOUR @S410@
 1 SOUR @S311@
 1 SOUR @S313@
 1 SOUR @S8@
@@ -2679,6 +2812,9 @@
 1 SOUR @S279@
 1 SOUR @S324@
 1 SOUR @S337@
+1 SOUR @S408@
+1 SOUR @S409@
+1 SOUR @S410@
 1 NOTE Paternal 4th great-grandmother of Benjamin McIlwain along BOTH sides of the Generation 4 first-cousin marriage (mother of both Dr. William Maurice McIlwain and Dr./Rev. David McIlwain). Married Charles McIlwain (1782-1854); explicitly named on the York County, SC McIlwain/McAllum Family Graveyard monument ('Charles McIlwain and his wife Margaret Ardrey') and in Ordway Ch. 35 p. 689 ('Marguerite Ardrey'). Wave 2 research into York District / Mecklenburg Ardrey records (Alexander 1902 pp. 182-183; Fairfield County Genealogy Society) documented the tight York County Ardrey–McCallum(McAllum)–McIlwain network (William Ardrey 1765-1831 & Jane Amberson Nichols had daughter Nancy Agnes who married James McCallum, while William & Mary Ardrey from Ireland settled near Yorkville after 1776), while member trees split on whether Margaret's father was William Ardrey or Alexander Ardrey (and give competing death dates Dec 1856 vs c. 1862). Deliberately no father attached pending York County probate packets and Winthrop University William Boyce White Jr. Papers.
 1 FAMS @F18@
 0 @I88@ INDI
@@ -2712,8 +2848,21 @@
 2 DATE 1795
 2 PLAC Mecklenburg County, North Carolina, USA
 2 SOUR @S314@
+1 RESI
+2 DATE 9 JUN 1779
+2 PLAC Six Mile Creek, Mecklenburg County, North Carolina, USA
+2 SOUR @S427@
+1 RESI
+2 DATE 1781
+2 PLAC Mecklenburg County, North Carolina, USA
+2 SOUR @S420@
 1 SOUR @S314@
 1 SOUR @S10@
+1 SOUR @S420@
+1 SOUR @S427@
+1 SOUR @S428@
+1 SOUR @S421@
+1 SOUR @S432@
 1 NOTE Candidate paternal 6th great-grandmother of Benjamin McIlwain (Generation 8, Potts/McKee line). Collaborative genealogies identify her as Margaret McKee (1732 - March 17, 1795, buried Providence Presbyterian Church Cemetery, Charlotte, NC), daughter of James McKee & Margaret of Derry Township, Lancaster County, Pennsylvania (whose will proved November 1762 names wife Margaret, son Robert, and sons-in-law James Potts, Moses Potts [m. sister Jane McKee], and Samuel Reed). Graded candidate pending inspection of the original 1762 Lancaster County will and 1781 Mecklenburg County will.
 1 FAMC @F28@
 2 PEDI birth
@@ -2741,10 +2890,11 @@
 2 DATE ABT 1708
 2 SOUR @S10@
 1 DEAT
-2 DATE AFT 1762
-2 PLAC Lancaster County, Pennsylvania, USA
-2 SOUR @S10@
+2 DATE AFT 29 NOV 1762
+2 PLAC Derry Township, Lancaster County, Pennsylvania, USA
+2 SOUR @S421@
 1 SOUR @S10@
+1 SOUR @S421@
 1 NOTE Candidate paternal 7th great-grandmother of Benjamin McIlwain (Generation 9, McKee/Potts line). Named as wife Margaret in secondary abstracts of the November 1762 Derry Township, Lancaster County, Pennsylvania will of James McKee; candidate mother of Margaret McKee (1732-1795, wife of James Potts) and Jane McKee (wife of Moses Potts). Graded strictly candidate pending direct reading of the 1762 Lancaster County will.
 1 FAMS @F28@
 0 @I92@ INDI
@@ -2764,6 +2914,7 @@
 1 SOUR @S359@
 1 SOUR @S107@
 1 SOUR @S160@
+1 SOUR @S419@
 1 NOTE Candidate 2x great-grandmother of Lois Eleanor McGlamery (candidate mother of Mahala Jane Gatley; had sister Mahala F. Wallingsford b. ~1824). Born ca. 1820 in Huntsville, Madison County, AL (daughter of Isaac Levi Joseph Wallingsford & Nancy Ann Ball); married Henry Chambers Gately on 7 Mar 1836 in Gibson County, TN; died before Aug 1850 in Henderson County, TN.
 1 FAMC @F26@
 2 PEDI birth
@@ -2897,6 +3048,7 @@
 1 SOUR @S313@
 1 SOUR @S48@
 1 SOUR @S56@
+1 SOUR @S454@
 1 NOTE Paternal 2nd great-grandmother of Benjamin McIlwain. Visually verified in the original August 11, 1870 U.S. Federal Census of Township 4 Range 7, Prentiss County, Mississippi (Booneville P.O., Page 14, Dwelling 108) as 'Mary', age 13 (b. Miss.) in the household of SC-born physician David McElwain (50) and SC-born Sarah (45), alongside siblings Rachel (14), William L. (12), John A. (9), Sarah E. (4), and James W. (1). Age 13 on June 1, 1870 indicates birth abt 1856-1857 in Mississippi (between Rutherford Cemetery stone 1854 and Ordway 1859). Married first cousin Jefferson Marlboro McIlwain (Oct 7, 1879, Prentiss Co., MS), co-signed the 1899 Union County, NC McIlwain heirs' deed (UCDB 29/404-409), and died in 1925 in Gibson County, Tennessee (buried Rutherford Cemetery).
 1 FAMC @F19@
 2 PEDI birth
@@ -2995,11 +3147,11 @@
 1 BIRT
 2 DATE ABT 1820
 2 PLAC Bedford County, Tennessee, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 DEAT
 2 DATE 2 NOV 1885
 2 PLAC Hickman County, Tennessee, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 RESI
 2 DATE 3 SEP 1850
 2 PLAC Perry County, Tennessee, USA
@@ -3008,7 +3160,7 @@
 2 DATE 15 JUN 1880
 2 PLAC 10th Civil District, Hickman County, Tennessee, USA
 2 SOUR @S60@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S66@
 1 SOUR @S63@
 1 SOUR @S62@
@@ -3062,12 +3214,12 @@
 1 BIRT
 2 DATE 7 AUG 1789
 2 PLAC Pennsylvania, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 DEAT
 2 DATE 27 MAY 1830
 2 PLAC Bedford County, Tennessee, USA
-2 SOUR @S405@
-1 SOUR @S405@
+2 SOUR @S455@
+1 SOUR @S455@
 1 SOUR @S60@
 1 SOUR @S70@
 1 SOUR @S116@
@@ -3245,9 +3397,9 @@
 2 PLAC Fairfax County, Virginia, USA
 2 SOUR @S359@
 1 DEAT
-2 DATE ABT 1831
+2 DATE BET 15 DEC 1831 AND 3 AUG 1835
 2 PLAC Hawkins County, Tennessee, USA
-2 SOUR @S359@
+2 SOUR @S434@
 1 RESI
 2 DATE 1782
 2 PLAC Fairfax County, Virginia, USA
@@ -3259,11 +3411,18 @@
 1 PROB
 2 DATE 17 AUG 1835
 2 PLAC Fairfax County, Virginia, USA
-2 SOUR @S369@
+2 SOUR @S434@
+1 RESI
+2 DATE 15 DEC 1831
+2 PLAC Hawkins County, Tennessee, USA
+2 SOUR @S433@
 1 SOUR @S359@
 1 SOUR @S47@
 1 SOUR @S349@
 1 SOUR @S369@
+1 SOUR @S433@
+1 SOUR @S435@
+1 SOUR @S434@
 1 NOTE Pioneer settler of Beech Creek, Hawkins County, TN (b. ca. 1748 Fairfax Co., VA, s/o Moses Ball Sr. 1717-1792 [Fairfax Will Book F:176, neighbor & surveying associate of Gen. George Washington, distinct from Lancaster Co. Balls] & Ann Brashear; d. after 15 Dec 1831 Hawkins Co., TN). Wave 3 visual inspection of his verbatim 15 Dec 1831 Hawkins County will (Palmer R. Ball, 1933, pp. 7-8) proves his daughter Nancy was 'Nancy Warren' (wife of Isaac Warren), placing his reported parentage of Nancy (___) Wallingsford in dispute.
 1 FAMS @F56@
 0 @I109@ INDI
@@ -3356,7 +3515,7 @@
 2 SOUR @S70@
 1 SOUR @S60@
 1 SOUR @S70@
-1 SOUR @S405@
+1 SOUR @S455@
 1 NOTE Paternal 5th great-grandmother (mother of Mary Minerva Cox Sutton and U.S. Representative Col. Nicholas Nichol Cox). Born c. 1793 (South Carolina birthplace corroborated by daughter Mary Minerva Sutton's original 1880 Hickman County Census nativity column 'mother b. S.C.'!); married Caleb Cox c. 1811; following Caleb's 1837 death, briefly took her younger children (including Nicholas) to Texas before returning to Tennessee; died 1859 (WikiTree Cox-15106 & Williamson Co. Historical Society).
 1 FAMS @F15@
 0 @I111@ INDI
@@ -3377,10 +3536,15 @@
 2 DATE 28 AUG 1850
 2 PLAC Civil District No. 1, Gibson County, Tennessee, USA
 2 SOUR @S107@
+1 RESI
+2 DATE 26 MAR 1853
+2 PLAC Gibson County, Tennessee, USA
+2 SOUR @S419@
 1 SOUR @S359@
 1 SOUR @S47@
 1 SOUR @S107@
 1 SOUR @S369@
+1 SOUR @S419@
 1 NOTE Candidate 3x great-grandmother of Lois Eleanor McGlamery (mother of Martha B. Wallingsford per compiled TN/AL trees). Wave 3 visual inspection of Moses Ball Jr.'s verbatim 15 Dec 1831 Hawkins County, TN will (Palmer R. Ball, 1933, pp. 7-8) revealed that Moses Ball Jr.'s daughter was named 'Nancy Warren' (wife of Isaac Warren) — NOT Nancy Wallingsford. Online trees appear to have conflated Isaac Warren with Isaac Levi Joseph Wallingsford; her parentage via Moses Ball Jr. & Mary Ann Hardin is therefore downgraded to disputed pending primary Hawkins Co., TN / Madison Co., AL / Gibson Co., TN records.
 1 FAMC @F56@
 2 PEDI birth
@@ -3465,6 +3629,10 @@
 2 DATE ABT 1729
 2 PLAC Lumley, Charles County, Maryland, USA
 2 SOUR @S388@
+1 RESI
+2 DATE 30 JAN 1714
+2 PLAC Charles County, Maryland, USA
+2 SOUR @S394@
 1 SOUR @S353@
 1 SOUR @S357@
 1 SOUR @S231@
@@ -3472,6 +3640,8 @@
 1 SOUR @S287@
 1 SOUR @S373@
 1 SOUR @S388@
+1 SOUR @S394@
+1 SOUR @S398@
 1 NOTE 7x great-grandfather of Lois Eleanor McGlamery; proved father of Barbara (Burch) Allison directly in the complete 2-page original Charles County, MD Wills Vol. 3 pp. 221-222 (Images 136-137, 3:1:33SQ-GYMZ-JS9 & 3:1:33S7-9YMZ-XFM, full_read), reciting 'I Oliver Burch of King and Queen Parish in Charles County' (p. 221), bequeathing five shillings sterling to 'my Daughter Barbary [or Barbare] Allison' (p. 222), dated 15 Feb 1726/7 and proved 27 May 1729 before S. Hanson DComy (signed 'Olliver [his mark] Burch (LS)'). Born ca. 1646-1647 (aged ~80 in 1726 deposition cited by Saunders; candidate Oliver Brich bap. 30 Oct 1647 Penrith, Cumberland, England, aligning with tract 'Lumley & Punick [Penrick/Penray]' devised to son Jonathan on p. 221). Wife Barbery Burch named whole and sole executrix; died between 15 Feb 1726/7 and 27 May 1729 in King and Queen Parish, Charles County, MD.
 1 FAMC @F74@
 2 PEDI birth
@@ -3551,6 +3721,18 @@
 2 DATE 12 SEP 1918
 2 PLAC 170 Brewster Street, Detroit, Wayne County, Michigan, USA
 2 SOUR @S244@
+1 RESI
+2 DATE 1917
+2 PLAC 177 Wilkins Street, Detroit, Wayne County, Michigan, USA
+2 SOUR @S448@
+1 RESI
+2 DATE 1918
+2 PLAC 170 Brewster Street, Detroit, Wayne County, Michigan, USA
+2 SOUR @S449@
+1 RESI
+2 DATE 1920
+2 PLAC 534 (old 168) Eliot Street, Detroit, Wayne County, Michigan, USA
+2 SOUR @S450@
 1 SOUR @S22@
 1 SOUR @S33@
 1 SOUR @S53@
@@ -3578,6 +3760,9 @@
 1 SOUR @S229@
 1 SOUR @S243@
 1 SOUR @S244@
+1 SOUR @S448@
+1 SOUR @S449@
+1 SOUR @S450@
 1 NOTE Maternal great-grandfather (Elkins branch; father of Doris, Sadie, and Harry Elkins; son of Leib Elkins and Bluma per official Michigan death metadata S133). Original European name proven as Feivel Elkis, formally changed by federal court order to Philip Elkins on April 29, 1925 (U.S. District Court E.D. Michigan, Petition #11044, Certificate #2164557). His original Dec. 21, 1912 S.S. President Lincoln Ellis Island manifest (NARA T715 Roll 1994, List 3, Line 10; sailed Hamburg Dec. 7/8, 1912) resolves his long-standing shtetl mystery: born at 'Uistele' (= Yiddish Ustile, i.e., Ustyluh / Uscilug, Volhynia Governorate, Russian Empire, solving why his 1942 WWII Draft Card S238 phonetically recorded 'Wisteria, Russia, Poland') with last permanent residence 'Osteluck' (Ustyluh, ~16 miles across the Bug River from Krylow / 'Crilif' named on his 1920 Declaration S255 and wife Sura's 1920 manifest S113-S114). Recorded at arrival as age 28 (aligning with Mar. 21, 1884 DOB on S255/S257 vs. Apr. 15, 1886 on S238), married farm hand, non-literate ('no/no'), leaving behind 'wife: Sure Elkis, Osteluck', passage paid by brother-in-law 'Jossel Russ' (404 Elm St., Newark, NJ; Col. 12 updated from NY New York to NJ Newark), carrying $3 cash. Held 6 days over Christmas 1912 by the Ellis Island Board of Special Inquiry for LPC (Sheet #1 Line 13, Inspector Flannery; deferred/excluded Dec. 26 p. 141, reheard and admitted Dec. 28, 1912 at 1:15 PM p. 105), then moved to Michigan on Feb. 1, 1913 (S257). Reunited with wife Sura in Detroit July 29, 1920 (62 Brewster St. -> 168 Elliott St.), worked as a scrap iron / junk dealer in Lenox Twp. (Richmond) by Oct. 1924 and Mount Clemens (56 Floral, 122 South Ave., 102 S. Walnut) from 1926 until death Aug. 29, 1952; buried Beth Tephilath Moses Cemetery. On Sept. 12, 1918 registered for WWI Draft in Detroit (Local Board Div. 6, 170 Brewster St., peddler, nearest relative Max Shupak, b. May 1, 1884, missing right great toe), signing in autograph Yiddish cursive 'פייוול עלקיס' [Feivel Elkis] (SRC_W8E_WWI_1918_PHILIP_ELKIS).
 1 FAMC @F51@
 2 PEDI birth
@@ -3597,7 +3782,7 @@
 2 PLAC Piscataway, Middlesex County, New Jersey, USA
 2 SOUR @S68@
 1 SOUR @S68@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S346@
 1 NOTE Paternal 8th great-grandfather (son of William Sutton & Damaris Bishop; father of Jonas Sutton Sr. 1721-1797). Born July 18, 1676 in Piscataway, Middlesex County, New Jersey; married Sarah Runyon on January 25, 1702/03 in Piscataway (Piscataway Town Register). Left an official Piscataway yeoman's will written September 8, 1722 and proved February 28, 1732 (Lib. B, p. 385; visually verified in NJ Archives Vol. XXX p. 468) naming son Nathan, other unnamed sons & daughters, and executors wife Sarah, brother Daniel Sutton, and brother-in-law Peter Runyon.
 1 FAMC @F88@
@@ -3753,7 +3938,7 @@
 1 RESI
 2 DATE 1968
 2 PLAC Oak Park, Oakland County, Michigan, USA
-2 SOUR @S400@
+2 SOUR @S422@
 1 OCCU
 2 DATE 1983
 2 PLAC Detroit, Wayne County, Michigan, USA
@@ -3761,19 +3946,19 @@
 1 RESI
 2 DATE BEF NOV 1985
 2 PLAC Southfield, Oakland County, Michigan, USA
-2 SOUR @S394@
+2 SOUR @S396@
 1 RESI
 2 DATE NOV 1985
 2 PLAC Lansing, Ingham County, Michigan, USA
-2 SOUR @S394@
+2 SOUR @S396@
 1 DEAT
 2 DATE 27 NOV 1986
 2 PLAC Washington Hospital Center, Washington, District of Columbia, USA
-2 SOUR @S394@
+2 SOUR @S396@
 1 BURI
 2 DATE NOV 1986
 2 PLAC Mount Lebanon Cemetery, Adelphi, Prince George's County, Maryland, USA
-2 SOUR @S396@
+2 SOUR @S412@
 1 EVEN
 2 TYPE military
 2 DATE 30 JUN 1942
@@ -3791,17 +3976,17 @@
 1 SOUR @S308@
 1 SOUR @S322@
 1 SOUR @S370@
-1 SOUR @S400@
+1 SOUR @S422@
 1 SOUR @S2@
 1 SOUR @S382@
 1 SOUR @S392@
 1 SOUR @S393@
-1 SOUR @S394@
-1 SOUR @S395@
 1 SOUR @S396@
-1 SOUR @S399@
-1 SOUR @S397@
-1 SOUR @S398@
+1 SOUR @S401@
+1 SOUR @S412@
+1 SOUR @S418@
+1 SOUR @S416@
+1 SOUR @S417@
 1 SOUR @S11@
 1 SOUR @S139@
 1 SOUR @S141@
@@ -3812,6 +3997,10 @@
 1 SOUR @S257@
 1 SOUR @S266@
 1 SOUR @S267@
+1 SOUR @S444@
+1 SOUR @S445@
+1 SOUR @S446@
+1 SOUR @S441@
 1 NOTE Maternal grandfather of Benjamin McIlwain; prominently known as Samuel Fishman, Detroit/Michigan labor leader and President of the Michigan State AFL-CIO (1983-1986). Verified Ashkenazi Jewish son of Sataniv-born carpenter Harry Fishman and Husiatyn-born Yetta ('Ita'/'Yedy') Wasserman (S233/S235/S236/S253). Birthplace Philadelphia, PA is verified across five primary original records (1924 Petition S253, 1930 Census S235, 1940 Census S236, 1941 Petition S233, and his signed June 30, 1942 NYC WWII Draft Card SRC_W8B5_SAMUEL_1942_WW2_DRAFT — outweighing informant error 'New York' on the 1950 Detroit Census), while exact birth day/year remains disputed across Jan. 4, 1924 (Sam's signed 1942 WWII Draft Card 'Janry 4th 1924' — proving LSJ 'Jan. 4, 1924' S84 was NOT a typo!), Jan. 5, 1924 (Harry's 1924 Petition S253), Jan. 6, 1924 (Yetta's 1941 Petition S233), Jan. 24, 1924 (Reuther LP001693/MJH 2015 S2/S4), and Jan. 1923 (family memory S001). Raised in West Philadelphia (1930) and Manhattan's Lower East Side (255 E. 7th St., 1935-1942; worked at Metallizing Engineering Co., Long Island City in June 1942), before moving to Detroit, MI (Ford Highland Park 1944; enumerated April 10, 1950 at #2465 downstairs, Detroit ED 85-787 Sh. 74 as auto factory 'Committee Man' with wife Doris Elkins and [living daughter, age 1, b. MI], next door to twin sister-in-law Sadie & Theodore Bialock). Later UAW Local 99, inaugural President of Local 36 (Wixom, 1957-1962), UAW-CAP Director (1971-1983), DNC member, and Michigan State AFL-CIO President (1983-1986). Died Nov. 27, 1986 at Washington Hospital Center, Washington, DC; buried in Mount Lebanon Cemetery, Adelphi, MD.
 1 FAMC @F24@
 2 PEDI birth
@@ -3898,7 +4087,7 @@
 2 PLAC Piscataway, Middlesex County, New Jersey, USA
 2 SOUR @S68@
 1 SOUR @S68@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S346@
 1 NOTE Paternal 8th great-grandmother (wife of Richard Sutton 1676-1732; mother of Jonas Sutton Sr. 1721-1797; daughter of French Huguenot immigrant Vincent Runyon/Rongnion & Anne Martha Boutcher). Born October 30, 1686 in Piscataway, Middlesex County, New Jersey; married Richard Sutton January 25, 1702/03. Explicitly documented as 'wife, Sarah' and sister of 'brother-in-law Peter Runyon' in Richard Sutton's 1722/1732 Piscataway will (Lib. B, p. 385; NJ Archives Vol. XXX p. 468).
 1 FAMC @F79@
@@ -4040,12 +4229,12 @@
 1 BIRT
 2 DATE 1764
 2 PLAC Virginia, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 DEAT
 2 DATE JAN 1853
 2 PLAC Rockcastle County, Kentucky, USA
-2 SOUR @S405@
-1 SOUR @S405@
+2 SOUR @S455@
+1 SOUR @S455@
 1 SOUR @S117@
 1 NOTE Candidate paternal 6th great-grandmother of Benjamin McIlwain (Generation 8, Sutton/Wilson line). Documented in bjhughes.org (sutton1a.html & sutton2.html) as born 1764 in Virginia, married Jonas Sutton in 1782, mother of Joshua Sutton (1785-1860), and died January 1853 in Rockcastle County, Kentucky. Graded candidate pending primary Kentucky census/probate verification.
 1 FAMS @F7@
@@ -4180,9 +4369,9 @@
 2 PLAC Charles County, Maryland, USA
 2 SOUR @S316@
 1 DEAT
-2 DATE 1684
+2 DATE BET 13 AUG 1684 AND 11 NOV 1684
 2 PLAC Charles County, Maryland, USA
-2 SOUR @S357@
+2 SOUR @S397@
 1 RESI
 2 DATE 28 MAY 1673
 2 PLAC Charles County, Maryland, USA
@@ -4235,6 +4424,10 @@
 2 DATE 11 JUL 1676
 2 PLAC Charles County, Maryland, USA
 2 SOUR @S373@
+1 RESI
+2 DATE 13 AUG 1684
+2 PLAC Mattawoman, Charles County, Maryland, USA
+2 SOUR @S395@
 1 SOUR @S252@
 1 SOUR @S316@
 1 SOUR @S338@
@@ -4258,6 +4451,8 @@
 1 SOUR @S373@
 1 SOUR @S379@
 1 SOUR @S380@
+1 SOUR @S395@
+1 SOUR @S397@
 1 NOTE 8x great-grandfather of Lois Eleanor McGlamery; colonial Maryland gentleman, Lord of Christian Temple Manor, Under-Sheriff of Charles County (June 1666), London merchant, and progenitor of the Charles County Allison/Allanson line. Born ca. 1637–1638 in England, anchored by three consistent primary-derivative ages: Charles Co. Court depositions on 17 Apr 1660 ('Aged aboute 22 Yeares', Archives of Maryland Vol. 53 p. 70) and 4 Mar 1661/2 ('Aged 24 years or thearabouts', Vol. 53 p. 190), plus London Vicar-General marriage license 16 Sep 1662 ('abt 24', Harleian Vol. 33 p. 45). Patented 1,000-acre Christian Temple Manor in Charles County, MD (1659). On 4 Mar 1661/2 John Browne secured Allanson's debts in open court so no creditor would 'hinder his intended voyage for England' (Vol. 53 p. 192); six months later he married Mary Roberts on 18 Sep 1662 at St. James, Clerkenwell, London (Harleian Reg. Vol. 13 p. 110, visually verified). Returned to Charles County where he conveyed 'Allonsons folly' with wife Mary (9 Jan 1664/5, Vol. 53 pp. 562–568), took the oath as Under-Sheriff of Charles County (June 1666, Vol. 60 p. 22), sealed a Port Tobacco Chancery Inquisition (13 Jan 1670/1, Vol. 51 p. 371), conveyed 'St Johns' to John Possey with wife Mary (28 May 1673, Vol. 60 pp. 465–466), granted a feudal quitrent lease on Christian Temple Manor (8 Aug 1674, Vol. 60 pp. 571–572), executed a 10,934-lb tobacco bond to Benjamin Rozer (1 Jun 1678, Vol. 69 p. 35), and sat as a Provincial Court juror on 16 Feb 1679/80 (Vol. 69 p. 141). Died intestate between 13 Aug and 9 Oct 1684 in Charles County, MD. Explicitly disambiguated from Garston indentured servant Thomas Allison (DIS-026), 1639 Cripplegate/1646 Smythe youths (DIS-027), Sir William Allanson of York (DIS-052), and both armigerous 1633–35 Visitation of London Allanson lines (Farringdon Without/Huby & Farringdon Within/Norwood, Harleian Vol. 15 pp. 12–13).
 1 FAMS @F70@
 0 @I135@ INDI
@@ -4584,13 +4779,13 @@
 1 BIRT
 2 DATE ABT 1645
 2 PLAC Poitiers, Poitou, France
-2 SOUR @S405@
+2 SOUR @S455@
 1 DEAT
 2 DATE BEF 5 DEC 1713
 2 PLAC Raritan River, Middlesex County, New Jersey, USA
 2 SOUR @S346@
 1 SOUR @S68@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S346@
 1 NOTE Candidate paternal 9th great-grandfather (French Huguenot immigrant from Poitiers, Poitou, France to Piscataway, East New Jersey; father of Sarah Runyon Sutton and Peter Runyon). Born c. 1645 in Poitiers, France; married Anne Martha Boutcher July 17, 1668 in Elizabethtown, NJ; died November 1713 in Piscataway, Middlesex County, New Jersey. Fatherhood of Sarah & Peter Runyon corroborated by Richard Sutton's 1722/1732 Piscataway will naming 'wife, Sarah' and 'brother-in-law Peter Runyon' (NJ Archives Vol. XXX p. 468).
 1 FAMS @F79@
@@ -4703,9 +4898,9 @@
 2 PLAC Mecklenburg County, North Carolina, USA
 2 SOUR @S312@
 1 DEAT
-2 DATE 22 JUN 1856
+2 DATE BET 11 AUG 1852 AND OCT 1856
 2 PLAC Union County, North Carolina, USA
-2 SOUR @S312@
+2 SOUR @S426@
 1 RESI
 2 DATE 1820
 2 PLAC Mecklenburg County, North Carolina, USA
@@ -4718,12 +4913,22 @@
 2 DATE 31 AUG 1850
 2 PLAC Union County, North Carolina, USA
 2 SOUR @S276@
+1 RESI
+2 DATE 9 APR 1791
+2 PLAC Six Mile Creek, Mecklenburg County, North Carolina, USA
+2 SOUR @S429@
 1 SOUR @S309@
 1 SOUR @S312@
 1 SOUR @S314@
 1 SOUR @S131@
 1 SOUR @S133@
 1 SOUR @S276@
+1 SOUR @S426@
+1 SOUR @S424@
+1 SOUR @S425@
+1 SOUR @S429@
+1 SOUR @S430@
+1 SOUR @S432@
 1 NOTE Paternal 4th great-grandfather of Benjamin McIlwain (father of Levica Crockett Potts McIlwain). Born September 10, 1788 in Mecklenburg County (later Union County), North Carolina, son of Revolutionary War soldier John Potts (c. 1756-1809) and Agnes Houston (1760-1830). Inherited his father's Six-Mile Run plantation, received a 30-acre land grant on Six Mile Creek in 1835, and accumulated substantial agricultural wealth (NC HPO Report ER 19-2712 citing 1820-1850 censuses and 1856 estate sale in The Western Democrat). Married four times: (1) Levica Jane Crockett (1809-1827, mother of Levica Crockett Potts), (2) Elenor 'Nellie' Crockett Dunn (1829-1843), (3) Elizabeth Cousar Kirk Wrenn (1843-1846), and (4) Rebecca Elms Spratt Daniels (1847-1856). Died June 22, 1856 in Union County, North Carolina.
 1 FAMC @F38@
 2 PEDI birth
@@ -4789,6 +4994,10 @@
 2 DATE 25 JUN 1880
 2 PLAC Sandy Ridge Township, Union County, North Carolina, USA
 2 SOUR @S351@
+1 RESI
+2 DATE 4 FEB 1839
+2 PLAC York District, South Carolina, USA
+2 SOUR @S399@
 1 SOUR @S309@
 1 SOUR @S306@
 1 SOUR @S312@
@@ -4802,6 +5011,10 @@
 1 SOUR @S351@
 1 SOUR @S352@
 1 SOUR @S356@
+1 SOUR @S399@
+1 SOUR @S402@
+1 SOUR @S403@
+1 SOUR @S415@
 1 NOTE Paternal 3rd great-grandfather of Benjamin McIlwain; physician of Marvin/Walkersville (Sandy Ridge Township), Union County, North Carolina. Visually verified in the original July 19, 1860 U.S. Federal Census of Union County, NC (Post Office Walkersville, Page 28, Dwelling 212) as 'William McIlwain', age 40, Physician ($1,300 real / $5,000 personal estate), born South Carolina, with wife Levicy (33, Nursing, N.C.) and children Charles (14), William (13), Jefferson (8), John (6), Levena (4), and Robert J. (4/12). Acquired 729 + 80 acres from the Potts estate heirs in 1870 (UCDB 17/455-458, S61), built the historic McIlwain-Suggs House in Marvin, NC, and died in 1894.
 1 FAMC @F18@
 2 PEDI birth
@@ -4819,7 +5032,7 @@
 1 RESI
 2 DATE 18 APR 1910
 2 PLAC Rutherford, Gibson County, Tennessee, USA
-2 SOUR @S402@
+2 SOUR @S447@
 1 DEAT
 2 DATE 17 AUG 1941
 2 PLAC Rutherford, Gibson County, Tennessee, USA
@@ -4840,10 +5053,10 @@
 2 DATE 25 JUN 1900
 2 PLAC Walnut Street, Covington, Tipton County, Tennessee, USA
 2 SOUR @S110@
-1 SOUR @S402@
-1 SOUR @S404@
+1 SOUR @S447@
+1 SOUR @S453@
 1 SOUR @S3@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S58@
 1 SOUR @S70@
 1 SOUR @S110@
@@ -4881,16 +5094,16 @@
 1 BIRT
 2 DATE ABT 1641
 2 PLAC Massachusetts, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 DEAT
 2 DATE 28 APR 1718
 2 PLAC Piscataway, Middlesex County, New Jersey, USA
-2 SOUR @S405@
+2 SOUR @S455@
 1 RESI
 2 DATE 18 JUL 1676
 2 PLAC Piscataway, Middlesex County, New Jersey, USA
 2 SOUR @S346@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S68@
 1 SOUR @S346@
 1 NOTE Paternal 9th great-grandfather (early settler of Eastham, Barnstable Co., MA and Piscataway, Middlesex Co., NJ; father of Richard Sutton 1676-1732 and Daniel Sutton). Born c. 1641; married 1st Damaris Bishop on July 11, 1666/67 in Eastham, MA (moved to Piscataway, NJ c. 1672; 125-acre East Jersey land patent March 25, 1687; Piscataway constable 1693); married 2nd Jane Barnes; died April 28, 1718 in Piscataway, NJ. IMPORTANT DISAMBIGUATION: older compilations (including bjhughes.org) claimed William was a son of George Sutton & Sarah Tilden of Scituate, MA, but modern scholarship and Y-DNA evidence have disproven that connection (and William is absent from Scituate Vital Records) — George Sutton is deliberately NOT attached.
@@ -4943,7 +5156,7 @@
 1 RESI
 2 DATE 1922
 2 PLAC Philadelphia, Pennsylvania, USA
-2 SOUR @S399@
+2 SOUR @S418@
 1 RESI
 2 DATE 10 APR 1930
 2 PLAC 5527 [Street], Ward 46, Philadelphia, Pennsylvania, USA
@@ -4963,16 +5176,16 @@
 1 RESI
 2 DATE 4 APR 1950
 2 PLAC 901 East 172nd Street, Apt 9, Bronx, Bronx County, New York, USA
-2 SOUR @S397@
+2 SOUR @S416@
 1 DEAT
 2 DATE 5 JUL 1965
 2 SOUR @S227@
 1 BURI
 2 PLAC Cedar Park & Beth El Cemeteries (LIEBER / FISHMAN Plot), Paramus, Bergen County, New Jersey, USA
 2 SOUR @S227@
-1 SOUR @S397@
-1 SOUR @S399@
-1 SOUR @S401@
+1 SOUR @S416@
+1 SOUR @S418@
+1 SOUR @S440@
 1 SOUR @S1@
 1 SOUR @S11@
 1 SOUR @S13@
@@ -4997,6 +5210,8 @@
 1 SOUR @S261@
 1 SOUR @S262@
 1 SOUR @S271@
+1 SOUR @S456@
+1 SOUR @S457@
 1 NOTE Maternal great-grandmother of Benjamin McIlwain; verified mother of Samuel Fishman, Diane (Fishman) Lieber, and Shirley (Fishman) Hirsch; daughter of carpenter Abraham Wasserman and Bella Glacer [uncertain: Glaser/Glacew/Glacen] (S229). Born Ita ('Yedy'/'Yetta') Wasserman in Husiatyn, Galicia, Austria-Hungary (Second Polish Republic interwar; modern Ternopil Oblast, Ukraine — directly proven by her Nov. 6, 1941 SDNY Naturalization Petition #390220 & Hon. Henry W. Goddard's May 12, 1943 Amendment Order, just 12 miles across the Zbruch River from husband Harry Fishman's hometown of Sataniv, Podolia!). Exact birth date varies across primary records (June 25, 1893 on 1941 SDNY Petition #390220; July 13, 1896 on 1920 Phila. Marriage Application; abt 1897-98 on 1930/1940 Censuses; abt 1902 on 1950 Census). Emigrated from Antwerp and arrived at New York on August 29, 1920 aboard the SS Zeeland as 'Ita Wasserman' (Cert. of Arrival #2-579171), stayed at 2610 S. 9th St., Philadelphia, and married Harry Fishman less than two months later on October 26, 1920 (Return #433859, Rev. P. Jaffe). Raised all three Philadelphia-born children in West Philadelphia through April 1930 (5527 [Street], owned $4,200 home) before moving 1930-1935 to 255 East 7th Street, Lower East Side, Manhattan (1940 Census & 1941 SDNY Petition, witnessed by future son-in-law Bernard Lieber). Naturalized May 12, 1943 in SDNY (Cert. #5316597) after a wartime Sec. 326(b) alien-enemy hold was withdrawn. Resided at 901 East 172nd St., Apt 9, Bronx in 1948-1950. Post-1950 death/burial remains an open lead.
 1 FAMC @F8@
 2 PEDI birth
@@ -5019,7 +5234,7 @@
 0 @F4@ FAM
 1 WIFE @I38@
 1 CHIL @I66@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S70@
 0 @F5@ FAM
 1 WIFE @I97@
@@ -5032,7 +5247,7 @@
 0 @F7@ FAM
 1 WIFE @I130@
 1 CHIL @I70@
-1 SOUR @S405@
+1 SOUR @S455@
 0 @F8@ FAM
 1 HUSB @I2@
 1 WIFE @I13@
@@ -5088,7 +5303,7 @@
 1 CHIL @I100@
 1 SOUR @S60@
 1 SOUR @S70@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S118@
 1 SOUR @S123@
 1 SOUR @S124@
@@ -5113,7 +5328,7 @@
 1 SOUR @S283@
 1 SOUR @S313@
 1 SOUR @S304@
-1 SOUR @S403@
+1 SOUR @S452@
 1 NOTE Verified across TWO independent primary original US Federal Censuses: April 18, 1910 in Rutherford Town, Gibson Co., TN (ED 49 Sh 6A, Dwelling 114, Family 115: Charlie McElwain 25 & Lutie 19, married 1 year -> c. 1909) and April 3, 1950 in Drumright, Creek Co., OK (ED 19-21 Sh 3: Charley 63 & Lutie 58), plus Rutherford Cemetery stone ('SON OF C. D. & LUTIE', 1916-01-23), daughter Rebecca's 2022 obituary, and Ordway Ch. 35 p. 691.
 0 @F18@ FAM
 1 HUSB @I25@
@@ -5124,8 +5339,21 @@
 1 SOUR @S311@
 1 SOUR @S280@
 1 SOUR @S279@
+1 SOUR @S400@
+1 SOUR @S403@
+1 SOUR @S405@
+1 SOUR @S407@
+1 SOUR @S185@
+1 SOUR @S324@
+1 SOUR @S402@
+1 SOUR @S408@
+1 SOUR @S410@
+1 SOUR @S411@
+1 SOUR @S337@
 1 SOUR @S276@
-1 NOTE Upgraded from likely/secondary_compilation to strongly_supported/indirect_records via converging primary original York District, SC records: (1) original Aug. 2, 1850 York District Census p. 170B Dw. 100 (full_read, crop test-04.jpg) explicitly enumerating 'Charles McElwain' (67, Farmer, $2250, Ireland) and 'Margaret' (62, York Dist) with daughters Letecia (22) & Margaret (20 [2x]); (2) original 1840 York District Census p. 280 Line 22 (crop test-07.jpg: male 50-60 & female 50-60); (3) Charles's original Oct. 18, 1854 York District will (S281, life estate to 'my beloved wife' then to son Charles & daughter Margaret); and (4) Rock Hill family graveyard monument naming 'Charles McIlwain and his wife Margaret Ardrey' (S63). Honestly held below verified pending a primary York deed/probate naming Margaret's maiden surname Ardrey.
+1 SOUR @S399@
+1 SOUR @S351@
+1 NOTE Reinforced at strongly_supported/indirect_records by four newly visually full_read York District, SC primary probate originals: (1) Mar. 29, 1831 Letters CTA & $6,000 Bond on William Ardrey decd jointly signed by 'William A. Ardrey' & 'Charles McElwain' (FS-L2-166) with Feb. 3, 1840 return on Estate Book p. 385 directly beside John McElwain Jr.'s settlement (FS-L2-157); (2) Jan. 18, 1855 Sale Bill of Charles McElwain Senr. naming widow 'Mrs. Margaret McIlwain' (FS-L2-163); and (3) Jan. 17, 1863 Appraisement & Sale Bill of 'Margaret McIlwain decd' (James Finley Admr, FS-L2-165) citing 'Rent of Land homestead' (S281 life estate) and exact family buyers — interlocking with 1840/1850/1860 York censuses (S501, S500, S727), S281, and the Rock Hill monument (S63). Honestly held below verified pending a primary record naming Margaret's maiden surname Ardrey directly.
 0 @F19@ FAM
 1 HUSB @I27@
 1 WIFE @I124@
@@ -5205,10 +5433,10 @@
 2 DATE 26 OCT 1920
 2 PLAC Philadelphia, Pennsylvania, USA
 2 SOUR @S138@
-1 SOUR @S396@
-1 SOUR @S399@
+1 SOUR @S412@
+1 SOUR @S418@
 1 SOUR @S393@
-1 SOUR @S397@
+1 SOUR @S416@
 1 SOUR @S141@
 1 SOUR @S142@
 1 SOUR @S139@
@@ -5229,6 +5457,7 @@
 1 SOUR @S359@
 1 SOUR @S42@
 1 SOUR @S41@
+1 SOUR @S419@
 1 SOUR @S107@
 1 SOUR @S160@
 1 NOTE Directly documented by original March 7, 1836 Gibson Co., TN marriage bond signed by Henry C. Gately and bondsman Moses B. Wallingsford (SRC_B2_GATELY_1836_BOND).
@@ -5242,19 +5471,31 @@
 2 SOUR @S359@
 1 SOUR @S359@
 1 SOUR @S107@
-1 NOTE Married ca. 1812 in Hawkins County, TN per compiled WikiTree/Geni profiles.
+1 SOUR @S419@
+1 SOUR @S436@
+1 SOUR @S437@
+1 SOUR @S438@
+1 SOUR @S439@
+1 NOTE UPGRADED from candidate/secondary_compilation to verified/original_record via two independent primary originals (both visually full_read): (1) 26 Mar. 1853 Gibson Co., TN Circuit Court Decree (Deed Book p. 115) explicitly identifies 'Nancy Wallingsford administratrix of Isaac Wallingsford deceased' with a $61.00 dower interest in his 61-acre estate; (2) 28 Aug. 1850 Gibson Co., TN Census (S202, Dwelling 72) enumerates Isac Wallingsford (60 VA) & Nancy Wallingsford (54 TN) together with their youngest children.
 0 @F27@ FAM
 1 HUSB @I49@
 1 WIFE @I45@
 1 CHIL @I3@
 1 SOUR @S314@
-1 NOTE WikiTree / FamilySearch secondary compilation (County Antrim / Belfast -> Providence Presbyterian Church Cemetery, Mecklenburg Co., NC); pending primary verification.
+1 SOUR @S423@
+1 SOUR @S431@
+1 SOUR @S432@
+1 SOUR @S430@
+1 NOTE UPGRADED from candidate/secondary_compilation to verified/original_record via independent converging records: (1) Original 1800 Mecklenburg Will Book D pp. 64-65 (full_read) naming 'my wife Grace'; (2) Official Mecklenburg Devisor Will Index p. 120 (full_read) indexing Grace Houston's 1802 will (Book D p. 62) devising to the exact same daughters & grandchildren immediately adjacent to James Houston (D:63); (3) Providence Presbyterian Churchyard monuments (S226: James d. Jan. 1802 & Grace d. Aug. 1802).
 0 @F28@ FAM
 1 HUSB @I50@
 1 WIFE @I91@
 1 CHIL @I89@
 1 SOUR @S10@
-1 NOTE Secondary abstracts of Lancaster County, PA will of James McKee (proved Nov 1762, Derry Twp.) naming wife Margaret; pending direct inspection of original PA will.
+1 SOUR @S421@
+1 SOUR @S420@
+1 SOUR @S427@
+1 NOTE UPGRADED from candidate/secondary_compilation to documented/original_record via visually full_read original Lancaster County, PA Will Book B-1 pp. 621-622 (19 Aug. 1757 / proved 29 Nov. 1762), naming 'my dear and loving Wife Margrat McKee' and granting Letters Testamentary to 'Margaret McKee the Executrix'.
 0 @F29@ FAM
 1 HUSB @I51@
 1 CHIL @I45@
@@ -5264,7 +5505,12 @@
 1 WIFE @I89@
 1 CHIL @I61@
 1 SOUR @S314@
-1 NOTE WikiTree / FamilySearch secondary compilation (Providence Presbyterian Church Cemetery, Mecklenburg Co., NC); pending primary inspection of James Potts's Feb 1781 Mecklenburg will.
+1 SOUR @S420@
+1 SOUR @S427@
+1 SOUR @S430@
+1 SOUR @S432@
+1 SOUR @S428@
+1 NOTE UPGRADED from candidate/secondary_compilation to verified/original_record via multiple independent primary original Mecklenburg Co., NC manuscripts (all visually full_read): (1) Original 1781 Will Book F pp. 6-7 of James Potts naming 'my beloved wife Margret Potts' (indexed 'Margaret Extrx' on Devisee Index p. 115); (2) Original twin 9 June 1779 deeds (pp. 48-49 & pp. 72-73) jointly executed by 'James Potts & Margaret his wife' to sons John & William Potts.
 0 @F31@ FAM
 1 HUSB @I53@
 1 WIFE @I96@
@@ -5316,7 +5562,7 @@
 1 WIFE @I39@
 1 CHIL @I150@
 1 SOUR @S3@
-1 SOUR @S402@
+1 SOUR @S447@
 1 SOUR @S111@
 1 SOUR @S112@
 1 SOUR @S113@
@@ -5344,8 +5590,14 @@
 1 SOUR @S314@
 1 SOUR @S131@
 1 SOUR @S133@
+1 SOUR @S429@
+1 SOUR @S430@
 1 SOUR @S7@
-1 NOTE Upgraded from candidate to likely: visually inspected scanned p. 392 of Thomas Maxwell Potts's 1901 Potts Family book (from grandson John Grier Potts of Pineville, NC) explicitly states John Potts 'married Nancy Houston, who is said to have been ten years of age when her parents emigrated from Ireland' and cites the 1830 Mecklenburg will of Agnes Potts naming all eight children ('Nancy' being the standard 18th-century Scotch-Irish diminutive of 'Agnes'). Pending direct inspection of the 1830 will.
+1 SOUR @S424@
+1 SOUR @S425@
+1 SOUR @S432@
+1 SOUR @S423@
+1 NOTE UPGRADED from likely/secondary_compilation to verified/original_record via THREE INDEPENDENT PRIMARY ORIGINAL COUNTY MANUSCRIPTS (all visually full_read): (1) Original 1800 Mecklenburg Will Book D pp. 64-65 of James Houston twice names 'Agness, wife to John Potts'; (2) Original 9 Apr. 1791 Mecklenburg DB 13 pp. 900-902 deeds of gift name 'John Potts & his wife Nancy' [diminutive of Agnes] with brother-in-law William Morrison as guardian; (3) Original 1830 loose will of Agnes Potts names the exact same six eldest children (Jane, Grace, Peggy, Susan, Elizabeth, & only son William) settled in John Potts's 1791 deed.
 0 @F39@ FAM
 1 HUSB @I62@
 1 WIFE @I33@
@@ -5369,7 +5621,7 @@
 1 HUSB @I65@
 1 CHIL @I66@
 1 SOUR @S67@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S70@
 1 SOUR @S117@
 0 @F43@ FAM
@@ -5380,14 +5632,14 @@
 2 PLAC Piscataway, Middlesex County, New Jersey, USA
 2 SOUR @S346@
 1 SOUR @S67@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S70@
 1 SOUR @S346@
 1 NOTE Upgraded from likely/indirect_records to strongly_supported/indirect_records via three converging official published NJ records (all full_read): (1) NJ Archives Vol. XXII p. 364 State Marriage License: 'Sutton, Jonas, Amwell, and Elizabeth Runyon, Middlesex | 1764 Sept. 22'; (2) NJ Archives Vol. XXII p. 646 Piscataway Baptist Church Marriage: 'Runyon, Elizabeth, and Jonas Sutton | 1764 Sept. 27'; (3) NJ Archives Vol. XXXVIII p. 358 (S162) 1797 Amwell Twp. will of Jonas Sutton naming 'Wife, Elizabeth'.
 0 @F44@ FAM
 1 HUSB @I66@
 1 CHIL @I70@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S67@
 1 SOUR @S70@
 1 SOUR @S117@
@@ -5396,18 +5648,18 @@
 0 @F45@ FAM
 1 HUSB @I66@
 1 WIFE @I130@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S117@
 1 NOTE 1820 Lincoln Co., KY original census (p. 39, Line 12) documents female age 45+ in Jonas Sutton's household; Sarah Wilson maiden surname from bjhughes.org S99 pending primary VA/KY marriage.
 0 @F46@ FAM
 1 HUSB @I67@
 1 WIFE @I82@
 1 CHIL @I84@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S59@
 1 SOUR @S58@
-1 SOUR @S402@
-1 SOUR @S404@
+1 SOUR @S447@
+1 SOUR @S453@
 1 SOUR @S158@
 1 SOUR @S65@
 1 SOUR @S191@
@@ -5416,7 +5668,7 @@
 1 HUSB @I68@
 1 WIFE @I100@
 1 CHIL @I67@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S66@
 1 SOUR @S63@
 1 SOUR @S59@
@@ -5437,7 +5689,7 @@
 2 DATE ABT 27 JUL 1807
 2 PLAC Pulaski County, Kentucky, USA
 2 SOUR @S116@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S60@
 1 SOUR @S70@
 1 SOUR @S114@
@@ -5513,6 +5765,9 @@
 1 SOUR @S359@
 1 SOUR @S47@
 1 SOUR @S369@
+1 SOUR @S433@
+1 SOUR @S435@
+1 SOUR @S434@
 1 NOTE Married ca. 1770 Virginia per compiled Ball/Hardin family profiles.
 0 @F57@ FAM
 1 HUSB @I109@
@@ -5579,7 +5834,7 @@
 1 WIFE @I126@
 1 CHIL @I65@
 1 SOUR @S68@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S346@
 1 NOTE Published calendar abstract in official NJ Archives Vol. XXX p. 468 (S_W3_NJ_WILL_RICHARD_1732, will of Richard Sutton of Piscataway, Sept 8, 1722 / proved Feb 28, 1732, Lib. B p. 385) names executors 'wife, Sarah, brother Daniel Sutton, and brother-in-law Peter Runyon', converging with Piscataway Register Jan 25, 1702/03 marriage (S99).
 0 @F63@ FAM
@@ -5620,7 +5875,7 @@
 1 SOUR @S1@
 1 SOUR @S308@
 1 SOUR @S392@
-1 SOUR @S396@
+1 SOUR @S412@
 1 SOUR @S322@
 1 SOUR @S267@
 1 NOTE Upgraded from strongly_supported/obituary to documented/original_record via primary original April 10, 1950 U.S. Federal Census (Detroit, Wayne Co., MI, ED 85-787, Sheet 74, Lines 7-8, Dwelling #2465 downstairs, Serial 171; SRC_W8B5_DETROIT_1950_CENSUS_ED85_787_SH74, full_read) directly enumerating Samuel Fishman (Head, 26, Married) and Doris (wife, 26, Married) with [living daughter, age 1, b. MI] immediately adjacent to Doris's twin sister Sadie & Theodore Bialock (#2457 upstairs), corroborated by family memory (S001), Sam's Dec. 5, 1986 Detroit Jewish News obituary (S86), Doris's Mar. 29, 2012 Detroit News obituary (S6), and Temple Beth El Yizkor Book 2025 (S7). Exact Michigan civil marriage date/county (est. c. 1944-1948, bef. April 10, 1950) pending civil marriage record.
@@ -5775,7 +6030,7 @@
 1 WIFE @I8@
 1 CHIL @I126@
 1 SOUR @S68@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S346@
 1 NOTE Upgraded from candidate/secondary_compilation to strongly_supported/indirect_records via two converging official NJ primary-derivative records (both full_read): (1) Piscataway Town Register of Births (Proc. NJHS 3rd Ser. Vol. 3 [1898], p. 12): 'Runyon: [Rugnion] Vincent and Ann' (children 1677-1686); (2) NJ Archives Vol. XXIII p. 398 (Lib. 1 p. 436, Dec. 5, 1713): administration on estate of Vincent Rugnion (Runyon) of Raritan River, Middlesex Co. granted to 'his widow Martha Rugnion'.
 0 @F80@ FAM
@@ -5835,6 +6090,7 @@
 1 SOUR @S314@
 1 SOUR @S133@
 1 SOUR @S276@
+1 SOUR @S426@
 1 SOUR @S52@
 1 SOUR @S49@
 1 NOTE Married May 28, 1809 in Mecklenburg Co., NC (NC HPO ER 19-2712 p. 17 '1809 to 1827'; 1901 Potts Family book p. 392; WikiTree Potts-1712; pending inspection of original 1809 Mecklenburg marriage bond).
@@ -5858,19 +6114,20 @@
 1 SOUR @S49@
 1 SOUR @S52@
 1 SOUR @S276@
-1 NOTE Reinforced at verified/original_record by a second independent original federal census: Aug. 30, 1850 Union County, NC p. 31A Dw. 445 (full_read, crop test-01.jpg: Wm McElwaine 30 Physician SC & Levicy 26 NC with sons C. W. 3 & W. 2, 11 dwellings from father Wm Potts), alongside 1860 Union Co., NC (S146) and S61/S64/S149.
+1 SOUR @S415@
+1 NOTE Reinforced at verified/original_record by visually full_read Oct. 29, 1924 U.S. Passport Application of son Rev. William E. McIlwain (FS-L2-169, 3:1:3QS7-99D3-5SP9-T), whose Mecklenburg Co., NC sworn birth affidavit by nephew 'Dr. R. M. Gallant M. D.' explicitly cites 'the family record' naming parents 'Dr. William McIlwain' and 'Levicy Potts McIlwain' (both deceased), converging with original 1850-1880 Union Co., NC censuses (S499, S146, S694, S758) and S61/S64/S149.
 0 @F86@ FAM
 1 HUSB @I150@
 1 WIFE @I84@
 1 CHIL @I83@
-1 SOUR @S402@
-1 SOUR @S403@
-1 SOUR @S404@
+1 SOUR @S447@
+1 SOUR @S452@
+1 SOUR @S453@
 1 SOUR @S3@
 1 SOUR @S313@
 1 SOUR @S110@
 1 SOUR @S109@
-1 SOUR @S405@
+1 SOUR @S455@
 1 NOTE Verified by visually read original 1910 US Federal Census (Rutherford Town, Gibson Co., TN, ED 49 Sh 5B, Dwelling 109: Will R. Murdock 50 OH & wife Lutie 39 TN, married 20 yrs -> Dec 24, 1889 Gibson Co., TN per FamilySearch), shared burial plot in Rutherford Cemetery ('WILLIAM R. 1860-1941' / 'LUTIE S. 1870-1925'), and bjhughes.org Sutton lineage ('Lutie... m. Gibson Co, TN to Will Murdock').
 0 @F87@ FAM
 1 HUSB @I151@
@@ -5883,7 +6140,7 @@
 1 WIFE @I26@
 1 CHIL @I117@
 1 SOUR @S68@
-1 SOUR @S405@
+1 SOUR @S455@
 1 SOUR @S346@
 1 NOTE Upgraded from candidate/secondary_compilation to strongly_supported/indirect_records: official published Piscataway Town Register of Births (Proc. NJHS 3rd Ser. Vol. 3 [1898], p. 16, full_read scan) explicitly records 'Sutton: Wm. and Damaris' as parents of John (1674), Judah (1674/5), Richard (July 18, 1676), Joseph (1678), Benjamin (1679/80), and Dan'l (1681/2).
 0 @F89@ FAM
@@ -8036,60 +8293,372 @@
 1 TITL Detroit Free Press, November 28 (pp. 1A, 8A) and November 30, 1986 (pp. 1A, 19A, Barbara Stanton) — 'Fishman made his mark as labor champion, kingmaker' (family album scans 15, 16, 20, 21, 22)
 1 NOTE Visually read all 5 Detroit Free Press clippings (15, 16, 20, 21, 22): locks childhood origins at Seventh Street and Avenue C on the Lower East Side of Manhattan; father was an emigre from Eastern Europe and a carpenter employed by the Works Progress Administration (WPA) during the Depression; details full UAW/AFL-CIO career and Southfield residence prior to Lansing.
 0 @S394@ SOUR
+1 ABBR S838
+1 TITL Charles County, Maryland, Land Records Liber F#2 (MSA CE 82-22), pp. 1-3 (Deed on p. 2) — Original Deed of Gift of Half of 150-Acre 'Bowlings Plains' from Oliver Burch to 'my well beloved Son Justinian Burch', Witnessed by Thomas Burch & Christian Lemaister (Dated 30 Jan. 1713/14, Recorded 26 Mar. 1714)
+1 AUTH Maryland State Archives — MDLANDREC (Charles County Court, MSA CE 82-22, Liber F#2 pp. 1-3)
+1 TEXT https://landrec.msa.maryland.gov/Pages/Viewer.aspx?cid=CH&q=CE&sr=82&ssu=22&sp=1&ep=3&view=J
+1 NOTE CRACKS SECOND HALF OF LEAD-214 & CORRECTS WAVE 20 COV-501: Visually full_read verbatim on Charles County Land Records Liber F#2 p. 2 (preceded on p. 1 by William Barton to Samuel & Sarah Perrie, 11 Nov. 1713; followed on p. 3 by John Smith to Samuel Baggott, 10 Mar. 1713/14): 'At the Request of Justinian Burch of this County Planter the Subsequent Deed was recorded Martii 26th 1714 / Maryland ss: Charles County / To all Christian People to whom this present writing Shall Come I Oliver Burch do Send greeting know ye that I the Said Oliver Burch as well for & in consideracon of ye Natural affection and Fatherly love which I have & doe beare unto my well beloved Son Justinian Burch of ye Same County as also for divers others good causes and consideracons me at this present Especially moving have Given and granted and by these p[rese]nts Do give grant & confirm unto the Said Justinian Burch half of that tract of Land called Bowlings Plains it being Laid out for one hundred & fifty acres more or Less beginning at a bounded Spanish oak being the third bound tree of Bowlings Reserve binding upon the Said Land North North East for one hundred pearches to a Gum upon a plain thence South west one hundred pearches to a black oak & with a strait Line from thence to contain half of ye Said tract of Land whatsoever To have and To hold ... unto the Said Justinian Burch his heirs Executors administrators or Assigns ... witness my hand & Seale this thirtieth Day of January 1713/14'. Signed 'Oliver Burch (LS)'; 'Signed Sealed & Delivered in the presents of us / Thomas Burch / Christian Lemaister'. Direct original proof of Oliver Burch's paternal conveyance to Justinian Burch and immediate 1713/14 family-circle association with son Thomas Burch and sister-in-law Christian (Tennison) Lemaister (sister of wife Barbara Tennison Burch).
+0 @S395@ SOUR
+1 ABBR S839
+1 TITL Charles County, Maryland, Court & Land Records Liber K (MSA CE 82-10), pp. 376-378 (Entry on p. 377) — Original Deed of Gift of a Young Bay Mare from 'Tho: Allanson of Mattawoman' to 'Wm Taylor of Mattawoman' (13 Aug. 1684)
+1 AUTH Maryland State Archives — MDLANDREC (Charles County Court, MSA CE 82-10, Liber K pp. 376-378)
+1 TEXT https://landrec.msa.maryland.gov/Pages/Viewer.aspx?cid=CH&q=CE&sr=82&ssu=10&sp=376&ep=378&view=J
+1 NOTE DIRECT ORIGINAL SURVIVAL TERMINUS FOR thomasAllanson1638 (13 AUG. 1684): Visually full_read verbatim on Charles County Liber K p. 377 (immediately above 'Writts retornable for Augt Crt 1684'): 'I Tho: Allanson of Mattawoman in ye province of Mary Land doe hereby give unto Wm Taylor of Mattawoman in ye province aforesd one young bay Mare of three yeares old going on foure Marked wth a round hole in a white nose & one wald Eye & one wht foote wth my free guift from me & myne heires to ye sd Wm Taylor wth her increase as wittnesse my hand this thirteenth day of Augt 1684   Tho Allanson'. Directly verifies Saunders's S77 secondary citation of 'K:377' from the original county manuscript, establishing that thomasAllanson1638 was alive at Mattawoman on 13 August 1684.
+0 @S396@ SOUR
 1 ABBR S84
 1 TITL Lansing State Journal, Friday, November 28, 1986, pp. 1A & 2A (C. A. Chien) — 'AFL-CIO's Fishman dead at 62' (family album scans 17 and 18)
 1 NOTE Visually read scans 17-18: records exact time of death 1:55 p.m. Thursday Nov 27, 1986 at Washington Hospital Center; notes move from Southfield to Lansing ~1 year earlier (~Nov 1985); sidebar prints typo 'Born Jan. 4, 1924, in New York City'.
-0 @S395@ SOUR
+0 @S397@ SOUR
+1 ABBR S840
+1 TITL Charles County, Maryland, Court & Land Records Liber L (MSA CE 82-11), pp. 20-22 (Order on p. 20; Session Date 11 Nov. 1684 on pp. 21-22) — Original Court Order Confirming 'Charles Allansons Choyce of Mr Geo: Thompson for his Guardian'
+1 AUTH Maryland State Archives — MDLANDREC (Charles County Court, MSA CE 82-11, Liber L pp. 20-22)
+1 TEXT https://landrec.msa.maryland.gov/Pages/Viewer.aspx?cid=CH&q=CE&sr=82&ssu=11&sp=20&ep=22&view=J
+1 NOTE DIRECT ORIGINAL PROOF OF charlesAllison1666 MINORITY/GUARDIANSHIP & thomasAllanson1638 DEATH BEFORE 11 NOV. 1684: Visually full_read verbatim on Charles County Liber L p. 20 (third court order of the November 1684 session, explicitly dated on pp. 21 and 22 'this day vizt ye Eleaventh day of Novemb in ye Ninth yeare of his Ldpps Dominion &c Annoq Domi 1684'): 'Ord[ere]d yt Charles Allansons Choyce of Mr Geo: Thompson for his Guardian be Confirmed'. Paired with Liber K p. 377 (13 Aug. 1684), these two independent original county manuscripts bracket father Thomas Allanson's death strictly between 13 August 1684 and 11 November 1684 (corroborating S77's 9 Oct. 1684 Testamentary Proceedings caveat) and verify that son Charles Allanson/Allison was a minor aged 14-20 (eligible to choose his own guardian) in Nov. 1684.
+0 @S398@ SOUR
+1 ABBR S843
+1 TITL Charles County, Maryland, Court & Land General Index 1658-1722 (MSA CE 83-1), p. 31 — Original Index Entries for 'Burch Justn. his Deed of Gift from his father Oliver Birch — 2' (Liber F#2, 1714) & 'Birch Oliver Levy Free — 496' (June Court 1715, Liber E#2)
+1 AUTH Maryland State Archives — Public Page Viewer Engine (pve.msa.maryland.gov, MSA CE 83-1 p. 31)
+1 TEXT https://guide.msa.maryland.gov/pages/series.aspx?id=CE83
+1 NOTE 300-DPI PALEOGRAPHY CORRECTION OF WAVE 20 COV-501 / LEAD-214 & NEW 1715 LEVY-FREE LANDMARK: Visually full_read at 300-DPI superzoom on Charles County General Index CE 83-1 p. 31: (1) Under 'Anno 1714 | Liber F #2', the opening line literally reads 'Burch Justn. his Deed of Gift from his father Oliver Birch — 2' (correcting Wave 20's misreading 'Burch Jno. ... p. 8'; the adjacent lines read 'Baggett Saml ... 3 & 4' and 'Bateman Tho. his Deed of Demise from Mary Neale — 7 & 8', explaining why Wave 20 found Neale-Bateman at p. 8 and directly unlocking Oliver Burch's 1713/14 deed at Liber F#2 p. 2); (2) Above Liber F#2, under 'June 1715' (Court Liber E#2, MSA CM376-25), reads 'Birch Oliver Levy Free — 496' (confirming Oliver Burch was excused from county poll taxes in June 1715 at approx. age 68; subsequent p. 32 under Liber G#2 March Court 1716/7 p. 177 notes 'Burch Oliver who was Levy free ordered now to pay publick & County [Levy]').
+0 @S399@ SOUR
+1 ABBR S848
+1 TITL York District, SC Probate Loose Papers, Case #33 File #1376 (Estate of John McElwain Jr.): Order of Sale (10 Jan 1837) & Sworn Settlement with Four $150 Distributee Receipts (4 Feb 1839, sworn 3 Feb 1840) — Elizabeth McIlwain, James Finley, Wm McIlwain, & Mary Campbell
+1 AUTH York County (York District), SC Probate Court — Estate Papers Case #33 File #1376 (FamilySearch ARK 3:1:939L-FX9L-Q8)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-FX9L-Q8
+1 NOTE Visually full_read + 1:1 cropped. Left page: Order of Sale issued 10 Jan 1837 by Benjn Chambers OYD to Charles McElwain Admr of John McElwain decd (sale set for 26 Jan 1837 on 12 months credit). Right page: 'Charles McElwain Admr of Jno McElwain [decd] Setmt by producing the following recpts Viz' — four identical $150.00 full-share receipts dated '4th feby 1839' (sworn 'February 3rd 1840' before 'Benjn Chambers OYD'): (1) Elizabeth McIlwain ('$150 in full as one of the Legatees of the said Estate This 4th feby 1839 | Test Alexr McIlwain'); (2) James Finley ('$150 in full of my part of the estate This 4th feby 1839' — VISUALLY CORRECTS OCR 'July 1839' and 'Feby 1849' to exact ink '4th feby 1839'!); (3) Wm McIlwain ('$150 in full as one of the Legatees of the said estate This 4th feby 1839 | Test Alexr McIlwain'); and (4) Jno Campbell for Mary Campbell ('$150 in full as one of the Legatees of said estate This 4th feby 1839 | Test Wm McIlwain'). Directly proves Wm McIlwain (age ~21 in Feb 1839) received an equal statutory sibling share of intestate John McElwain Jr.'s estate from administrator Charles McElwain.
+0 @S400@ SOUR
+1 ABBR S849
+1 TITL York District, SC Probate Loose Papers, Case #33 File #1376 (Estate of John McElwain Jr.): Original Letters of Administration (10 Jan 1837), Nil Return (12 Jan 1841), & Sworn $150 Distributee Receipt of David McElwain (15 Jan 1842, sworn 20 Jan 1842, Test Alexr McElwain)
+1 AUTH York County (York District), SC Probate Court — Estate Papers Case #33 File #1376 (FamilySearch ARK 3:1:939L-FX92-6B)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-FX92-6B
+1 NOTE Visually full_read + 1:1 cropped. MAJOR UNINDEXED VISUAL DISCOVERY: Top-left slip reads verbatim: 'Charles McElwain Admr of the estate of Jno McElwain decd produces the following recpt as a Setmt for said estate Jany the 20th 1842 Viz | Jany 15th 1842 Recd of Charles McElwain Admr of Jno McElwain decd estate one hundred & fifty dollars of my part in full | Test Alexr McElwain | David McElwain | Sworn to before me Jany 20th 1842 | Benjn Chambers OYD' (Round 1 OCR completely missed 'Test Alexr McElwain', the exact same sibling witness as Elizabeth & Wm McIlwain's 1839 receipts!). Bottom-left slip records Charles McElwain's 12 Jan 1841 annual return ('same as last Setmt made in 1840 without receiving or paying out any thing'), explaining why David McElwain (b. ca. 1820-1821) did not collect in Feb 1839 or Jan 1841 while still a minor, then collected his exact $150 sibling share upon turning 21 by Jan 15, 1842. Right side holds the original printed/manuscript Letters of Administration granted 10 Jan 1837 by Benjn Chambers OYD to Charles McElwain.
+0 @S401@ SOUR
 1 ABBR S85
 1 TITL Detroit Labor News, Vol. 8, No. 48, Thursday, December 4, 1986, pp. 1 & 3 — 'Samuel Fishman: Labor was his life — 1924-1986' (family album scans 06 and 07)
 1 NOTE Visually read scans 06-07: confirms 1924-1986 dates, final Detroit picket line Nov 19, 1986 (IUOE Local 547 at North Detroit General Hospital) before Washington DNC meetings, and Dec 8 memorial at Ford Local 600, 10550 Dix Road, Dearborn.
-0 @S396@ SOUR
+0 @S402@ SOUR
+1 ABBR S850
+1 TITL York District, SC Estate Record Book pp. 384–385 (3 Feb 1840): Recorded Settlement of John McElwain Jr. Estate ($150 x 4 Receipts) & Adjacent Annual Return on William Ardary [Ardrey] Estate by Charles McElwain & Wm A. Ardary
+1 AUTH York County (York District), SC Probate Court — Estate Records Book pp. 384-385 (FamilySearch ARK 3:1:939L-JFSQ-4G)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-JFSQ-4G
+1 NOTE Visually full_read. Left page (p. 384): Official Estate Book entry reproducing all four '4th feby 1839' $150.00 receipts paid by Charles McElwain Admr of John McElwain decd to Elizabeth McIlwain (Test Alexr McIlwain), James Finley ('4th feby 1839', independently confirming OCR correction), Wm McIlwain (Test Alexr McIlwain), and Jno Campbell for Mary Campbell (Test Wm McIlwain), sworn 3 Feb 1840 before Benjn Chambers OYD. Right page (p. 385): Adjacent annual return filed the exact same day (3 Feb 1840) on the estate of William Ardary [Ardrey] decd, reinforcing Charles McElwain's concurrent role as co-administrator of the Ardrey estate alongside Wm A. Ardary (see 1831 bond FS-L2-166).
+0 @S403@ SOUR
+1 ABBR S851
+1 TITL York District, SC Probate Loose Papers (Three Slips): Uncle David McIlwain's $30 Legacy Receipt (Oct 31, Case #29 File #1210), Original Autograph $150 Receipt of John Campbell for Mary Campbell Witnessed by Wm McIlwain (4 Feb 1839), & 10 Jan 1837 Warrant of Appraisement (Case #33 File #1376)
+1 AUTH York County (York District), SC Probate Court — Estate Papers Cases #29/#33 (FamilySearch ARK 3:1:939L-FX9L-3L)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-FX9L-3L
+1 NOTE Visually full_read + 1:1 cropped both left slips. Top-left (original autograph slip, Case #29 File #1210): 'Received of Charles Mcilwain Executor of John Mcilwain Decd Thirty Dollars it Being in f[ull] [ink: "in f" w/ raised mark] the Legacy left me by Said Deced October 31st | David Mcilwain [? — ink: "David Mcilniain" / "Mcilwain" w/ terminal flourish]' — matches grandfather John McElwain's 1821/1828 will (S280/S287) leaving $30 to son David, cleanly separating uncle David (b. ~1781) from nephew David's 1842 $150 sibling share (FS-L2-156). Bottom-left (original faint autograph slip, Case #33 File #1376): 'Recd of Charles Mcelwain Admr of John Mcelwain one Hundred and fifty Dollars in full as one of the legtee of the Sd Estate this 4 Feby 1839 | Test Wm McIlwain | John Campbell For Mary Campbell' — preserves the authentic handwritten autograph 'Test Wm McIlwain'! Right: Original 10 Jan 1837 Warrant of Appraisement on John McElwain decd (Benjn Chambers OYD), appraisers sworn 20 Jan 1837 before Minor Sadler Q.U.
+0 @S404@ SOUR
+1 ABBR S852
+1 TITL York District, SC Estate Record Book pp. 125–126 (Jan 1837): Recorded Letters of Administration, Warrant of Appraisement, & 27 Jan 1837 Inventory of Intestate John McElwain Jr.
+1 AUTH York County (York District), SC Probate Court — Estate Records Book pp. 125-126 (FamilySearch ARK 3:1:939L-JW3Q-DK)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-JW3Q-DK
+1 NOTE Visually full_read. Recorded copies of Letters of Administration granted 10 Jan 1837 to Charles McElwain on intestate John McElwain decd, Warrant of Appraisement (10 Jan 1837, sworn 20 Jan 1837 before Minor Sadler Q.U.), and Appraisement/Inventory taken 27 Jan 1837, establishing the opening valuation of grandson John McElwain Jr.'s intestate estate.
+0 @S405@ SOUR
+1 ABBR S853
+1 TITL York District, SC Probate General Index p. 60 (1818–1851): Consecutive Pairing of Case #29 File #1210 (1828 John McElwain, Exors David McElwain et al) & Case #33 File #1376 (1837 John McElwain, Admr Charles McElwain)
+1 AUTH York County (York District), SC Probate Court — General Index to Estates p. 60 (FamilySearch ARK 3:1:939L-FDZ7-F)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-FDZ7-F
+1 NOTE Visually full_read. Official York District Probate General Index p. 60 explicitly lists both consecutive McElwain decedents: '1828 | John McElwain | David McElwain et al | Exors | Case 29 | File 1210' (grandfather johnMcilwain1750, S280/S287) and '1837 | John McElwain | Charles McElwain | Admr | Case 33 | File 1376' (grandson John McElwain Jr.), confirming both estates' official packet numbers and separating them cleanly.
+0 @S406@ SOUR
+1 ABBR S854
+1 TITL York District, SC Probate Loose Papers (26 Dec 1854): $4,000 Administration Bond & Printed Letters on Estate of Charles McElwain Senr. — Signed Charles McElwain, C. P. Sandifer, L. P. Sadler, & John Campbell
+1 AUTH York County (York District), SC Probate Court — Estate of Charles McElwain Senr. (FamilySearch ARK 3:1:939L-FN92-HD)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-FN92-HD
+1 NOTE Visually full_read. Original loose $4,000 bond dated 26 Dec 1854 (Ordinary of York District) on the estate of 'Charles McElwain Senr' with four clear original autographs: 'Charles McElwain' [Jr.], 'C P Sandifer' [Calvin P. Sandifer], 'L P Sadler', and 'John Campbell' [son-in-law, husband of Mary McIlwain Campbell], accompanied by printed Letters below. Note: Rather than indicating pure intestacy, this bond follows the Nov 29, 1854 probate of Charles's Oct 18, 1854 will (S281) by the exact same two fiduciaries, who are styled 'admrs & Exors' on the Jan 1855 inventory and sale bill (FS-L2-162, FS-L2-163).
+0 @S407@ SOUR
+1 ABBR S855
+1 TITL York District, SC Probate Loose Papers (Jan 1855): Inventory & Appraisement of Estate of Charles McElwain Senr. (140 Acres @ $8 = $1,120; 299 Acres @ $5 = $1,495; Four Promissory Notes on D. McIlwain 1842–1845 & Note on Jas. Finley 1848)
+1 AUTH York County (York District), SC Probate Court — Estate of Charles McElwain Senr. (FamilySearch ARK 3:1:939L-FN92-H8)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-FN92-H8
+1 NOTE Visually full_read. Original loose inventory/appraisement of Charles McElwain Senr. estate shown by 'admrs & Exors' [Charles McIlwain Jr. & Calvin P. Sandifer]. Real estate matches S281 & 1860 census S727 to the dollar: '140 acres @ $8.00 = $1,120.00' (widow Margaret's homestead life estate, valued at exact $1,120 in 1860 census S727!) plus '299 acres @ $5.00 = $1,495.00'. Notes & accounts list four promissory notes on 'D. McIlwain' ('Sept 9 1845 $5.25', '[Sept] 11 1844 $8.13', 'Aug 1 1844 $5.00', and '1842 $4.12 1/2') plus 'Jas. Finley' ('Dec 28 1848 $3.98'), directly documenting ongoing 1842-1845 financial dealings between Charles Sr. and David McIlwain immediately after David's Jan 1842 majority and prior to his move to Mississippi.
+0 @S408@ SOUR
+1 ABBR S856
+1 TITL York District, SC Appraisal & Sale Book pp. 404–405 (18 Jan 1855): Sale Bill of Personal Property of Charles McElwain Senr. ('admrs & Exors') — Buyers Mrs. Margaret McIlwain, Chas McIlwain, Alex McIlwain, Jas Finley, John Campbell, & William Adkins
+1 AUTH York County (York District), SC Probate Court — Appraisal & Sale Book pp. 404-405 (FamilySearch ARK 3:1:939L-JC9S-83)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-JC9S-83
+1 NOTE Visually full_read. Official Sale Book pp. 404-405 clearly headed '18 Jany 1855' (VISUALLY CORRECTING Round 1 OCR '1834'!), explicitly styling the estate representatives 'admrs & Exors' of Charles McElwain Senr. Names the exact family buyer network: widow 'Mrs. Margaret McIlwain', sons 'Chas McIlwain' and 'Alex McIlwain', sons-in-law 'Jas Finley', 'John Campbell', and 'William Adkins' (husband of daughter Margaret/Adkins).
+0 @S409@ SOUR
+1 ABBR S857
+1 TITL York District, SC Appraisal & Sale Book p. 406 (18 Jan 1855): Continuation of Sale Bill & Real Estate Sale of Charles McElwain Senr. — 299 Acres @ $5.00 ($1,495.00) Purchased by Alex McIlwain
+1 AUTH York County (York District), SC Probate Court — Appraisal & Sale Book p. 406 (FamilySearch ARK 3:1:939L-JC9Q-2C)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-JC9Q-2C
+1 NOTE Visually full_read. Official Sale Book p. 406 continuing the 18 Jan 1855 sale of Charles McElwain Senr.'s estate, recording the real-estate sale of '299 Acres @ $5 = $1,495.00' to 'Alex McIlwain' (exact match to the 299-acre tract appraised at $5/acre on loose inventory FS-L2-162, leaving the separate 140-acre $1,120 homestead in widow Margaret's life estate per S281 & S727).
+0 @S410@ SOUR
+1 ABBR S858
+1 TITL York District, SC Probate Loose Papers (17 Jan 1863, returned 23 Jan 1863): Appraisement Bill & Sale Bill of Estate of Margaret McIlwain decd (James Finley Admr) — Proving Death Before 17 Jan 1863
+1 AUTH York County (York District), SC Probate Court — Estate of Margaret McIlwain decd (FamilySearch ARK 3:1:939L-FN94-D3)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-FN94-D3
+1 NOTE Visually full_read. Original loose Appraisement Bill & Sale Bill of 'Margaret McIlwain decd', administered by son-in-law 'James Finley Admr', dated 'Jan. 17, 1863' and returned 'Jan. 23, 1863' before 'Jno A Brown O.Y.D.'. Appraisement lists 'Charles McIlwain Dr to the estate | Hire of Two negroes during 1861 — Frank & Lizzy [?] slaves 100.00' (VISUALLY CORRECTS OCR '160.00' to '100.00'!), 'Hire of the Man Frank slave 1862 — 50.00', and 'Rent of Land homestead 10.00' (directly matching Charles's S281 homestead life estate!). Sale Bill ($341.55) buyers confirm the exact same family circle: 'Mrs. Thomason', 'Mrs. McIlwain' [Violet Jane], 'Jas. Finley', 'Robt. Finly', 'Mrs. Campbell', and 'Mrs. Adkins'. Proves margaretArdrey1785 died strictly bef 1863-01-17.
+0 @S411@ SOUR
+1 ABBR S859
+1 TITL York District, SC Probate Loose Papers (29 Mar 1831): Letters of Administration with Will Annexed & $6,000 Bond on Estate of William Ardary [Ardrey] decd to Wm A. Ardary & Charles McElwain (Four Original Autographs)
+1 AUTH York County (York District), SC Probate Court — Estate of William Ardrey decd (FamilySearch ARK 3:1:939L-NSSS-JR)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-NSSS-JR
+1 NOTE Visually full_read. Original loose Letters of Administration with the Will Annexed & $6,000 Bond dated '29 March 1831' on the estate of 'William Ardary [Ardrey] decd' granted jointly to 'Wm A. Ardary & Charles McElwain', bearing four clear original autographs: 'William A. Ardrey', 'Charles McElwain', 'Jas. Johnson', and 'John Massey'. Synchronizes with the 3 Feb 1840 Ardrey return entered directly beside John McElwain Jr.'s settlement on Estate Book pp. 384-385 (FS-L2-157), establishing Charles McIlwain's intimate Ardrey family fiduciary alliance.
+0 @S412@ SOUR
 1 ABBR S86
 1 TITL The Jewish News (Detroit), December 5, 1986 / 3 Kislev 5747, Cover & pp. 14-16, 18 — 'FINAL THOUGHTS' (Noam Gelfond) and Obituary 'Samuel Fishman' (family album scans 08-12)
 1 NOTE Visually read all 5 Jewish News pages (08-12): p. 18 obituary explicitly names survivors wife Doris of Lansing, son Phillip abroad, daughter Ann, two sisters Diane Lieber and Shirley Hirsch both of New York City, and one grandson, and confirms burial in Mount Lebanon Cemetery, Adelphi, Maryland.
-0 @S397@ SOUR
+0 @S413@ SOUR
+1 ABBR S860
+1 TITL York District, SC Deed Book pp. 592–593 (1858): Sheriff's Deed (S. C. Youngblood to James L. Wright; Writ 16 Mar 1857 Charles McIlwain & C. P. Sandifer vs. Stanley Fewell $281.85) — Mapping Tools Fork Creek & McIlwains Branch
+1 AUTH York County (York District), SC Register of Mesne Conveyance — Deed Book pp. 592-593 (FamilySearch ARK 3:1:3QS7-L9CR-LSWQ)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QS7-L9CR-LSWQ
+1 NOTE Visually full_read. Actual Deed Book pages are '592-593' (VISUALLY CORRECTING OCR '599'!). Sheriff S. C. Youngblood conveys tract to James L. Wright following writ dated 16 Mar 1857 in suit 'Charles McIlwain & C P Sandifer [executors/administrators of Charles McIlwain Senr.] vs. Stanley Fewell' for $281.85, mapping exact local neighborhood landmarks: 'Tools Fork Creek', 'McIlwains branch', 'Lands Ford Road', and 'Fewells Fork' — confirming the Tools Fork homestead geography of S292.
+0 @S414@ SOUR
+1 ABBR S861
+1 TITL York District, SC Estate Record Book pp. 30–31 (6 June 1828): Inventory & Appraisement of Estate of John McElwain Senr. Deceased ($567.51 1/2, incl. 148 1/2 Acres Land $450.00; Shown by Charles & David McElwain)
+1 AUTH York County (York District), SC Probate Court — Estate Records Book pp. 30-31 (FamilySearch ARK 3:1:939L-V7K7-P)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:939L-V7K7-P
+1 NOTE Visually full_read + 1:1 cropped right page. Actual Estate Book pages are '30-31' (VISUALLY CORRECTING OCR '20'!). Lists '148 1/2 Acres Land | 450.00' (VISUALLY CORRECTING OCR '1487'!), livestock, farming tools, books, household goods, and 'Ballance of a note on James Johnson 6.44', totaling '$567.51 1/2'. Certification reads verbatim: 'We do Certify that the above is a bill of all the goods & Chattles belonging to the estate of Jno McElwain Deceased Shown to us by Charles McElwain & David McElwain June 6th 1828.' Signed by appraisers 'Samuel Chambers', 'Joseph Mcain' [McCain, 1:1 cropped], and 'Jas. Wright'.
+0 @S415@ SOUR
+1 ABBR S862
+1 TITL U.S. Passport Application (29 Oct 1924) of Rev. William E. McIlwain (b. 19 Feb 1848 Union Co., NC): Mecklenburg Co., NC Birth Affidavit by Nephew Dr. R. M. Gallant M.D. Naming Parents 'Dr. William McIlwain' & 'Levicy Potts McIlwain'
+1 AUTH National Archives / U.S. Dept. of State — U.S. Passport Applications, 1795–1925 (FamilySearch ARK 3:1:3QS7-99D3-5SP9-T)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QS7-99D3-5SP9-T
+1 NOTE Visually full_read. Complete original 1924 U.S. Passport Application (with portrait photograph) of Rev. William E. McIlwain (son of williamMauriceMcilwain1818 & levicaCrockettPotts1825). Accompanying Mecklenburg Co., NC sworn birth affidavit reads verbatim: affiant 'Dr. R. M. Gallant', relationship 'nephew' [written above crossed-out 'brother'], deposes he knows 'by the family record' that William E. McIlwain was born in 'Union County, N. C.' on 'Feby 19th 1848', and that his father was 'Dr. William McIlwain' and his mother was 'Levicy Potts McIlwain', both now deceased; signed 'R. M. Gallant M. D.', sworn 29 Oct 1924 before J. W. Cobb N.P. Completely crushes Round 1 OCR errors ('D. Tallant', 'William in Wait', 'Levi Patts McKain') and independently corroborates williamMauriceMcilwain1818 x levicaCrockettPotts1825 from the family record!
+0 @S416@ SOUR
 1 ABBR S87
 1 TITL 1950 U.S. Federal Census, Bronx County, New York, ED 3-812, Sheet 10 (image 0011), Lines 5-6 & Sample Line 5 — Harry and Yetta Fishman (901 East 172nd Street, Apt 9)
 1 TEXT https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-050130%2F43290879-New_York-050130-0011.jpg/full/max/0/default.jpg
 1 NOTE Visually read full schedule and 4 zoomed IIIF crops (enumerated April 4, 1950 by Frances Brown): 901 East 172nd St, Apt 9, Serial 100 — Fishman, Harry, Head, W, M, 55, Mar, b. Russia (155), Na Yes, Item 15 OT/No/No/No; Sample Line 5: same house 1 year ago Yes, Father b. Russia, Mother b. Russia (455), highest grade S8 finished, worked 40 weeks in 1949 earning $1,700, military service WWII/WWI/Other No/No/No; Yetta, Wife, W, F, 48, Mar, b. Poland (123), Na Yes. Directly across East 172nd St from daughter Diane & Bernard Lieber in adjacent ED 3-813.
-0 @S398@ SOUR
+0 @S417@ SOUR
 1 ABBR S88
 1 TITL 1950 U.S. Federal Census, Bronx County, New York, ED 3-813, Sheet 72 (image 0025), Lines 2-4 — Bernard and Diane (Fishman) Lieber (1458 Minford Place, Apt 3C)
 1 TEXT https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-050131%2F43290879-New_York-050131-0025.jpg/full/max/0/default.jpg
 1 NOTE Visually read full schedule (enumerated April 15, 1950): 1458 Minford Place, Apt 3C — Lieber, Bernard, Head, W, M, 30, Mar, b. N.Y., Instructor (Settlement House, P, 40 hrs); Diane, Wife, W, F, 28, Mar, b. Pennsylvania (073), Keeping House; Eileen [Ilene], Daughter, W, F, 4, Nev, b. N.Y. Independently confirms Pennsylvania birthplace of Harry & Yetta Fishman's children.
-0 @S399@ SOUR
+0 @S418@ SOUR
 1 ABBR S89
 1 TITL Official Obituary of Diane Lieber (née Fishman), February 26, 1922 – July 15, 2025 (Sinai Chapels, Forest Hills, NY, via Dignity Memorial)
 1 TEXT https://www.dignitymemorial.com/obituaries/forest-hills-ny/diane-lieber-12452687
 1 NOTE Indexed full obituary details via Dignity Memorial / Sinai Chapels: born Feb 26, 1922 in Philadelphia, PA to Russian and Polish immigrant parents Harry and Yetta Fishman; moved with younger siblings Sam and Shirley to Lower East Side of Manhattan in early 1930s; graduated Seward Park High School; married Bernard 'Ben' Lieber in 1943 (public school teacher, Boys Club administrator, Catskills camp director); children Ilene (1945) and Joel (1950); resided in Manhattan, Bronx, Glen Oaks Queens (70 years), and Little Neck; died July 15, 2025 age 103, predeceased by Ben, Ilene, Joel, Sam, and Shirley.
-0 @S400@ SOUR
+0 @S419@ SOUR
+1 ABBR S897
+1 TITL Gibson County, Tennessee, Deed Book (1850-1853), p. 115 — Original Recorded March Term 1853 Circuit Court Decree (Saturday, 26 March 1853): Ex Parte Petition of Nancy Wallingsford Administratrix of Isaac Wallingsford Deceased, Naming All Surviving Children & All Seven Minor Gately Grandchildren
+1 AUTH FamilySearch — Gibson County, Tennessee Deed Books (3:1:3Q9M-CS5Q-S3LJ-P, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS5Q-S3LJ-P
+1 NOTE NUCLEAR #5/#17 CRACK (full_read, Deed Book p. 115): Header reads 'State of Tennessee Gibson County Circuit Court March Term 1853 / Proceedings in Said court on Saturday of Said March Term 1853 26th of month'; margin 'Ex parte Petition for the Sale of land'. Verbatim text: 'Be it remembered that on this day the Ex parte Petition of Nancy Wallingsford administratrix of Isaac Wallingsford deceased John B Wallingsford Green Jacobs & his wife Mary Moses Wallingsford George W. Wallingsford Mahala Wallingsford William McMinn and Matilda his wife Isaac Wallingsford Jane Wallingsford William Wallingsford Wesley Wallingsford — Martha Gately, Isaac S. [or I.?] Gately William Gately John Gately Henry S. Gately Robert Gately & Jane Gately the last ten of whom are minors under the age of 21 years and appear and petition by their next [friend] John B Wallingford came on to be heard...' (NOTE: visual full_read corrects OCR 'Mary Wallings Lord' -> 'Moses Wallingsford', matching 1836 bondsman Moses B. Wallingsford S252!). Confirms sale of 61 acres in Civil District No. 1 adjoining James Lankford's 50-acre & 100-acre tracts, E. West, Sloan, & Mathew Wilson to highest bidder Nancy Wallingsford for $244.00, with her dower interest valued at $61.00 (order continues onto unpulled p. 116). Counts exact ten minors: Jane, William, & Wesley Wallingsford + all 7 Gately children matching Henry Gately's 1850 household S139 (incl. Jane Gately = Mahala Jane Gatley).
+0 @S420@ SOUR
+1 ABBR S898
+1 TITL Mecklenburg County, North Carolina, Will Book F, pp. 6-7 — Original Recorded Will of James Potts (1781), Naming Beloved Wife Margret Potts, Sons William & John Potts, Daughter Jane Baxter, Grandson James Potts Baxter, Brother John Potts, & Bequest of Home Plantation and 'Bia to John' at Mother's Decease
+1 AUTH FamilySearch — Mecklenburg County, North Carolina Will Books, Book F pp. 6-7 (3:1:3QS7-L9GW-BLXZ, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QS7-L9GW-BLXZ
+1 NOTE CRACKS #6 & #26 (full_read, Will Book F pp. 6-7): 'In the name of God Amen, I James Potts of Mecklenburg County No Carolina being Weak in body but of Sound perfect memory & understanding ...' Bequeaths to 'my beloved wife Margret Potts this plantation we now live on according to the boundary line betwixt John Potts & me & plow & horses & four cows & four sheep & the two old negros & ... little negro wench named Phebe'; divides hard money & 5,200 pounds paper money among 'Margret my wife & three Children', 'William Potts & John Potts & my Grandson James Potts Baxter'; 7 pounds 15 shillings in 'my brother John Potts hands to be equally divided betwixt my three children William & John Potts & Jane Baxter'; Rocky River plantation to be sold for 'my two sons William & John Potts & James Potts Baxter'; plantation 'known name of McCries's [McRee's?]' to 'John Baxters son James Potts Baxter'; two large Bibles & body clothes to 'my two sons William & John Potts'; and critically: 'NB as for the plantation we now live upon, it is to be given to John Potts at his mothers decease or at her marriage, likewise the two old negros Bia & Moll is to be given to my two sons William & John Potts Bia to John & Moll to William at the death or marriage of their mother'. Directly proves John Potts was biological son of James Potts & wife Margaret, and locks across generations to John Potts's 1791 deed transferring 'a Negro man named Bija'!
+0 @S421@ SOUR
+1 ABBR S899
+1 TITL Lancaster County, Pennsylvania, Will Book B-1, pp. 621-622 — Original Recorded Will & Probate of James McKee of Derry Township (Dated 19 Aug. 1757, Proved 29 Nov. 1762), Explicitly Naming Wife Margrat McKee, Son Robert McKee, & Sons-in-Law 'my Son James Potts', 'my Son Moses Potts', & 'my Son Samuel Reed'
+1 AUTH FamilySearch — Lancaster County, Pennsylvania Will Book B-1 pp. 621-622 (3:1:3QS7-899B-VCKS, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QS7-899B-VCKS
+1 NOTE REFUTES OCR 'LOTTS' & CRACKS MCKEE -> POTTS ORIGIN (#6 CHAIN, full_read, Will Book B-1 pp. 621-622): Visual reading of p. 621 shows unmistakable script capital 'P' (identical to 'Province of Pensyelvania', 'Perfect', 'Part or Portion', 'Power') in BOTH 'James Potts' and 'Moses Potts', refuting FamilySearch OCR's 'Lotts'. Verbatim: 'I James McKee of Derry Township & County of Lancaster and Province of Pensyelvania ... Item I bequeath to my Son Robert McKee five shillings for his part and Portion of my Estate, more I Bequeath to my Son James Potts five shillings for his Part or Portion of my Esteat, more I Bequeath to my Son Moses Potts five shillings for his Part and Portion of my Esteate more I bequeath to my Son Samuel Reed five Shillings for his part and Portion of my Estate farther I do leave my dear and loving Wife Margrat McKee with the Assistance of James Shaw and my loving Son Robert McKee to be my Executors during her Widow hood ... Wittness my hand & Seal this Nineteenth Day of August in the Year of our Lord God one thousand Seven hundred & fifty seven / Jas McKee (his Mark) (Seal) / Wittness ... James McKee, Agness (her Mark) Shaw.' Probate p. 622: proved 29 November 1762 (contextually flanked by 10 Mar. 1762 on p. 621 & 6 Dec. 1762 on p. 622, correcting OCR '1702') by Agnes Shaw & James Shaw (renouncing executorship) before Edw. Shippen D.Rr., Letters Testamentary granted to 'Margaret McKee the Executrix'. Locks James Potts & Moses Potts as sons-in-law ('my Son') of James & Margaret McKee of Derry Twp., Lancaster Co., PA.
+0 @S422@ SOUR
 1 ABBR S9
 1 TITL Lawrence Kestenbaum, The Political Graveyard: Michigan Labor Leaders (entry for Samuel Fishman of Oak Park, Oakland County, MI)
 1 TEXT https://politicalgraveyard.com/geo/MI/labor.html
 1 NOTE Secondary political biographical directory identifying Samuel Fishman of Oak Park, Oakland County, Michigan: President UAW Local 36 (1957-1962), President Michigan AFL-CIO, Delegate to Democratic National Conventions 1968 (alternate), 1972 (alternate), 1980, 1984 (Rules Committee), DNC member from Michigan (1973-1981, 1984); explicitly notes 'Burial location unknown.'
-0 @S401@ SOUR
+0 @S423@ SOUR
+1 ABBR S900
+1 TITL Mecklenburg County, North Carolina, Will Book D, pp. 64-65 — Original Recorded Will (16 Jan. 1800) & Codicil (23 Dec. 1800) of James Houston, Naming Wife Grace, Four Children ('James, Agness, wife to John Potts, Margaret Wife to John Patterson & Susannah wife to William Morrison'), Potts Granddaughters, & Sister Isabella Smith
+1 AUTH FamilySearch — Mecklenburg County, North Carolina Will Book D pp. 64-65 (3:1:3QS7-L9GW-BLGY, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QS7-L9GW-BLGY
+1 NOTE CRACKS #8 & #21 (full_read, Will Book D pp. 64-65): p. 64 continues will: 'Elizabett, Mary, & Nancy Potts, to each of them Twenty dollars to be paid them when they are 18 Years of age or the day of their marriage ... To my Sister Isabella Wife to William Smith Forty dollars, to my Grandson James Houston Morrison, son to Davd Morrison one hundred dollars, to my Grandson James Houston Patterson son to John Patterson two hundred dollars to my daughter Margaret wife to John Patterson aforesaid Eighty dollars ... & the remainder of the monies arising from the sales as aforesaid be Equally divided between my four Children Viz James, Agness, wife to John Potts, Margaret Wife to John Patterson & Susannah wife to William Morrison share & share alike'. Executors: William Stitt, 'my son James Houston', & 'my son in law John Patterson'. Dated 16 Jan. 1800; wit. Hugh Houston, James Stitt, John McCorkle; signed 'James Houston (Seal)'. Codicil (pp. 64-65, dated 23 Dec. 1800; wit. James Stitt, J Houston, Ann McCorkle): bequeaths to 'daughter Susannah wife to William Morrison', leaves to 'my wife Grace two negro children not mentioned in my Will named Jude & Nance', directs sale of 100 A. (bought of Robert Dunn) & 150 A. (bought of William Givens) to be equally divided among 'my four Children Viz James, Agness wife to John Potts, Margaret wife to John Patterson & Susannah wife to William Morrison', and devises home plantation & remaining 150 A. to son James 'at his mothers death'.
+0 @S424@ SOUR
+1 ABBR S901
+1 TITL Mecklenburg County, North Carolina, Original Loose Will of Agnes Potts (Stamped #2174, Dated 3 March [?] 1830) — Explicitly Naming Eight Daughters, 'my only Son William Potts', & Sole Executor 'my Son in Law John Houston'
+1 AUTH FamilySearch — Mecklenburg County, North Carolina Original Wills, Folder 'POTTS, Agness 1830' (3:1:3QS7-L9G4-MSSW-K, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QS7-L9G4-MSSW-K
+1 NOTE DIRECT ORIGINAL LOOSE WILL OF agnesHouston1760 (full_read, stamped 2174): 'I Agnes Potts of the State of North Carolina and County of Mecklenburg ...' Bequeaths enslaved people to each of her eight daughters: 'my oldest Daughter Jane McCulloch' (Rose & two youngest children Jacob & Nelson), 'my Daughter Grace Crockett' (Jinny [Tissy?]), 'my Daughter Peggy Robinson' (Amos), 'my Daughter Susan Stitt' (Cynthia), 'my Daughter Elizabeth Houston' (Wilson), 'my Daughter Polly Robinson' (Violet), 'my Daughter Nancy Gorden' (Jack), 'my Daughter Carline Wyatt' (Joe); then critically: 'Item I give and bequeath to my only Son William Potts, fifty Dollars, to be paid him out of my money' (refuting OCR 'Lotts'!). Directs sale of Juliett & residue divided equally among her eight daughters 'Jane McCulloch, Grace Crockett, Peggy Robinson, Susan Stitt, Elizabeth Houston, Polly Robinson, Nancy Gorden, and Carline Wyatt'; appoints 'my Son in Law John Houston' sole executor; dated 'this 3d day of March [?faint] 1830', signed 'Agnes (her X Mark) Potts (Seal)', wit. J Williamson Junr & James H. Morrison. Matches identically the six eldest children in John Potts's 1791 deed (Jean, Gracey, Margaret, Susannah, Wm, Elizabeth) plus three younger post-1791 daughters (Polly, Nancy, Carline).
+0 @S425@ SOUR
+1 ABBR S902
+1 TITL Mecklenburg County, North Carolina, Original Will Backing & Probate Endorsement of Agnes Potts (Stamped #2175, May Term 1830, Registered in Book F Page 53)
+1 AUTH FamilySearch — Mecklenburg County, North Carolina Original Wills, Reverse Endorsement #2175 (3:1:3QS7-89GW-T98H-4, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QS7-89GW-T98H-4
+1 NOTE Visually full_read verbatim on stamped #2175: 'Agness Potts Will / May Term 1830 / Copied / Registered in Book F page 53'. Visual reading corrects FamilySearch OCR 'Book I page 53' -> 'Book F page 53' (matching Mecklenburg Devisee Will Index p. 115: 'Agnes Potts | Book F | Page 53 | 1830') and fixes Agnes Potts's probate date to May Term 1830.
+0 @S426@ SOUR
+1 ABBR S903
+1 TITL Union County, North Carolina, Will Book (Probate Records), p. 130 — Original Recorded Will & Probate of William Potts (Dated 11 Aug. 1852, Proved October Term 1856), Explicitly Naming 'my four Children John M Potts R. C Potts Lavicy McIlwain and William M Potts'
+1 AUTH FamilySearch — Union County, North Carolina Probate Will Book p. 130 (3:1:3QS7-89LV-2B3L, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QS7-89LV-2B3L
+1 NOTE UPGRADES williamErskinePotts1788 -> levicaCrockettPotts1825 TO VERIFIED (full_read, Union County Will Book p. 130): 'William Potts Will Continued / between my four Children John M Potts R. C Potts Lavicy McIlwain and William M Potts, And lastly I do hereby Constitute and appoint my two Sons John M Potts and Robert C Potts my lawful Executors ... this the 11th day of August AD 1852 / William Potts (Seal) / witnesses B J Patterson, R G Howarde Jurat.' Probate entry directly beneath: 'State of North Carolina, Union County — Court of Pleas & Quarter Sessions, October Term 1856 — Then this instrument of writing the last will and testament of William Potts was exhibited in Open Court and proved in due form of Law by R. G. Howard a Subscribing witness and ordered to be recorded, Whereupon John M Potts & R C Potts the Executors therein named appeared in Open Court and was duly sworn to execute the same ... J M Stewart Clerk'. Direct primary original proof linking William Erskine Potts to daughter Lavicy (Potts) McIlwain and sons John M., Robert C., and William M. Potts.
+0 @S427@ SOUR
+1 ABBR S904
+1 TITL Mecklenburg County, North Carolina, Deed Book, pp. 48-49 (Stamped 248-249) — Original Conveyance of 400 Acres on Six Mile Creek from 'James Potts & Margaret his wife' to 'John Potts' (Dated 9 June 1779, Proved 24 July 178[2/3?])
+1 AUTH FamilySearch — Mecklenburg County, North Carolina Deed Books pp. 48-49 / 248-249 (3:1:3QS7-L983-ZH7L, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QS7-L983-ZH7L
+1 NOTE INDEPENDENT SECOND ORIGINAL RECORD FOR #6/#26 (full_read, pp. 48-49 / 248-249): Indenture dated 9 June 1779 between 'James Potts & Margaret his wife of the province of North Carrolina & County of Mecklenburg' and 'John Potts' for 50 pounds current money, conveying 400 acres on the south side of Six Mile Creek joining the Indian line, 'Wm Potts', the branch leading to John Kings to the ford crossing from John Potts to William Courtneys, and 'along James Potts fence where it stands at presents till to the End of the race pathes' (part of royal patent granted to James Potts). Signed 'James (his P mark) Potts (Seal)' & 'Margaret (her M mark) Potts (Seal)'; wit. William Courtney & Michl Dely [?]; proved 24 July 178[2/3?] (final digit unclear; flanked in register order by Janry Sessn 1784 on p. 48 and April Sessn 1784 on p. 72) by William Courtney before Tho Harris JP. Directly corroborates the 'boundary line betwixt John Potts & me' recited in James Potts's 1781 will and independently verifies marriage of James Potts & Margaret.
+0 @S428@ SOUR
+1 ABBR S905
+1 TITL Mecklenburg County, North Carolina, Deed Book, pp. 72-73 (Stamped 272-273) — Companion Original Conveyance of 600 Acres on Six Mile Creek from 'James Potts and Margaret his wife' to 'William Potts' (Dated 9 June 1779; Closing Signatures/Probate Continue Onto Unpulled p. 74)
+1 AUTH FamilySearch — Mecklenburg County, North Carolina Deed Books pp. 72-73 / 272-273 (3:1:3QSQ-G9D6-F37N, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9D6-F37N
+1 NOTE Visually full_read verbatim on pp. 72-73 / 272-273 (begins below the horizontal divider rule separating it from the preceding deed's April Sessn 1784 / John Belk probate entry; signatures and probate continue onto unpulled p. 74): Indenture dated 9 June 1779 between 'James Potts and Margaret his wife' and 'William Potts' for 50 pounds, conveying 600 acres on the north side of Six Mile Creek joining lines with Hugh McKeler [McKelvy?], Archibald Crochet [Crockett], & Joseph John on the north side and 'John Potts on the S. side' up to the mouth of Still house branch leading to John Kings (part of James Potts's royal patent). Proves contiguous Six Mile Creek settlement of James, Margaret, William, & John Potts alongside Archibald Crockett.
+0 @S429@ SOUR
+1 ABBR S906
+1 TITL Mecklenburg County, North Carolina, Deed Book 13, pp. 901-902 (Orig. pp. 143-144) — Original Deed of Gift from John Potts to Minor Son 'Wm Potts Junr.' (250-Acre Home Plantation & Enslaved Man Dick, Reserving Life Support for 'John Potts & his wife Nancy', Dated 9 Apr. 1791, Proved July Sessions 1791)
+1 AUTH FamilySearch — Mecklenburg County, North Carolina Deed Book 13 pp. 901-902 (3:1:3QS7-99DX-Q3VZ, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QS7-99DX-Q3VZ
+1 NOTE UPGRADES johnPotts1756 -> williamErskinePotts1788 & johnPotts1756 x agnesHouston1760 TO VERIFIED (full_read, DB 13 pp. 901-902): Indenture dated 9 April 1791 (proved July Sessions 1791 by Jo Douglas Esqr, Isaac Alexander Clk) between 'John Potts of the County of Mecklenburg & State of North Carolina' and 'his son Wm Potts Junr.', conveying for natural love & affection the 250-acre home plantation 'whereon John Potts now lives' bounding on 'Wm Potts Senr.s land & also James Williamsons & Geo: Bonds & on the Indian line' plus enslaved man Dick (~19 yrs old), providing for equal division if John Potts should have any more sons born, appointing 'my true & trusty friends Wm Potts Senr. & [Wm Morrison?]' as guardians 'in the minority of the sd Wm Potts Junr.' (aged ca. 3 in April 1791!), and reserving that 'the sd John Potts & his wife Nancy shall be intituled to remain on [the land] & be supported by the benefits of the sd Plantation & Negro during their natural life'. Signed 'John Potts (Seal)'; wit. Jo Douglas JP, Alexr. Henry [?Kenring], James Story. Proves 'Nancy' (Agnes Houston) was John Potts's wife in 1791 and William Potts Junr. was his minor son.
+0 @S430@ SOUR
+1 ABBR S907
+1 TITL Mecklenburg County, North Carolina, Deed Book 13, p. 900 (Orig. p. 142) — Companion Original Deed of Gift from John Potts to His Six Eldest Children ('Jean, Gracey, Margaret, Susannah, Wm, & Elizabeth Potts') Conveying Enslaved Man 'Bija' Under Guardianship of [Wm] Potts & Wm Morrison (9 Apr. 1791, Proved July Sessions 1791)
+1 AUTH FamilySearch — Mecklenburg County, North Carolina Deed Book 13 p. 900 (3:1:3QS7-99DX-Q3JB, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QS7-99DX-Q3JB
+1 NOTE IRONCLAD 3-GENERATION BRIDGE (full_read, DB 13 p. 900): Indenture dated 9 April 1791 (proved July Sessions 1791 by Joseph Douglas) between 'John Potts' and 'Jean, Gracey, Margaret, Susannah, Wm, & Elizabeth Potts Children to the sd John Potts' (plus any children begotten hereafter), conveying 'a Negro man named Bija' [DIRECTLY MATCHING 'Bia to John' bequeathed in James Potts's 1781 Will Book F p. 7!], negro girl Nan, 5 horses, 20 black cattle, & household/farm implements, appointing '[Wm] Potts & Wm Morrison' [brother William Potts & brother-in-law William Morrison, husband of Agnes's sister Susannah Houston in James Houston's 1800 will!] as guardians while reserving life support for 'John Potts & his wife'. The exact six named children match the first six children in Agnes Potts's 1830 original will (Jane McCulloch, Grace Crockett, Peggy Robinson, Susan Stitt, Elizabeth Houston, & only son William Potts), eliminating every possible namesake doubt across three generations.
+0 @S431@ SOUR
+1 ABBR S908
+1 TITL Mecklenburg County, North Carolina, Official Index to Wills — DEVISOR (Cott Universal Index), p. 120 — Indexing Grace Houston (Book D p. 62, 1802: Devisees Agnes Potts, Grace Crocket, Margaret Patterson, Susannah Morrison, James H N Patterson) & James Houston (Book D p. 63, 1800)
+1 AUTH FamilySearch — Mecklenburg County, North Carolina Index to Wills (Devisor), p. 120 (3:1:33S7-9GHL-SMSM, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:33S7-9GHL-SMSM
+1 NOTE SURFACES GRACE HOUSTON'S SEPARATE 1802 WILL (full_read, Devisor Index p. 120): Under surname 'Houston', records verbatim two consecutive wills in Book D: (1) 'Houston, Grace | Book D | Page 62 | 1802' listing devisees 'Susannah Morrison al', 'James H N Patterson al', 'Margaret Patterson al', 'Grace Crocket al', and 'Agnes Potts al'; (2) 'Houston, James | Book D | Page 63 | 1800' listing devisees 'Grace Houston al', 'James Houston al', 'James Houston Exr al', 'James H Morrison al', 'Susannah Morrison al', 'James N Patterson al', 'Margaret Patterson al', 'John Patterson Exr al', 'Agnes Potts al', 'Elizabeth Potts al', 'Mary Potts al', 'Nancy Potts al', 'Isabella Smith al', 'William Stitt Exr al'. Confirms Grace Houston left her own 1802 will devising directly to daughter Agnes Potts and granddaughter Grace (Potts) Crockett, directly adjoining James Houston's 1800 will.
+0 @S432@ SOUR
+1 ABBR S909
+1 TITL Mecklenburg County, North Carolina, Official Index to Wills — DEVISEE (Cott Universal Index), p. 115 — Indexing Potts Devisees Across Grace Houston (D:62, 1802), James Houston (D:63, 1800), James Potts (F:6, 1781, Margaret Extrx / William Exr), & Agnes Potts (F:53, 1830)
+1 AUTH FamilySearch — Mecklenburg County, North Carolina Index to Wills (Devisee), p. 115 (3:1:33S7-9GHG-9NCD, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:33S7-9GHG-9NCD
+1 NOTE Visually full_read verbatim on Devisee Index p. 115: cross-verifies all four ancestral wills on one official Mecklenburg County index page: (1) 'Potts al | Agnes' <- Devisor 'Grace Houston' (Book D, p. 62, 1802); (2) 'Potts al | Agnes, Elizabeth, Mary, Nancy' <- Devisor 'James Houston' (Book D, p. 63, 1800); (3) 'Potts al | Margaret Extrx, Margaret, John, William, William Exr' <- Devisor 'James Potts' (Book F, p. 6, 1781) — establishing from the official county register index that James Potts's Book F p. 6 will was dated/proved 1781 with Margaret & William Potts as executors!; (4) 'Potts al | William' <- Devisor 'Agnes Potts' (Book F, p. 53, 1830). Also indexes collateral wills John Potts (F:10, 1783) & William Potts (F:12, 1800, wife Lydia).
+0 @S433@ SOUR
+1 ABBR S910
+1 TITL Hawkins County, Tennessee, Will Book, pp. 44-45 — Complete Original Recorded Will of Moses Ball (Dated 15 Dec. 1831), Explicitly Naming Daughter 'Nancy Warren' (Direct Primary Original Confirmation of HYP-037)
+1 AUTH FamilySearch — Hawkins County, Tennessee Will Book pp. 44-45 (3:1:S7WF-S28P-39, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:S7WF-S28P-39
+1 NOTE DIRECT PRIMARY ORIGINAL VERIFICATION OF HYP-037 (full_read, Will Book pp. 44-45): 'Will of Moses Ball / December 15, 1831 / In the name of God Amen, I Moses Ball of the County of Hawkins and State of Tennessee ...' Names sons Spencer Ball ($1), Robt Ball ($1), Bennett Ball (land between sons William Ball & Thomas Ball up to Beech Creek road, rent to wife Molly for life), grandson Jonathan Ball (north of Beech Creek road incl. apple orchard), and 'my well beloved wife Molly Ball'. Clause Sixthly (p. 45) verbatim: '... the money arising from said sale to be equally divided between my daughters Hester McDaniel, Nancy Warren, Polly Ball, Sibby Long and Sarah Longs children and my grandson Jonathan Ball or their heirs' (also noting son-in-law William McDaniel & 'John Long who married with my daughter Sibby'). Appoints 'my sons Wesley Ball and Thomas Ball' executors; dated 15 Dec. 1831, signed 'Moses Ball (Seal)', Attest: Reuben Bernard, John Ball, Jesse Ball, James Tunnell. Visual handwriting unambiguously reads 'Nancy Warren' — replacing secondary S144 with the primary original will book.
+0 @S434@ SOUR
+1 ABBR S911
+1 TITL Fairfax County, Virginia, Land Record Book C-3, pp. 48-49 — Original Recorded Hawkins Co., TN Power of Attorney by Heirs of 'Moses Ball decd.' for RevWar Claims of Lieut. James Ball (Executed 3 Aug. 1835, Recorded Fairfax Court 17 Aug. 1835)
+1 AUTH FamilySearch — Fairfax County, Virginia Land Record Book C-3 pp. 48-49 (3:1:3Q9M-CSYD-YZ24, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSYD-YZ24
+1 NOTE Visually full_read verbatim on Fairfax Co., VA Land Record Book C-3 pp. 48-49: Power of Attorney appointing 'William Ball of Fairfax County in the State of Virginia' to prosecute Virginia & U.S. Revolutionary War land/scrip/commutation claims of 'Lieut James Ball'; dated 3 August 1835, signed by James Tunnell, William (X) Ball, John (X) Ball, Westley (X) Ball, Thomas (X) Ball, and John Long. Hawkins County, TN acknowledgment (3 Aug. 1835 before John Bernard JP, certified by Clerk Stockley D. Mitchell / Deputy Willie B. Mitchell & Chairman Joseph Huffmaster at Rogersville) explicitly identifies 'James Tunnell who intermarried with Jane Ball daughter of Moses Ball decd. William Ball, John Ball Westley Ball Thomas Ball & John Long senr. who intermarried with Sarah Ball the daughter of Moses Ball decd.' Recorded at Fairfax County Court 17 August 1835 (Tho Moss Clk). Independently brackets Moses Ball's death before 3 Aug. 1835 and anchors the Fairfax Court 17 Aug. 1835 heirship proceeding (S799).
+0 @S435@ SOUR
+1 ABBR S912
+1 TITL Hawkins County, Tennessee, Original Loose Will of Moses Ball (Page 1, Margin Endorsed '1831, Dec 15 | Ball, Moses | Ball, Westley - Executors, Ball, Thomas')
+1 AUTH FamilySearch — Hawkins County, Tennessee Loose Original Wills (3:1:9392-2F9P-LQ, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:9392-2F9P-LQ
+1 NOTE Visually full_read verbatim: Original loose paper will matching recorded Will Book p. 44 word-for-word ('I Moses Ball of the County of Hawkins and State of Tennessee ...', naming sons Spencer Ball, Robert Ball, Bennett Ball, William Ball, Thomas Ball, wife Molly Ball, & grandson Jonathan Ball; margin archival docket '1831, Dec 15 | Ball, Moses | Ball, Westley - Executors, Ball, Thomas'). Authenticates the recorded Will Book copy (pp. 44-45) as a faithful transcription of the loose original.
+0 @S436@ SOUR
+1 ABBR S913
+1 TITL Gibson County, Tennessee, Probate Estate Case File Jacket #40 — Original Folder Cover 'WALLINGSFORD, ISAAC - 1851'
+1 AUTH FamilySearch — Gibson County, Tennessee Probate Estate Case Files (3:1:3Q9M-CSDT-QQMN-G, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDT-QQMN-G
+1 NOTE Visually full_read verbatim: Estate case folder jacket bearing handwritten docket 'WALLINGSFORD, ISAAC - 1851' and file number '40'. Paired with 28 Aug. 1850 Gibson Co. Census (S202, Isaac alive age 60) and 26 Mar. 1853 Circuit Court Decree ('Nancy Wallingsford administratrix of Isaac Wallingsford deceased'), brackets Isaac Levi Joseph Wallingsford's death between 28 August 1850 and 1851.
+0 @S437@ SOUR
+1 ABBR S914
+1 TITL Gibson County, Tennessee, Marriage Register Typescript, p. 35 — Marriage of Green Jacobs to Mary Ann H. Wallingsford (License 21 Oct. 1834, Solemnized 23 Oct. 1834 by Beamon Fowler, J.P., Bondsman Isaac Wallingsford)
+1 AUTH FamilySearch — Gibson County, Tennessee Marriage Register Typescript p. 35 (3:1:3QSQ-G98N-42J8, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98N-42J8
+1 NOTE Visually full_read verbatim on p. 35: 'Green Jacobs to Mary Ann H. Wallingsford | License Secured Oct 21, 1834 | Solemnized Oct 23, 1834 | Thos. Fite, Clk. | By Beamon Fowler, J.P. | Bondsmen: Isaac Wallingsford'. Confirms Isaac Wallingsford was already settled in Gibson County, TN by Oct. 1834 and locks 'Green Jacobs & his wife Mary' from the 1853 Circuit Court Decree directly to Isaac Wallingsford as bondsman.
+0 @S438@ SOUR
+1 ABBR S915
+1 TITL Gibson County, Tennessee, Deed Book, pp. 532-533 — Two Original 1849 Conveyances of Isaac Wallingsford (Robert Atchison -> Isaac Wallingsford 36 Acres, Ack. 3 Dec. 1849; Isaac Wallingsford -> John E. Dickinson 50 Acres Adjoining Mathew Wilson & Lankford, Dated 26 Nov. 1849, Ack. 3 Dec. 1849, Rec. 11 Dec. 1849)
+1 AUTH FamilySearch — Gibson County, Tennessee Deed Books pp. 532-533 (3:1:3Q9M-CS5Q-V6XV, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS5Q-V6XV
+1 NOTE Visually full_read verbatim on pp. 532-533: (1) p. 532: Robert Atchison (by attorney-in-fact S. Atchison) conveys 36 acres in Gibson Co. adjoining Barnet Smith's old corner to 'Isaac Wallingsford' for $160, acknowledged 3 Dec. 1849 before Clerk James A. McDearmon, filed 11 Dec. 1849; (2) pp. 532-533: Indenture dated 26 Nov. 1849, 'Isaac Wallingsford' conveys 50 acres in Gibson Co. ('on Mathew Wilsons east boundary line ... passing Lankfords corner') to John E. Dickinson for $175, signed 'Isaac Wallingsford (Seal)', personally acknowledged by Isaac Wallingsford on 3 Dec. 1849, registered 11 Dec. 1849. Proves identical boundary neighborhood ('Mathew Wilson' & 'Lankford') as the 61-acre estate tract sold by court decree on 26 Mar. 1853!
+0 @S439@ SOUR
+1 ABBR S917
+1 TITL Gibson County, Tennessee, Deed Book, pp. 252-253 — Original Conveyance of 113.5 Acres Adjoining Langford from Nelson I. Hess to Isaac Wallingsford (Dated 6 Feb. 1847, Ack. 5 [or 8?] Feb. 1847, Recd. 6 Feb. 1847, Registered 18 Mar. 1847)
+1 AUTH FamilySearch — Gibson County, Tennessee Deed Books pp. 252-253 (3:1:3Q9M-CS5Q-V6QX, visually full_read)
+1 TEXT https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS5Q-V6QX
+1 NOTE Visually full_read verbatim on pp. 252-253: Indenture dated 6 February 1847 between 'Nelson I. Hess of the County of Gibson and State of Tennessee' and 'Isaac Wallingsford of the Same County and State' for $100, conveying 113.5 acres in Range 1, Section 1, 13th Surveyors District adjoining A. E. Sublett, 'Langfords north boundary' & corner, Watson Ford's 57-acre entry, Hopkins & Richardson's 300 acres; signed N. I. Hess (Seal), acknowledged by Nelson I. Hess before Clerk Allen C. Nimmo 'this 5th [or 8th?] of Feby 1847', received 'Feby 6th 1847 at 10 oClock AM' (note book No. 2 p. 26), and registered 18 Mar. 1847 (directly above a 23 Mar. 1847 deed). Documents Isaac Wallingsford's Gibson County landholding adjoining Langford/Lankford three years before the 1850 census.
+0 @S440@ SOUR
 1 ABBR S92
 1 TITL German Genealogy Group (GGG) — New York City Naturalization Index (SDNY/EDNY) & NYC Health Department Marriage Index (1866-1937)
 1 TEXT https://www.germangenealogygroup.com/records-search/naturalizations.php
 1 NOTE Direct queries of GGG databases surfaced two exact-age SDNY naturalization petition candidates for Yetta Fishman (b. 1902, Petition #347010, May 24, 1940; b. 1903, Petition #341076, Apr 22, 1940) and one Manhattan marriage index candidate (Harry Fishman x Yette Zimmer, Feb 21, 1916, Cert #4651 — held as unverified candidate due to age discrepancy), plus negative checks for Shirley Fishman x Hirsch in 1950-1995 NYC marriage licenses.
-0 @S402@ SOUR
+0 @S441@ SOUR
+1 ABBR S941
+1 TITL Detroit Free Press (Thursday, March 29, 2012, p. 12A) — Paid Death Notice for Doris (Elkins) Fishman (Widow of Samuel Fishman, Twin Sister of Sadie Bialock, Sister of Harry Elkins; Ira Kaufman Chapel & Beth El Memorial Park)
+1 AUTH NYPL ProQuest Historical Newspapers: Global — Detroit Free Press (1923-)
+1 TEXT https://www.proquest.com/hnpglobal/docview/2020201844?accountid=35635
+1 NOTE Visually full_read at 300 DPI (p. 12A, Star of David): 'FISHMAN — DORIS. Beloved wife of the late Samuel Fishman. Dear mother of [2 living children & spouses omitted per privacy policy]. Loving grandmother of [4 living grandchildren omitted]. Devoted twin sister of Sadie Bialock and sister of Harry Elkins. Also survived by loving nieces, nephews and friends. SERVICES 2 P.M. FRIDAY AFTERNOON AT THE IRA KAUFMAN CHAPEL. INTERMENT BETH EL MEMORIAL PARK.' Directly corroborates March 30, 2012 interment at Beth El Memorial Park (S8) and twinship with Sadie Bialock.
+0 @S442@ SOUR
+1 ABBR S942
+1 TITL Detroit Free Press (Tuesday, March 20, 2012, p. 7A) — Paid Death Notice for Astrid Irene Elkins (Wife of Harry Elkins, Sister-in-Law of Sadie Bialock & Doris Fishman; Beth El Memorial Park)
+1 AUTH NYPL ProQuest Historical Newspapers: Global — Detroit Free Press (1923-)
+1 TEXT https://www.proquest.com/hnpglobal/docview/2020198480?accountid=35635
+1 NOTE Visually full_read at 300 DPI (p. 7A, Star of David): 'ELKINS — ASTRID IRENE. Beloved wife of Harry Elkins. Dear sister-in-law of Sadie Bialock and Doris Fishman. Also survived by many loving nieces, nephews, cousins and friends. GRAVESIDE SERVICE 2:00 P.M. TUESDAY AFTERNOON AT BETH EL MEMORIAL PARK. ARRANGEMENTS BY THE IRA KAUFMAN CHAPEL.' Confirms Tuesday March 20, 2012 graveside burial at Beth El Memorial Park (Livonia, MI) and confirms Doris Fishman was still living on March 20, 2012 (narrowing Doris's death strictly to March 20-29, 2012).
+0 @S443@ SOUR
+1 ABBR S943
+1 TITL Detroit Free Press (Sunday, January 8, 2017, p. 17A) — Illustrated Paid Death Notice for Harry Elkins (Widower of Astrid Irene Elkins, Brother of Sadie Bialock & Late Doris Fishman; Retired Teacher & Horticulturist)
+1 AUTH NYPL ProQuest Historical Newspapers: Global — Detroit Free Press (1923-)
+1 TEXT https://www.proquest.com/hnpglobal/docview/2021955244?accountid=35635
+1 NOTE Visually full_read at 300 DPI (p. 17A, portrait photograph & Star of David): 'ELKINS — HARRY. Beloved husband of the late Astrid Irene Elkins. Dear brother of Sadie Bialock and the late Doris Fishman. Also survived by loving nieces, nephews, grand-nieces, grand-nephews, cousins and friends. He was a retired teacher and a renowned horticulturist specializing in rare plants. SERVICES 1:30 P.M. MONDAY, JANUARY 9 AT THE IRA KAUFMAN CHAPEL. INTERMENT AT BETH EL MEMORIAL PARK CEMETERY.' Directly corroborates Jan. 9, 2017 interment (S8) and retired teacher/horticulturist biography (S21).
+0 @S444@ SOUR
+1 ABBR S945
+1 TITL The New York Times (Saturday, November 29, 1986, p. 36) — UPI Obituary 'SAMUEL FISHMAN' (Age 62, Michigan AFL-CIO President, d. Nov. 27, 1986, Washington Hospital Center)
+1 AUTH NYPL ProQuest Historical Newspapers: Global — The New York Times (1923-)
+1 TEXT https://www.proquest.com/hnpglobal/docview/110969848?accountid=35635
+1 NOTE Visually full_read at 250 DPI (p. 36, dateline 'WASHINGTON, Nov. 28 (UPI)'): 'Samuel Fishman, a Michigan labor leader long influential in Democratic politics in that state, died Thursday [Nov. 27, 1986] in emergency heart bypass surgery at Washington Hospital Center. He was 62 years old. Mr. Fishman was president of the American Federation of Labor and Congress of Industrial Organizations in Michigan for two years and was formerly an official of the United Automobile Workers. He was a member [of] the Democratic National Committee's executive committee. He was staying with his daughter [living, printed surname variant 'McIlwaine'] when he was stricken. In addition to her, Mr. Fishman is survived by his wife, Doris, and a son [living].' Directly corroborates Nov. 27, 1986 death date, age 62, and Washington Hospital Center.
+0 @S445@ SOUR
+1 ABBR S946
+1 TITL The Washington Post (Saturday, November 29, 1986, p. B6) — AP Obituary 'Samuel Fishman' (Age 62, Southfield, MI Resident, d. Nov. 27, 1986, Washington Hospital Center)
+1 AUTH NYPL ProQuest Historical Newspapers: Global — The Washington Post (1974-)
+1 TEXT https://www.proquest.com/hnpglobal/docview/138833050?accountid=35635
+1 NOTE Visually full_read at 250 DPI (p. B6): 'Samuel Fishman, 62, the president of the Michigan AFL-CIO and a powerful force in Michigan Democratic politics and the United Auto Workers union; died Nov. 27 at the Washington Hospital Center after emergency heart surgery. Mr. Fishman, a resident of Southfield, Mich., was in Washington to visit family when he was stricken, according to The Associated Press.' Quotes Gov. James Blanchard; notes he became state AFL-CIO president in 1983 (previously executive vice president), led UAW's Community Action Program for over a decade, served on the DNC executive committee and chaired its budget and audit committee; states 'Born in New York City' (wire-service conflation of his Lower East Side childhood with his verified Philadelphia, PA birth Jan. 24, 1924), moved to Michigan in the 1940s; survived by wife Doris and two living children.
+0 @S446@ SOUR
+1 ABBR S947
+1 TITL Detroit Free Press (Saturday, November 29, 1986, p. 3) — Illustrated News Obituary 'UAW power broker for Fishman successor' by Jeanne Moore (With Portrait of Samuel Fishman & Tributes from Fraser, Bieber, Turner, Blanchard)
+1 AUTH NYPL ProQuest Historical Newspapers: Global — Detroit Free Press (1923-)
+1 TEXT https://www.proquest.com/hnpglobal/docview/1822746586?accountid=35635
+1 NOTE Visually full_read at 300 DPI (p. 3, by Jeanne Moore, Free Press Lansing Staff, with portrait photograph): Reports unexpected death Thursday [Nov. 27, 1986] in Washington during emergency heart bypass surgery of Samuel Fishman, 62, head of the 750,000-member Michigan AFL-CIO who led the Michigan UAW political arm for 12 years and helped reunite the UAW with the AFL-CIO 14 years after their 1968 split; secretary-treasurer Walter Oliver acting until Dec. 12 Lansing board meeting (Frank Garrison named as likely successor). Records verbatim tributes from Metropolitan Detroit AFL-CIO president Tom Turner, retired UAW President Douglas Fraser ('Sam understood politics... He really worked in the vineyards... never forgot where he came from'), Gov. James Blanchard, and UAW President Owen Bieber. Notes survival of wife Doris and two living children, private family funeral in Washington ('probably on Sunday'), and planned Detroit memorial service.
+0 @S447@ SOUR
 1 ABBR S96
 1 TITL U.S. National Archives (NARA), 1910 United States Federal Census, Rutherford Town, Civil District No. 9, Gibson County, Tennessee, ED 49, Sheet 5B (T624 Roll 1499, leaf 1005), enumerated April 18, 1910 — Household of Will R. Murdock
 1 TEXT https://archive.org/details/13thcensus1910po1499unit
 1 NOTE Original NARA 1910 US Federal Census population schedule visually inspected at 2400px resolution (enumerated April 18, 1910 by Hugh Y. Bone). Dwelling 109, Family 109, Lines 96-99: Murdock, Will R. (Head, M, W, 50, M1 20, b. Ohio, father b. Ohio, mother b. Ohio, Cooper - Traveling, W, rents house); Lutie (Wife, F, W, 39, M1 20, 3 children born / 3 living, b. Tennessee, parents b. Tennessee); Bertha (Daughter, F, W, 11, S, b. Tennessee, father b. Ohio, mother b. Tennessee, attended school); Charles (Son, M, W, 7, S, b. Tennessee, father b. Ohio, mother b. Tennessee, attended school). Crucially records 3 living children with only 2 still at home — six households before newlywed Charlie & Lutie McElwain on Sheet 6A.
-0 @S403@ SOUR
+0 @S448@ SOUR
+1 ABBR S963
+1 TITL Polk's Detroit, Michigan City Directory, 1917, p. 832 — 'Elkins Philip, pdlr, r177 Wilkins', 'Elkif Philip, mach, h626 Hastings', & 'Elkis Gertrude / Jno / Michl'
+1 AUTH HeritageQuest Online (via Brooklyn Public Library) — U.S. City Directories, 1822–1995 (dbid=2469, image 7044755)
+1 TEXT https://www.ancestryheritagequest.com/imageviewer/collections/2469/images/7044755
+1 NOTE Visually full_read + 1:1 cropped p. 832 Col. 1. Reads verbatim: 'Elkins Philip, pdlr, r177 Wilkins' (1917 — exact peddler occupation matching phillipElkins, located on Wilkins Street one single block south of his Sept. 12, 1918 WWI draft address 170 Brewster St. S389!). Also records on the same column: 'Elkif Philip, mach, h626 Hastings' (distinct machinist), 'Elkis Gertrude, clk, b36 Foster', 'Elkis Jno, h36 Foster', and 'Elkis Michl, barber, h331 Theodore'.
+0 @S449@ SOUR
+1 ABBR S964
+1 TITL Polk's Detroit, Michigan City Directory, 1918, p. 761 — 'Elkins Philip pdlr b170 Brewster' (Corroborating Sept. 12, 1918 WWI Draft Card S389)
+1 AUTH HeritageQuest Online (via Brooklyn Public Library) — U.S. City Directories, 1822–1995 (dbid=2469, image 7264313)
+1 TEXT https://www.ancestryheritagequest.com/imageviewer/collections/2469/images/7264313
+1 NOTE Visually full_read + 1:1 cropped p. 761 Col. 4. Reads verbatim: 'Elkins Philip pdlr b170 Brewster' — matching phillipElkins's Sept. 12, 1918 WWI Draft Registration Card address ('170 Brewster Street, Detroit', S389) digit-for-digit and confirming his Detroit peddler occupation.
+0 @S450@ SOUR
+1 ABBR S965
+1 TITL Polk's Detroit, Michigan City Directory, 1920–1921, p. 1174 — 'Elkins Philip pdlr r534 (168) Eliot' (Corroborating July 29, 1920 Naturalization S114 & Detroit Renumbering)
+1 AUTH HeritageQuest Online (via Brooklyn Public Library) — U.S. City Directories, 1822–1995 (dbid=2469, image 7292944)
+1 TEXT https://www.ancestryheritagequest.com/imageviewer/collections/2469/images/7292944
+1 NOTE Visually full_read + 1:1 cropped p. 1174 Col. 2. Reads verbatim: 'Elkins Philip pdlr r534 (168) Eliot' — matching phillipElkins's July 29, 1920 naturalization address ('168 Elliott Street', S114) exactly and simultaneously documenting Detroit's 1921 street-renumbering conversion from 168 Eliot to 534 Eliot.
+0 @S451@ SOUR
+1 ABBR S969
+1 TITL Polk's Philadelphia, Pennsylvania City Directory, 1927, p. 426 — 'Fishman Harry h5527 Pemberton' (Resolving Missing 1930 Ward 46 Street Name of S235!)
+1 AUTH HeritageQuest Online (via Brooklyn Public Library) — U.S. City Directories, 1822–1995 (dbid=2469, image i3787592-00202)
+1 TEXT https://www.ancestryheritagequest.com/imageviewer/collections/2469/images/i3787592-00202
+1 NOTE Visually full_read + 1:1 cropped p. 426 Col. 2 ('FISHMAN'). DIRECT-ANCESTOR BREAKTHROUGH: Line 5 reads verbatim 'Fishman Harry h5527 Pemberton' — directly resolving the missing street name on harryFishman1895 & yettaUnknownFishman1902's April 10, 1930 U.S. Federal Census ('5527 [Street], Ward 46, Philadelphia', Home Owned $4,200, S235) as 5527 Pemberton Street in West Philadelphia's Ward 46 (between 55th & 56th Sts., one block north of Baltimore Ave.), and proving they occupied the Pemberton St. house by 1927! Nine other same-page 1927 Philadelphia Harry Fishman listings (Georges La., Pennsgrove, S. 4th, N. Napa, N. 31st, N. Park Av., N. Peach, Locust, N. Patton) are cleanly distinguished.
+0 @S452@ SOUR
 1 ABBR S97
 1 TITL U.S. National Archives (NARA), 1910 United States Federal Census, Rutherford Town, Civil District No. 9, Gibson County, Tennessee, ED 49, Sheet 6A (T624 Roll 1499, leaf 1006), enumerated April 18, 1910 — Household of Charlie McElwain
 1 TEXT https://archive.org/details/13thcensus1910po1499unit
 1 NOTE Original NARA 1910 US Federal Census population schedule visually inspected at 2400px resolution (enumerated April 18, 1910 by Hugh Y. Bone, literally 6 households after Will R. & Lutie Murdock on Sheet 5B). Dwelling 114, Family 115, Lines 23-24: McElwain, Charlie (Head, M, W, 25, M1 1, b. N. Carolina, father b. United States, mother b. United States, Farmer - General farm, OA, rents house, Farm schedule 6); Lutie (Wife, F, W, 19, M1 1, 0 children born / 0 living, b. Tennessee, parents recorded as Tennessee/Tennessee). Locks Charlie & Lutie in Rutherford Town ~1 year after marriage (c. 1909) and adds a third primary datum on Charlie's birth (age 25 b. N. Carolina -> ~1884-85 NC, vs 1950 Census age 63 b. Mississippi -> 1886-87 MS, vs Ordway 1883 NC).
-0 @S404@ SOUR
+0 @S453@ SOUR
 1 ABBR S98
 1 TITL TN-Roots Gibson County Cemetery Transcription (Rutherford Cemetery — Murdock Family Plot) & TSLA Tennessee Death Index 1925 Vol. 19 p. 165 (Lutie Murdock, d. May 6, 1925)
 1 TEXT https://tn-roots.com/tennessee/gibson-county/cemeteries/rutherford/
 1 NOTE Directly fetched Rutherford Cemetery transcription (same cemetery as the McIlwain family plot in S57) listing four consecutive Murdock entries: 'MURDOCK, CHARLES J. -- 1902 -- 1921', 'MURDOCK, LUTIE S. -- 1870 -- 1925', 'WILLIAM R. -- 1860 -- 1941', and 'MURDOCK, BERTHA -- APR. 17, 1899 -- DEC. 15, 1983'. Corroborated by TSLA Tennessee Death Index (indexed snippet via tnsosfiles.com): Lutie Murdock, died May 6, 1925, Gibson County, TN (Vol. 19, Page 165). Notice Charles J. Murdock (1902-1921) shares the exact given name and middle initial of Lutie & Charles David McIlwain's infant son Charles J. McIlwain (Jan. 23, 1916) buried in the same cemetery.
-0 @S405@ SOUR
+0 @S454@ SOUR
+1 ABBR S981
+1 TITL The Commercial Appeal (Memphis, Sunday, December 8, 1918, p. 30) — Dual WWI Portrait Photograph & Service/Death Notice for Pvt. Robert A. McIlwain (d. Oct. 4, 1918, Hursley Hospital near Winchester, England) & Sergt. John B. McIlwain (Hawaii & Camp Lewis, WA)
+1 AUTH NYPL ProQuest Historical Newspapers: Global — Commercial Appeal (Memphis) (1894-)
+1 TEXT https://www.proquest.com/hnpglobal/docview/2651887716?accountid=35635
+1 NOTE MAJOR PATERNAL WWI BREAKTHROUGH (Visually full_read at 250-300 DPI, p. 30): Two stacked circular WWI uniform portraits captioned verbatim: 'ROBERT A. McILWAIN. / SERGT. JOHN B. McILWAIN. / Sergt. John B. McIlwain, who enlisted early in the war, spent a year or more in the Hawaiian Islands, has been stationed at Camp Lewis, Wash. His youngest brother, Robt. A. McIlwain, died with pneumonia at Hursby [sic: Hursley] Hospital, near Winchester, England, Oct. 4. Sons of Mr. and Mrs. J. M. McIlwain of Rutherford, Tenn.' Directly supplies Robert A. McIlwain's exact previously missing death hospital/locality (Hursley Park U.S. Army hospital, near Winchester, Hampshire, England), confirms pneumonia death Oct. 4, 1918 corroborating S485, documents John Bailey Potts McIlwain's rank (Sergeant) and WWI service in Hawaii and Camp Lewis, Washington, and explicitly links both brothers to parents Mr. & Mrs. J. M. McIlwain of Rutherford, TN.
+0 @S455@ SOUR
 1 ABBR S99
 1 TITL Belinda Melton Hughes, The Sutton Lineage (bjhughes.org: sutton3b.html, sutton2h.html, sutton2g.html, sutton2.html, sutton1a.html) — Lutie Sutton (m. Will Murdock) back to Jonas Sutton & Sarah Wilson
 1 TEXT https://www.bjhughes.org/sutton3b.html
 1 NOTE Directly fetched and read five linked lineage pages on bjhughes.org documenting Lutie Sutton's maternal ancestry: Lutie Sutton (b. Hickman Co., TN; d. Rutherford, Gibson Co., TN; m. Gibson Co., TN to Will Murdock), daughter of Joseph Martin Sutton (b. 1846-09-22 Perry Co., TN; d. 1899-12-24 Trenton, Gibson Co., TN) & Louiza Caroline Stephens (b. c. 1850 Hickman Co., TN; d. 1932-11-02 Franklin, Williamson Co., TN; m. 1869-10-17 Hickman Co., TN); son of Joseph Ratikin Sutton (1816-07-04 Lincoln Co., KY - 1908-07-12 Dickson Co., TN) & Mary Minerva Cox (c. 1820-1885); son of Joshua Sutton (1785 VA - 1860 Perry Co., TN) & Mary 'Polly' Ratikin (1789-08-07 PA - 1830-05-27 Bedford Co., TN; m. 1807-07-30 Pulaski Co., KY); son of Jonas Sutton (1764 Middlesex Co., NJ - 1836 Lincoln Co., KY) & Sarah Wilson (1764 VA - Jan 1853 Rockcastle Co., KY; m. 1782). Graded secondary_compiled (candidate) pending primary 1850-1880 censuses and county marriages.
+0 @S456@ SOUR
+1 ABBR S992
+1 TITL The Philadelphia Inquirer (Sunday, October 7, 1923, p. 45) — Wm. H. W. Quick & Bro. West Philadelphia Real Estate Listing for 4124 Westminster Ave. ($5,500-$12,000)
+1 AUTH NYPL ProQuest Historical Newspapers: Global — Philadelphia Inquirer (1860-1934)
+1 TEXT https://www.proquest.com/hnpglobal/docview/1830845450?accountid=35635
+1 NOTE Visually full_read at 250 DPI (p. 45): Real-estate display advertisement for 'WM. H. W. QUICK & BRO., 8 South Fortieth St., Member Philadelphia Real Estate Board' listing '4124 Westminster' in the '$5500 to $12,000' West Philadelphia property bracket — 3.5 months before Samuel Fishman's Jan. 1924 birth while Harry & Yetta Fishman occupied 4124 Westminster Ave. (S253).
+0 @S457@ SOUR
+1 ABBR S993
+1 TITL The Philadelphia Inquirer (Sunday, May 18, 1924, p. 72) — Wm. H. W. Quick & Bro. Listing Identifying 4124 Westminster Ave. as a Corner Property ($5,000-$12,000)
+1 AUTH NYPL ProQuest Historical Newspapers: Global — Philadelphia Inquirer (1860-1934)
+1 TEXT https://www.proquest.com/hnpglobal/docview/1830891532?accountid=35635
+1 NOTE Visually full_read at 250 DPI (p. 72): Follow-up advertisement by 'Wm. H. W. Quick & Bro., Eight S. Fortieth St.' listing '4124 Westminster, cor.' in the '$5000 to $12,000' bracket — confirming Harry & Yetta Fishman's March 1924 naturalization address (S253) was a corner West Philadelphia property offered for sale during their tenancy.
 0 TRLR

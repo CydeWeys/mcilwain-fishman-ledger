@@ -18,7 +18,7 @@
 <text class="hdr-title" x="44" y="52">The McIlwain–Fishman Ledger — Direct Pedigree</text>
 <text class="hdr-sub" x="44" y="73">McIlwain, McGlamery, Fishman &amp; Elkins Family Archive — Redacted Shareable Edition (Living Individuals Scrubbed)</text>
 <text class="hdr-meta" x="5216" y="50" text-anchor="end">Gen 0–17 · 154 unique ancestors · 154 nodes · 4 shared (merged)</text>
-<text class="hdr-meta" x="5216" y="68" text-anchor="end">Built 2026-12-30 · Redacted Shareable</text>
+<text class="hdr-meta" x="5216" y="68" text-anchor="end">Built 2026-12-31 · Redacted Shareable</text>
 <line x1="44" y1="86" x2="5216" y2="86" stroke="#c9c3b6" stroke-width="1"/>
 <text class="gen-hdr" x="161.0" y="109" text-anchor="middle">GEN 0</text>
 <text class="gen-sub" x="161.0" y="122" text-anchor="middle">Self</text>
@@ -76,13 +76,13 @@
 <path data-child="jeffersonMarlboroMcilwain1853" data-parent="levicaCrockettPotts1825" d="M 1446.0 849.3 H 1460.0 Q 1466.0 849.3 1466.0 843.3 V 595.3 Q 1466.0 589.3 1472.0 589.3 H 1502.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
 <path data-child="levicaCrockettPotts1825" data-parent="williamErskinePotts1788" d="M 1736.0 589.3 H 1750.0 Q 1756.0 589.3 1756.0 583.3 V 543.3 Q 1756.0 537.3 1762.0 537.3 H 1792.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
 <path data-child="williamErskinePotts1788" data-parent="johnPotts1756" d="M 2026.0 537.3 H 2040.0 Q 2046.0 537.3 2046.0 531.3 V 268.7 Q 2046.0 262.7 2052.0 262.7 H 2082.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
-<path data-child="johnPotts1756" data-parent="jamesPotts1719" d="M 2316.0 262.7 H 2330.0 Q 2336.0 262.7 2336.0 256.7 V 162.0 Q 2336.0 156.0 2342.0 156.0 H 2372.0" fill="none" stroke="#3875a9" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
-<path data-child="johnPotts1756" data-parent="margaretMckee1732" d="M 2316.0 262.7 H 2330.0 Q 2336.0 262.7 2336.0 256.7 V 226.0 Q 2336.0 220.0 2342.0 220.0 H 2372.0" fill="none" stroke="#3875a9" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
-<path data-child="margaretMckee1732" data-parent="jamesMckee1705" d="M 2606.0 220.0 H 2620.0 Q 2626.0 220.0 2626.0 214.0 V 194.0 Q 2626.0 188.0 2632.0 188.0 H 2662.0" fill="none" stroke="#3875a9" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
-<path data-child="margaretMckee1732" data-parent="margaretUnknownMckee1708" d="M 2606.0 220.0 H 2620.0 Q 2626.0 220.0 2626.0 226.0 V 246.0 Q 2626.0 252.0 2632.0 252.0 H 2662.0" fill="none" stroke="#3875a9" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
+<path data-child="johnPotts1756" data-parent="jamesPotts1719" d="M 2316.0 262.7 H 2330.0 Q 2336.0 262.7 2336.0 256.7 V 162.0 Q 2336.0 156.0 2342.0 156.0 H 2372.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
+<path data-child="johnPotts1756" data-parent="margaretMckee1732" d="M 2316.0 262.7 H 2330.0 Q 2336.0 262.7 2336.0 256.7 V 226.0 Q 2336.0 220.0 2342.0 220.0 H 2372.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
+<path data-child="margaretMckee1732" data-parent="jamesMckee1705" d="M 2606.0 220.0 H 2620.0 Q 2626.0 220.0 2626.0 214.0 V 194.0 Q 2626.0 188.0 2632.0 188.0 H 2662.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
+<path data-child="margaretMckee1732" data-parent="margaretUnknownMckee1708" d="M 2606.0 220.0 H 2620.0 Q 2626.0 220.0 2626.0 226.0 V 246.0 Q 2626.0 252.0 2632.0 252.0 H 2662.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
 <path data-child="williamErskinePotts1788" data-parent="agnesHouston1760" d="M 2026.0 537.3 H 2040.0 Q 2046.0 537.3 2046.0 531.3 V 332.7 Q 2046.0 326.7 2052.0 326.7 H 2082.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
-<path data-child="agnesHouston1760" data-parent="jamesHouston1729" d="M 2316.0 326.7 H 2330.0 Q 2336.0 326.7 2336.0 320.7 V 306.0 Q 2336.0 300.0 2342.0 300.0 H 2372.0" fill="none" stroke="#3875a9" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
-<path data-child="agnesHouston1760" data-parent="grizeldaNewell1739" d="M 2316.0 326.7 H 2330.0 Q 2336.0 326.7 2336.0 332.7 V 358.0 Q 2336.0 364.0 2342.0 364.0 H 2372.0" fill="none" stroke="#3875a9" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
+<path data-child="agnesHouston1760" data-parent="jamesHouston1729" d="M 2316.0 326.7 H 2330.0 Q 2336.0 326.7 2336.0 320.7 V 306.0 Q 2336.0 300.0 2342.0 300.0 H 2372.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
+<path data-child="agnesHouston1760" data-parent="grizeldaNewell1739" d="M 2316.0 326.7 H 2330.0 Q 2336.0 326.7 2336.0 332.7 V 358.0 Q 2336.0 364.0 2342.0 364.0 H 2372.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
 <path data-child="grizeldaNewell1739" data-parent="jamesNewell1710" d="M 2606.0 364.0 H 2662.0" fill="none" stroke="#3875a9" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
 <path data-child="levicaCrockettPotts1825" data-parent="levicaJaneCrockett1786" d="M 1736.0 589.3 H 1750.0 Q 1756.0 589.3 1756.0 595.3 V 595.3 Q 1756.0 601.3 1762.0 601.3 H 1792.0" fill="none" stroke="#3875a9" stroke-width="1.90" stroke-opacity="0.94"/>
 <path data-child="levicaJaneCrockett1786" data-parent="robertCrockett1739" d="M 2026.0 601.3 H 2052.0 Q 2058.0 601.3 2058.0 595.3 V 412.7 Q 2058.0 406.7 2064.0 406.7 H 2082.0" fill="none" stroke="#2f7c8e" stroke-width="1.45" stroke-opacity="0.82" stroke-dasharray="5,4"/>
@@ -898,12 +898,12 @@
 <text class="node-badge" x="2018.0" y="1335.7" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
 </g>
 <g id="ped-charlesMcilwain1782" data-pid="charlesMcilwain1782">
-<title>Charles McIlwain (abt 1782–1854) — Gen 6 — Strongly Supported</title>
+<title>Charles McIlwain (abt 1782–bef 1854-11-29) — Gen 6 — Documented</title>
 <rect x="1792.0" y="653.3" width="234" height="56" rx="6" fill="#ffffff" stroke="#9a630b" stroke-width="2.1"/>
 <rect x="1792.0" y="654.3" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="1804.0" y="674.3">Charles McIlwain</text>
-<text class="node-dates" x="1804.0" y="690.3">c. 1782–1854</text>
-<text class="node-badge" x="2018.0" y="701.3" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
+<text class="node-dates" x="1804.0" y="690.3">c. 1782–bef. 1854</text>
+<text class="node-badge" x="2018.0" y="701.3" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 <rect x="1964.0" y="657.3" width="54" height="13" rx="3" fill="#fdf2d8" stroke="#9a630b" stroke-width="0.9"/>
 <text class="node-badge" x="1991.0" y="666.6" text-anchor="middle" fill="#9a630b">2× PATHS</text>
 </g>
@@ -940,12 +940,12 @@
 <text class="node-badge" x="2018.0" y="621.3" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
 </g>
 <g id="ped-margaretArdrey1785" data-pid="margaretArdrey1785">
-<title>Margaret Ardrey (b. abt 1788) — Gen 6 — Strongly Supported</title>
+<title>Margaret Ardrey (abt 1788–bef 1863-01-17) — Gen 6 — Documented</title>
 <rect x="1792.0" y="717.3" width="234" height="56" rx="6" fill="#ffffff" stroke="#9a630b" stroke-width="2.1"/>
 <rect x="1792.0" y="718.3" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="1804.0" y="738.3">Margaret Ardrey</text>
-<text class="node-dates" x="1804.0" y="754.3">b. c. 1788</text>
-<text class="node-badge" x="2018.0" y="765.3" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
+<text class="node-dates" x="1804.0" y="754.3">c. 1788–bef. 1863</text>
+<text class="node-badge" x="2018.0" y="765.3" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 <rect x="1964.0" y="721.3" width="54" height="13" rx="3" fill="#fdf2d8" stroke="#9a630b" stroke-width="0.9"/>
 <text class="node-badge" x="1991.0" y="730.6" text-anchor="middle" fill="#9a630b">2× PATHS</text>
 </g>
@@ -998,20 +998,20 @@
 <text class="node-badge" x="2018.0" y="1047.7" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-williamErskinePotts1788" data-pid="williamErskinePotts1788">
-<title>William Erskine Potts (1788-09-10–1856-06-22) — Gen 6 — Strongly Supported</title>
+<title>William Erskine Potts (1788-09-10–bet 1852-08-11 and 1856-10) — Gen 6 — Verified</title>
 <rect x="1792.0" y="509.3" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
 <rect x="1792.0" y="510.3" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="1804.0" y="530.3">William Erskine Potts</text>
-<text class="node-dates" x="1804.0" y="546.3">1788–1856</text>
-<text class="node-badge" x="2018.0" y="557.3" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
+<text class="node-dates" x="1804.0" y="546.3">1788–1852</text>
+<text class="node-badge" x="2018.0" y="557.3" text-anchor="end" fill="#1d7a47">VERIFIED</text>
 </g>
 <g id="ped-agnesHouston1760" data-pid="agnesHouston1760">
-<title>Agnes Houston (1760–1830) — Gen 7 — Strongly Supported</title>
+<title>Agnes Houston (1760–bet 1830-03-03 and 1830-05) — Gen 7 — Verified</title>
 <rect x="2082.0" y="298.7" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
 <rect x="2082.0" y="299.7" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="2094.0" y="319.7">Agnes Houston</text>
 <text class="node-dates" x="2094.0" y="335.7">1760–1830</text>
-<text class="node-badge" x="2308.0" y="346.7" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
+<text class="node-badge" x="2308.0" y="346.7" text-anchor="end" fill="#1d7a47">VERIFIED</text>
 </g>
 <g id="ped-annaSusannahFox1750" data-pid="annaSusannahFox1750">
 <title>Anna Susannah Fox (b. abt 1758) — Gen 7 — Candidate</title>
@@ -1030,11 +1030,11 @@
 <text class="node-badge" x="2308.0" y="858.7" text-anchor="end" fill="#9b650c">LIKELY</text>
 </g>
 <g id="ped-isaacLeviWallingsford1790" data-pid="isaacLeviWallingsford1790">
-<title>Isaac Levi Joseph Wallingsford (b. abt 1790) — Gen 7 — Documented</title>
+<title>Isaac Levi Joseph Wallingsford (abt 1790–bet 1850-08-28 and 1851) — Gen 7 — Documented</title>
 <rect x="2082.0" y="1674.7" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
 <rect x="2082.0" y="1675.7" width="5" height="54" rx="2" fill="#24908b" opacity="1"/>
 <text class="node-name" x="2094.0" y="1695.7">Isaac Levi Joseph Wallingsford</text>
-<text class="node-dates" x="2094.0" y="1711.7">b. c. 1790</text>
+<text class="node-dates" x="2094.0" y="1711.7">c. 1790–1850</text>
 <text class="node-badge" x="2308.0" y="1722.7" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-jennetMcculloh1742" data-pid="jennetMcculloh1742">
@@ -1219,27 +1219,27 @@
 </g>
 <g id="ped-grizeldaNewell1739" data-pid="grizeldaNewell1739">
 <title>Grizelda Newell (1739–1802) — Gen 8 — Strongly Supported</title>
-<rect x="2372.0" y="336.0" width="234" height="56" rx="6" fill="#f5f2ea" stroke="#5a55b8" stroke-width="1.5" stroke-dasharray="4,3"/>
-<rect x="2372.0" y="337.0" width="5" height="54" rx="2" fill="#3875a9" opacity="0.68"/>
+<rect x="2372.0" y="336.0" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
+<rect x="2372.0" y="337.0" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="2384.0" y="357.0">Grizelda Newell</text>
 <text class="node-dates" x="2384.0" y="373.0">1739–1802</text>
 <text class="node-badge" x="2598.0" y="384.0" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
 </g>
 <g id="ped-jamesHouston1729" data-pid="jamesHouston1729">
-<title>James Houston (1729–1802) — Gen 8 — Strongly Supported</title>
-<rect x="2372.0" y="272.0" width="234" height="56" rx="6" fill="#f5f2ea" stroke="#5a55b8" stroke-width="1.5" stroke-dasharray="4,3"/>
-<rect x="2372.0" y="273.0" width="5" height="54" rx="2" fill="#3875a9" opacity="0.68"/>
+<title>James Houston (1729–bet 1800-12-23 and 1802-01) — Gen 8 — Strongly Supported</title>
+<rect x="2372.0" y="272.0" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
+<rect x="2372.0" y="273.0" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="2384.0" y="293.0">James Houston</text>
-<text class="node-dates" x="2384.0" y="309.0">1729–1802</text>
+<text class="node-dates" x="2384.0" y="309.0">1729–1800</text>
 <text class="node-badge" x="2598.0" y="320.0" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
 </g>
 <g id="ped-jamesPotts1719" data-pid="jamesPotts1719">
-<title>James Potts (abt 1719–1781) — Gen 8 — Strongly Supported</title>
-<rect x="2372.0" y="128.0" width="234" height="56" rx="6" fill="#f5f2ea" stroke="#5a55b8" stroke-width="1.5" stroke-dasharray="4,3"/>
-<rect x="2372.0" y="129.0" width="5" height="54" rx="2" fill="#3875a9" opacity="0.68"/>
+<title>James Potts (abt 1719–1781) — Gen 8 — Verified</title>
+<rect x="2372.0" y="128.0" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
+<rect x="2372.0" y="129.0" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="2384.0" y="149.0">James Potts</text>
 <text class="node-dates" x="2384.0" y="165.0">c. 1719–1781</text>
-<text class="node-badge" x="2598.0" y="176.0" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
+<text class="node-badge" x="2598.0" y="176.0" text-anchor="end" fill="#1d7a47">VERIFIED</text>
 </g>
 <g id="ped-johnMoffitt1740" data-pid="johnMoffitt1740">
 <title>John Moffitt Sr. (b. abt 1740) — Gen 8 — Candidate</title>
@@ -1290,12 +1290,12 @@
 <text class="node-badge" x="2598.0" y="1818.7" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
 </g>
 <g id="ped-mosesBall1748" data-pid="mosesBall1748">
-<title>Moses Ball Jr. (abt 1748–abt 1831) — Gen 8 — Candidate</title>
-<rect x="2372.0" y="1706.7" width="234" height="56" rx="6" fill="#f5f2ea" stroke="#5a55b8" stroke-width="1.5" stroke-dasharray="4,3"/>
-<rect x="2372.0" y="1707.7" width="5" height="54" rx="2" fill="#24908b" opacity="0.68"/>
+<title>Moses Ball Jr. (abt 1748–bet 1831-12-15 and 1835-08-03) — Gen 8 — Strongly Supported</title>
+<rect x="2372.0" y="1706.7" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
+<rect x="2372.0" y="1707.7" width="5" height="54" rx="2" fill="#24908b" opacity="1"/>
 <text class="node-name" x="2384.0" y="1727.7">Moses Ball Jr.</text>
-<text class="node-dates" x="2384.0" y="1743.7">c. 1748–c. 1831</text>
-<text class="node-badge" x="2598.0" y="1754.7" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
+<text class="node-dates" x="2384.0" y="1743.7">c. 1748–1831</text>
+<text class="node-badge" x="2598.0" y="1754.7" text-anchor="end" fill="#24629c">STRONGLY SUPPORTED</text>
 </g>
 <g id="ped-nancySeals1765" data-pid="nancySeals1765">
 <title>Nancy Seals (b. abt 1765) — Gen 8 — Candidate</title>
@@ -1394,12 +1394,12 @@
 <text class="node-badge" x="2888.0" y="673.1" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-jamesMckee1705" data-pid="jamesMckee1705">
-<title>James McKee (abt 1705–bef 1762-11) — Gen 9 — Candidate</title>
-<rect x="2662.0" y="160.0" width="234" height="56" rx="6" fill="#f5f2ea" stroke="#5a55b8" stroke-width="1.5" stroke-dasharray="4,3"/>
-<rect x="2662.0" y="161.0" width="5" height="54" rx="2" fill="#3875a9" opacity="0.68"/>
+<title>James McKee (abt 1705–bet 1757-08-19 and 1762-11-29) — Gen 9 — Documented</title>
+<rect x="2662.0" y="160.0" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
+<rect x="2662.0" y="161.0" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="2674.0" y="181.0">James McKee</text>
-<text class="node-dates" x="2674.0" y="197.0">c. 1705–bef. 1762</text>
-<text class="node-badge" x="2888.0" y="208.0" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
+<text class="node-dates" x="2674.0" y="197.0">c. 1705–1757</text>
+<text class="node-badge" x="2888.0" y="208.0" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-jamesNewell1710" data-pid="jamesNewell1710">
 <title>James Newell (b. abt 1710) — Gen 9 — Candidate</title>
@@ -1418,12 +1418,12 @@
 <text class="node-badge" x="2888.0" y="609.1" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-margaretUnknownMckee1708" data-pid="margaretUnknownMckee1708">
-<title>Margaret (Unknown) McKee (abt 1708–aft 1762) — Gen 9 — Candidate</title>
-<rect x="2662.0" y="224.0" width="234" height="56" rx="6" fill="#f5f2ea" stroke="#5a55b8" stroke-width="1.5" stroke-dasharray="4,3"/>
-<rect x="2662.0" y="225.0" width="5" height="54" rx="2" fill="#3875a9" opacity="0.68"/>
+<title>Margaret (Unknown) McKee (abt 1708–aft 1762-11-29) — Gen 9 — Documented</title>
+<rect x="2662.0" y="224.0" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
+<rect x="2662.0" y="225.0" width="5" height="54" rx="2" fill="#3875a9" opacity="1"/>
 <text class="node-name" x="2674.0" y="245.0">Margaret (Unknown) McKee</text>
 <text class="node-dates" x="2674.0" y="261.0">c. 1708–aft. 1762</text>
-<text class="node-badge" x="2888.0" y="272.0" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
+<text class="node-badge" x="2888.0" y="272.0" text-anchor="end" fill="#1d7a47">DOCUMENTED</text>
 </g>
 <g id="ped-maryBird1734" data-pid="maryBird1734">
 <title>Mary Bird (abt 1734–bef 1829-01-27) — Gen 9 — Strongly Supported</title>
@@ -1602,7 +1602,7 @@
 <text class="node-badge" x="3758.0" y="1194.0" text-anchor="end" fill="#5a55b8">CANDIDATE</text>
 </g>
 <g id="ped-thomasAllanson1638" data-pid="thomasAllanson1638">
-<title>Thomas Allanson (abt 1638–1684) — Gen 12 — Strongly Supported</title>
+<title>Thomas Allanson (abt 1638–bet 1684-08-13 and 1684-11-11) — Gen 12 — Strongly Supported</title>
 <rect x="3532.0" y="938.0" width="234" height="56" rx="6" fill="#ffffff" stroke="#c9c3b6" stroke-width="1.1"/>
 <rect x="3532.0" y="939.0" width="5" height="54" rx="2" fill="#24908b" opacity="1"/>
 <text class="node-name" x="3544.0" y="959.0">Thomas Allanson</text>

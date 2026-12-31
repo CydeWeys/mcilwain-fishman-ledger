@@ -4865,6 +4865,800 @@
         "S809",
         "S810"
       ]
+    },
+    {
+      "id": "DIS-276",
+      "run_id": "wave21-elkis-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Non-Volhynia/Lublin Elkis Clusters in Wave 21 Receipts: Skała/Olkusz->Chicago Simon (Simche) Elkis (1901-1957, s/o Benjamin Hersch & Frimita Elkis, w. Gitla/Gerta), Olviopol (Mykolaiv/Kherson) Kopil-Abram Moshkovich Elkis x Tauba (1898-1909), Łomża/Tykocin Bere/Berl Elkis (b. 1886), & Rochester NY Matthew Elkis (1881-1963) x Molly Bilicky",
+      "locality": "Skała & Olkusz (Poland)/Chicago (IL); Olviopol/Mykolaiv (Ukraine); Łomża/Tykocin (Poland); Rochester (NY)",
+      "years": "1880-1963",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "blumaUnknownElkins"
+      ],
+      "proven_identity": "Distinct regional Elkis families documented in FS-L1-099, 100, 062, 327, & 329 (index_only): (1) Simon/Simche Elkis (b. 27 Jan 1901 Skała, Poland; d. 17 May 1957 Chicago; parents Benjamin Hersch & Frimita Elkis; w. Gitla/Gerta b. 11 May 1903 Olkusz, arr. 1940); (2) Kopil-Abram Moshkovich Elkis x Tauba of Olviopol, Kherson Gov. (Mykolaiv Col. 3753061, children 1898-1909); (3) Bere Elkis (b. 15 Jun 1886 Łomża) & Berl Elkis (b. 1886 Tykocin); and (4) Rochester NY Matthew Elkis (b. 1881 Austria/Poland, d. 1963) x Molly Bilicky (Catholic/Austrian-Polish Zodarecki kin).",
+      "reason_excluded": "Explicitly documented origins outside Ustyluh/Kryłów/Hrubieszów/Włodzimierz (Skała/Olkusz, Kherson/Mykolaiv, Łomża/Tykocin, Austrian-Galician Catholic Rochester) and completely different parents (Benjamin Hersch & Frimita; Kopil-Abram & Tauba).",
+      "source_ids": [
+        "S821",
+        "S819"
+      ]
+    },
+    {
+      "id": "DIS-277",
+      "run_id": "wave21-elkis-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "1913-1921 Husiatyn Elkis Immigrants (Harry b. 1880, Leah b. 1895, Golda b. 1893 & Children Necha/Yenta/Doba), Plus Philadelphia/Woodbury NJ (Abraham x Minnie, Max x Sophie, Bernard M. x Pearl Marinoff, Morris A. x Elinor Nudelman, Abr s/o Ellia H. & Adela Schwartz) & NYC (Henry/Chonel 1892-1928 x Jennie Rutkowitz; Nathan x Rebecca Fieldlander) Elkis Clusters",
+      "locality": "Husiatyn (Podolia/Galicia); Philadelphia (PA); Woodbury (Gloucester Co., NJ); Manhattan & Bronx (NY)",
+      "years": "1880-2004",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "abrahamWasserman"
+      ],
+      "proven_identity": "Distinct Elkis diaspora families documented in FS-L1-062, 100, 067, 323, 327, 328, & 329 (index_only): (1) Husiatyn Elkis arrivals expanding DIS-073 (Harry b. 1880 & Leah b. 1895 arr. 8 Jul 1913; Golda b. 1893 + Necha 1910/11, Yenta 1912, Doba 1914 arr. Jun/Jul 1921 joining Harry Elkis — shares town name with unrelated maternal Wasserman/Glazer branch, not Ustyluh/Kryłów Elkins); (2) Philadelphia/Woodbury NJ cluster (including NUMIDENT Abr Elkis b. 7 Nov 1880 Soviet Union s/o Ellia H. Elkis & Adela Schwartz, 1:1:6K3H-ZG53); and (3) NYC Henry/Chonel Elkis (1892-1928) x Jennie Rutkowitz and Nathan Elkis x Rebecca Fieldlander.",
+      "reason_excluded": "Husiatyn Podolia/Galicia origin (200+ km south of Ustyluh/Kryłów) and distinct Philadelphia/NYC parent sets (Ellia H. & Adela Schwartz; Nathan & Rebecca Fieldlander) with zero linkage to Leib & Bluma Elkis.",
+      "source_ids": [
+        "S821",
+        "S819"
+      ]
+    },
+    {
+      "id": "DIS-278",
+      "run_id": "wave21-elkis-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Non-Target Reisel/Reizel/Rajzel & Leznitsa/Leznica Clusters: Sobibór July 1943 Memorials (Mirjam, Pinchas Wolf, & Barend Reisel), Auschwitz Adolphe Reizel (d. 12 Oct 1942), Tarnów/Rzeszów/Lemberg/Posen/Ulhówek Reisel/Reszetylo/Kinal/Kisil, & Orthodox Ukrainian Лезница/Мазница/Возница/Laszenik",
+      "locality": "Sobibór & Oświęcim (Poland); Tarnów, Rzeszów, Posen, & Ulhówek (Poland); Lviv, Kyiv, Zaporizhzhia, & Poltava (Ukraine)",
+      "years": "1777-1943",
+      "distinct_from_person_ids": [
+        "chReisel",
+        "sarahUnknownElkins",
+        "blumaUnknownElkins",
+        "leibElkins"
+      ],
+      "proven_identity": "Non-target Reisel/Reizel/Rajzel/Leznitsa clusters in FS-L1-078, 079, 101, 331, 332, 333, & 335 (index_only): (1) Sobibór July 1943 Find a Grave entries (Mirjam b. 1925, Pinchas Wolf b. 1881, & Dutch given name Barend Reisel b. 1908 — consistent with July 1943 Westerbork/Netherlands deportations rather than 1942 Kryłów/Hrubieszów deportations); (2) Auschwitz victim Adolphe Reizel (b. 1886, d. 12 Oct 1942 — French given name); (3) Galician/Prussian Reisel, Ulhówek Reszetylo, Polish Kinal/Kisil/Laszenik, and Ukrainian Orthodox Лезница/Мазница/Возница records; plus (4) surname-given inversions (Rubin Reisel, Lipner Reisel) illustrating Reisel's frequent use as a female Yiddish given name.",
+      "reason_excluded": "Non-Kryłów/non-Ustyluh geographic/confessional/deportation-cohort profiles (Dutch July 1943 Sobibór transports, French/Galician Reizel, Prussian/Galician Catholic/Orthodox church books, fuzzy phonetic matches). Kept strictly separate from Kryłów Ch. Reisel and 1858 Ustyluh Fraivish Leznitsa.",
+      "source_ids": [
+        "S821"
+      ]
+    },
+    {
+      "id": "DIS-279",
+      "run_id": "wave21-patrilineal-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "1784 Rickamore, Co. Antrim Mortgage Couple John McIlwain & Mary McIlwain with Adult Eldest Son Charles McIlwain (b. <=1763, FS-L1-289 #07) + 1769/1770 Dunamoy/Rashee Wm McElwain (FS-L1-290 #10), 1759 Belfast Merchant Thomas McIlwaine (FS-L1-289 #11), 1777 Coshquin Londonderry Cloth Merchant Mathew McElwain (FS-L1-290 #19), & 1831–1891 Co. Cavan / Kildare / Donegal / Dublin McElwain Families",
+      "locality": "Rickamore (Donegore/Templepatrick), Dunamoy (Rashee), & Belfast, Co. Antrim; Coshquin, Liberties of Londonderry; Bailieborough, Co. Cavan; Naas/Newbridge, Co. Kildare; Co. Donegal & Dublin, Ireland",
+      "years": "1759-1891",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782"
+      ],
+      "proven_identity": "Irish Registry of Deeds full-text OCR extracts (index_only, pending Round 2 Lane 2 visual verification) document: (1) FS-L1-289 #07 (3:1:3Q9M-CSJW-19L6-J, Deed 24 Mar 1784, reg. 24 Nov 1784, [OCR: '1243018', likely Mem. 243018/243818 awaiting visual full_read]): John McIlwain of Rickamore [Richamore], Co. Antrim, farmer, wife Mary McIlwain, and eldest son Charles McIlwain mortgaging 33a 1r in Irishtown to James Agnew of Templepatrick (lives of James McNeely, Mary McIlwain, & Mary McIlwain the younger); (2) FS-L1-290 #10 (3:1:3Q9M-CSJW-ZZPR, Lease 14 Aug 1769, reg. 26 Jun 1770): Wm McElwain of Dunamoy, Par. Rashee, Co. Antrim, farmer (57a 7p under Arthur Earl of Donegall — aligning with Group 1 PROI Connor wills S761: 1737 Charles McElwayn Templepatrick & 1777 James McElwain Rashee); (3) FS-L1-289 #11 (1759): Thomas McIlwaine of Belfast, merchant; (4) FS-L1-290 #19 (1777): Mathew McElwain of Coshquin, Liberties of Londonderry, cloth merchant; and (5) 1831-1891 deeds of unrelated Bailieborough Co. Cavan (Samuel, Henry, John), Naas Co. Kildare (John builder), Dublin (Rev. George & Mary), and Donegal/Antrim families.",
+      "reason_excluded": "CRITICAL CHRONOLOGICAL TRAP GUARD: Although FS-L1-289 #07 astonishingly combines the exact trio 'John McIlwain + wife Mary + eldest son Charles McIlwain' in 1784 Ulster, Charles McIlwain personally signed, sealed, and delivered the March 24, 1784 mortgage deed in his own right — requiring majority age (>=21, born <=1763), whereas direct ancestor charlesMcilwain1782 (age 67 in 1850 York SC Census S500, b. ca. 1782-1783) was an infant aged ~1-2 in March 1784. Rickamore/Templepatrick and Dunamoy/Rashee sit in Southeast Co. Antrim (Diocese of Connor / Ordway Group 1 R-BY76372), cleanly distinct from both Ballymulligan/Artrea (Cluster A) and Mid-Down (Cluster B).",
+      "source_ids": [
+        "S825",
+        "S500",
+        "S761"
+      ]
+    },
+    {
+      "id": "DIS-280",
+      "run_id": "wave21-patrilineal-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Lancaster County, SC McIlwain Clan (Robert McIlwain 1787/1797 Cedar Creek; Andrew McIlwain x Margaret 1802–1855; William McIlwain 1808; Deputy Surveyor James D. McIlwain 1840–1869; Andrew J., Robert S., Robert G., & Jonathan McIlwain — FS-L1-121 & FS-L1-123 #13)",
+      "locality": "Lancaster County (Lancaster District — Cedar Creek / Camp Creek), South Carolina; & 1866 Mecklenburg County, North Carolina",
+      "years": "1787-1898",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "charlesMcilwain1782",
+        "williamMauriceMcilwain1818",
+        "davidMcilwain1820"
+      ],
+      "proven_identity": "FamilySearch Full-Text OCR extracts FS-L1-121 (18 pre-1925 Lancaster SC deeds/court records, index_only) and FS-L1-123 #13 (1866 Mecklenburg NC civil bail bond of James D. McIlwain) map an independent, long-settled Lancaster County SC clan: Robert McIlwain (1787 grant on Cedar Creek, 1796/97 deed #08), Andrew McIlwain & wife Margaret (1802-1808 Camp Creek deeds #10/#14/#16/#19 incl. 1808 conveyance from William McIlwain witnessed by Robert & Mary McIlwain), and Andrew McIlwain's 1854/55 Lancaster will perpetuated in 1869 (#13, 3:1:3Q9M-C9PT-K91X-Q) plus 1840 partition (#05) & 1885/1898 heirs' deeds (#06/#09) naming Deputy Surveyor James D. McIlwain, Andrew J., Robert S., Robert G., Jonathan, William J., William B., and Robert J. McIlwain.",
+      "reason_excluded": "Establishes that Lancaster County's Robert, Andrew, William, and Deputy Surveyor James D. McIlwain (also noted in Winthrop Acc. 1805 plat, S676) belong to a distinct Lancaster District SC family already holding a 1787 state grant on Cedar Creek before johnMcilwain1750 arrived in York District (1791-1799, S662). Prevents conflating Lancaster William/Robert J./Margaret McIlwain deeds with York/Union direct ancestors.",
+      "source_ids": [
+        "S824",
+        "S662"
+      ]
+    },
+    {
+      "id": "DIS-281",
+      "run_id": "wave21-patrilineal-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "York District SC Uncle David McElwain (b. ca. 1781: 1828 $30 Legacy Receipt FS-L1-119 #05 & 1850–1852 General Sessions Assault Recognizances FS-L1-120 #14/#17/#19), Petersburg VA Wholesale Grocers McIlwaine & Co. (1859–1866 NC Newspapers FS-L1-124 #03/#05/#06), & St. Landry Parish LA Heir William E. A. Ardrey (d. 1852, s/o John W. Ardrey, FS-L1-009 #04/#13)",
+      "locality": "York District, South Carolina; Petersburg, Virginia (advertised in Raleigh, NC); & St. Landry Parish, Louisiana",
+      "years": "1828-1900",
+      "distinct_from_person_ids": [
+        "davidMcilwain1820",
+        "charlesMcilwain1782",
+        "margaretArdrey1785"
+      ],
+      "proven_identity": "FamilySearch Full-Text OCR extracts (index_only) document: (1) Uncle David McElwain (son of johnMcilwain1750, b. ca. 1781 Ireland, S500): signed Oct 31 receipt for his exact $30 legacy under John McElwain's 1821/1828 will (FS-L1-119 #05, 3:1:939L-FX9L-3L) and personally appeared in York District SC General Sessions recognizances on Nov 6, 1850, Dec 8, 1851, and Mar 9, 1852 as assault victim of Robert Black & Wm Moore alongside witnesses Alexander & Charles McElwain (FS-L1-120 #14/#17/#19, 3:1:3Q9M-C34L-9HBG/9ZXS/9ZN3); (2) McIlwaine & Co. / McIlwaine, Son & Co. (79-83 Sycamore St., Petersburg, VA wholesale grocers advertising in 1859-1866 Raleigh NC newspapers, FS-L1-124 #03/#05/#06); and (3) John W. Ardrey (1850 York SC estate) & son William E. A. Ardrey (m. Catherine Bryant ~1849, d. 20 Apr 1852, daughter Lucy Ardrey Ormand, St. Landry Parish LA depositions 1900, FS-L1-009 #04/#13).",
+      "reason_excluded": "Critically separates uncle David McElwain (who received $30 from father John in 1828 and remained in York District SC in Nov 1850–Mar 1852) from nephew Dr. David M. McIlwain (davidMcilwain1820, who received the $150 sibling share of brother John Jr.'s estate on Jan 15, 1842 upon turning 21 and was already enumerated in DeSoto Co., MS in Sept 1850, S693). Also excludes unrelated Petersburg VA merchants and the collateral 1850/1900 John W. Ardrey / Louisiana line.",
+      "source_ids": [
+        "S823",
+        "S824",
+        "S500",
+        "S693"
+      ]
+    },
+    {
+      "id": "DIS-282",
+      "run_id": "wave21-jewish-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Jakób Glaser (b. July 29, 1903, Borszczów; Merchant; s/o Russian-Side Husiatyn Glazier Chaim Schloma Glaser & Gittel Karlik; m. Brany Matel Goldhirsch May 28, 1933)",
+      "locality": "Borshchiv (Borszczów), Ternopil Oblast, Ukraine (with paternal Russian-side Husiatyn origin)",
+      "years": "1903-1933",
+      "distinct_from_person_ids": [
+        "jakobGlaserWasserman1901"
+      ],
+      "proven_identity": "Borszczów-born merchant Jakób Glaser (born July 29, 1903 at Borszczów #98, legitimated by parents' Feb. 9, 1923 civil marriage S638, married Brany Matel Goldhirsch of Korolówka on May 28, 1933 in Borszczów), son of Russian-side Husiatyn glazier Chaim Schloma Glaser & Gittel Karlik (siblings Szymon 1904, Jachiel Beer 1908-1910, Matias 1911-1939).",
+      "reason_excluded": "Different birthplace (Borszczów vs. Austrian Husiatyn), exact birth date (July 29, 1903 vs. Aug. 19, 1901, S557), parents (Chaim Schloma Glaser & Gittel Karlik vs. Abraham Glaser & Beila Wasserman, S557), occupation (merchant vs. carpenter 'stolarz'), and wife (Brany Matel Goldhirsch 1933 vs. Elka Polońska 1929, S557).",
+      "source_ids": [
+        "S826",
+        "S827",
+        "S833"
+      ]
+    },
+    {
+      "id": "DIS-283",
+      "run_id": "wave21-jewish-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Irving Grossman (NUMIDENT 1:1:6K9S-6F7G, b. Sept. 22, 1929 NYC, d. Jan. 2, 2007, Parents Morris Grossman & Gussie Roth) & Two 1888-1890 Morris Grossman NUMIDENT Principals (6KMX-V7R9, 6K93-NHPZ)",
+      "locality": "New York City, USA & Łomża, Poland/Russia",
+      "years": "1888-2007",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr"
+      ],
+      "proven_identity": "Three FS-L1-320 NUMIDENT records disambiguated from Sataniv Morris Grossman (b. Apr. 15, 1889, wife Gussie Pellenberg, S770/S785): (a) 1:1:6K9S-6F7G Irving Grossman (b. Sept. 22, 1929 NYC, d. Jan. 2, 2007) explicitly names mother 'Gussie Roth' rather than 'Gussie Pellenberg' (correcting Wave 19 S785's unverified attribution unless Roth is proven an alternate surname of Gussie Pellenberg); (b) 1:1:6KMX-V7R9 Morris Grossman b. Oct. 15, 1888; (c) 1:1:6K93-NHPZ Morris Grossman b. May 15, 1890 Łomża (parents Meyer Grossman & Rachel).",
+      "reason_excluded": "Mother's surname conflict ('Gussie Roth' vs. proven maiden name 'Gussie Pellenberg' on 1913 Manhattan marriage 1:1:243Y-4N6 & 1918 Petition #81740 S770) fails the >= 2 matching details / namesake bar, and Oct. 1888 / May 1890 Łomża DOBs/parents conflict with Sataniv Apr. 15, 1889 (Isidor & Pauline Braunstein).",
+      "source_ids": [
+        "S832"
+      ]
+    },
+    {
+      "id": "DIS-284",
+      "run_id": "wave21-jewish-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "FS-L1-321 Pre-1946 NY District Court Jacob/Jakob Glaser Namesakes (Brzezany 1896, Suceava/Bukovina 1898, Mogilev 1885, Pruzhany 1891, Hamburg 1913, & 1910 QP76-H5VG)",
+      "locality": "New York City, USA; Brzeżany, Suceava, Mogilev, Pruzhany, & Hamburg",
+      "years": "1859-1945",
+      "distinct_from_person_ids": [
+        "jakobGlaserWasserman1901"
+      ],
+      "proven_identity": "Six distinct pre-1946 NY SDNY/EDNY petitioners surfaced on Page 1 of FS-L1-321 (Col. 2060123): Brzezany b. Oct. 29, 1896 (wife Rose, 65NZ-4JVC/65ND-NCFB), Bukovina/Suceava b. Jul. 22, 1898 (7FN1-GJN2/QGPX-SKZV), Mogilev b. Oct. 15, 1885 (wife Molly, 6T32-DGFH/DGFW), Pruzhany b. May 1, 1891 (wife Frances, 6YL2-JW72/N6YH), Hamburg b. May 29, 1913 (7YSY-GD3Z), & Oct. 9, 1910 (QP76-H5VG), alongside already-disambiguated 1900 Breslau Jacob Wilhelm Glaser (S774).",
+      "reason_excluded": "Every single candidate conflicts on birth date, birthplace, spouse, and pre-1936/pre-1946 naturalization chronology with jakobGlaserWasserman1901 (b. Aug. 19, 1901 Husiatyn, still in Kopyczyńce Oct. 19, 1936 per S559).",
+      "source_ids": [
+        "S832"
+      ]
+    },
+    {
+      "id": "DIS-285",
+      "run_id": "wave21-jewish-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "1904 Chełm Szimon Elkes (Permanent Residence Stolin, Minsk Gubernia) & FS-L1-258/261/322 Morochnick Namesakes (Joseph Morafchik, Asriel Marotznik, Rae Frost Miritznick)",
+      "locality": "Chełm & Stolin, Poland/Belarus; Queens & Manhattan, NY; Slonim, Belarus",
+      "years": "1892-1939",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Four distinct index namesakes: (a) Chełm 1904 B #311 Szimon Elkes (parents Mejer & Masza Rozental, W21_04/W21_18) explicitly recorded as 'Permanent Residence: Stolin, Minsk gub.' (Belarus); (b) FS-L1-258 Queens 1930 Joseph Morafchik (b. 1899 Czechoslovakia, single, mother Mary); (c) FS-L1-261 Asriel Marotznik (b. 1892 Slonim, arr. 1904); (d) FS-L1-322 [03] Rae Frost Miritznick (1:1:QP76-SZJW, spouse b. Feb. 13, 1911).",
+      "reason_excluded": "Stolin Minsk gubernia residence separates 1904 Chełm Szimon Elkes from the Kryłów/Ustyluh/Hrubieszów Elkis corridor absent further proof; Czech nationality/unmarried status, Slonim 1904 arrival, and Miritznick/Feb. 1911 spouse DOB separate the three FS receipts from Joseph/Sadie/Charles/Ray Morochnick.",
+      "source_ids": [
+        "S833",
+        "S832"
+      ]
+    },
+    {
+      "id": "DIS-286",
+      "run_id": "wave21-proquest-nypl",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Boston/Massachusetts 'Louis Morochnick' Jewish War Veterans (JWV) Post & Ladies Auxiliary (plus Sarah Morochnick, The Jewish Advocate 1942-1975 & Boston Globe 1973)",
+      "locality": "Boston, Suffolk County, Massachusetts, USA",
+      "years": "1942-1975",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Distinct Boston/Massachusetts Jewish family and Jewish War Veterans post ('Louis Morochnick Post' / 'Morochnick Auxiliary' in The Jewish Advocate 1942-1975, including docview/886459933 May 8, 1942 & docview/886472206 May 25, 1944 'Sarah Morochnick', and Boston Globe Jan. 6, 1973 docview/658416952) dominating unfiltered ProQuest Morochnick searches (q10: 899 hits).",
+      "reason_excluded": "Boston/Massachusetts residential and institutional locus unrelated to the Lower East Side / Bronx / Staten Island United Hebrew Cemetery household of Joseph (d. Mar. 24, 1974) & Sadie (Wasserman) Morochnick (d. Aug. 30, 1961) (HYP-138/HYP-155); Sarah Morochnick of Boston died/was noticed in May 1944, 17 years before NYC Sadie's Aug. 30, 1961 death.",
+      "source_ids": [
+        "S837"
+      ]
+    },
+    {
+      "id": "DIS-287",
+      "run_id": "wave21-proquest-nypl",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Round 1 Newspaper Namesakes Disambiguated Across NY/NJ/PA/MI Press: Mrs. M. H. Fishman (NYT July 13, 1965), Hackensack NJ Letter-Writer Norman Hirsch (Mar. 31, 1993) & Bridge Columnist Tannah Hirsch, Lakewood NJ Israel Lieber (1999/2008) & Lieber Chocolate (1940-1969), Texas Bull-Rider Philip Elkins (1997-2001) & U-Md. President Wilson Elkins (1994), Football Kicker Mark Shupak (1983) & Phila Pickle-Maker Louis Shupak (1977), & Non-Target Phila/PA/NJ Harry Fishman / Yetta Wasserman Entries",
+      "locality": "New York, New Jersey, Pennsylvania, Maryland, Texas, & Israel",
+      "years": "1914-2008",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "harryFishman1895",
+        "normanHHirsch1926",
+        "israelLieber1878",
+        "phillipElkins"
+      ],
+      "proven_identity": "Non-target press namesakes surfaced in Round 1 hnpglobal queries (index_only): (1) 'MRS. M. H. FISHMAN' (NYT July 13, 1965 p. 33, docview/116901284 — initials M. H. and July 13 timing vs. Yetta wife of Harry Fishman d. July 5, 1965); (2) 'Norman Hirsch' letter-writer in The Record (Hackensack, NJ, Mar. 31, 1993 p. 22, docview/2685774922) and syndicated bridge columnist 'Tannah Hirsch' (q31); (3) modern Lakewood, NJ property buyer 'Israel Lieber' (Asbury Park Press 1999/2008, q14) and Palestine/Israel 'Lieber Company' chocolates (1940/1959/1969); (4) Keller/Ft. Worth, TX bull-rider 'Philip Elkins' (1997-2001, q03), U-Md. president 'Wilson Elkins' (d. Mar. 1994, q23), and Houston Oilers receiver 'Larry Elkins' (Aug. 1965, q16); (5) 1983 college football kicker 'Mark Shupak' and South Philadelphia pickle-maker 'Louis Shupak' (Philadelphia Inquirer Jan. 30, 1977, q04/q33); and (6) distinct 1914-1932 Harry Fishman entries at 5741 Chestnut St. Philadelphia (1925), Lebanon PA (1932/1966), & 120 N. 4th St. Vineland NJ (1929), plus Yetta Wasserman at 4843 N. 9th St. Philadelphia (1924) & Homestead PA (1921) (q07).",
+      "reason_excluded": "Incompatible dates, spouses/initials, residences, or occupations relative to verified canonical vital profiles in family/tree.json.",
+      "source_ids": [
+        "S835",
+        "S837"
+      ]
+    },
+    {
+      "id": "DIS-288",
+      "run_id": "wave21-bottlenecks-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Robert Crockett Esqr. / J.P. of Lancaster District, SC (Poor School Treasurer 1814-1820, Father of Eli Crockett, Died Between July 1820 & June 1821)",
+      "locality": "Lancaster District (Cane Creek / Catawba River), South Carolina, USA",
+      "years": "1809-1821",
+      "distinct_from_person_ids": [
+        "robertCrockett1739"
+      ],
+      "proven_identity": "FamilySearch Full-Text FS-L1-132 #09/#13 (3:1:3QHV-N3ZR-D76Y, Trustees of Escheated Property Minutes, 1820-1821) & #17 (3:1:3Q9M-CSR8-F3X8-Z, 1820 Cane Creek/Catawba deed to son Eli Crockett), index_only awaiting Lane 2 FS-L2-134 full_read.",
+      "reason_excluded": "Ancestor Robert Crockett Jr. (robertCrockett1739) died in Dec. 1801 (Old Waxhaw Presbyterian burial per S107), whereas this younger Lancaster District magistrate & Poor School Treasurer remained alive through July 1820, conveyed Cane Creek land to son Eli Crockett in 1820, and died between July 1820 and June 1821 (estate papers turned over by his executors to Robert M. Crockett). Explains why 18 of 20 Page-1 hits in FS-L1-132 belong to this later Robert Crockett Esqr. rather than robertCrockett1739.",
+      "source_ids": [
+        "S846"
+      ]
+    },
+    {
+      "id": "DIS-289",
+      "run_id": "wave21-bottlenecks-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Richard Birth [Birch/Burch] of Port Tobacco Creek, Charles County, MD (Charles Co. Land Records Liber C#2 pp. 239-241, 13 Mar. 1710/11)",
+      "locality": "Port Tobacco Creek, Charles County, Maryland, USA",
+      "years": "1710-1711",
+      "distinct_from_person_ids": [
+        "oliverBurch1647"
+      ],
+      "proven_identity": "Visually full_read original Charles County, MD Land Records Liber C#2 pp. 239-241 (MSA CE 82-20, 13 Mar. 1710/11, rec. 17 May 1711): 'Richard Birth' purchasing 100 acres ('Much Hadum' & Clement Theobalds parcel on west side of Port Tobacco Creek) from carpenter John Payne (correcting CE 83-1 p. 28's 'Burch Richd. from Jno. Bayne').",
+      "reason_excluded": "Distinct Port Tobacco Creek landholder (consistently spelled 'Birth' across pp. 239-241, no proven link to King & Queen Parish ancestor Oliver Burch of Piles Fresh / Bowlings Plains / Lumley / Penray, whose 1726/7 will S350 names no son Richard).",
+      "source_ids": [
+        "S841"
+      ]
+    },
+    {
+      "id": "DIS-290",
+      "run_id": "wave21-bottlenecks-receipts",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Mason & Fleming County, Kentucky Wallingsford Cluster (1785-1900: John, Thomas G., Mark, James, Basel, Daniel P., Lewis B., & Alexander Wallingsford)",
+      "locality": "Mason County & Fleming County, Kentucky, USA",
+      "years": "1785-1900",
+      "distinct_from_person_ids": [
+        "isaacLeviWallingsford1790"
+      ],
+      "proven_identity": "FamilySearch Record Search FS-L1-144 (Kentucky Wallingsford 1780-1850, 20 Page-1 persona entries of 11,976 hits, index_only): Mason County marriage bonds & 1900 Poplar Plains, Fleming County census.",
+      "reason_excluded": "Zero Isaac Wallingsford entries appear in Page 1 of Kentucky Wallingsford records; kept strictly unlinked from Virginia-born ancestor isaacLeviWallingsford1790 (Hawkins Co. TN -> Madison Co. AL -> Gibson Co. TN) pending primary VA/KY parentage evidence.",
+      "source_ids": [
+        "S847"
+      ]
+    },
+    {
+      "id": "DIS-291",
+      "run_id": "wave21-patrilineal-r2-originals",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Uncle David McElwain (b. ca. 1781 Ireland, Son of johnMcilwain1750 — $30 Legacy Receipt FS-L2-158 & Co-Executor 1828 Inventory FS-L2-168) vs. Nephew Dr. David McElwain (davidMcilwain1820 — $150 Sibling Share 15 Jan 1842 FS-L2-156 & 1842–1845 Notes FS-L2-162)",
+      "locality": "York District, South Carolina, USA",
+      "years": "1828-1855",
+      "distinct_from_person_ids": [
+        "davidMcilwain1820"
+      ],
+      "proven_identity": "Visually full_read + 1:1 cropped primary York District probate originals decisively separate the two contemporary York District David McElwains: (1) Uncle David McElwain (b. ~1781 Ireland, S500) served as co-executor with brother Charles on father John McElwain Senr.'s 6 June 1828 Inventory (Estate Book pp. 30-31, FS-L2-168, Case #29 File #1210) and personally signed an original autograph slip on Oct. 31 receiving 'Thirty Dollars it Being in f[ull] the Legacy left me by Said Deced' from 'Charles Mcilwain Executor of John Mcilwain Decd' (FS-L2-158 top-left, matching S280's exact $30 legacy to son David); (2) Nephew David McElwain (davidMcilwain1820, b. ca. 1820-21) remained a minor during the Feb. 4, 1839 ($150 x 4) and Jan. 12, 1841 (nil) returns of brother John McElwain Jr.'s intestate estate (Case #33 File #1376), then collected his identical '$150 of my part in full' on Jan. 15, 1842 witnessed by brother 'Test Alexr McElwain' (sworn Jan. 20, 1842, FS-L2-156), and owed four small notes dated 1842-1845 listed in Charles Senr.'s Jan. 1855 Inventory (FS-L2-162).",
+      "reason_excluded": "Upgrades Round 1 index_only disambiguation to primary original full_read proof: prevents conflating uncle David's $30 legacy (Case #29 File #1210) with nephew David's age-21 $150 statutory sibling share (Case #33 File #1376).",
+      "source_ids": [
+        "S849",
+        "S851",
+        "S855",
+        "S861",
+        "S280",
+        "S500"
+      ]
+    },
+    {
+      "id": "DIS-292",
+      "run_id": "wave21-patrilineal-r2-originals",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Chester County, SC Minor Moffatt Grandchildren (Jennie L., Fannie E., Thomas H., & Josephine McD. Moffatt) Named in 12 Oct 1892 Union Co., NC Dower Petition of Margaret R. McIlwain (Widow of Alexander McIlwaine, FS-L2-170)",
+      "locality": "Union County, North Carolina & Chester County, South Carolina, USA",
+      "years": "1892",
+      "distinct_from_person_ids": [
+        "williamMauriceMcilwain1818",
+        "charlesMcilwain1782"
+      ],
+      "proven_identity": "Visually full_read original Oct. 12, 1892 Union Co., NC Superior Court Petition for Dower (FS-L2-170, 3:1:33SQ-G1P6-DZX) proves that the four youngest minor heirs of Alexander McIlwaine (d. intestate Oct 1892) were NOT McIlwain children (as garbled by Round 1 OCR), but rather 'Jennie L., Fannie E., Thomas H., and Josephine McD. Moffatt', minors residing in Chester County, South Carolina — evidently grandchildren through a deceased daughter who married a Moffatt — alongside Alexander's three named daughters Maggie E. (wife of E. J. Sims, full age), Sallie E., and Annie H. McIlwain (minors).",
+      "reason_excluded": "Prevents assigning four Chester Co., SC Moffatt grandchildren as children surnamed McIlwain and removes the chronological obstacle against identifying 1892 Union Co., NC decedent Alexander McIlwaine with the older-generation York SC Alexander McIlwain (1839 witness / 1855 299-acre buyer).",
+      "source_ids": [
+        "S863"
+      ]
+    },
+    {
+      "id": "DIS-293",
+      "run_id": "wave21-patrilineal-r2-originals",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Southeast Co. Antrim (Group 1) Primary Original Trap Guards: 1784 Rickamore Mortgage Mem. No. 243018 (John McIlwain, Wife Mary, & Adult Eldest Son Charles McIlwain b. <=1763, FS-L2-174) & 1769/1770 Dunemoy/Rashee Lease Mem. No. 181901 (Wm McElwain, FS-L2-175)",
+      "locality": "Rickamore (Donegore/Templepatrick) & Dunemoy (Rashee), County Antrim, Ireland",
+      "years": "1769-1784",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782"
+      ],
+      "proven_identity": "Visually full_read + 1:1 cropped primary Irish Registry of Deeds originals confirm: (1) Mem. No. 243018 (pp. 66-67, correcting OCR '1243018', directly preceding No. 243022; Mortgage 24 Mar 1784, Regd 24 Nov 1784, FS-L2-174): John McIlwain of Richamore [Rickamore], Co. Antrim, farmer, wife Mary McIlwain, and eldest son Charles McIlwain personally signed, sealed, and delivered a £50 mortgage on 33a 1r in Irishtown to James Agnew of Templepatrick (witnessed by Hugh & John Williamson of Freemanstown & John Agnew cooper); (2) Mem. No. 181901 (pp. 360-361, correcting OCR '18190'; Lease 14 Aug 1769, Regd 26 Jun 1770, FS-L2-175): Arthur Earl of Donegall to Wm McElwain of Dunemoy, Par. Rashee, Co. Antrim, farmer (57a 7p plantation measure, Barony of Belfast).",
+      "reason_excluded": "Upgrades Round 1 Southeast Co. Antrim disambiguation to primary original full_read proof: eldest son Charles McIlwain personally executing the 24 Mar 1784 mortgage had to be of legal majority (born <=1763), rendering him chronologically impossible to be direct ancestor charlesMcilwain1782 (aged ~1-2 in March 1784). Separates Southeast Co. Antrim (Diocese of Connor / Group 1) cleanly from both Cluster A (Artrea) and Cluster B (Mid-Down).",
+      "source_ids": [
+        "S867",
+        "S868",
+        "S500",
+        "S761"
+      ]
+    },
+    {
+      "id": "DIS-294",
+      "run_id": "wave21-jewish-r2",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Bension Grossberg (b. 1876 Yampil, Podolia; s/o Josef & Brucha Grossberg) & Chaim Katz (Kopyczynce)",
+      "locality": "Kopychyntsi (Kopyczynce), Ternopil Oblast, Ukraine (with Grossberg origin in Yampil, Podolia)",
+      "years": "1923-1936",
+      "distinct_from_person_ids": [
+        "dobaAltschulerWasserman1904",
+        "mosesZallelWasserman1904",
+        "jakobGlaserWasserman1901"
+      ],
+      "proven_identity": "Official recurring communal/rabbinic marriage witnesses under Rabbi Abraham Rosenberg in Kopyczynce across 1923-1936 (appearing jointly on 1923 M #8 Dressler x Eckstein, S557, S559 Moses Zallel Wasserman x Doba Altschuler, 1935 M #1, & S830 1936 M #6 Mehler x Kaniuk; and Chaim Katz witnessing Bension Grossberg's own 1935 M #4 marriage to Gittel Tauba Heller).",
+      "reason_excluded": "Full-read AGAD 300/4116 p. 137 (1935 M #4) & p. 27 (1923 M #8) prove Bension Grossberg (born 1876 in Yampil, Podolia Gubernia, Russia, son of Josef & Brucha Grossberg) and Chaim Katz served routinely as Rabbi Abraham Rosenberg's standing synagogue/communal witnesses for unrelated Kopyczynce weddings over 13+ years — eliminating witness overlap as proof of biological kinship between our Wasserman/Glaser/Altschuler couple and other couples in Sygn. 4116.",
+      "source_ids": [
+        "S870",
+        "S871",
+        "S557",
+        "S559",
+        "S830"
+      ]
+    },
+    {
+      "id": "DIS-295",
+      "run_id": "wave21-jewish-r2",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Pinie (28), Anna (25), & Maria (1) Mirochnik (Oct. 5, 1923 S.S. Constantinople)",
+      "locality": "Bershad, Podolia, Ukraine (via Kishineff, Bessarabia) -> Philadelphia, Pennsylvania, USA",
+      "years": "1923-1940",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Hebrew teacher Pinie Mirochnik (age 28, brother Israel Mirochnik in Bershad, Ukrainia), wife Anna (25, mother Fruma [Frama?] Tchinofski [?] in Bershad), and infant daughter Maria [Mania?] (1), emigrating via Kishineff/Constantza to Philadelphia, PA (INS Form 505 stamps 1939-1940).",
+      "reason_excluded": "Full-read FS-L2-179 proves this family originated in Bershad (southeastern Podolia, ~210 km SE of Husiatyn) and settled in Philadelphia, PA — distinct from our Husiatyn ('Usotin') -> Manhattan/Bronx Joseph & Sadie (Wasserman) Morochnick line despite the shared Kishineff/Bessarabia transit and Podolian Mirochnik surname.",
+      "source_ids": [
+        "S878"
+      ]
+    },
+    {
+      "id": "DIS-296",
+      "run_id": "wave21-jewish-r2",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Jankel Mirocznik (Age 17, Tailor; Jan. 27, 1912 S.S. Vaderland -> Bronx, NY)",
+      "locality": "Volodymyr (Wlodzimierz Wolynski / Wladimir), Volyn Oblast, Ukraine -> Bronx, New York, USA",
+      "years": "1912",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Teenage tailor Jankel Mirocznik (age 17, b. ca. 1895), son of Schlojme Miroznik [Mirocznik] of Wladimir, Wolin (Wlodzimierz Wolynski, Volhynia), sailing from Antwerp Jan. 27, 1912 on S.S. Vaderland bound for Bronx, NY.",
+      "reason_excluded": "Full-read FS-L2-180 proves Jankel Mirocznik came from Wlodzimierz Wolynski (Volhynia, ~220 km NW of Husiatyn), not Podolia/Husiatyn — preventing conflation of Volhynian Bronx Miroczniks with Joseph & Sadie (Wasserman) Morochnick's Husiatyn/Podolia Bronx family.",
+      "source_ids": [
+        "S879"
+      ]
+    },
+    {
+      "id": "DIS-297",
+      "run_id": "wave21-jewish-r2",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Morris Morochnick (Age 22, b. ca. 1900; Sept. 19, 1922 S.S. President Adams Crew)",
+      "locality": "New York, NY, USA (shipped Aug. 1922, discharged Sept. 19, 1922)",
+      "years": "1922",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "proven_identity": "Assistant Steward Morris Morochnick (age 22, b. ca. 1900, height 5'6\", American nationality per 1:1 ditto-mark verification against Line 226) aboard U.S. Lines S.S. President Adams.",
+      "reason_excluded": "Full-read FS-L2-178 proves Morris Morochnick (b. ca. 1900, American citizen by 1922) is NOT one of Joseph & Sadie (Wasserman) Morochnick's five children listed on S476 (1918) or S515 (1920), whose eldest child was Charles (b. 1903/1904) and who had no son named Morris. Remains a possible distinct/collateral NYC Morochnick kinsman (candidate cousin), excluded from Joseph & Sadie's nuclear household.",
+      "source_ids": [
+        "S877",
+        "S476",
+        "S515"
+      ]
+    },
+    {
+      "id": "DIS-298",
+      "run_id": "wave21-elkis-r2-originals",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Benjamin Elkis (b. Nov. 1856, Romania) & Rachel Elkis (b. Apr. 1858, Romania) Household (91 Prince Street, Newark, NJ)",
+      "locality": "Newark, Ward 3, Essex County, New Jersey (origin: Romania)",
+      "years": "1903-1905",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "blumaUnknownElkins"
+      ],
+      "proven_identity": "Romanian-born Jewish tailor Benjamin Elkis (b. Nov. 1856), wife Rachel (b. Apr. 1858), five Romanian-born children (Charlie 1885, Jacob 1887, Morris 1891, Levi 1893, Salie 1898), and widowed relative Lea Lener (b. Apr. 1845, Romania), arrived in the U.S. ca. 1903 (2 years in U.S. on June 6, 1905).",
+      "reason_excluded": "Visual full_read of the original 1905 NJ State Census (Newark Ward 3, ED 34, Sheet 10A, Family 189) proves all 8 household members and both sets of parents were born in Rumania (consistent with the large Bessarabian/Romanian Elkis cluster observed in Yad Vashem), completely distinct from Volhynian Ustyluh/Włodzimierz Feivel Elkis and Leib & Bluma Elkis despite sharing Essex County with Feivel's 1912 sponsor Jossel Russ.",
+      "source_ids": [
+        "S892",
+        "S821"
+      ]
+    },
+    {
+      "id": "DIS-299",
+      "run_id": "wave21-elkis-r2-originals",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Jewol Reizel [Reizes] (age 28, saddler) & Ljuba Reizel [Reizes] (age 24 [overwritten 31/34?]) of Sitomir [Zhytomyr], Wolyn",
+      "locality": "Zhytomyr (Sitomir), Volhynia -> New York, NY",
+      "years": "1908",
+      "distinct_from_person_ids": [
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "proven_identity": "Jewol & Ljuba Reizes (saddler and wife, ages 28 and 24 [overwritten 31/34?]), arriving from Libau on the S.S. Saratov (March 2, 1908, Lines 19-20), naming nearest relative 'Chaim Reizes, Sitomir, Wolyn' (INS Form 505 stamps 2-626324 [4/27/40] & 2-6304[9/4]2 [10/9/40]).",
+      "reason_excluded": "Visual full_read of the original March 2, 1908 S.S. Saratov manifest proves Col. 11 explicitly gives the family surname as 'Reizes' (not Reisel) and origin as Zhytomyr ('Sitomir'), ~275 km east of Kryłów, ruling out kinship with Sarah Elkins's Kryłów mother Ch. Reisel.",
+      "source_ids": [
+        "S893",
+        "S821"
+      ]
+    },
+    {
+      "id": "DIS-300",
+      "run_id": "wave21-elkis-r2-originals",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Zemmel Elke & Daughter (Port Huron, Michigan Border Crossing, July 26, 1912)",
+      "locality": "Port Huron, St. Clair County, Michigan",
+      "years": "1912",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "Zemmel Elke, accompanied by an unnamed daughter, crossing at Port Huron, Michigan on July 26, 1912 (INS Form 548-B; all demographic fields blank).",
+      "reason_excluded": "Visual full_read of the original Form 548-B border card confirms surname 'ELKE' (not 'Elkis'), arrival at Port Huron on July 26, 1912, and travel accompanied by a daughter — cleanly ruling out both phillipElkins (Feiwel Elkis, arrived NY alone Aug. 6, 1912 per S275) and Itzik Elkis (arrived NY alone May 18, 1914).",
+      "source_ids": [
+        "S894",
+        "S275",
+        "S819"
+      ]
+    },
+    {
+      "id": "DIS-301",
+      "run_id": "wave21-elkis-r2-originals",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Motil Elkis (YV 1972831, b. 1909, Jediniz, Romania) & Moishel/Moshe Elkis (YV 1654861, b. 1914, s/o Shoel & Khana, Warszawa)",
+      "locality": "Jediniz, Hotin, Bessarabia, Romania & Warszawa, Poland (indexed under 'unstated place' in Yad Vashem summary cards)",
+      "years": "1909-1945",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "leibElkins"
+      ],
+      "proven_identity": "Two distinct non-Volhynian Shoah victims: (1) Motil Elkis (b. 1909, merchant, married to Khava, born/resided Jediniz, Hotin, Bessarabia, murdered in Transnistria; sub. Anshel Goldenberg); and (2) Moishel/Moshe Elkis (b. 1914, married, son of Shoel & Khana, in Warszawa, murdered in Auschwitz 1945; sub. sister Rakhel Rose Elkis Kishner).",
+      "reason_excluded": "Full Yad Vashem item-page inspection resolved both 'unstated place' birth-year matches (1909/1914) from our exhaustive 196/196 global literal Elkis sweep: neither matches Volhynian Itzik Elkis's Poland-born sons Max (1910) / Morris (1913) nor Leib & Bluma Elkis's Ustyluh/Włodzimierz line.",
+      "source_ids": [
+        "S896"
+      ]
+    },
+    {
+      "id": "DIS-302",
+      "run_id": "wave21-bottlenecks-r2-originals",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Jennet Crockett (Bride of John Parks, 2 Nov. 1797 Mecklenburg Co., NC Marriage Bond, Bondsman Isaac Crockett)",
+      "locality": "Mecklenburg County, North Carolina, USA",
+      "years": "1797",
+      "distinct_from_person_ids": [
+        "jennetMcculloh1742"
+      ],
+      "proven_identity": "Mecklenburg County, NC Marriage Bonds Typescript Index p. 185 (3:1:S3HY-67XS-XJ1, visually full_read): 'Parks, John | Jennet Crockett | 2 Nov. 1797 | Bondsman: I(saac) Crockett'.",
+      "reason_excluded": "Ancestor Jennet (McCulloh) Crockett (b. ca. 1742) was married to Robert Crockett Jr. (robertCrockett1739, alive until Dec. 1801) throughout 1797; this 2 Nov. 1797 bride Jennet Crockett marrying John Parks (bonded by Isaac Crockett) was a distinct younger generation Crockett woman.",
+      "source_ids": [
+        "S918"
+      ]
+    },
+    {
+      "id": "DIS-303",
+      "run_id": "wave21-bottlenecks-r2-originals",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Robert M. Crockett Esquire (Lancaster District, SC Escheated Property Trustee & Secretary 1820-1821; Distinct from Both Ancestor robertCrockett1739 [d. 1801] & Deceased Treasurer Robert Crockett Esqr. [d. bef. July 1820])",
+      "locality": "Lancaster District, South Carolina, USA",
+      "years": "1820-1821",
+      "distinct_from_person_ids": [
+        "robertCrockett1739"
+      ],
+      "proven_identity": "Lancaster District, SC Trustees of Escheated Property Minutes pp. 28-29 (3:1:3QHV-N3ZR-D76Y, visually full_read): sat on the Board on the first Monday in July 1820 when it recorded the death of 'Robert Crockett Esquire late Treasurer', collected estate notes from his executors, and was elected Secretary on 4 June 1821.",
+      "reason_excluded": "Visually confirms TWO younger post-1801 Lancaster District Robert Crocketts (deceased Treasurer Robert Crockett Esqr. d. bef. July 1820 AND surviving colleague/Secretary Robert M. Crockett Esqr. 1820-1821), both chronologically excluded from ancestor robertCrockett1739 (d. Dec. 1801).",
+      "source_ids": [
+        "S916"
+      ]
+    },
+    {
+      "id": "DIS-304",
+      "run_id": "wave21-jewish-r3-doris-galicia",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Chaim Katz (b. Aug. 10, 1860 Kopyczynce; Szkolnik / Synagogue Beadle; s/o Schaje & Jente Katz; m. Sara Bleich)",
+      "locality": "Kopychyntsi (Kopyczynce), Ternopil Oblast, Ukraine",
+      "years": "1860-1936",
+      "distinct_from_person_ids": [
+        "dobaAltschulerWasserman1904",
+        "mosesZallelWasserman1904",
+        "jakobGlaserWasserman1901"
+      ],
+      "proven_identity": "Official Kopyczynce synagogue szkolnik (shammes/beadle), born Aug. 10, 1860 in Kopyczynce (son of Schaje & Jente Katz), who legitimized his prior religious marriage to Sara Bleich (of Touste) on April 24, 1923 under Rabbi Abraham Rosenberg.",
+      "reason_excluded": "Full-read AGAD 300/4116 p. 29 (1923 M #14) explicitly records Chaim Katz's occupation as 'szkolnik' (synagogue beadle/shammes), definitively proving why he witnessed S557, S559, S830, 1923 M #8, 1926 M #25, and 1935 M #4 in an official communal capacity rather than as a biological relative of our Wasserman/Glaser/Altschuler couple.",
+      "source_ids": [
+        "S919",
+        "S920",
+        "S557",
+        "S559",
+        "S830"
+      ]
+    },
+    {
+      "id": "DIS-305",
+      "run_id": "wave21-proquest-r2",
+      "checked_date": "2026-12-31",
+      "namesake_name": "June 9, 1912 Detroit Free Press p. B6 'Elkiss' Hit (docview/565130825) — Visually Proven OCR False Positive ('Elkins, W. Va.' & 'Elks' Convention')",
+      "locality": "Detroit, Wayne County, Michigan & Elkins, West Virginia, USA",
+      "years": "1912",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "blumaUnknownElkins"
+      ],
+      "proven_identity": "Detroit Free Press Sunday Society 'Personals' page (June 9, 1912, p. B6) naming 'Mrs. Walter A. Hopson and little daughter, Miss Sallie Plass Hopson, of Elkins, W. Va.' and 'Mr. George N. Butler... attending the Elks' convention in Saginaw'. Zero Elkiss/Elkis individual appears anywhere on the page.",
+      "reason_excluded": "Confirmed OCR artifact on visual full_read (250 DPI); rules out any June 1912 pre-Feivel Detroit Free Press Elkiss presence.",
+      "source_ids": [
+        "S936"
+      ]
+    },
+    {
+      "id": "DIS-306",
+      "run_id": "wave21-proquest-r2",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Candidate New York Times 'Deaths' OCR Hits (July 8, 1965 p. 31; Dec. 24, 1967 p. 49; Feb. 15, 1976 p. 67) — Visually Disproved via Printed Alphabetical Index Boxes (Zero Fishman Notices)",
+      "locality": "New York, New York, USA",
+      "years": "1965-1976",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902",
+        "harryFishman1895"
+      ],
+      "proven_identity": "Three full-page NYT paid death-notice sheets (docview/116903205, 117619134, 122713277) whose printed alphabetical 'Deaths' summary indexes prove zero Fishman entry exists on any of the three dates (nearest F-surnames: Fleisher/Friedman on 1965-07-08; Finck/Fried on 1967-12-24; Fleischman/Friedland on 1976-02-15).",
+      "reason_excluded": "Visually disproved OCR cross-column false positives; confirms Yetta Fishman (d. July 5, 1965), Ida Fishman (d. Dec. 22, 1967), and Louis Fishman (d. Feb. 14, 1976) did not appear on these three candidate NYT Deaths pages.",
+      "source_ids": [
+        "S950",
+        "S951",
+        "S952"
+      ]
+    },
+    {
+      "id": "DIS-307",
+      "run_id": "wave21-tna-r2b",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Conderton / Overbury & Teddington, Worcestershire Yeoman/Husbandman Roberts Cluster (1597 John Robarts, 1626/7 Thomas Roberts, 1642 Edward Roberts, 1642/3-1657 William Roberts)",
+      "locality": "Conderton & Overbury; Teddington, Worcestershire, England, UK",
+      "years": "1597-1657",
+      "distinct_from_person_ids": [
+        "johnRoberts1559",
+        "georgeRoberts1601"
+      ],
+      "proven_identity": "Four visually full_read PCC registered wills: PROB 11/90/503 (1597 John Robarts of Conderton, brothers Thomas & Edward), PROB 11/151/47 (1626/7 Thomas Roberts of Teddington, wife Alice, Attwood in-laws, Aunt Joane), PROB 11/190/38 (1642 Edward Roberts of Overbury, wife Joyce, son John, Kemerton/Comberton lands), & PROB 11/261/16 (1656/7 William Roberts of Conderton, wife Isabell, son William).",
+      "reason_excluded": "Self-contained Worcestershire parish cluster (Overbury/Conderton/Teddington/Great Comberton, 1.8-2.5 miles N of Woolstone) with zero mention of Woolstone, Deerhurst, or London draper George Roberts of St. Andrew Holborn.",
+      "source_ids": [
+        "S954",
+        "S955",
+        "S956",
+        "S957"
+      ]
+    },
+    {
+      "id": "DIS-308",
+      "run_id": "wave21-tna-r2b",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Bengrove/Beckford (1571 William Roberts), Wormington (1647 Martha Roberts), & Tewkesbury Lodge (1681 Thomas Roberts), Gloucestershire Roberts Families",
+      "locality": "Bengrove (Beckford), Wormington, & Tewkesbury, Gloucestershire, England, UK",
+      "years": "1570-1681",
+      "distinct_from_person_ids": [
+        "johnRoberts1535",
+        "johnRoberts1559",
+        "georgeRoberts1601"
+      ],
+      "proven_identity": "Three visually full_read PCC registered wills: PROB 11/53/233 (1571 William Roberts of Bengrove, brother Robert of Teddington, sons William/Barnard/dec'd Thomas), PROB 11/202/501 (1647 Martha Roberts of Wormington, nephew ['Nepotem ex sorore', sister's son] Robert Moore & daughter Ellena Grimmett), & PROB 11/368/75 (1681 Thomas Roberts of Tewkesbury Lodge, children James/Mary/Thomas, Eldersfield orchard).",
+      "reason_excluded": "Three distinct Gloucestershire parish Roberts families neighbouring Woolstone (1.5-3 miles) with zero mention of Woolstone, Clevely, or London draper George Roberts.",
+      "source_ids": [
+        "S953",
+        "S959",
+        "S958"
+      ]
+    },
+    {
+      "id": "DIS-309",
+      "run_id": "wave21-tna-r2b",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Edmond Roberts, Citizen and Draper of London (East India Company Employee, Nuncupative Will 1617 / Proved 13 Apr. 1622)",
+      "locality": "City of London, England, UK",
+      "years": "1617-1622",
+      "distinct_from_person_ids": [
+        "georgeRoberts1601",
+        "johnRoberts1559"
+      ],
+      "proven_identity": "Visually full_read PCC registered will PROB 11/139/327 (fols. 254r-254v): Edmond Roberts, Citizen & Draper of London, East India Company employee leaving wages to brothers William & Thomas Roberts and brother-in-law Raphe Kinge (Vintner of London) & his children.",
+      "reason_excluded": "Sole other London Draper named Roberts in PCC PROB 11 (1590-1680); names only brothers William & Thomas Roberts and London vintner Raphe Kinge, with zero Gloucestershire or George Roberts link.",
+      "source_ids": [
+        "S960"
+      ]
+    },
+    {
+      "id": "DIS-310",
+      "run_id": "wave21-tna-r2b",
+      "checked_date": "2026-12-31",
+      "namesake_name": "John Tenison, Tobacco Merchant Late of Bury St. Edmunds, Suffolk & Whitefriars, London (Will 12 May / Proved 5 July 1679)",
+      "locality": "Bury St. Edmunds, Suffolk & Whitefriars, London, England, UK",
+      "years": "1679",
+      "distinct_from_person_ids": [
+        "justinianTennison1629"
+      ],
+      "proven_identity": "Visually full_read PCC registered will PROB 11/360/220 (folio 212): John Tenison holding property in Yorkshire, Suffolk (Icklingham/Lackford Hill), & Ely, leaving all to Elizabeth Mason & John Vandray and cutting off sole minor son Robert Tenison with 1s.",
+      "reason_excluded": "Yorkshire/Suffolk/Ely tobacco merchant with only one child (minor son Robert Tenison) and zero Maryland or Justinian Tennison connection.",
+      "source_ids": [
+        "S961"
+      ]
+    },
+    {
+      "id": "DIS-311",
+      "run_id": "wave21-tna-r2b",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Simon Stacy Junr., Merchant of Taunton St. James, Somerset (Will 18 Mar. 1708/9, Admin. c.t.a. 19 July 1709 to Father Simon Stacy Senr.)",
+      "locality": "Taunton St. James, Somerset, England, UK",
+      "years": "1708-1711",
+      "distinct_from_person_ids": [
+        "simonStacy1665",
+        "josephStacy1690",
+        "simonStacy1711"
+      ],
+      "proven_identity": "Visually full_read PCC registered will PROB 11/510/65 (folios 35-36): unmarried/childless Somerset overseas merchant Simon Stacy Junr., whose father Simon Stacy Senr. resided in Taunton in July 1709 and whose heirs were sisters Hannah Tanner, Sarah Light, & Elizabeth Markes.",
+      "reason_excluded": "Chronologically and geographically distinct from Charles Parish, York County, Virginia ancestors Simon Stacy (b. ca. 1665), Joseph Stacy (b. ca. 1690, d. 1726 York Co., VA), & Simon Stacy (b. 29 Jan. 1711 York Co., VA), despite the shared Simon/Joseph given-name pattern.",
+      "source_ids": [
+        "S962"
+      ]
+    },
+    {
+      "id": "DIS-312",
+      "run_id": "wave21-bpl-heritagequest",
+      "checked_date": "2026-12-31",
+      "namesake_name": "NARA M804 RevWar Pension Namesakes & OCR Misread: 1833 NC James Huston/Houston (S. 8717), SC John Potts / Hannah Parmelia (R. 8383, companion to S534), & 1821 Seneca Co. NY 'James Purdy' (OCR 'Ardrey')",
+      "locality": "North Carolina, South Carolina, & Seneca County, New York, USA",
+      "years": "1821-1852",
+      "distinct_from_person_ids": [
+        "jamesHouston1729",
+        "johnPotts1756",
+        "margaretArdrey1785"
+      ],
+      "proven_identity": "Visually full_read NARA M804 scans via HeritageQuest Online prove: (1) S. 8717 ('N.C. | Huston, James / Houston | carded', 1833 applicant) was alive in 1833, cleanly distinct from jamesHouston1729 (d. 1802 Mecklenburg Co., NC); (2) R. 8383 jacket cover ('S.C. | Potts, John | Hannah Parmelia', companion to S534) belongs to the SC soldier who died Mar. 22, 1839 with widow Hannah Parmelia, distinct from johnPotts1756 (m. Agnes Houston, d. 1809); and (3) miusa1775d_137095-00564 is a July 15-17, 1821 Seneca Co., NY affidavit of Isaac VanDeventer before Justice of the Peace 'James Purdy' (OCR misread as 'Ardrey').",
+      "reason_excluded": "Prevents conflating surviving 1833 NC James Houston or SC John Potts with deceased 1802/1809 ancestors and visually eliminates a false-positive M804 OCR hit for 'Ardrey'.",
+      "source_ids": [
+        "S971",
+        "S972",
+        "S973",
+        "S534"
+      ]
+    },
+    {
+      "id": "DIS-313",
+      "run_id": "wave21-bpl-heritagequest",
+      "checked_date": "2026-12-31",
+      "namesake_name": "1910 Manhattan Wholesale Watch & Jewelry Dealer 'Joseph Merochnick' (49 Maiden Lane R702)",
+      "locality": "Manhattan, New York County, New York, USA",
+      "years": "1910",
+      "distinct_from_person_ids": [
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Trow's 1910 Business Directory of Manhattan & the Bronx p. 1001 (full_read + 1:1 crop) lists 'Merochnick Joseph, 49 Maiden la R702' under Wholesale Watches & Jewelry Dealers.",
+      "reason_excluded": "Already established as a wholesale jewelry dealer on Maiden Lane in 1910 — three years prior to the June 10, 1913 U.S. immigration of Joseph Morochnick (husband of Sadie Wasserman, sister of yettaUnknownFishman1902) from Usotin/Husiatyn.",
+      "source_ids": [
+        "S970"
+      ]
+    },
+    {
+      "id": "DIS-314",
+      "run_id": "wave21-bpl-heritagequest",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Gloucester Consistory Court 'George Roberts' Wills of Ruardean (1646, p. 198) & Cheltenham (1711/1712, p. 118)",
+      "locality": "Ruardean & Cheltenham, Gloucestershire, England",
+      "years": "1646-1712",
+      "distinct_from_person_ids": [
+        "georgeRoberts1601"
+      ],
+      "proven_identity": "Visually full_read pages of A Calendar of Wills Proved in the Consistory Court of the Bishop of Gloucester record '1646 *Roberts, George, Ruardean' (p. 198, Forest of Dean) and '1711/1712 Roberts, George, Cheltenham' (p. 118, register p. 271).",
+      "reason_excluded": "Distinct parishes and chronology from Holborn London draper / Woolstone, Gloucestershire candidate georgeRoberts1601 (Bottleneck #1; alive in London 1630s–1650s / distinct from Forest of Dean Ruardean 1646 and 1711/12 Cheltenham).",
+      "source_ids": [
+        "S976",
+        "S977"
+      ]
+    },
+    {
+      "id": "DIS-315",
+      "run_id": "wave21-bpl-heritagequest",
+      "checked_date": "2026-12-31",
+      "namesake_name": "1917 & 1921 Detroit Non-Peddler Namesakes: 'Elkif Philip, mach, h626 Hastings' (1917), 'Elkis Gertrude/Jno (36 Foster) & Michl barber (331 Theodore)' (1917), & 'Elkins Philip lab h999 Hendrie av' (1921)",
+      "locality": "Detroit, Wayne County, Michigan, USA",
+      "years": "1917-1921",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "Polk's Detroit City Directories 1917 p. 832 & 1921–1922 p. 963 (full_read + 1:1 cropped) list non-peddler Detroit namesakes alongside confirmed peddler phillipElkins ('pdlr', 177 Wilkins / 170 Brewster / 534 [168] Eliot): 1917 machinist Philip Elkif (626 Hastings), 1917 Foster/Theodore St. Elkis entries (Gertrude, Jno, barber Michl), and 1921 laborer Philip Elkins (999 Hendrie av — retained conservatively unlinked from phillipElkins due to occupation shift 'lab' vs. 'pdlr').",
+      "reason_excluded": "Preserves strict >=2-detail linkage discipline so non-peddler Detroit namesakes are not prematurely conflated with phillipElkins.",
+      "source_ids": [
+        "S963",
+        "S966"
+      ]
+    },
+    {
+      "id": "DIS-316",
+      "run_id": "wave21-proquest-r3",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Augustine Oliver Burch (Westmoreland Co., VA native -> Charles Co., MD, m. Rebecca Wood) in 1904-1905 Baltimore Sun Genealogy Columns",
+      "locality": "Westmoreland County, Virginia & Charles County, Maryland, USA",
+      "years": "1780-1905",
+      "distinct_from_person_ids": [
+        "oliverBurch1647",
+        "barbaraTennison1660"
+      ],
+      "proven_identity": "Three connected Baltimore Sun genealogy columns (Feb. 7, 1904 p. 7; Aug. 27, 1905 p. 12 Maryland Heraldry; Dec. 24, 1905 p. 12 Maryland Letter Box) proving 'Augustifer/August/Augustine Oliver Burch' was a native and resident of Westmoreland Co., VA at his marriage to Rebecca Wood (d/o Peter Wood & Susannah Howard), later settling in Charles Co., MD with 8 sons and 3 daughters (two sons still living in Dec. 1905).",
+      "reason_excluded": "Over a century later in chronology and Virginia-born (with two sons alive in 1905), completely distinct from 1647 immigrant Oliver Burch (d. bef. May 27, 1729, King and Queen Parish, Charles Co., MD, husband of Barbara Tennison).",
+      "source_ids": [
+        "S985",
+        "S986",
+        "S987"
+      ]
+    },
+    {
+      "id": "DIS-317",
+      "run_id": "wave21-proquest-r3",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Two Historic Irish Times / Times Pictorial 'McElwaine + Cookstown' Hits (1941-04-05 p. 10 & 1951-11-17 p. 16) — Cross-Entry / Co. Cavan Disambiguations",
+      "locality": "Bailieboro, County Cavan & Belfast, Northern Ireland",
+      "years": "1941-1951",
+      "distinct_from_person_ids": [
+        "charlesMcilwain1782",
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "Times Pictorial Nov. 17, 1951 p. 16 records Agnes McElwaine (wife of Thomas W. McElwaine) of Laurel, Mount Lisball, Bailieboro, Co. Cavan (matching Cookstown only via unrelated Major Dobbin entry); Weekly Irish Times Apr. 5, 1941 p. 10 records RUC Constable H. McElwaine resigning (matching Cookstown only via unrelated ex-District Inspector G. Hall obituary).",
+      "reason_excluded": "Both hits are proven cross-entry column matches rather than Ballymulligan/Artrea/Cookstown McIlwain records; exhausts 2/2 historic Irish Times/Scotsman Ulster-townland matches (1817-1955).",
+      "source_ids": [
+        "S988",
+        "S989"
+      ]
+    },
+    {
+      "id": "DIS-318",
+      "run_id": "wave21-proquest-r3",
+      "checked_date": "2026-12-31",
+      "namesake_name": "Five Candidate Newsday / NYT 'Deaths' Pages for Norman H. Hirsch (Mar. 1993) & Morris Grossman (Oct. 1964) — Visually Disproved",
+      "locality": "New York & Long Island, New York, USA",
+      "years": "1964-1993",
+      "distinct_from_person_ids": [
+        "normanHHirsch1926"
+      ],
+      "proven_identity": "Newsday Mar. 4, 1993 (Nassau p. 124 & Suffolk p. 117) matched 'Natalie Blinn (wife of Norman)' + 'Theresa M. Hirsch (wife of late Charles S. Hirsch)'; NYT Mar. 10, 1993 p. B7 matched signatory 'Dorothy Hirsch, Chairlady'; NYT Oct. 25, 1964 p. 89 & Oct. 26, 1964 p. 31 printed Deaths indexes list only 'Goldman, Morris' and 'Grossman, Fannie' (Boro Park).",
+      "reason_excluded": "Visually verified cross-column/cross-entry matches proving zero notice for Norman H. Hirsch or Morris Grossman on these five candidate pages.",
+      "source_ids": [
+        "S994",
+        "S995",
+        "S996",
+        "S997",
+        "S998"
+      ]
     }
   ]
 }

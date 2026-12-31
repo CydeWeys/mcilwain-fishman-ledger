@@ -14151,6 +14151,1812 @@
         "oliverBurch1647"
       ],
       "source_ids": []
+    },
+    {
+      "id": "COV-502",
+      "run_id": "wave21-elkis-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Historical Records (7 Banked Lane 1 Receipts: FS-L1-067, 068, 069, 324, 326, 329, 330 — Port 9222 Untouched)",
+      "series": "Michigan Naturalizations (2546149, 2110745), US NUMIDENT (5000016), 1920 US Census (1488411), & Detroit Port Arrivals (1916040)",
+      "locality": "Detroit & Wayne County, Michigan; Port Huron, St. Clair County, Michigan; Volhynia, Poland; Lakhva, Belarus",
+      "years": "1850-2007",
+      "names_checked": [
+        "Elkis (Michigan 1900-1965, NUMIDENT, 1920 US Census Russia 1886-1892, Detroit Port)",
+        "Elkiss (Poland 1850-1925, NUMIDENT)",
+        "Elkins (NUMIDENT father Leib, mother Bluma)",
+        "Isadore / Esodore / Itzik Elkiss / Elkis",
+        "Goldie Heifitz / Chafetz Papernick Elkiss",
+        "Anne Helen Elkis"
+      ],
+      "scope": "PARTIAL BAND (sheet_triage / index_only across 7 receipts; FS-L1-067 returned 19/19 = 100% of query & FS-L1-069 returned 8/8 = 100% of query with 0 Detroit E. Elkis or Feivel border hits; FS-L1-068/324/326/329/330 returned top 20 rows each). Major breakthroughs queued for Round 2 Lane 2 visual full_read: 3 E.D. MI naturalization ARKs for Isadore/Esodore/Itzik Elkiss/Elkis (b. 15 Dec 1890 Volinsk, Poland; Nat. 23 May 1940 Detroit) + Goldie Heifitz Papernick Elkiss (b. 16 Oct 1895 Lachva) + Anne Helen Elkis (Wayne Co. MI) + 2 Feivel Elkis 1924 E.D. MI index cards + Stanley/Milton Elkiss NUMIDENTs naming Esadore Elkiss & Goldie Chafetz + Port Huron 1912 Zemmel Elke.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "blumaUnknownElkins"
+      ],
+      "source_ids": [
+        "S819"
+      ]
+    },
+    {
+      "id": "COV-503",
+      "run_id": "wave21-elkis-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Historical Records (Banked Lane 1 Receipt FS-L1-334 — Port 9222 Untouched)",
+      "series": "Poland/US Naturalizations (2060123, 3158878), PA WWII Draft (2603579), NY Arrivals (3029266, 1923888), & Alien Case Files Index (2540918)",
+      "locality": "Hrubieszów & Potok, Lublin, Poland; New York, Philadelphia, & Chicago, USA",
+      "years": "1860-1947",
+      "names_checked": [
+        "Fajl / Feil (Poland 1860-1945)",
+        "Maurycy Abraham Moszek Fajl",
+        "Srul Icek / Irving Fajl",
+        "Esther / Estera Sacks nee Fajl",
+        "Zule Fajl"
+      ],
+      "scope": "PARTIAL BAND (sheet_triage / index_only: 20 of 2,455 total hits triaged, 17 unique 3:1: ARKs). Surfaced 4 exact-shtetl Hrubieszów Fajl contemporaries (1900-1919) of Chaja Elkis née Fajl (b. 1910 Hrubieszów, T/D 1.444.792) plus 2 Potok Lublin sisters (1898/1900); queued 8 Hrubieszów Fajl 3:1: originals for Round 2 Lane 2 burst-pull.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "sarahUnknownElkins"
+      ],
+      "source_ids": [
+        "S820"
+      ]
+    },
+    {
+      "id": "COV-504",
+      "run_id": "wave21-elkis-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Historical Records (15 Banked Lane 1 Receipts: FS-L1-099, 100, 062, 063, 078, 079, 101, 323, 325, 327, 328, 331, 332, 333, 335 — Port 9222 Untouched)",
+      "series": "Ellis Island (1368704), NJ 1905 State Census (1928107), US Censuses (1910-1950), Poland/Ukraine Church & Civil Books, & US Naturalizations",
+      "locality": "Poland, Ukraine, Russian Empire, Volhynia, Lublin, Newark (NJ), New York, Chicago, & Philadelphia",
+      "years": "1850-1965",
+      "names_checked": [
+        "Elkis (Poland, Ukraine, Russia, Ellis Island, NY, NJ)",
+        "Elkiss (Ukraine, Ellis Island)",
+        "Reisel / Reizel / Rajzel (Poland, Ukraine, Ellis Island Russia)",
+        "Leznitsa / Leznica (Ukraine, Poland)"
+      ],
+      "scope": "PARTIAL BAND (sheet_triage / index_only: top 20 persona rows triaged per receipt across 15 queries = 300 rows audited). Confirmed positive control Feiwel Elkis 1912 (FS-L1-062 #20 = S275); uncovered 1905 Essex Co. (Newark) NJ Benjamin & Rachel Elkis household (FS-L1-328 #11, 3:1:33S7-95JQ-97HH) and 1908 Sitomir/Volhynia Jewd & Ljuba Reizel (FS-L1-331 #10-#11, 3:1:3Q9M-C95R-HST8-G); disambiguated Husiatyn, Skała/Olkusz, Olviopol, Odessa/Shargorod, Łomża/Tykocin, Rochester, Phila/Woodbury, NYC, & Sobibór/Auschwitz clusters; flagged buried Russia-Zhytomyr Metrical Books facet hits (5 Elkis, 7 Elkiss, 6 Reisel, 1 Leznitsa) for targeted Round 2 follow-up.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "leibElkins",
+        "blumaUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S821"
+      ]
+    },
+    {
+      "id": "COV-505",
+      "run_id": "wave21-elkis-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Catalog (6 Rendered Catalog Receipts: FS-L1-084, 087, 088, FS-L2-002, FS-L1-336, 337 — Port 9222 Untouched)",
+      "series": "FamilySearch Koha Catalog v3 Place & Film Number Searches",
+      "locality": "Hrubieszów (Lublin, Poland); Volodymyr-Volynskyi/Włodzimierz & Ustyluh/Uscilug (Volyn, Ukraine)",
+      "years": "1700-1945",
+      "names_checked": [
+        "Hrubieszow (Place 6253157)",
+        "Volodymyr-Volynskyi / Wlodzimierz (Place 1949486)",
+        "Ustyluh (Place 4203764)",
+        "Uscilug (authority typo check)",
+        "Film/DGS 126685696 (Koha vs. records/images check)"
+      ],
+      "scope": "PARTIAL BAND (sheet_triage / index_only; positive-control zero verification applied): Hrubieszów (6253157) returned 8 Church records (0 Jewish); Volodymyr/Włodzimierz (1949486) returned 6 Church/Metrical records and exposed child city Place ID 4202688 & Korytnytsia Place IDs 4216153/10359486; Ustyluh (4203764) returned 2 Affiliate/FSC Church/Metrical records and exposed FS authority typo 'Uściłng' explaining FS-L1-336 'Uscilug' totalHits=0; FS-L1-084 film_number:126685696 returned totalHits=0 in Koha only because Ukraine DGS 126685696 is housed in records/images (already full_read in S541/S542).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "leibElkins",
+        "blumaUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S822"
+      ]
+    },
+    {
+      "id": "COV-506",
+      "run_id": "wave21-elkis-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Catalog (Banked Receipt FS-L1-092 — Port 9222 Untouched)",
+      "series": "FamilySearch Koha Catalog v3 Place Search — Korytnytsia",
+      "locality": "Korytnytsia, Volodymyr Raion, Volyn Oblast, Ukraine",
+      "years": "1795-1945",
+      "names_checked": [
+        "Korytnytsia (catalog place search)"
+      ],
+      "scope": "ACCESS_BLOCKED / UNVERIFIED_ZERO (NEVER treated as negative): Although meta.json logged HTTP 200 on catalog/v3/search for q.place=Korytnytsia, catalog.json captured completely empty title, visible_text_excerpt, and raw_api_payloads (collector exited prior to render/payload capture). Retry in Round 2 using exact FS Place IDs 4216153 & 10359486 surfaced by FS-L1-088.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "chReisel",
+        "leibElkins",
+        "phillipElkins"
+      ],
+      "source_ids": [
+        "S822"
+      ]
+    },
+    {
+      "id": "COV-507",
+      "run_id": "wave21-patrilineal-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Full-Text Search (fs_trickle Receipts FS-L1-119 & FS-L1-120)",
+      "series": "York County, SC Full-Text Search: +\"Charles McIlwain\" 1790-1865 (FS-L1-119, Page 1 = 20/47 hits) & +McElwain 1780-1865 (FS-L1-120, Page 1 = 20/335 hits)",
+      "locality": "York County (York District), South Carolina, USA",
+      "years": "1780-1865",
+      "names_checked": [
+        "Charles McIlwain",
+        "Charles McElwain",
+        "John McElwain",
+        "David McElwain",
+        "William McIlwain",
+        "Margaret McIlwain",
+        "Alexander McIlwain",
+        "William Ardrey"
+      ],
+      "scope": "PARTIAL BAND — PAGE 1 OF 3 (20/47) & PAGE 1 OF 17 (20/335) MINED AT OCR INDEX LEVEL (sheet_triage / index_only): Positive-control verified 126x HTTP 200 + 2x HTTP 204 on both receipts (0 429/403/500, outcome=ok, primary_payload_saved=true, no_results=false, try_again=false). Harvested 40 Page-1 entries (40 unique 3:1 ARKs; FS-L1-120 #05 = existing S287 deduped). Uncovered York Case #33 File #1376 (1837-1842 John McElwain Jr. $150 sibling shares to Wm & David McIlwain), 1854-1855 Charles McIlwain Senr. probate, 1863 Margaret McIlwain probate, 1831 William Ardrey Admin w/ Will Annexed, & 1828 John McElwain Inventory. 13 net-new 3:1 ARKs queued for Lane 2 Round 2 visual full_read; remaining Pages 2+ (27 hits in FS-L1-119, 315 in FS-L1-120) uninspected.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "charlesMcilwain1782",
+        "margaretArdrey1785",
+        "davidMcilwain1820",
+        "williamMauriceMcilwain1818",
+        "johnMcilwain1750"
+      ],
+      "source_ids": [
+        "S823",
+        "S280",
+        "S287"
+      ]
+    },
+    {
+      "id": "COV-508",
+      "run_id": "wave21-patrilineal-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Full-Text Search (fs_trickle Receipts FS-L1-121 & FS-L1-009)",
+      "series": "Lancaster County, SC +McIlwain 1775-1860 (FS-L1-121, Page 1 = 20/781 hits) & York County, SC +Ardrey 1820-1865 (FS-L1-009, Page 1 = 20/329 hits)",
+      "locality": "Lancaster County & York County, South Carolina, USA",
+      "years": "1775-1865",
+      "names_checked": [
+        "McIlwain",
+        "Robert McIlwain",
+        "Andrew McIlwain",
+        "James D. McIlwain",
+        "Ardrey",
+        "William A. Ardrey",
+        "John W. Ardrey"
+      ],
+      "scope": "PARTIAL BAND — PAGE 1 OF 40 (20/781) & PAGE 1 OF 17 (20/329) MINED AT OCR INDEX LEVEL (sheet_triage / index_only): Positive-control verified HTTP 200/204 (0 errors, outcome=ok, no_results=false, try_again=false). FS Full-Text soft date filter returned 16 post-1925 non-target records (2 in FS-L1-121, 14 in FS-L1-009; omitted for living privacy). FS-L1-121 documents the separate Lancaster SC McIlwain clan (Robert 1787/1797, Andrew 1802-1855, James D. McIlwain D.S.); FS-L1-009 #08 (3:1:3Q9M-C9YY-XSFN-W, queued for Lane 2) surfaces 1864 York Equity Bill on William A. Ardrey (d. 1861 Mecklenburg NC, daughter Margaret Potts wife of John Potts). Pages 2+ uninspected.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "margaretArdrey1785",
+        "charlesMcilwain1782"
+      ],
+      "source_ids": [
+        "S824"
+      ]
+    },
+    {
+      "id": "COV-509",
+      "run_id": "wave21-patrilineal-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Full-Text Search (fs_trickle Receipts FS-L1-122, FS-L1-123, & FS-L1-124)",
+      "series": "Mecklenburg NC +Ardrey 1775-1850 (FS-L1-122, 20/1114), Mecklenburg NC +McIlwain 1780-1875 (FS-L1-123, 20/377), & Cabarrus/Union NC +McIlwain 1790-1875 (FS-L1-124, 20/52)",
+      "locality": "Mecklenburg County, Cabarrus County, & Union County, North Carolina, USA",
+      "years": "1775-1875",
+      "names_checked": [
+        "Ardrey",
+        "W. E. Ardrey",
+        "McIlwain",
+        "William E. McIlwain",
+        "Levica Potts McIlwain",
+        "Alexander McIlwaine",
+        "Margaret R. McIlwain"
+      ],
+      "scope": "PARTIAL BAND — PAGE 1 OF 56 (20/1114), PAGE 1 OF 19 (20/377), & PAGE 1 OF 3 (20/52) MINED AT OCR INDEX LEVEL (sheet_triage / index_only): Positive-control verified HTTP 200/204 (0 errors, outcome=ok, no_results=false, try_again=false). FS Full-Text soft date filter returned 37 post-1925 non-target deeds/vital records (14 in FS-L1-122, 12 in FS-L1-123, 11 in FS-L1-124; omitted for living privacy). High-value pre-1925 hits queued for Lane 2: FS-L1-123 #02 (3:1:3QS7-99D3-5SP9-T, 1924 Passport Application of Rev. William E. McIlwain b. 19 Feb 1848 Union Co. NC [OCR: 'William in Wait' & 'Levi Patts McKain', candidate William M. & Levica Potts McIlwain awaiting visual full_read]) & FS-L1-124 #19 (3:1:33SQ-G1P6-DZX, 1892 Union Co. NC Petition for Dower of Margaret R. widow of Alexander McIlwaine, d. Oct 1892). Zero 1790-1875 Cabarrus County probate/deeds on Page 1; Pages 2+ uninspected.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "williamMauriceMcilwain1818",
+        "levicaCrockettPotts1825",
+        "charlesMcilwain1782",
+        "margaretArdrey1785"
+      ],
+      "source_ids": [
+        "S824"
+      ]
+    },
+    {
+      "id": "COV-510",
+      "run_id": "wave21-patrilineal-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Full-Text Search (fs_trickle Receipts FS-L1-289 & FS-L1-290)",
+      "series": "Ireland Registry of Deeds Full-Text: +McIlwain 1708-1810 (FS-L1-289, Page 1 = 20/599 hits) & +McElwain 1708-1810 (FS-L1-290, Page 1 = 20/643 hits)",
+      "locality": "Ballymulligan (Co. Londonderry), Dunbeg & Drumgavelin (Co. Down), Rickamore & Dunamoy/Rashee (Co. Antrim), Belfast, Cavan, Kildare, & Donegal, Ireland",
+      "years": "1708-1810",
+      "names_checked": [
+        "McIlwain",
+        "McElwain",
+        "William McElwain",
+        "Robert McIlwaine",
+        "John McIlwain",
+        "Charles McIlwain"
+      ],
+      "scope": "PARTIAL BAND — PAGE 1 OF 30 (20/599) & PAGE 1 OF 33 (20/643) MINED AT OCR INDEX LEVEL (sheet_triage / index_only): Positive-control verified HTTP 200/204 (0 errors, outcome=ok, no_results=false, try_again=false). FS Full-Text soft date filter mixed 1820-1905 memorials onto Page 1. Harvested 40 entries (FS-L1-290 #01 = existing S669 Vol. 330 Mem. 224722 deduped as ONE source). Four net-new pre-1818 ARKs queued for Lane 2: 3:1:3Q9M-CSN1-8973-Y (26 Apr 1765 Moneymore/Ballymulligan William McElwain — Cluster A!), 3:1:3Q9M-CSH3-3Z98 (Vol. 723 pp. 539-540 Mem. 494275 1804/1818 Dunbeg Robt McIlwaine — Cluster B!), 3:1:3Q9M-CSJW-19L6-J (1784 Rickamore Co. Antrim John/Mary/adult Charles McIlwain — trap guard!), and 3:1:3Q9M-CSJW-ZZPR (1769/1770 Dunamoy Rashee Wm McElwain). Pages 2+ uninspected; Vol. 326 p. 11 Mem. 212640 & Vol. 315 p. 188 Mem. 209487 NOT on Page 1 (NEVER logged negative).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "source_ids": [
+        "S825",
+        "S669",
+        "S670",
+        "S671"
+      ]
+    },
+    {
+      "id": "COV-511",
+      "run_id": "wave21-patrilineal-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Full-Text Search (fs_trickle Receipts FS-L1-298, FS-L1-299, & FS-L1-300)",
+      "series": "Ireland Registry of Deeds Full-Text: +Ballymulligan 1708-1810 (FS-L1-298, 20/45), +Ballyneill 1708-1810 (FS-L1-299, 20/44), & +\"Thomas Bateson\" 1750-1795 (FS-L1-300, 20/219)",
+      "locality": "Ballymulligan & Ballyneill (Artrea Parish, Salters' Proportion, Co. Londonderry); Belfast & Orangefield (Co. Antrim / Co. Down), Ireland",
+      "years": "1708-1810",
+      "names_checked": [
+        "Ballymulligan",
+        "Ballyneill",
+        "Thomas Bateson",
+        "William McElwain",
+        "James Alexander McIlwaine"
+      ],
+      "scope": "PARTIAL BAND — PAGE 1 OF 3 (20/45), PAGE 1 OF 3 (20/44), & PAGE 1 OF 11 (20/219) MINED AT OCR INDEX LEVEL (sheet_triage / index_only): Positive-control verified HTTP 200/204 (0 errors, outcome=ok, no_results=false, try_again=false). FS Full-Text soft date filters heavily favored 1886-1909 Salters' Land Purchase & Sir Thomas Bateson deeds on Page 1 (1 post-1925 entry FS-L1-299 #01 omitted). Key finds: FS-L1-298 #08 duplicates FS-L1-290 #14 (3:1:3Q9M-CSN1-8973-Y, 1765 Ballymulligan William McElwain, counted as ONE source); FS-L1-298 #03 (1897 Folio 22646) & #12 (1900) document stay-behind Ballymulligan farmer James Alexander McIlwaine; FS-L1-299 #06 (1758) & #19 (1811-1820) index Londonderry Ballyneill townland memorials; FS-L1-300 documents Thomas Bateson (Orangefield/Belfast, 1757-1780) & Sir Thomas Bateson (Loughinsholin). Vol. 326 p. 11 Mem. 212640 (spelled 'Ballymullegan') did not surface on Page 1 — NEVER logged negative; queued for targeted Round 2 spelling/number query.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755"
+      ],
+      "source_ids": [
+        "S825",
+        "S669",
+        "S670"
+      ]
+    },
+    {
+      "id": "COV-512",
+      "run_id": "wave21-jewish-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Historical Records (9 Banked Overnight Lane 1 Receipts FS-L1-279, 258-261, & 319-322 — Local Read-Only Audit, Port 9222 Untouched)",
+      "series": "NY District/Circuit Naturalizations (Col. 2060123), NUMIDENT (Col. 5000016), Ellis Island (Col. 1368704), NARA T612 Book Indexes (Col. 2299396), & 1930 US Census (Col. 1810731)",
+      "locality": "New York City (Manhattan, Bronx, Queens), USA; Przemyśl, Galicia; Sataniv, Podolia; Husiatyn, Galicia; Kishineff, Bessarabia; Volodymyr-Volynskyi (Włodzimierz), Volhynia",
+      "years": "1888-1957",
+      "names_checked": [
+        "Charles Morochnik",
+        "Joseph Morochnik",
+        "Sadie Morochnik",
+        "Ray Morochnik",
+        "Morochnick",
+        "Mirochnik",
+        "Marotznik",
+        "Moische Grossmann",
+        "Morris Grossman",
+        "Jacob Glaser"
+      ],
+      "scope": "PARTIAL BAND (9/9 HTTP 200/204, outcome=ok, 0 rate limits, 0 'No Results Found'/'Try Your Search Again', 0 UNVERIFIED_ZERO; strictly index_only/sheet_triage under B- ceiling). Surfaced Ray Morochnik SDNY 3:1:3QS7-89HN-V5D8/V5DH (FS-L1-322, b. Dec. 15, 1906 Przemyśl), caught NUMIDENT 1:1:6K9S-6F7G Irving Grossman mother 'Gussie Roth' vs. Gussie Pellenberg (FS-L1-320 [11]), proved FS Collection 2060123 SDNY 1944/1946 cutoff via M1972 metadata (FS-L1-321), diagnosed soft q.anyDate=1908 ranking on Moische Grossmann (FS-L1-319), and audited FS-L1-279/258-261 (5 net-new deduped 3:1: Lane 2 ARKs enqueued at 13.01-13.05).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "harryFishman1895",
+        "samuelFishmanSr",
+        "jakobGlaserWasserman1901",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S832"
+      ]
+    },
+    {
+      "id": "COV-513",
+      "run_id": "wave21-jewish-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "JRI-Poland Legacy (legacy.jri-poland.org, Isolated Chrome CDP Port 9224)",
+      "series": "Wave 21 Net-New Cross-Portal Sweep (18/18 HTTP 200 at >= 12.2s, W21_01-W21_18, 0 Blocks, 0 Overlap with COV-355..491)",
+      "locality": "Hrubieszów, Chełm, Lublin, Horodło, Dubienka, Wojsławice, Tarnogród, Łaszczów, Przemyśl, & Kańczuga, Poland; Buczacz, Podwołoczyska, Skałat, Husiatyn, Borszczów, & Stanisławów Voivodeship, Ukraine",
+      "years": "1826-1939",
+      "names_checked": [
+        "Elkes (LU exact)",
+        "Gertl (LU DM)",
+        "Bourla (LU DM)",
+        "Wigel (LU DM)",
+        "Fajl (LU exact)",
+        "Gardian (LU exact)",
+        "Masza Rozental (Chelm)",
+        "Mirocznik (Przemysl)",
+        "Cwancinger (LW DM)",
+        "Braunstein (Podwoloczyska/Skalat)",
+        "Glaser (Buczacz/Podwoloczyska)",
+        "Sperber (Buczacz)",
+        "Wallach (Buczacz)",
+        "Wasserman (ST exact)",
+        "Grossberg (Husiatyn)",
+        "Karlik (Borszczow)"
+      ],
+      "scope": "PARTIAL BAND (18/18 HTTP 200, 0 blocks, mandatory positive control W21_04 Elkes LU passed 100% at 11 rows; strict Gen+2 Lieber/Ames cap [0 Lieber/Ames queries]; 0 living queries). Exhausted exact Lublin Elkes (11), Fajl (370), & Gardian (9), Lublin DM Bourla (0 true) & Wigel (0 true), Przemyśl Mirocznik (0 exact), Lwów Cwancinger (5 -> Kańczuga Zwanzinger), Stanisławów exact Wasserman (248), Husiatyn Grossberg (16), Borszczów Karlik (68), and Buczacz/Podwołoczyska/Skałat target sweeps.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "harryFishman1895",
+        "abrahamWasserman",
+        "jakobGlaserWasserman1901",
+        "dobaAltschulerWasserman1904",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S833"
+      ]
+    },
+    {
+      "id": "COV-514",
+      "run_id": "wave21-jewish-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "AGAD Warsaw Open Scan Gallery (http://agadd2.home.net.pl/metrykalia/300_new/album/ — Restored HTTP 200)",
+      "series": "AGAD Fond 300 Sygn. 2238 & 4151 (Borszczów), Sygn. 3461 & 4116 (Kopyczyńce), & Sygn. 3151 (Brzeżany) — 6 Visually Full-Read Primary Original Scans",
+      "locality": "Borshchiv (Borszczów), Kopychyntsi (Kopyczyńce), Husiatyn, Buchach (Buczacz), & Berezhany (Brzeżany), Ternopil Oblast, Ukraine",
+      "years": "1903-1936",
+      "names_checked": [
+        "Jakób Glaser (1903 Borszczów)",
+        "Chaim Schloma Glaser",
+        "Gittel Karlik",
+        "Brany Matel Goldhirsch",
+        "Lea Sperber",
+        "Mojżesz Wolf Sperber",
+        "Cipre Kaniuk",
+        "Jonas Wallach",
+        "Freuda Kaniuk",
+        "Alter Peretz Berger",
+        "Freide Sperber"
+      ],
+      "scope": "EXHAUSTED WITH HITS FOR TARGETED AKTS (6/6 open AGAD Fond 300 JPEGs downloaded over HTTP 200 after server restoration from COV-464/482/493 outage, verified SHA-256 + ffd8ffe0 + 0 duplicates vs. 1377 tracked files, visually full_read at MediaResolution: high + 1:1 scratch zoom crops). Conclusively disambiguated 1903 Borszczów Jakób Glaser, upgraded dobaAltschulerWasserman1904's parents' deaths (1921/1924) to full_read, verified Cipre Kaniuk's 1936 Kopyczyńce marriage (same witnesses Bension Grossberg & Chaim Katz as S559!), and verified Brzeżany 1908 Kopyczyńce-Buczacz Sperber link.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "jakobGlaserWasserman1901",
+        "dobaAltschulerWasserman1904",
+        "mosesZallelWasserman1904",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S826",
+        "S827",
+        "S828",
+        "S829",
+        "S830",
+        "S831"
+      ]
+    },
+    {
+      "id": "COV-515",
+      "run_id": "wave21-proquest-nypl",
+      "checked_date": "2026-12-31",
+      "repository": "New York Public Library (NYPL) — ProQuest Change Databases Directory (accountid=35635) & NYPL LibGuides A-Z Databases (libguides.nypl.org/az/)",
+      "series": "Complete ProQuest Institutional Subscription Inventory (109 Databases / 427 Subcollections / 224-Title hnpglobal) & NYPL HeritageQuest / Genealogy Availability Audit",
+      "locality": "United States, Canada, United Kingdom, Ireland, Israel, & International Historical Newspapers / History Vault Archives",
+      "years": "1470-2026",
+      "names_checked": [
+        "ProQuest Historical Newspapers: Global (224 newspapers, 1764-current)",
+        "Detroit Free Press (1831-1922 & 1923-present in hnpglobal)",
+        "HeritageQuest Online (NYPL LibGuides availability check)",
+        "ProQuest History Vault (88 collections)"
+      ],
+      "scope": "EXHAUSTED WITH HITS (full_read of database directories & availability pages): Cataloged all 109 top-level ProQuest databases / 427 subcollections and extracted all 224 full-text newspaper titles in hnpglobal (proving Detroit Free Press 1923-present is unlocked inside hnpglobal, while Belfast News-Letter & Brooklyn Daily Eagle are absent). Verified NYPL HeritageQuest Online is ON-SITE ONLY (Schwarzman/SNFL/Schomburg; no remote NYPL EZproxy), while NYPL America's Historical Newspapers (Readex/NewsBank, 1690-1922) is temporarily expanded for home cardholders.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins",
+        "samuelFishman",
+        "harryFishman1895",
+        "johnPotts1756",
+        "robertCrockett1739",
+        "jamesHouston1729"
+      ],
+      "source_ids": [
+        "S834"
+      ]
+    },
+    {
+      "id": "COV-516",
+      "run_id": "wave21-proquest-nypl",
+      "checked_date": "2026-12-31",
+      "repository": "New York Public Library (NYPL) — ProQuest Historical Newspapers: Global (224 Newspapers, Detroit Free Press 1858-present, Port 9227)",
+      "series": "Round 1 Paced Elkis/Elkiss/Elkins/Shupak/Bialock & Michigan Newspaper Index Sweep (q01-q04, q15-q17, q22-q23, q26-q27, q33-q34, q36)",
+      "locality": "Detroit, Wayne County & Mount Clemens, Macomb County, Michigan; Newark, Essex County, New Jersey; USA",
+      "years": "1858-2026",
+      "names_checked": [
+        "Elkis / Elkiss (Detroit Free Press & 224 papers)",
+        "Isadore Elkiss / Goldie Elkiss / Stanley Z. Elkiss / Audrey Elkiss",
+        "Phillip / Philip Elkins & Sarah Elkins (1952 & 1967 DFP death weeks)",
+        "Doris Fishman (2012), Astrid Irene Elkins (2012), Harry Elkins (2017), Theodore Bialock (2001)",
+        "Max Shupak / Shupake / Jack Shupak (Detroit Free Press 1910-1980)",
+        "Anne Helen Elkis, Benjamin & Rachel Elkis, Maurycy/Irving Fajl"
+      ],
+      "scope": "PARTIAL BAND (sheet_triage / index_only across 14 HTTP-200 queries, >=9.5s spacing; zero full PDFs read yet due to docview CAPTCHA): Pinned 16 Detroit Free Press targets (Isadore Elkiss 1952/1953/1965, Goldie Elkiss 1983, 1912-06-09 Elkiss 88 KB PDF, Stanley/Audrey Elkiss 1999/2013, 1945 Jack Shupak, plus 6 direct-family paid death notices for Doris Fishman 2012, Astrid Irene Elkins 2012, Harry Elkins 2017, & Theodore Bialock 2001). Positive-control zero verification (q27) confirmed 0 Detroit Free Press death notices for Phillip Elkins (1952-08-29..09-08) and Sarah Elkins (1967-09-11..09-21). Note q15 ('Fajl') swamped by 'Sioux Fajls' OCR weather noise and needs Round 2 refined NOT-Sioux query.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "dorisElkins",
+        "harryElkins",
+        "astridIreneUnknownElkins",
+        "sadieElkins",
+        "theodoreBialock"
+      ],
+      "source_ids": [
+        "S835"
+      ]
+    },
+    {
+      "id": "COV-517",
+      "run_id": "wave21-proquest-nypl",
+      "checked_date": "2026-12-31",
+      "repository": "New York Public Library (NYPL) — ProQuest Historical Newspapers: Global (224 Newspapers, Port 9227)",
+      "series": "Round 1 Paced Maternal Paid Death Notices, Obituaries, & Philadelphia Reverse-Address Sweep (q05-q14, q18-q21, q25, q28-q32, q35, q37-q38)",
+      "locality": "New York City & Long Island, NY; Paramus & Hackensack, NJ; Philadelphia, PA; Washington, D.C.; Lansing & Detroit, MI",
+      "years": "1914-2026",
+      "names_checked": [
+        "Samuel / Samuel Fishman (Nov 1986-Jan 1987, 57 hits)",
+        "Harry Fishman (Jan 1966; Phila 1914-1935), Yetta Fishman (Jul 1965), Louis Fishman (Feb 1976), Ida Fishman (Dec 1967)",
+        "Morris Grossman (Oct-Nov 1964), Gussie Grossman",
+        "Joseph & Sadie Morochnick / Mirocznik / Marotznik (1931-1974)",
+        "David Birnbaum (Brownsville / 330 Sackman St. / 1904 Park Pl.)",
+        "Shirley Hirsch (Sep-Oct 2006) & Norman H. Hirsch (Mar-Apr 1993)",
+        "Israel Lieber (May 1943), Anna Lieber (Jun-Jul 1955), Jonas Hyman Lieber (Jul-Aug 1969), Bernard Lieber (Dec 2006), Sadie Fischhandler (downward/sideways only)",
+        "2442 S. Marshall St., 2026 Norris St., 4124 Westminster Ave., 2610 S. 9th St. (Philadelphia 1914-1935)"
+      ],
+      "scope": "PARTIAL BAND (sheet_triage / index_only across 24 queries, 22 HTTP 200 + 2 explicit phrase-zero queries q06b/q13 superseded by positive-control surname-week queries q28/q32/q37; zero living-person queries; Gen+2 Lieber cap honored): Pinned 9 major Samuel Fishman 1986 obituaries (Washington Post, NYT, Detroit Free Press, Lansing State Journal, Michigan Chronicle, Boston Globe, Port Huron), Bernard Lieber 2006-12-06 NYT Deaths(3) notice (docview/93073031), 16 candidate NYT/Newsday Deaths pages for Yetta/Ida/Louis Fishman (1965/1967/1976), Morris Grossman (Oct-Nov 1964), & Norman Hirsch (Mar 1993), 3 Philadelphia reverse-address hits (1922 2442 S. Marshall St., 1923-1924 4124 Westminster Ave.), & 3 NY Morochnick leads (1931/1938/1940). Positive-control q32 confirmed 0 NYT/Daily News/Newsday death notices for Israel (1943), Anna (1955), & Jonas Hyman (1969) Lieber; q18/q28/q37/q38 confirmed 0 NYT/Daily News/Newsday death notices for Harry Fishman (Jan 1966) or Shirley Hirsch (Sep-Oct 2006).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "samuelFishman",
+        "harryFishman1895",
+        "yettaUnknownFishman1902",
+        "shirleyFishmanHirsch",
+        "normanHHirsch1926",
+        "israelLieber1878",
+        "annaLieber1883",
+        "jonasHymanLieber1904",
+        "bernardLieber1920",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S836",
+        "S837"
+      ]
+    },
+    {
+      "id": "COV-518",
+      "run_id": "wave21-proquest-nypl",
+      "checked_date": "2026-12-31",
+      "repository": "New York Public Library (NYPL) — ProQuest Historical Newspapers: Global Full-Article Viewer (docview, Port 9227)",
+      "series": "Full-Article Document & PDF Download Attempt (docview/110969848 & docview/1819098423)",
+      "locality": "New York City, NY & Detroit, MI, USA",
+      "years": "1912-2017",
+      "names_checked": [
+        "Samuel Fishman (docview/110969848)",
+        "Isadore Elkiss (docview/1819098423)"
+      ],
+      "scope": "ACCESS_BLOCKED / UNREAD (NEVER logged as negative; ZERO bypasses): After 38 clean HTTP-200 search queries (>=9.5s spacing), navigating directly to docview/110969848 triggered ProQuest's anti-bot verification page ('Captcha Request ... Our internal systems think you might be a Robot. Please confirm below that you are not a robot to view the requested document.'). Immediately halted all Port 9227 requests and left the visible Chrome tab cleanly parked on the CAPTCHA prompt so the user can clear it directly before Round 2 slow-paced (>=15-20s) PDF downloads.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "samuelFishman",
+        "phillipElkins"
+      ],
+      "source_ids": [
+        "S835",
+        "S836"
+      ]
+    },
+    {
+      "id": "COV-519",
+      "run_id": "wave21-bottlenecks-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "Maryland State Archives — Signed-In MDLANDREC (Port 9226, Charles Co. CE 82) & Public Page Viewer Engine (pve.msa.maryland.gov, CE 83-1 & CE 83-2 BGS 1)",
+      "series": "Charles Co. Land/Court Libers K (CE 82-10 pp. 376-378), L (CE 82-11 pp. 20-22), C#2 (CE 82-20 pp. 239-241), F#2 (CE 82-22 pp. 1-3), L#2 (CE 82-24 pp. 398-399) + General Index CE 83-1 (pp. 22-24, 26, 28, 30-32, 435, 437-441) & BGS 1 CE 83-2 (pp. 23, 44-45, 66-67, 491, 498, 500-501)",
+      "locality": "Charles County, Maryland, USA",
+      "years": "1658-1832",
+      "names_checked": [
+        "Oliver Burch",
+        "Oliver Birch",
+        "Justinian Burch",
+        "Thomas Burch",
+        "Richard Birth",
+        "Barbara Burch",
+        "Christian Tennis",
+        "Christian Lemaister",
+        "Catherine Tennison",
+        "Justinian Tennison",
+        "John Teneson",
+        "Matthew Tennison",
+        "Thomas Allanson",
+        "Charles Allanson"
+      ],
+      "scope": "EXHAUSTED WITH HITS (full_read of 7 archived MSA PDFs + 19 visually read CE 83-1 / CE 83-2 index pages; zero overlap with Wave 20 COV-499): (1) Corrected Wave 20 COV-501/LEAD-214 at 300 DPI: CE 83-1 p. 31 reads 'Burch Justn. his Deed of Gift from his father Oliver Birch — 2' (Liber F#2) and unlocked Liber F#2 p. 2 (30 Jan. 1713/14 Oliver Burch -> Justinian Burch half of Bowlings Plains, wit. Thomas Burch & sister-in-law Christian Lemaister) plus June 1715 'Birch Oliver Levy Free — 496' (Liber E#2); CE 83-1 p. 439 reads 'Tennis Christian her Deed of gift from her father — 278 & 9' (late 1707, NOT 'Mother'). (2) Recovered Liber K p. 377 (13 Aug. 1684 Tho: Allanson of Mattawoman) & Liber L p. 20 (11 Nov. 1684 Charles Allanson choosing guardian Geo: Thompson), upgrading thomasAllanson1638 death window. (3) Disambiguated Port Tobacco Creek Richard Birth/Birch (Liber C#2 pp. 239-241, 1710/11 from John Payne) & pulled John Teneson 1723/1727 'Strife' deed (Liber L#2 pp. 398-399 next to Richard Lemaster). (4) Verified complete BGS 1 CE 83-2 (1658-1832) pages for B+B (p. 23), B+J (pp. 44-45), B+O (pp. 66-67), T+C (p. 491), T+J (p. 498), T+K (p. 500), T+M (p. 501): confirmed 0 pre-1749 Oliver Burch deeds & 0 Justinian/Catherine/Christian/Matthew Tennison deeds in BGS 1; surfaced 'Bayn Walter v. Catherine Tennison Judt.' in CE 83-1 p. 26 (Court Liber B#2 pp. 280-281, CM376-23, 1704-1706).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "oliverBurch1647",
+        "barbaraTennison1660",
+        "katherineGresham1640",
+        "thomasAllanson1638",
+        "charlesAllison1666"
+      ],
+      "source_ids": [
+        "S838",
+        "S839",
+        "S840",
+        "S841",
+        "S842",
+        "S843",
+        "S844"
+      ]
+    },
+    {
+      "id": "COV-520",
+      "run_id": "wave21-bottlenecks-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "Maryland State Archives — MDLANDREC (Charles County Land Records Liber Z, MSA CE 82-19, CR 35694-2) & Public MSA Guide (C670-18 / CE82-19)",
+      "series": "Charles County Land Records Liber Z (1702-1707), pp. 268-276 probed & pp. 278-279 ('Tennis Christian her Deed of gift from her father — 278 & 9', CE 83-1 p. 439)",
+      "locality": "Charles County, Maryland, USA",
+      "years": "1703-1707",
+      "names_checked": [
+        "Christian Tennis",
+        "Justinian Tennison",
+        "Katherine Tennison"
+      ],
+      "scope": "ACCESS_BLOCKED / UNREAD BEYOND 276-IMAGE SCAN CUTOFF (NEVER LOGGED AS NEGATIVE): Direct MDLANDREC probe of Liber Z pp. 268-276 (MSA CE 82-19) combined with official MSA Guide metadata (CE82-19: 'Book Name: Z | Images: 276 | Film Reels: CR 35694-2'; original volume C670-18 / MdHR 8135) proves MDLANDREC's scan ends at p. 276 (20 Oct. 1707), strictly 2 pages before CE 83-1 p. 439's indexed entry 'Tennis Christian her Deed of gift from her father — 278 & 9' (late 1707, NOT 1703 and NOT 'Mother'). Resolves why COV-501 saw 'currently unavailable' on pp. 277-280: Liber Z pp. 278-279 belong to Land Records Liber Z (C670-18), NOT Court Proceedings C658, and remain unavailable on MDLANDREC pending verification on FamilySearch koha:427744 or physical MdHR 8135.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "katherineGresham1640",
+        "barbaraTennison1660",
+        "justinianTennison1629"
+      ],
+      "source_ids": [
+        "S844"
+      ]
+    },
+    {
+      "id": "COV-521",
+      "run_id": "wave21-bottlenecks-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Full-Text Search (6 Banked Lane 1 Receipts: FS-L1-133, 134, 135, 136, 139, 240 — Port 9222 Untouched)",
+      "series": "Mecklenburg Co., NC Wills/Deeds/Court/Indexes; Lancaster Co., PA Will Books/Deeds; Union Co., NC Probate & Wills",
+      "locality": "Mecklenburg & Union Counties, North Carolina; Lancaster County, Pennsylvania, USA",
+      "years": "1750-1865",
+      "names_checked": [
+        "James Potts",
+        "John Potts",
+        "Agnes Potts",
+        "William Potts",
+        "James Houston",
+        "Grace Houston",
+        "James McKee"
+      ],
+      "scope": "PARTIAL BAND (sheet_triage / index_only: 120 Page-1 entries of 2,589 total hits; 6/6 outcome=ok, try_again=False). Pinpointed 13 net-new 3:1: original probate/deed ARKs (enqueued as FS-L2-116..127) targeting #6/#26 (1781 James Potts will 3:1:3QS7-L9GW-BLXZ, 1757/1762 James McKee will 3:1:3QS7-899B-VCKS, 1779 twin Potts deeds), #8/#21 (1800 James Houston will/codicil 3:1:3QS7-L9GW-BLGY + Devisor Index 3:1:33S7-9GHL-SMSM revealing 1802 Grace Houston will Book D p. 62), 1830 Agnes Potts will (3:1:3QS7-L9G4-MSSW-K), 1791 twin John Potts deeds of gift, & 1852/1856 William Potts Union NC will naming Lavicy McIlwain (3:1:3QS7-89LV-2B3L).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "jamesPotts1719",
+        "margaretMckee1732",
+        "jamesMckee1705",
+        "johnPotts1756",
+        "agnesHouston1760",
+        "jamesHouston1729",
+        "grizeldaNewell1739",
+        "williamErskinePotts1788",
+        "levicaCrockettPotts1825"
+      ],
+      "source_ids": [
+        "S845"
+      ]
+    },
+    {
+      "id": "COV-522",
+      "run_id": "wave21-bottlenecks-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Full-Text Search (2 Banked Lane 1 Receipts: FS-L1-132, 137 — Port 9222 Untouched)",
+      "series": "Lancaster Co., SC Land & School Records (1785-1835) & Mecklenburg Co., NC Deeds/Wills/Court/Marriage Bonds (1755-1820)",
+      "locality": "Lancaster County, South Carolina; Mecklenburg County, North Carolina, USA",
+      "years": "1755-1835",
+      "names_checked": [
+        "Robert Crockett",
+        "Jennet McCulloh",
+        "Jennet Crockett",
+        "Archibald Crockett",
+        "William McCulloh"
+      ],
+      "scope": "PARTIAL BAND (sheet_triage / index_only: 40 Page-1 entries of 214 total hits; 2/2 outcome=ok, try_again=False). Deduped FS-L1-132 #14 (S294) & #18 (S295); disambiguated younger Lancaster Robert Crockett Esqr./J.P. (d. bet. July 1820 & June 1821, father of Eli Crockett; 3:1:3QHV-N3ZR-D76Y enqueued as FS-L2-134) from robertCrockett1739 (d. 1801); surfaced 1797 Jennet Crockett marriage bond index (3:1:S3HY-67XS-XJ1 enqueued as FS-L2-136) & 1788 William King will. Digitized Lancaster SC probate remains post-1841/1865 (COV-145).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "robertCrockett1739",
+        "jennetMcculloh1742",
+        "levicaJaneCrockett1786"
+      ],
+      "source_ids": [
+        "S846"
+      ]
+    },
+    {
+      "id": "COV-523",
+      "run_id": "wave21-bottlenecks-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Full-Text & Record Search (3 Banked Lane 1 Receipts: FS-L1-140, 141, 144 — Port 9222 Untouched)",
+      "series": "Hawkins Co., TN Wills/Deeds/Chancery & Fairfax Co., VA Land Record C-3; Gibson Co., TN Deeds/Probate/Marriages; Kentucky Marriages & Censuses",
+      "locality": "Hawkins & Gibson Counties, Tennessee; Fairfax County, Virginia; Mason & Fleming Counties, Kentucky, USA",
+      "years": "1780-1875",
+      "names_checked": [
+        "Moses Ball",
+        "Isaac Wallingsford",
+        "Nancy Wallingsford",
+        "Martha B. Wallingsford",
+        "Henry Gately",
+        "Mary Ann H. Wallingsford",
+        "Moses B. Wallingsford"
+      ],
+      "scope": "PARTIAL BAND WITH 100% GIBSON QUERY RETURN (sheet_triage / index_only: FS-L1-141 returned 15/15 = 100% of query; FS-L1-140 returned 20/30; FS-L1-144 returned 20/11,976; 3/3 outcome=ok, try_again=False). Surfaced nuclear #5/#17 candidate crack 26 Mar. 1853 Gibson Co. TN Circuit Court Decree (3:1:3Q9M-CS5Q-S3LJ-P, FS-L2-115) naming widow/admx Nancy Wallingford, all children of Isaac Wallingsford dec'd, and all 7 minor Gately grandchildren, plus 1851 Isaac Wallingsford probate folder (3:1:3Q9M-CSDT-QQMN-G), 1834 Green Jacobs marriage (3:1:3QSQ-G98N-42J8), 1847/1849 deeds, & original 1831 Moses Ball Hawkins wills (3:1:S7WF-S28P-39, 3:1:9392-2F9P-LQ) + 1835 Fairfax VA POA (3:1:3Q9M-CSYD-YZ24). FS-L1-144 Page 1 KY marriages are exclusively Mason/Fleming Co. (0 Isaac matches).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "marthaBWallingsford1820",
+        "isaacLeviWallingsford1790",
+        "nancyAnnBall1796",
+        "mosesBall1748",
+        "henryChambersGately1816"
+      ],
+      "source_ids": [
+        "S847"
+      ]
+    },
+    {
+      "id": "COV-524",
+      "run_id": "wave21-bottlenecks-receipts",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Full-Text Search (2 Banked Lane 1 Receipts: FS-L1-142 & FS-L1-143 — Port 9222 Untouched)",
+      "series": "FamilySearch Full-Text Exact-Spelling '+Wallingsford' Queries in Hawkins Co., TN (1790-1840) & Henderson Co., TN (1825-1865)",
+      "locality": "Hawkins County & Henderson County, Tennessee, USA",
+      "years": "1790-1865",
+      "names_checked": [
+        "+Wallingsford (exact spelling ONLY — does NOT exhaust 'Wallingford' without middle 's')"
+      ],
+      "scope": "POSITIVE-CONTROL-VERIFIED ZERO HITS ON EXACT STRING '+Wallingsford' ONLY (partial_band / sheet_triage): Both FS-L1-142 (Hawkins TN 1790-1840) and FS-L1-143 (Henderson TN 1825-1865) returned outcome=ok, total=0, explicit 'No Results Found' (try_again=False, authenticated FamilySearch session, valid zero-count facets, flanked immediately by positive hits FS-L1-141 [15 hits] & FS-L1-144 [11,976 hits]). Kept strictly at partial_band / sheet_triage: exact '+Wallingsford' is exhausted with 0 hits, but variant 'Wallingford' (no 's', appearing repeatedly in FS-L1-141 #04's own Gibson decree) and pre-1895 burned Henderson County, TN courthouse records remain unexhausted.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "isaacLeviWallingsford1790",
+        "nancyAnnBall1796",
+        "marthaBWallingsford1820"
+      ],
+      "source_ids": [
+        "S847"
+      ]
+    },
+    {
+      "id": "COV-525",
+      "run_id": "wave21-patrilineal-r2-originals",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Lane 2 Originals — York County (York District), SC Probate Court (Case #29 File #1210 & Case #33 File #1376, Estate Books, & General Index)",
+      "series": "FS-L2-155..160 & FS-L2-168 (7 primary original JPEG scans visually full_read + 1:1 cropped)",
+      "locality": "York County (York District), South Carolina, USA",
+      "years": "1818-1851",
+      "names_checked": [
+        "John McElwain Senr.",
+        "John McElwain Jr.",
+        "Charles McElwain",
+        "David McElwain",
+        "William McIlwain",
+        "Alexander McIlwain",
+        "Elizabeth McIlwain",
+        "James Finley",
+        "John Campbell",
+        "Mary Campbell",
+        "William Ardrey"
+      ],
+      "scope": "EXHAUSTED WITH BREAKTHROUGH HITS (7/7 primary original scans visually full_read + 1:1 cropped): Confirmed General Index p. 60 pairing Case #29 File #1210 (1828 John Sr.) & Case #33 File #1376 (1837 John Jr.); read 6 Jun 1828 Inventory of John Sr. (Estate Book pp. 30-31 [correcting OCR p. 20], 148 1/2 acres $450 [correcting OCR 1487], total $567.51 1/2, appraisers Samuel Chambers, Joseph Mcain, Jas. Wright) and uncle David's Oct. 31 autograph $30 legacy receipt; read complete 1837-1842 Case #33 File #1376 chain proving equal $150 sibling shares paid by Charles McElwain Admr to Elizabeth McIlwain, James Finley ('4th feby 1839' correcting OCR 'July 1839'/'Feby 1849'), Wm McIlwain (4 Feb 1839, Test Alexr McIlwain + autograph 'Test Wm McIlwain' for Mary Campbell), and David McElwain (15 Jan 1842, sworn 20 Jan 1842, unindexed 'Test Alexr McElwain' recovered visually!). Cracked Bottlenecks #2/#3/#13/#15 to strongly_supported/indirect_records (+4 strong direct ancestors).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "johnMcilwain1750",
+        "charlesMcilwain1782",
+        "margaretArdrey1785",
+        "williamMauriceMcilwain1818",
+        "davidMcilwain1820"
+      ],
+      "source_ids": [
+        "S848",
+        "S849",
+        "S850",
+        "S851",
+        "S852",
+        "S853",
+        "S861"
+      ]
+    },
+    {
+      "id": "COV-526",
+      "run_id": "wave21-patrilineal-r2-originals",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Lane 2 Originals — York County (York District), SC Probate, Appraisal Books, Equity, & Deeds",
+      "series": "FS-L2-161..167 & FS-L2-171 (8 primary original JPEG scans visually full_read)",
+      "locality": "York County (York District), South Carolina, USA",
+      "years": "1831-1864",
+      "names_checked": [
+        "Charles McIlwain Senr.",
+        "Charles McIlwain Jr.",
+        "Margaret McIlwain",
+        "Alexander McIlwain",
+        "D. McIlwain",
+        "Calvin P. Sandifer",
+        "James Finley",
+        "John Campbell",
+        "William Adkins",
+        "William Ardrey",
+        "William A. Ardrey",
+        "Margaret Potts"
+      ],
+      "scope": "EXHAUSTED WITH MAJOR HITS (8/8 primary original scans visually full_read): Read Charles McIlwain Senr.'s 26 Dec 1854 $4,000 Admin Bond (autographs Charles McElwain, C P Sandifer, L P Sadler, John Campbell), Jan 1855 Inventory (140a @ $8=$1,120, 299a @ $5=$1,495, 4 notes on D. McIlwain 1842-1845, Jas. Finley 1848), 18 Jan 1855 Sale Bill pp. 404-406 (correcting OCR '1834'; styled 'admrs & Exors'; buyers Mrs. Margaret, Chas, Alex [299a], Jas Finley, John Campbell, William Adkins), and 1858 Sheriff's Deed pp. 592-593 (correcting OCR p. 599; Tools Fork Creek & McIlwains branch); read Margaret McIlwain decd's 17 Jan 1863 Appraisement & Sale Bill (James Finley Admr; correcting OCR '160.00' to '100.00'; proving death bef 1863-01-17); read 29 Mar 1831 William Ardrey Admin CTA Bond (4 autographs incl. Wm A. Ardrey & Charles McElwain) and 1864 York Equity Bill on Wm A. Ardrey (d. 1861 Mecklenburg NC, 7 children incl. Margaret Potts w/o John Potts).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "charlesMcilwain1782",
+        "margaretArdrey1785",
+        "davidMcilwain1820",
+        "williamMauriceMcilwain1818"
+      ],
+      "source_ids": [
+        "S854",
+        "S855",
+        "S856",
+        "S857",
+        "S858",
+        "S859",
+        "S860",
+        "S864"
+      ]
+    },
+    {
+      "id": "COV-527",
+      "run_id": "wave21-patrilineal-r2-originals",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Lane 2 Originals — U.S. Passport Applications (1924) & Union County, NC Superior Court (1892)",
+      "series": "FS-L2-169 & FS-L2-170 (2 primary original JPEG scans visually full_read)",
+      "locality": "Mecklenburg County & Union County, North Carolina, USA",
+      "years": "1892-1924",
+      "names_checked": [
+        "William E. McIlwain",
+        "Dr. William McIlwain",
+        "Levicy Potts McIlwain",
+        "Dr. R. M. Gallant",
+        "Alexander McIlwaine",
+        "Margaret R. McIlwain",
+        "Moffatt"
+      ],
+      "scope": "EXHAUSTED WITH MAJOR OCR-CORRECTION HITS (2/2 primary original scans visually full_read): (1) 29 Oct 1924 U.S. Passport Application of Rev. William E. McIlwain (FS-L2-169) crushes OCR gibberish ('D. Tallant'/'William in Wait'/'Levi Patts McKain'), visually proving nephew 'Dr. R. M. Gallant M. D.' deposed from 'the family record' that William E. McIlwain (b. Feb 19, 1848 Union Co., NC) was son of 'Dr. William McIlwain' and 'Levicy Potts McIlwain' (both deceased); (2) 12 Oct 1892 Union Co., NC Dower Petition of widow Margaret R. McIlwain on Alexander McIlwaine (d. intestate Oct 1892, FS-L2-170) visually separates four minor Chester Co., SC Moffatt grandchildren (Jennie L., Fannie E., Thomas H., Josephine McD. Moffatt) from Alexander's three daughters (Maggie E. wife of E. J. Sims, Sallie E., Annie H. McIlwain) and recovers an unindexed left-margin mortgage-sale amendment (~$40 surplus).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "williamMauriceMcilwain1818",
+        "levicaCrockettPotts1825",
+        "charlesMcilwain1782"
+      ],
+      "source_ids": [
+        "S862",
+        "S863"
+      ]
+    },
+    {
+      "id": "COV-528",
+      "run_id": "wave21-patrilineal-r2-originals",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Lane 2 Originals — Ireland Registry of Deeds Transcripts of Memorials (Dublin)",
+      "series": "FS-L2-172..175 (4 primary original JPEG scans visually full_read + 1:1 cropped)",
+      "locality": "Moneymore / Ballymulligan (Co. Londonderry), Dunbeg / Dromara (Co. Down), & Rickamore / Dunamoy-Rashee (Co. Antrim), Ireland",
+      "years": "1765-1818",
+      "names_checked": [
+        "William McElwain",
+        "Robert McIlwaine",
+        "John McIlwain",
+        "Mary McIlwain",
+        "Charles McIlwain"
+      ],
+      "scope": "EXHAUSTED FOR 4 TARGET MEMORIALS (4/4 visually full_read + 1:1 cropped; preceding p. 553 i=297 of FS-L2-172 still unread; BOTH Cluster A and Cluster B kept strictly unlinked from johnMcilwain1750): (1) Cluster A FS-L2-172 (p. 554, Mem. ~155552, reg. on/bef 30 May 1765): proves Willm McElwain witnessed Robert Richardson & William Johnston article and swore affidavit at Moneymore on 26 Apr 1765 (flagging honestly that line 1 'Ballymulligan ... gent Subg witnesses' is plural and p. 553 i=297 is required to confirm whether Ballymulligan modifies William McElwain vs. co-witness); (2) Cluster B FS-L2-173 (Vol. 723 p. 540, Mem. 494275 [correcting OCR 194275], Lease 23 Jul 1804 / Reg. 29 Jan 1818): proves Robt McIlwaine of Dunbeg, Par. Drumarah, Co. Down (9a 3r Plant meas, sons Robt ~18 & Wm ~14); (3) Group 1 Co. Antrim trap guards FS-L2-174 (pp. 66-67, Mem. No. 243018 [1:1 crop correcting OCR 1243018], 24 Mar / 24 Nov 1784 Rickamore John, Mary, & adult eldest son Charles McIlwain b. <=1763) and FS-L2-175 (pp. 360-361, Mem. No. 181901 [correcting OCR 18190], 14 Aug 1769 / 26 Jun 1770 Dunemoy/Rashee Wm McElwain, 57a 7p).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782"
+      ],
+      "source_ids": [
+        "S865",
+        "S866",
+        "S867",
+        "S868"
+      ]
+    },
+    {
+      "id": "COV-529",
+      "run_id": "wave21-jewish-r2",
+      "checked_date": "2026-12-31",
+      "repository": "JRI-Poland Legacy (legacy.jri-poland.org, Isolated Chrome CDP Port 9224)",
+      "series": "Wave 21 Round 2 Net-New Cross-Portal Sweep (18/18 HTTP 200 at >= 12.2s, W21R2_01-W21R2_18, 0 Blocks, 0 Overlap with COV-355..COV-514)",
+      "locality": "Volhynia (VO); Lwow Wojewodztwo (Kanczuga, Pruchnik, Jaroslaw, Przemysl, Rzeszow, Lezajsk, Sokal, Rawa Ruska); Krakow (KR); Tarnopol Wojewodztwo (Kopyczynce, Husiatyn, Buczacz, Czortkow, Borszczow, Tarnopol)",
+      "years": "1851-1939",
+      "names_checked": [
+        "Gertel (VO DM; LW Exact)",
+        "Bourla (VO DM)",
+        "Wigel (VO DM)",
+        "Zwanziger (LW DM; KR DM)",
+        "Cwancinger (KR DM)",
+        "Westreich + Kanczuga (LW Exact)",
+        "Fellenberg (LW Exact)",
+        "Langstein + Przemysl (LW DM)",
+        "Mehler + Kopyczynce / Husiatyn (TA Exact)",
+        "Chaim Katz + Kopyczynce (TA Exact)",
+        "Grossberg + Buczacz / Czortkow (TA Exact)",
+        "Sperber + Husiatyn (TA Exact)",
+        "Braner + Borszczow (TA Exact)",
+        "Wallach + Czortkow (TA Exact)"
+      ],
+      "scope": "PARTIAL BAND (18/18 HTTP 200, 0 blocks, 0 overlap with COV-355..COV-514; 0 living queries; strict Gen+2 Lieber/Ames cap [0 Lieber/Ames queries]). Cracked Kanczuga Zwanziger (64 rows) + Pruchnik (24 rows) + Kanczuga Joseph Fellenberg x Chana Zwanziger (1880 B #57 Leib) & earlier Joseph Fellenberg x Chaja Amster (1866-1878); confirmed Przemysl Langstein cohort (1872-1897) and 1900 PRZEM birth index cutoff; confirmed 0 true Gertel/Bourla/Wigel in indexed Volhynia, 0 Zwanziger/Cwancinger in Krakow, 0 Czortkow Grossberg, 0 Borszczow Braner; surfaced Tarnopol 1902 M #45 Lewi Waldhuter (Husiatyn) x Ruchel Sperber r. Glasner (full_read separately). Paired with local re-read of W21_01 HRUBPSA 1897 M #6 Josef Amper x Malka Gertel.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "dobaAltschulerWasserman1904",
+        "mosesZallelWasserman1904",
+        "jakobGlaserWasserman1901",
+        "yettaUnknownFishman1902",
+        "phillipElkins"
+      ],
+      "source_ids": [
+        "S880"
+      ]
+    },
+    {
+      "id": "COV-530",
+      "run_id": "wave21-jewish-r2",
+      "checked_date": "2026-12-31",
+      "repository": "Archiwum Glowne Akt Dawnych (AGAD), Warsaw — Fond 300 Open Digital Archive (agadd2.home.net.pl/metrykalia/300_new/album/)",
+      "series": "Surgical Original Register Pulls: Kopyczynce (3165, 4116), Horodenka (2845), Lwow (2141), & Tarnopol (2357)",
+      "locality": "Kopyczynce, Husiatyn, Horodenka, Lwow, & Tarnopol (Galicia / Ukraine)",
+      "years": "1897-1935",
+      "names_checked": [
+        "Ester Feige Altschuler (Mojzesz Wolf Sperber & Lea Altschuler, 1914 D #19)",
+        "Bension Grossberg x Gittel Tauba Heller (1935 M #4)",
+        "Josef Dressler x Henie Bruche Eckstein (1923 M #8)",
+        "Mordko Izik Braner (s/o Jakob Moses Braner, 1897 D #112)",
+        "Dawid Szloma Mirocznik x Grune Wassermann (1901 M #184)",
+        "Lewi Waldhuter x Ruchel Sperber recte Glasner (1902 M #45)"
+      ],
+      "scope": "PARTIAL BAND + FULL_READ (6/6 HTTP 200 original 3500px AGAD Fond 300 JPEGs archived in tracked private storage, all < 2.12 MB, JPEG ffd8ffe0, 0 duplicates across 1,451 existing files, every scan visually transcribed at native resolution via 1:1 scratch zoom crops). Proved dobaAltschulerWasserman1904's religious-only parents via sister Ester Feige's 1914 death; disambiguated Bension Grossberg & Chaim Katz as Kopyczynce's regular official rabbinic witnesses (1923-1936); verified Dressler x Eckstein (1923), Mordko Izik Braner (1897), Lwow Mirocznik x Wassermann (1901), and Tarnopol Waldhuter [Husiatyn] x Sperber recte Glasner (1902).",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "dobaAltschulerWasserman1904",
+        "mosesZallelWasserman1904",
+        "jakobGlaserWasserman1901",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S869",
+        "S870",
+        "S871",
+        "S872",
+        "S873",
+        "S874"
+      ]
+    },
+    {
+      "id": "COV-531",
+      "run_id": "wave21-jewish-r2",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Historical Records — Completed Lane 2 Direct-ARK Pulls FS-L2-176..FS-L2-180 (Port 9222 Untouched)",
+      "series": "SDNY Naturalization Petitions (Col. 2060123, DGS 007313666) & NARA T715 NY Passenger/Crew Manifests (Col. 1368704)",
+      "locality": "New York City (Bronx & Manhattan), NY; Philadelphia, PA; Usotin (Husiatyn), Podolia; Przemysl, Galicia; Bershad, Podolia; Wlodzimierz Wolynski, Volhynia",
+      "years": "1912-1939",
+      "names_checked": [
+        "Ray Morochnik (nee Rachel Langstein) & Charles Morochnik (SDNY #317934, 1938-1939)",
+        "Morris Morochnick (1922 S.S. President Adams Crew)",
+        "Pinie, Anna, & Maria Mirochnik (1923 S.S. Constantinople)",
+        "Jankel Mirocznik (1912 S.S. Vaderland)"
+      ],
+      "scope": "PARTIAL BAND + FULL_READ (5/5 completed Lane 2 direct-ARK JPEGs copied to tracked private storage, all < 2.07 MB, JPEG ffd8ffe0, 0 duplicates across 1,451 existing files, visually verified at native resolution via 1:1 scratch zoom crops; superseding S832 index-only entries as single underlying sources). Cracked Charles Morochnick's Husiatyn ('Usotin, Russia') origin, June 10, 1913 arrival, July 23, 1918 Cert. #918198 derivative naturalization, and Witness #1 Mary Gerringer (1501 Nelson Ave.), plus Ray's maiden name Rachel Langstein (Przemysl); cleanly disambiguated Bershad->Philadelphia Pinie Mirochnik, Wlodzimierz Wolynski->Bronx Jankel Mirocznik, and US-citizen Asst. Steward Morris Morochnick.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "abrahamWasserman",
+        "bellaGlacerWasserman"
+      ],
+      "source_ids": [
+        "S875",
+        "S876",
+        "S877",
+        "S878",
+        "S879"
+      ]
+    },
+    {
+      "id": "COV-532",
+      "run_id": "wave21-elkis-r2-originals",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Historical Records (Lane 2 Original Images — Collections 2546149, 2110745, 2603579, 3158878, 2060123, 3029266, 1928107, 1368704, 1916040)",
+      "series": "Wave 21 Round 2 Lane 2 Pulls FS-L2-137 through FS-L2-154 (18 Original 3:1: ARKs Visually Read; 16 Unique Verified JPEGs Archived)",
+      "locality": "Detroit, Wayne Co., MI; Chicago, IL; Philadelphia, PA; Bronx/Manhattan, NY; Newark, Essex Co., NJ; Port Huron, MI (Origin Shtetls: Włodzimierz Wołyński ['Vladimere'], Lachva, Hrubieszów, Zhytomyr ['Sitomir'], Romania)",
+      "years": "1905-1960",
+      "names_checked": [
+        "Isadore / Esodore / Itzik Elkiss / Elkis",
+        "Goldie Heifitz Papernick Elkiss",
+        "Anne Helen Elkis",
+        "Feivel Elkis / Philip Elkins",
+        "Maurycy Abraham Moszek Fajl",
+        "Srul Icek / Irving Fajl / Feil",
+        "Esther / Estera Sacks née Fajl",
+        "Zule Fajl",
+        "Benjamin & Rachel Elkis (Newark)",
+        "Jewol & Ljuba Reizel [Reizes]",
+        "Zemmel Elke"
+      ],
+      "scope": "100% visual full_read (high/medium resolution, SHA-256 + JPEG ffd8ffe0 magic-byte verified, 0 archive duplicates) of all 18 Wave 21 Elkis/Fajl/Reizel Lane 2 original images queued in Round 1. Deduplicated FS-L2-147 & FS-L2-148 as duplicate microfilm re-scans of Declaration #143417 (FS-L2-146), and counted FS-L2-137 & FS-L2-138 as one underlying Declaration #134588.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "blumaUnknownElkins",
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S881",
+        "S882",
+        "S883",
+        "S884",
+        "S885",
+        "S886",
+        "S887",
+        "S888",
+        "S889",
+        "S890",
+        "S891",
+        "S892",
+        "S893",
+        "S894"
+      ]
+    },
+    {
+      "id": "COV-533",
+      "run_id": "wave21-elkis-r2-originals",
+      "checked_date": "2026-12-31",
+      "repository": "Szukaj w Archiwach (Narodowe Archiwum Cyfrowe — AP Zamość & AP Lublin)",
+      "series": "Jewish Civil Vital Registers (Akta stanu cywilnego Okręgów Bożniczych): Kryłów 88/778/0 (zespol/83363), Kryłów 35/1749/0 (zespol/4486), & Hrubieszów 88/772/0 (zespol/84134)",
+      "locality": "Kryłów & Hrubieszów, Hrubieszów Powiat, Lublin Voivodeship, Poland",
+      "years": "1826-1942",
+      "names_checked": [
+        "Fonds & unit inventory only (88/778/0 Kryłów, 35/1749/0 Kryłów, 88/772/0 Hrubieszów — no page-level personal name scans opened yet)"
+      ],
+      "scope": "Unlocked all 3 Bug-River Jewish vital fonds via isolated Port 9223 browser session (0 WAF blocks): cataloged all 36 units (2,290 online scans) of Kryłów 88/778/0, verified 51 files (1,145 online scans, 1826-1859 & 1871-1874) of Kryłów 35/1749/0, cataloged all 142 units (19,740 online scans) of Hrubieszów 88/772/0, and verified live scan-viewer downloadability on Kryłów 1887 unit 10505577 (66 scans). Proved 1905 Kryłów marriages and 1860-1870 Kryłów vitals are absent; surgical Cyrillic/Polish page-scan inspection deferred to Round 3.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S895"
+      ]
+    },
+    {
+      "id": "COV-534",
+      "run_id": "wave21-elkis-r2-originals",
+      "checked_date": "2026-12-31",
+      "repository": "Yad Vashem — Central Database of Shoah Victims' Names (Port 9223 No-Login API)",
+      "series": "Wave 21 Round 2 Exhaustive Literal 'Elkis' Global Audit (196/196 Cards) + 12 Net-New Victim & Submitter Queries + 4 Item-Page Inspections",
+      "locality": "Global (Focus: Włodzimierz Wołyński, Ustyluh, Szack, Ostróg, Kryłów, Hrubieszów, Horodło, Łachwa)",
+      "years": "1939-1945",
+      "names_checked": [
+        "Elkis (literal global 196/196, father Itzik/Yitzhak, Volyn, submitters)",
+        "Elkiss (victims & submitters)",
+        "Fajl / Feil (father Moszek Hrubieszów, Hrubieszów submitters)",
+        "Saks (Hrubieszów)",
+        "Heifetz & Papernik (Lachva)",
+        "Item inspections: 7699687, 7699686, 1972831, 1654861",
+        "Positive control: Glaser + Kopyczynce (32V)"
+      ],
+      "scope": "Mandatory positive control passed (32V). Collected 100% (196/196) of all global literal 'Elkis' victim cards across 4 pages plus 12 net-new targeted queries and 4 full item-page inspections at >= 10.5s single-tab spacing (100% HTTP 200, 0 blocks). Confirmed 0 indexed Kryłów/Ustyluh Elkis victims, 1 sole Volhynian victim with father Yitzhak (721981 Leib Elkis), 3 net-new Volhynian Elkis martyrs (Szack 7699687/7699686 & Ostrog 10810949), 2 eliminated unstated-place males (1972831 Bessarabia, 1654861 s/o Shoel & Khana), and Hrubieszów Fajl sequential batch 9147677-9147682. Zero post-1958 scans downloaded; zero post-1990 submitter addresses/phones stored.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "blumaUnknownElkins",
+        "sarahUnknownElkins"
+      ],
+      "source_ids": [
+        "S896"
+      ]
+    },
+    {
+      "id": "COV-535",
+      "run_id": "wave21-bottlenecks-r2-originals",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Lane 2 Digitized Original County Manuscripts (FS-L2-115, 128-133, 135 — Visually Full-Read, Port 9222 Untouched)",
+      "series": "Gibson Co., TN Deeds/Circuit Court Decree (1847-1853), Probate Case File #40 (1851), & Marriage Register Typescript (1834); Hawkins Co., TN Will Book pp. 44-45 & Loose Original Will (1831); Fairfax Co., VA Land Record Book C-3 pp. 48-49 (1835)",
+      "locality": "Gibson & Hawkins Counties, Tennessee; Fairfax County, Virginia, USA",
+      "years": "1831-1853",
+      "names_checked": [
+        "Isaac Wallingsford",
+        "Nancy Wallingsford",
+        "Martha B. Wallingsford",
+        "Moses Wallingsford",
+        "Mary Ann H. Wallingsford",
+        "Green Jacobs",
+        "Jane Gately",
+        "Moses Ball",
+        "Nancy Warren"
+      ],
+      "scope": "EXHAUSTED WITH DECISIVE HITS (full_read of 8 archived Lane 2 scans, 0 duplicates): (1) Visually transcribed 26 Mar. 1853 Gibson Co., TN Circuit Court Decree (Deed Book p. 115) naming widow/admx Nancy Wallingsford, all surviving Wallingsford children (correcting OCR 'Mary Wallings Lord' -> 'Moses Wallingsford'), and all 7 minor Gately grandchildren (incl. Jane Gately = Mahala Jane Gatley), cracking #5 & #17 to strongly_supported/indirect_records and Isaac x Nancy to verified/original_record; paired with 1851 probate jacket #40, 1834 Jacobs marriage, & 1847/1849 deeds on Lankford/Wilson lines. (2) Visually transcribed complete 15 Dec. 1831 Hawkins Co., TN Will Book pp. 44-45 (unambiguously 'Nancy Warren') + matching loose original p. 1 + 1835 Fairfax Co., VA POA (Book C-3 pp. 48-49), confirming HYP-037 on primary original manuscripts.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "isaacLeviWallingsford1790",
+        "nancyAnnBall1796",
+        "marthaBWallingsford1820",
+        "mahalaJaneGatley1845",
+        "mosesBall1748"
+      ],
+      "source_ids": [
+        "S897",
+        "S910",
+        "S911",
+        "S912",
+        "S913",
+        "S914",
+        "S915",
+        "S917"
+      ]
+    },
+    {
+      "id": "COV-536",
+      "run_id": "wave21-bottlenecks-r2-originals",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Lane 2 Digitized Original County Manuscripts (FS-L2-116..127 — Visually Full-Read, Port 9222 Untouched)",
+      "series": "Mecklenburg Co., NC Will Books D (pp. 64-65) & F (pp. 6-7), Loose Original Wills (Agnes Potts 1830 #2174-2175), Deed Books (1779 pp. 48-49, 72-73; 1791 DB 13 pp. 900-902), & Devisor/Devisee Will Indexes (pp. 120, 115); Lancaster Co., PA Will Book B-1 (pp. 621-622); Union Co., NC Will Book (p. 130)",
+      "locality": "Mecklenburg & Union Counties, North Carolina; Lancaster County, Pennsylvania, USA",
+      "years": "1757-1856",
+      "names_checked": [
+        "James Potts",
+        "Margaret Potts",
+        "James McKee",
+        "Margaret McKee",
+        "Moses Potts",
+        "John Potts",
+        "Agnes Potts",
+        "James Houston",
+        "Grace Houston",
+        "William Potts",
+        "Lavicy McIlwain"
+      ],
+      "scope": "EXHAUSTED WITH DECISIVE HITS (full_read of 12 archived Lane 2 scans, 0 duplicates): (1) Cracked #6/#26 & upstream McKee parentage: 1781 James Potts Will Book F pp. 6-7 + twin 9 June 1779 deeds + 1791 DB 13:900 'Bija' match upgrade John Potts -> James & Margaret Potts to verified/original_record; 1757/1762 Lancaster PA James McKee Will Book B-1 pp. 621-622 visually reads crystal-clear 'my Son James Potts' & 'my Son Moses Potts' (refuting OCR 'Lotts'), upgrading Margaret McKee -> James & Margaret McKee to strongly_supported/indirect_records. (2) Cracked #8/#21: 1800 James Houston Will Book D pp. 64-65 + official Devisor/Devisee Indexes (Grace Houston 1802 D:62 -> Agnes Potts & Grace Crocket) upgrade Agnes Houston -> James Houston (documented/original_record) & Grace Houston (strongly_supported/indirect_records). (3) Upgraded William Erskine Potts -> Lavicy McIlwain (1852/1856 Union Will Book p. 130, correcting OCR 'p. 136'), John & Agnes Potts -> William Potts (1791 DB 13:900-902 + 1830 Agnes Potts original loose will & Book F p. 53 backing), & John x Agnes spouse to verified/original_record.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "jamesPotts1719",
+        "margaretMckee1732",
+        "jamesMckee1705",
+        "margaretUnknownMckee1708",
+        "johnPotts1756",
+        "agnesHouston1760",
+        "jamesHouston1729",
+        "grizeldaNewell1739",
+        "williamErskinePotts1788",
+        "levicaCrockettPotts1825"
+      ],
+      "source_ids": [
+        "S898",
+        "S899",
+        "S900",
+        "S901",
+        "S902",
+        "S903",
+        "S904",
+        "S905",
+        "S906",
+        "S907",
+        "S908",
+        "S909"
+      ]
+    },
+    {
+      "id": "COV-537",
+      "run_id": "wave21-bottlenecks-r2-originals",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Lane 2 Digitized Originals (FS-L2-134, 136) & UK TNA Discovery Open JSON API / Port 9225 Preflight",
+      "series": "Lancaster District SC Escheated Property Minutes pp. 28-29 (1820-1821); Mecklenburg NC Marriage Bonds Typescript p. 185 (1797); UK TNA PROB 11 Discovery Catalogue & Signed-In Session Preflight",
+      "locality": "Lancaster District, South Carolina; Mecklenburg County, North Carolina, USA; Gloucestershire, Worcestershire, Somerset, & London, England, UK",
+      "years": "1530-1832",
+      "names_checked": [
+        "Robert Crockett",
+        "Robert M. Crockett",
+        "Jennet Crockett",
+        "Mary McCulloh",
+        "Thomas Roberts",
+        "Edward Roberts",
+        "William Roberts",
+        "John Roberts",
+        "Edmond Roberts",
+        "Martha Roberts",
+        "John Tenison",
+        "Simon Stacy"
+      ],
+      "scope": "EXHAUSTED WITH HITS ON FS-L2-134 & 136 (full_read) + TNA PORT 9225 ACCESS_BLOCKED PENDING RE-LOGIN (NEVER LOGGED AS NEGATIVE): (1) Visually full_read Lancaster SC Escheated Property Minutes pp. 28-29, refining DIS-288 (younger Treasurer Robert Crockett Esqr. died shortly BEFORE first Monday in July 1820, succeeded by Robert M. Crockett Esqr.) and Mecklenburg Marriage Bonds p. 185, disambiguating younger 2 Nov. 1797 bride Jennet Crockett (m. John Parks, bondsman Isaac Crockett) from jennetMcculloh1742. (2) UK TNA Discovery Open JSON API (HTTP 200) exhaustively enumerated all 13 PROB 11 wills (1530-1705) across the 16-parish Woolstone/Fiddington/Overbury/Tewkesbury ring, pinpointing 10 net-new £0.00 PCC wills (0 repeats vs. 12 Wave 18-19 archived wills) for Round 2b; Port 9225 browser session check returned hasSignOut=false -> halted cleanly with zero fee/bypass pending user re-sign-in.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "robertCrockett1739",
+        "jennetMcculloh1742",
+        "georgeRoberts1601",
+        "johnRoberts1559",
+        "simonStacy1711",
+        "justinianTennison1629"
+      ],
+      "source_ids": [
+        "S916",
+        "S918"
+      ]
+    },
+    {
+      "id": "COV-538",
+      "run_id": "wave21-jewish-r3-doris-galicia",
+      "checked_date": "2026-12-31",
+      "repository": "NYC Municipal Archives Historical Vital Records (a860-historicalvitalrecords.nyc.gov — Non-CDP HTTP)",
+      "series": "NYC Pre-1949 Marriages & Pre-1950 Deaths (Bronx M #510 Jan. 25, 1927 Charles Morochnik x Ray Langstein; Bronx M #8134 Nov. 1, 1931 Morris Wasserman x Yetta Dubner; Manhattan M #24455 Nov. 12, 1932 Mary Morochnick; Israel Lieber 1943 Death — Gen+2 Capped)",
+      "locality": "Bronx & Manhattan, New York City, New York, USA",
+      "years": "1927-1943",
+      "names_checked": [
+        "Charles Morochnik x Ray Langstein (Bronx Marriage #510, Jan. 25, 1927)",
+        "Morris Wasserman x Yetta Dubner (Bronx Marriage #8134, Nov. 1, 1931)",
+        "Mary Morochnick x Jack Gerringer (Manhattan Marriage #24455, Nov. 12, 1932)",
+        "Israel Lieber (1943 NYC Death — strictly Gen+2 capped)"
+      ],
+      "scope": "ACCESS_BLOCKED / UNREAD (NEVER negative evidence; strictly zero WAF/CAPTCHA bypasses): Single polite non-CDP GET to https://a860-historicalvitalrecords.nyc.gov/search returned HTTP 403 Akamai EdgeSuite WAF ('Access Denied', Reference #18.3af2da17.1798744784.29c772f). Halted immediately per Rule 7 without evasion or browser switching; all four pre-1949/pre-1950 certificates remain open for visible user-browser retrieval (Tier 1 free no-login).",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "yettaUnknownFishman1902",
+        "israelLieber1878"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-539",
+      "run_id": "wave21-jewish-r3-doris-galicia",
+      "checked_date": "2026-12-31",
+      "repository": "Polish State Archives — Szukaj w Archiwach (szukajwarchiwach.gov.pl — Non-CDP HTTP)",
+      "series": "AP Przemysl Fond 56/1731/0 (Kanczuga Jewish Vital Records) & Fond 56/1924/0 (Przemysl Jewish Births Post-1900 / 1906 Langstein)",
+      "locality": "Kanczuga & Przemysl, Subcarpathian Voivodeship, Poland",
+      "years": "1867-1910",
+      "names_checked": [
+        "Joseph Pellenberg / Fellenberg / Pilenberg / Tellenberg x Chaja Amster & Chana Zwanziger (Kanczuga 56/1731/0)",
+        "Rachel Langstein (b. Dec. 15, 1906 Przemysl, 56/1924/0)"
+      ],
+      "scope": "ACCESS_BLOCKED / UNREAD (NEVER negative evidence; strictly zero WAF/CAPTCHA bypasses): Polite non-CDP HTTP probes to szukajwarchiwach.gov.pl web & API endpoints returned HTTP 200 with a 212-byte Imperva/Incapsula bot-challenge stub ('/_Incapsula_Resource?SWJIYLWA=...'). Caught via Rule 7 body+status inspection and halted immediately without touching Port 9223 (owned by elkis-shoah) or attempting bypasses. Deferred to authorized browser session on Port 9223 after elkis-shoah completes Krylow/Hrubieszow.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-540",
+      "run_id": "wave21-jewish-r3-doris-galicia",
+      "checked_date": "2026-12-31",
+      "repository": "JRI-Poland Legacy (legacy.jri-poland.org, Isolated Chrome CDP Port 9224)",
+      "series": "Wave 21 Round 3 Net-New Cross-Portal Sweep (6/6 HTTP 200 at >= 12.2s, W21R3_01-W21R3_06, 0 Blocks, 0 Overlap with COV-355..COV-514 & Wave 21 R2)",
+      "locality": "Lwow Wojewodztwo (Kanczuga, Przemysl, Boryslaw/Dobromil, Krakowiec, Mosciska, Rzeszow, Jaroslaw); Volhynia (Kremenets, Vyshgorodok); Tarnopol Wojewodztwo (Husiatyn, Kopyczynce, Tarnopol, Czortkow, Borszczow)",
+      "years": "1816-1936",
+      "names_checked": [
+        "Langstein (LW DM)",
+        "Mirocznik (VO DM)",
+        "Altschuler + Husiatyn (TA DM)",
+        "Amster + Kanczuga (LW Exact)",
+        "Glasner + Tarnopol (TA DM)",
+        "Gottlieb + Husiatyn (TA Exact)"
+      ],
+      "scope": "PARTIAL BAND (6/6 HTTP 200, 0 blocks, 0 overlap with COV-355..514 & Round 2; 0 living queries; 0 Lieber/Ames queries). Cracked 4-spelling Kanczuga Joseph Pellenberg drift (PILENBERG 1867 M #29 age 28 -> TELLENBERG 1869 -> PELLENBERG 1877 -> FELLENBERG 1878/1880; Chaja Amster -> Chana Zwanziger); mapped 129 Lwow Langstein rows across 11 towns; audited 85 Volhynia Mirocznik, 149 Husiatyn Altschuler (74 in Husiatyn back to 1816), 342 Tarnopol Glasner (surfacing 1872 Pessie Sperber), & 16 Husiatyn Gottlieb (1870 Etie Gottlieb).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "dobaAltschulerWasserman1904",
+        "mosesZallelWasserman1904",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S925"
+      ]
+    },
+    {
+      "id": "COV-541",
+      "run_id": "wave21-jewish-r3-doris-galicia",
+      "checked_date": "2026-12-31",
+      "repository": "Archiwum Glowne Akt Dawnych (AGAD), Warsaw — Fond 300 Open Digital Archive (agadd2.home.net.pl/metrykalia/300_new/album/)",
+      "series": "Wave 21 Round 3 Surgical Original Register Pulls: Kopyczynce (4116, 466), Czortkow (1970), & Tarnopol (1381, 2358)",
+      "locality": "Kopyczynce, Husiatyn, Czortkow, Biala, & Tarnopol (Galicia / Ukraine)",
+      "years": "1872-1926",
+      "names_checked": [
+        "Chaim Katz (szkolnik) x Sara Bleich & Dawid Becker (stolarz) x Mancia Fischer (Satanow) (1923 M #14/#16)",
+        "Schloma Scherz false Mehler x Beile Blonder (1926 M #25)",
+        "Feige Sprince Mehler (Noach Mehler & Frima Pessie Scherz, 1878 B #132)",
+        "Raca Wallach (Mendel & Brana Wallach of Husiatyn) & mohel Moses Natan Glaser (1897 B #196)",
+        "Pessie Sperber (Josef Sperber & Feige Glasner) & Tille Neche Wasserman (Mar.-Apr. 1872)",
+        "Labe Altschuler (Husiatyn, s/o Wigdor & Malka) x Taube Eisenberg (1903 M #62)"
+      ],
+      "scope": "PARTIAL BAND + FULL_READ (6/6 HTTP 200 original 3500px AGAD Fond 300 JPEGs archived in tracked private storage, 10,429,426 B total, max 2.17 MB, JPEG ffd8ffe0, 0 duplicates across 1,483 existing archive files, visually verified via 1:1 scratch zoom crops). Proved Chaim Katz was Kopyczynce's official synagogue szkolnik (shammes), sealing the Kopyczynce witness disambiguation; verified Mehler/Scherz, Husiatyn Wallach, Tarnopol Sperber-Glasner, and Husiatyn Altschuler primaries.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "dobaAltschulerWasserman1904",
+        "mosesZallelWasserman1904",
+        "jakobGlaserWasserman1901",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S919",
+        "S920",
+        "S921",
+        "S922",
+        "S923",
+        "S924"
+      ]
+    },
+    {
+      "id": "COV-542",
+      "run_id": "wave21-elkis-r3-szukaj",
+      "checked_date": "2026-12-31",
+      "repository": "Szukaj w Archiwach (photos.szukajwarchiwach.gov.pl Image Server — AP Zamość 88/778/0 Kryłów & 88/772/0 Hrubieszów)",
+      "series": "13 Target Units (1,692 Scans Manifested via www.szukajwarchiwach.gov.pl; Image Delivery Blocked by HTTP 502 Bad Gateway)",
+      "locality": "Kryłów & Hrubieszów, Hrubieszów Powiat, Lublin Voivodeship, Poland",
+      "years": "1874, 1883-1884, 1886-1888, 1893-1900, 1904, 1906-1908, 1910",
+      "names_checked": [
+        "Amper Josef x Gertel Malka (1897 M #6, 10490781/10504656)",
+        "Gardian x Fajl (1883 M #37, 10504475)",
+        "Szyia Leib Fajl (1874 B #91, 32696271)",
+        "Chaja Fajl / Elkis (1910, 10504727)",
+        "Kryłów 1884/1886-1888/1904/1906-1908 Sura bat R' Chaim, Reisel, Feivel Elkis, & lost children (40196734, 10505576-10505578, 10441049, 10441051-10441052, 10436878)"
+      ],
+      "scope": "Catalog metadata & full 1,692-scan plikId manifest collected cleanly (0 WAF blocks), but actual image retrieval on photos.szukajwarchiwach.gov.pl failed with HTTP 502 Bad Gateway (nginx/1.12.2; pobierzSkany content-length 0; /en/skan/ brak-zdjecia.png) across both Kryłów & Hrubieszów on initial test and single polite re-check. Logged honestly as access_blocked/unread — never as negative.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S930"
+      ]
+    },
+    {
+      "id": "COV-543",
+      "run_id": "wave21-elkis-r3-szukaj",
+      "checked_date": "2026-12-31",
+      "repository": "Yad Vashem — Central Database of Shoah Victims' Names (Port 9223 No-Login Inspection)",
+      "series": "Original Handwritten PoT Scan Visual full_read (Item 721981 Leib Elkis, 1978) & Privacy/Scan Checks on Items 5061385 (Moshe Feil) & 7699687 (Hershl Elkis — 2008 Scan Withheld)",
+      "locality": "Włodzimierz Wołyński (Ludmir), Szack (Luboml), & Horodło (Hrubieszów)",
+      "years": "1910-1978",
+      "names_checked": [
+        "Leib Elkis (YV 721981 — 1978 PoT full_read)",
+        "Moshe Feil (YV 5061385 — 1966 Horodło Yizkor list, no PoT)",
+        "Hershl Elkis (YV 7699687 — 2008 PoT scan strictly withheld)"
+      ],
+      "scope": "Visually full_read high-res original handwritten Hebrew PoT for Item 721981 (30.10.78, pre-1990; submitter's 1978 Holon street address omitted), confirming Father='איטשע (יצחק)' [Iche/Yitzhak] and Wife='שינדל (יפה) בורלה' [Sheindl Bourla] submitted by cousin Pinchas Vigel ('Wigel P.'). Confirmed 5061385 is a Yizkor list with no PoT scan and strictly withheld 7699687's 08.12.2008 scan under the post-1990 privacy rule.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins"
+      ],
+      "source_ids": [
+        "S926"
+      ]
+    },
+    {
+      "id": "COV-544",
+      "run_id": "wave21-elkis-r3-szukaj",
+      "checked_date": "2026-12-31",
+      "repository": "State Archives of Volyn Oblast (DAVO / ДАВоО) via Wikimedia Commons",
+      "series": "Three Net-New Interwar Volodymyr Powiat / Włodzimierz Wołyński & Uściług Archival Registers: Fond 46 Op. 9 Spr. 4694 (1939 Jewish Taxpayers, 833 entries), Fond 46 Op. 9 Spr. 4914 (1939 Certified Artisans, 634 entries), & Fond 283 Op. 1 Spr. 68 (1928 Precinct 5 Senate Voters, 391 entries)",
+      "locality": "Włodzimierz Wołyński (Ludmir) & Uściług (Ustyluh), Volyn Oblast, Ukraine",
+      "years": "1928, 1939",
+      "names_checked": [
+        "Elkis / Ełkis",
+        "Fajl / Fajł",
+        "Wigel / Vigel",
+        "Bourla / Burla",
+        "Reisel / Resel / Resels / Ressels",
+        "Amper / Gertel",
+        "Mirocznik / Waserman"
+      ],
+      "scope": "100% visual page-by-page audit across all three previously unchecked DAVO registers (1,858 total entries across 49 pages; bulk >= 25 MB PDFs kept in scratch only; 5 winning 200-DPI archival pages extracted & verified at high resolution). Surfaced Uściług carpenter Wigel Chaim-Dawid (46-9-4914 L.p. 397), Uściług artisans Jankiel Resels (L.p. 215) & Szulim Ressels (L.p. 344), Włodzimierz merchant Fajł Szloma (46-9-4694 L.p. 156, Budkiewicza 16), and Włodzimierz Resels merchants (L.p. 615-617); verified 0 Elkis/Wigel/Bourla among 46-9-4694's 833 higher-income taxpayers and 0 hits across all 391 voters of Precinct 5 (283-1-68).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S927",
+        "S928",
+        "S929"
+      ]
+    },
+    {
+      "id": "COV-545",
+      "run_id": "wave21-elkis-r3-szukaj",
+      "checked_date": "2026-12-31",
+      "repository": "Internet Archive (Yiddish Book Center — nybc314096)",
+      "series": "Pinkas Ludmir: Sefer-Zikaron li-Kehilat Ludmir (1962) — Local Python OCR Bulk Scan (1,379,626 chars)",
+      "locality": "Włodzimierz Wołyński (Ludmir), Ustyluh, Kryłów, & Hrubieszów",
+      "years": "1900-1945",
+      "names_checked": [
+        "אלקיס / אלקיש (Elkis)",
+        "פייל (Fajl)",
+        "בורלא / בורלה (Bourla)",
+        "רייזל / רייזעל (Reisel)",
+        "אוסטילוג (Ustyluh)",
+        "קרילוב (Kryłów)",
+        "הרובישוב (Hrubieszów)"
+      ],
+      "scope": "Local bulk-scan regex check of nybc314096_djvu.txt: 0 exact OCR hits for Elkis/Fajl/Bourla/Reisel (subject to Hebrew DjVu OCR lossiness -> partial_band/sheet_triage), 5 hits for Ustyluh & 1 for Kryłów refugees fleeing to Ustyluh.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins"
+      ],
+      "source_ids": [
+        "S931"
+      ]
+    },
+    {
+      "id": "COV-546",
+      "run_id": "wave21-proquest-r2",
+      "checked_date": "2026-12-31",
+      "repository": "New York Public Library (NYPL) — ProQuest Historical Newspapers: Global (Detroit Free Press, NYT, Washington Post, Philadelphia Inquirer, Port 9227)",
+      "series": "Round 2 Full-Article PDF Downloads & Visual full_read (21/21 PDFs, 20-25s human pacing, 0 CAPTCHAs, 0 errors)",
+      "locality": "Detroit, Southfield, Livonia, Ferndale, & Wayne, Michigan; Washington, D.C.; New York, NY; Philadelphia, PA",
+      "years": "1912-2017",
+      "names_checked": [
+        "Isadore Elkiss (1952, 1953, 1965), Goldie Elkiss (1983), Stanley Z. Elkiss (1999), Audrey Elkiss (2013), Mrs. Chana Rice (1965)",
+        "June 9, 1912 Detroit Free Press Elkiss OCR check",
+        "Jack Shupak (1945 Detroit Free Press)",
+        "Doris Fishman (2012), Astrid Irene Elkins (2012), Harry Elkins (2017), Theodore Bialock (2001)",
+        "Samuel 'Sam' Fishman (Nov. 29, 1986 NYT, Washington Post, Detroit Free Press)",
+        "Bernard 'Ben' A. Lieber (Dec. 6, 2006 NYT — downward/sideways only)",
+        "Yetta Fishman (1965-07-08 NYT), Ida Fishman (1967-12-24 NYT), Louis Fishman (1976-02-15 NYT)",
+        "2442 S. Marshall St., Philadelphia (1922-10-24 Philadelphia Inquirer)"
+      ],
+      "scope": "EXHAUSTED WITH HITS (full_read across all 21 downloaded PDFs): Visually read 13 Detroit Free Press scans (recovering Isadore Elkiss's sister 'Mrs. Chana Rice', Machpelah Cemetery burial of Isadore & Goldie, 1952-1953 Industrial Wire Cloth Products Co. / Evergreen Cocktail Lounge biography, Stanley & Audrey Elkiss Beth El Memorial Park burials, 1945 Jack Shupak WWII veteran committee, 4 direct-family paid death notices, and visually refuting 1912-06-09 as an OCR false positive), 3 Samuel Fishman 1986 obituaries (NYT, WaPo, illustrated DFP), Bernard 'Ben' A. Lieber Dec. 6, 2006 NYT tribute by Harry Ewig, Philadelphia Inquirer 1922-10-24 Celia Kazdin at 2442 S. Marshall St., and visually disproved all 3 candidate NYT Deaths pages (1965-07-08, 1967-12-24, 1976-02-15) via their printed alphabetical index boxes (0 Fishman notices).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins",
+        "dorisElkins",
+        "astridIreneUnknownElkins",
+        "harryElkins",
+        "sadieElkins",
+        "theodoreBialock",
+        "sashaBialock1955",
+        "samuelFishman",
+        "harryFishman1895",
+        "yettaUnknownFishman1902",
+        "bernardLieber1920"
+      ],
+      "source_ids": [
+        "S932",
+        "S933",
+        "S934",
+        "S935",
+        "S936",
+        "S937",
+        "S938",
+        "S939",
+        "S940",
+        "S941",
+        "S942",
+        "S943",
+        "S944",
+        "S945",
+        "S946",
+        "S947",
+        "S948",
+        "S949",
+        "S950",
+        "S951",
+        "S952"
+      ]
+    },
+    {
+      "id": "COV-547",
+      "run_id": "wave21-proquest-r2",
+      "checked_date": "2026-12-31",
+      "repository": "New York Public Library (NYPL) — ProQuest Historical Newspapers: Global (224 Newspapers, Port 9227)",
+      "series": "Round 2 Follow-Up Queries: Chana Rice in Detroit Free Press (4/4 hits) & Hrubieszów Fajl / Maurice & Irving Feil Sweep (index_only)",
+      "locality": "Detroit, Michigan; Philadelphia, PA; Chicago, IL; New York, NY",
+      "years": "1880-2026",
+      "names_checked": [
+        "Chana Rice (Detroit Free Press exhaustive 4/4; global 235 hits)",
+        "Fajl NOT Sioux; Fajl + Hrubieszow/Elkis/Poland; Maurice Feil (Chicago/Philadelphia); Irving Feil (NY)"
+      ],
+      "scope": "PARTIAL BAND (sheet_triage / index_only, 5 HTTP-200 queries at >=20s spacing, 0 blocks): Exhaustive Detroit Free Press search for Chana Rice returned exactly 4 hits: Isadore Elkiss's July 31, 1965 p. 16 (docview/1819095867) & Aug. 1, 1965 p. 41 (docview/1819098423) notices plus 2 unrelated 1993/1995 hits (proving Chana Rice did not have a Detroit Free Press death notice under the exact spelling 'Chana Rice'). Broad 'Fajl' queries remain heavily swamped by OCR misreads of 'fall'/'fail'/'fall-out' (33,946 hits for 'Fajl' NOT 'Sioux'; 789 hits for Fajl+Poland/Feil) with 0 target hits in top 20.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "blumaUnknownElkins"
+      ],
+      "source_ids": [
+        "S932"
+      ]
+    },
+    {
+      "id": "COV-548",
+      "run_id": "wave21-tna-r2b",
+      "checked_date": "2026-12-31",
+      "repository": "The National Archives, Kew (UK) — Signed-In Free (£0.00) Digital Downloads (Port 9225, Order C/379512688607385K) & TNA Discovery Open JSON API",
+      "series": "10 Net-New PCC Registered Will PDFs: PROB 11/53/233 (1571 Bengrove), 11/90/503 (1597 Overbury), 11/151/47 (1627 Teddington), 11/190/38 (1642 Overbury), 11/261/16 (1657 Overbury), 11/368/75 (1681 Tewkesbury), 11/202/501 (1647 Wormington), 11/139/327 (1622 London Draper), 11/360/220 (1679 Whitefriars Tenison), & 11/510/65 (1709 Taunton Stacy)",
+      "locality": "Woolstone, Fiddington, Ashchurch, Bengrove/Beckford, Wormington, & Tewkesbury, Gloucestershire; Overbury/Conderton & Teddington, Worcestershire; Taunton, Somerset; City of London, England, UK",
+      "years": "1530-1709",
+      "names_checked": [
+        "William Roberts",
+        "John Roberts",
+        "Thomas Roberts",
+        "Edward Roberts",
+        "Martha Roberts",
+        "Edmond Roberts",
+        "George Roberts",
+        "John Tenison",
+        "Justinian Tennison",
+        "Simon Stacy",
+        "Joseph Stacy"
+      ],
+      "scope": "EXHAUSTED 100% OF PCC PROB 11 ACROSS THE 16-PARISH WOOLSTONE/FIDDINGTON/OVERBURY/TEWKESBURY RING (1530-1705) & LONDON DRAPER ROBERTS WILLS (full_read of all 10 net-new £0.00 PDFs, Order C/379512688607385K, 25 folio pages, 0 duplicates across 1,499 files, 0 overlap with 12 Wave 18-19 archived PCC wills): (1) Combined with Waves 18-19 (COV-498), all 12 PROB 11 wills in the 16-parish Woolstone/Fiddington/Overbury/Teddington/Beckford/Grafton/Bengrove/Tewkesbury ring + 1647 Wormington + both London Draper Roberts wills (1654 George & 1622 Edmond) have now been visually full_read verbatim — confirming every neighbouring yeoman/husbandman family (Bengrove, Conderton/Overbury, Teddington, Wormington, Tewkesbury) and London Draper Edmond Roberts are distinct lines with ZERO further link to Woolstone johnRoberts1559 or Holborn draper georgeRoberts1601. (2) Eliminated 1679 Whitefriars/Suffolk tobacco merchant John Tenison (PROB 11/360/220) from justinianTennison1629 (#10) and 1708/9 Taunton St. James merchant Simon Stacy Junr. (PROB 11/510/65) from York Co., VA simonStacy1665/josephStacy1690/simonStacy1711 (#9).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "georgeRoberts1601",
+        "johnRoberts1559",
+        "johnRoberts1535",
+        "justinianTennison1629",
+        "simonStacy1665",
+        "josephStacy1690",
+        "simonStacy1711"
+      ],
+      "source_ids": [
+        "S953",
+        "S954",
+        "S955",
+        "S956",
+        "S957",
+        "S958",
+        "S959",
+        "S960",
+        "S961",
+        "S962"
+      ]
+    },
+    {
+      "id": "COV-549",
+      "run_id": "wave21-bpl-heritagequest",
+      "checked_date": "2026-12-31",
+      "repository": "Brooklyn Public Library (BPL) Online Resources Directory (bklynlibrary.org/online-resources/)",
+      "series": "Step A Complete Remote vs. On-Site Genealogy & Newspapers Inventory (/topic/genealogy, /topic/newspapers-magazines, & full A–Z /list)",
+      "locality": "Brooklyn, New York, USA (Institutional Remote Portal)",
+      "years": "1500-2026",
+      "names_checked": [
+        "HeritageQuest",
+        "Fold3",
+        "Ancestry",
+        "Brooklyn Newsstand",
+        "FIMO",
+        "New York Times",
+        "Wall Street Journal",
+        "Gale OneFile"
+      ],
+      "scope": "EXHAUSTED (full_read): Verified remote library-card access to HeritageQuest Online (?res=heritage -> aid=35927 -> ancestryheritagequest.com/HQA), Fire Insurance Maps Online (FIMO, ?res=fimo), NYT (1851-2007 ?res=nytarchive & Digital Microfilm 2008- ?res=nytdigmicro), WSJ Digital Microfilm (accountid=35927), and Gale OneFile News/History/Power Search. Confirmed Fold3 is ABSENT from BPL's A-Z catalog (0 matches), Ancestry Library Edition & JSTOR are on-site only, and Brooklyn Newsstand (Brooklyn Daily Eagle 1841-1963) is a Newspapers.com partnership excluded from AI automation per Rule 14 (Person-only).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins",
+        "harryFishman1895",
+        "robertCrockett1739"
+      ],
+      "source_ids": [
+        "S980"
+      ]
+    },
+    {
+      "id": "COV-550",
+      "run_id": "wave21-bpl-heritagequest",
+      "checked_date": "2026-12-31",
+      "repository": "HeritageQuest Online (via Brooklyn Public Library) — NARA M804 Revolutionary War Pensions (dbid=1995)",
+      "series": "5 targeted searches (Robert Crockett, John Potts NC/SC, James Houston, McIlwain, Ardrey) + 3 downloaded primary scans visually full_read",
+      "locality": "South Carolina, North Carolina, Kentucky, Virginia, & New York, USA",
+      "years": "1775-1900",
+      "names_checked": [
+        "Robert Crockett",
+        "John Potts",
+        "James Houston",
+        "James Huston",
+        "McIlwain",
+        "Ardrey"
+      ],
+      "scope": "PARTIAL BAND (3 scans visually full_read; remaining index rows sheet_triage): Visually read NARA M804 R. 8383 jacket cover (SC John Potts / Hannah Parmelia — companion to S534, counted as ONE source, disambiguated from johnPotts1756), S. 8717 jacket cover (1833 NC James Huston/Houston — disambiguated from jamesHouston1729 d. 1802), and 1821 Seneca Co., NY affidavit (proving HeritageQuest OCR misread 'James Purdy' as 'Ardrey'). Robert Crockett yielded 23 hits led by 1833 KY pensioner (distinct from robertCrockett1739 d. 1801 SC); McIlwain yielded 10 hits led by MA William Mcelwain.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "robertCrockett1739",
+        "johnPotts1756",
+        "jamesHouston1729",
+        "charlesMcilwain1782",
+        "margaretArdrey1785"
+      ],
+      "source_ids": [
+        "S971",
+        "S972",
+        "S973",
+        "S980",
+        "S534"
+      ]
+    },
+    {
+      "id": "COV-551",
+      "run_id": "wave21-bpl-heritagequest",
+      "checked_date": "2026-12-31",
+      "repository": "HeritageQuest Online (via Brooklyn Public Library) — U.S. City Directories, 1822–1995 (dbid=2469)",
+      "series": "13 deceased-only MI/PA/NY directory queries (zero living queries; strict Gen+2 Lieber cap) + 8 ultra-high-res spreads visually full_read & 1:1 column cropped",
+      "locality": "Detroit (Wayne Co., MI), Philadelphia (PA), & Manhattan/Brooklyn (NY), USA",
+      "years": "1903-1968",
+      "names_checked": [
+        "Phillip Elkins",
+        "Philip Elkins",
+        "Isadore Elkiss",
+        "Isidore Elkis",
+        "Max Shupak",
+        "Harry Fishman",
+        "Joseph Morochnick",
+        "Joseph Merochnick",
+        "David Birnbaum",
+        "Jonas Lieber"
+      ],
+      "scope": "PARTIAL BAND WITH MAJOR HITS (8 spreads visually full_read + 1:1 cropped): Locked phillipElkins year-by-year in Detroit 1917 (pdlr, 177 Wilkins), 1918 (pdlr, 170 Brewster = S389), & 1920 (pdlr, 534 [168] Eliot = S114); placed Isidore Elkis (pdlr, 622 Benton, 1921) literally 1 block north of 534 Eliot, Max Shupak at 924 Farnsworth (1921-22), & Isadore/Goldie Elkiss at 15836 Linwood av (ice, 1928); RESOLVED harryFishman1895's missing 1930 Ward 46 Philadelphia street via 1927 'Fishman Harry h5527 Pemberton'; disambiguated 1910 Manhattan jeweler Joseph Merochnick (49 Maiden la R702). Remaining unpulled index rows (incl. 1912-1915 Detroit Jno Elkis, 1921-22 Antoine Philip Elkins, David Birnbaum, Jonas Lieber) held strictly index_only.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins",
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S963",
+        "S964",
+        "S965",
+        "S966",
+        "S967",
+        "S968",
+        "S969",
+        "S970",
+        "S980"
+      ]
+    },
+    {
+      "id": "COV-552",
+      "run_id": "wave21-bpl-heritagequest",
+      "checked_date": "2026-12-31",
+      "repository": "HeritageQuest Online (via Brooklyn Public Library) — ProQuest Family & Local History Books (pqfamhistbooks)",
+      "series": "7 targeted bottleneck queries (Robert Crockett, Oliver Burch, Justinian Tennison, Simon Stacy, Charles McIlwain, George Roberts) + 6 key pages visually full_read",
+      "locality": "Lancaster Co. SC / Anson & Mecklenburg Cos. NC, Charles Co. MD, Sussex Co. VA, & Gloucestershire, England",
+      "years": "1549-1942",
+      "names_checked": [
+        "Robert Crockett",
+        "Oliver Burch",
+        "Justinian Tennison",
+        "Simon Stacy",
+        "Charles McIlwain",
+        "George Roberts"
+      ],
+      "scope": "PARTIAL BAND (6 book/calendar pages visually full_read): Curetons of Lancaster Co. SC p. 24 surfaced exact 24 April 1756 Anson Co., NC deed citation (Robert Davis -> Alexander Crockett, orphan son of Robert Crockett decd Augusta Co., VA) & 1755 Anson Militia Roll for Bottleneck #4; Crockett Family p. 594 mapped 1790 SC/NC Robert Crockett namesakes; Gloucester Consistory Wills pp. 118 & 198 disambiguated Ruardean 1646 & Cheltenham 1711/12 George Roberts from #1; Charles County Gentry p. 80 traced descendant Oliver Burch's 1793 will on 'Bowling's Plain Resurveyed'; Sussex Co. VA p. 251 listed RevWar enlisted man 'Stacy, Simon' (#9). Justinian Tennison & Charles McIlwain+York yielded 0 exact book hits.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "robertCrockett1739",
+        "robertCrockettSr1708",
+        "georgeRoberts1601",
+        "oliverBurch1647",
+        "simonStacy1711",
+        "charlesMcilwain1782"
+      ],
+      "source_ids": [
+        "S974",
+        "S975",
+        "S976",
+        "S977",
+        "S978",
+        "S979",
+        "S980"
+      ]
+    },
+    {
+      "id": "COV-553",
+      "run_id": "wave21-proquest-r3",
+      "checked_date": "2026-12-31",
+      "repository": "New York Public Library (NYPL) — ProQuest Historical Newspapers: Global (Port 9227)",
+      "series": "Round 3 Full-Article PDF Harvest & Visual full_read (18/18 PDFs, 21-25s randomized pacing, 0 CAPTCHAs, 0 errors)",
+      "locality": "Memphis, Knoxville, Rutherford, & Trenton, TN; Rock Hill, SC; Pineville, NC; Baltimore & Charles Co., MD; Dublin & Ulster, Ireland; New York, Long Island, & Philadelphia, PA",
+      "years": "1904-1993",
+      "names_checked": [
+        "Pvt. Robert A. McIlwain (1918 Memphis Commercial Appeal dual portrait & Knoxville Sentinel casualty list) & Sergt. John B. McIlwain (1918)",
+        "Miss Bertha Murdock (1983 Jackson Sun obituary)",
+        "James P. Ardrey (1943 Greenville News, Pineville NC / Rock Hill SC)",
+        "Augustine Oliver Burch (1904-1905 Baltimore Sun 3-part Maryland Heraldry / Letter Box series)",
+        "Agnes McElwaine (1951 Times Pictorial) & Constable H. McElwaine (1941 Weekly Irish Times)",
+        "Max Morochnick (1938 NYT Kings Co. probate) & Louis/Mollie Marotznik (1940 NY Herald Tribune)",
+        "4124 Westminster Ave., Philadelphia (1923-10-07 & 1924-05-18 Philadelphia Inquirer)",
+        "Norman H. Hirsch (1993-03-04 Newsday Nassau/Suffolk & 1993-03-10 NYT) & Morris Grossman (1964-10-25/26 NYT)"
+      ],
+      "scope": "EXHAUSTED WITH HITS (full_read across all 18 downloaded PDFs): Visually read Memphis Commercial Appeal Dec. 8, 1918 p. 30 dual WWI portrait supplying Robert A. McIlwain's exact death place ('Hursby [sic: Hursley] Hospital, near Winchester, England, Oct. 4') & John B. McIlwain's Hawaii/Camp Lewis service; Knoxville Sentinel Nov. 8, 1918 p. 4 AEF casualty list; Jackson Sun Dec. 16, 1983 p. 12B Miss Bertha Murdock obituary; Greenville News Sept. 10, 1943 p. 6 James P. Ardrey obituary; Baltimore Sun 1904-1905 3-article Augustine Oliver Burch disambiguation; Irish Times/Times Pictorial 1941 & 1951 cross-entry disambiguations; NYT Aug. 6, 1938 Max Morochnick Kings Co. probate & NYHT May 11, 1940 Louis/Mollie Marotznik judgment; Philadelphia Inquirer 1923-1924 4124 Westminster Ave. listings; and 5 visually disproved Newsday/NYT Deaths pages for Norman H. Hirsch (1993) and Morris Grossman (1964).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "robertAMcilwain1895",
+        "johnBaileyPottsMcilwain1891",
+        "jeffersonMarlboroMcilwain1853",
+        "maryAnnMcilwain1859",
+        "berthaMurdock1899",
+        "oliverBurch1647",
+        "harryFishman1895",
+        "yettaUnknownFishman1902",
+        "normanHHirsch1926"
+      ],
+      "source_ids": [
+        "S981",
+        "S982",
+        "S983",
+        "S984",
+        "S985",
+        "S986",
+        "S987",
+        "S988",
+        "S989",
+        "S990",
+        "S991",
+        "S992",
+        "S993",
+        "S994",
+        "S995",
+        "S996",
+        "S997",
+        "S998"
+      ]
+    },
+    {
+      "id": "COV-554",
+      "run_id": "wave21-proquest-r3",
+      "checked_date": "2026-12-31",
+      "repository": "New York Public Library (NYPL) — ProQuest Historical Newspapers: Global (14 searches) & ProQuest History Vault (2 searches, Port 9227)",
+      "series": "Round 3 Paternal Regional Southern/MD/Irish/Scottish Sweep, Chana/Hannah Rice DFP Follow-Up, & History Vault Archival Probe (index_only)",
+      "locality": "Tennessee, South Carolina, North Carolina, Georgia, Maryland, Virginia, Ulster/Scotland, & Michigan",
+      "years": "1764-2026",
+      "names_checked": [
+        "Chana Rice / Hannah Rice / Chana Reis / Chana Reisel (Detroit Free Press & global: 351 hits)",
+        "McIlwain, Wallingsford, Gately, Murdock, Sutton, Stacy, Ardrey, Potts, Crockett, Houston, McGlamery across Tennessean, Jackson Sun, Commercial Appeal, Knoxville News Sentinel, Leaf-Chronicle, Greenville News, Anderson Independent, Asheville Citizen, Atlanta Journal, Baltimore Sun, Irish Times, Scotsman",
+        "History Vault (https://www.proquest.com/historyvault?accountid=35635): Colonial/RevWar targets (232 archival folder hits) & Jewish/INS/Labor/Socialist targets (179 archival folder hits, incl. 101 MB Michigan Socialist Party file docview/3059200756)"
+      ],
+      "scope": "PARTIAL BAND (sheet_triage / index_only, 14 hnpglobal + 2 History Vault queries at 21-25s spacing, 0 blocks): Exhaustive Baltimore Sun search for Oliver Burch/Justinian Tennison/Thomas Allanson/Barbara Tennison/Katherine Gresham/Thomas Britch returned 9 total hits (3 genealogy columns visually full_read and disambiguated); exhaustive historic Irish Times/Scotsman (1817-1955) Ulster townland search for McIlwain/McElwain returned 2 total hits (both visually full_read and disambiguated). Confirmed ProQuest History Vault is remotely unlocked via NYPL (accountid=35635) with large multi-hundred-page archival PDFs (24-101 MB, >25 MB commit threshold — logged strictly index_only). Broad undated TN/SC/NC/GA queries return modern sports/school noise unless date-bounded with pd(18000101-19651231).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "samuelFishman",
+        "robertAMcilwain1895",
+        "berthaMurdock1899",
+        "oliverBurch1647",
+        "robertCrockett1739",
+        "charlesMcilwain1782",
+        "simonStacy1711"
+      ],
+      "source_ids": [
+        "S981",
+        "S987",
+        "S988"
+      ]
+    },
+    {
+      "id": "COV-555",
+      "run_id": "wave21-proquest-r3",
+      "checked_date": "2026-12-31",
+      "repository": "New York Public Library (NYPL) — America's Historical Newspapers (Readex / NewsBank, 1690-1922)",
+      "series": "Remote Access Authentication Check via NYPL LibGuide (https://libguides.nypl.org/americas-historical-newspapers)",
+      "locality": "Colonial & Early Republic Maryland, South Carolina, North Carolina, Virginia, & Pennsylvania",
+      "years": "1690-1922",
+      "names_checked": [
+        "Unsearched — halted cleanly on NYPL EZproxy login gate (zero bypasses)"
+      ],
+      "scope": "ACCESS BLOCKED / UNREAD (EZproxy Login Wall — Zero Bypasses): Confirmed via Port 9227 LibGuide tab that NYPL America's Historical Newspapers (Readex/NewsBank, 1690-1922) is remotely available via clean entry URL https://libguides.nypl.org/americas-historical-newspapers -> EZproxy https://login.i.ezproxy.nypl.org/login?qurl=https://infoweb.newsbank.com%2fapps%2freadex%2fwelcome%3fp%3dEANX. Redirected immediately to NYPL barcode + PIN login prompt (distinct from the already-authenticated ProQuest accountid=35635 session); halted immediately with zero bypasses and zero credential entry. Ready for Round 4 colonial bottleneck searches (Robert Crockett, James Potts, James Houston, Charles/John McIlwain, Simon Stacy, Oliver Burch, Thomas Allanson, Justinian Tennison) once user signs in on Port 9227 Tab 2.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "robertCrockett1739",
+        "jamesPotts1719",
+        "jamesHouston1729",
+        "charlesMcilwain1782",
+        "johnMcilwain1750",
+        "simonStacy1711",
+        "oliverBurch1647",
+        "barbaraTennison1660",
+        "justinianTennison1629",
+        "thomasAllanson1638"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-556",
+      "run_id": "wave21-elkis-r4-1914-manifest",
+      "checked_date": "2026-12-31",
+      "repository": "FamilySearch Historical Records (Collection 1368704 — New York Passenger Arrival Lists, 1892-1924)",
+      "series": "FS-L1-423 (Itzik Elkis 1914 Search, 14 Hits) & FS-L2-181 (3:1:3Q9M-C9T6-K99M-Q, S.S. Amerika May 8/18, 1914, List 10, Sheet 48, Page 1, Line 28)",
+      "locality": "Hamburg -> Ellis Island, New York, NY (Last Permanent Residence: Wladimir [Włodzimierz Wołyński], Russia)",
+      "years": "1914",
+      "names_checked": [
+        "Itzik Elkis / Itzyk Elkis (Line 28, full_read Page 1)",
+        "Golde Elkis (Col. 11, full_read Page 1)",
+        "Alter Eis (index_only Page 2 companion pending i=537)"
+      ],
+      "scope": "Exhausted FS-L1-423 (14/14 rows audited) and visually full_read Page 1 (i=536, Cols. 1-11) of Itzyk Elkis's May 8/18, 1914 S.S. Amerika manifest (1:1 vips crops verified), confirming INS stamp 8-164509 - 505 - 6/9/39. Facing Page 2 (i=537, Cols. 12-29) remains unread and is logged as next surgical target.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "blumaUnknownElkins"
+      ],
+      "source_ids": [
+        "S999",
+        "S1000"
+      ]
     }
   ]
 }
