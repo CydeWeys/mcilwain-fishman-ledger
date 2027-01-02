@@ -5659,6 +5659,620 @@
         "S997",
         "S998"
       ]
+    },
+    {
+      "id": "DIS-319",
+      "run_id": "wave22-elkis-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Kryłów 1887 B #23 'Sura-Ruchla Rajs' (d/o Peisach-Leiba Rajs & Feiga-Gitel née Rubinshtein) & 1887 B #18 'Abram-Iosif Raizen' (s/o Leiba Reisen & Eta-Udla née Linkes)",
+      "locality": "Kryłów, Hrubieszów County, Lublin Voivodeship, Poland",
+      "years": "1887",
+      "distinct_from_person_ids": [
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "proven_identity": "Sura-Ruchla Rajs (b. Apr. 23 / May 5, 1887 Kryłów) was daughter of Kryłów merchant Peisach-Leiba Rajs (age 47) and Feiga-Gitel née Rubinshtein (age 30); Abram-Iosif Raizen (b. Apr. 17/29, 1887 at 2 AM in Kryłów) was son of Kryłów merchant Leiba Raizen (age 28, signed Latin 'Leiba Reisen') and Eta-Udla / Etl-Udla née Linkes (age 25).",
+      "reason_excluded": "Visual full_read of the original 1887 Kryłów Russian-script birth acts (88/778/0/-/10 Akts 23 & 18) and exhaustive 36/36 audit of the 1887 Kryłów Births Index directly disproves 1887 B #23 as Sarah (Sura) Reisel Elkins: Sarah's Hebrew gravestone names her 'Sura bat R' Chaim' (father Chaim) and her 1920 S.S. Noordam manifest (S113) names mother 'Ch. Reisel, Krylow', conflicting completely with Peisach-Leiba Rajs & Feiga Gitel Rubinshtein.",
+      "source_ids": [
+        "S1011",
+        "S113",
+        "S257"
+      ]
+    },
+    {
+      "id": "DIS-320",
+      "run_id": "wave22-elkis-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Hrubieszów 1884 B #117 'Malia Gertel' (b. Dec. 7, 1884, d/o Mordko Gertel & Ryfka née Granit)",
+      "locality": "Hrubieszów, Lublin Voivodeship, Poland",
+      "years": "1884-1897",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins"
+      ],
+      "proven_identity": "Malia Gertel, born Nov. 25 / Dec. 7, 1884 in Hrubieszów to Mordko Gertel (age 18, signed Hebrew 'מרדכי גערטעל') and Ryfka née Granit (age 18).",
+      "reason_excluded": "Wave 21 JRI-Poland index triage (S833) flagged 1884 B #117 Malia Gertel as a candidate birth for Malka Gertel (bride of Josef Amper on Hrubieszów 1897 M #6, mother of Sheindul [Amper] Elkis). Side-by-side full_read of both originals (88/772/0/-/10 Akt 117 & 88/772/0/-/27 Akt 6) decisively disproves this match: 1897 M #6 bride Malka Gertel was age 18 in Feb. 1897 (b. ca. 1878-1879) and daughter of Manasha Gertel & Khana-Guta née Raps, whereas 1884 B #117 Malia Gertel was age 12 in 1897 and daughter of Mordko Gertel & Ryfka née Granit.",
+      "source_ids": [
+        "S1009",
+        "S1007"
+      ]
+    },
+    {
+      "id": "DIS-321",
+      "run_id": "wave22-elkis-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Pinchas Vigel (Wigel) Kinship Channel to Leib Elkis (YV 721981 / S783 / YV 687443 / YV 570080) — Proven Affinity via Wigel -> Bourla (NOT Patrilineal Elkis Bloodline)",
+      "locality": "Włodzimierz Wołyński (Ludmir), Horodło, & Ustyluh",
+      "years": "1880-1978",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "blumaUnknownElkins"
+      ],
+      "proven_identity": "Submitter Pinchas Vigel (s/o Yehoshua Wigel b. 1883, grandson of Avraham & Khana Wigel of Włodzimierz) was nephew ('בן אחיה') of Wigel sisters Pessi Borela née Wiegel (YV 570080) and Ronia/Reni Bourla née Wigel (wife of Horodło-born David Bourla, YV 557751/5641347), making him first cousin ('בת-דודה') to Sheindl [Yafa] Elkis née Bourla (YV 687443) and cousin-in-law to her husband Leib Elkis (s/o Iche/Yitzhak, YV 721981).",
+      "reason_excluded": "Prevents prematurely treating Ustyluh carpenter Wigel Chaim-Dawid (DAVO 46-9-4914, Wave 21) or Pinchas Vigel as bloodline Elkis cousins: Pinchas Vigel's documented cousinship to the Leib Elkis household ran explicitly through his aunt Ronia (Wigel) Bourla -> first cousin Sheindl (Bourla) Elkis, while Leib Elkis's independent link to Detroit's Itzyk/Isadore Elkiss rests on his father 'איטשע (יצחק)' (Iche/Yitzhak) on YV 721981.",
+      "source_ids": [
+        "S1012",
+        "S1013",
+        "S1015",
+        "S783",
+        "S927"
+      ]
+    },
+    {
+      "id": "DIS-322",
+      "run_id": "wave22-elkis-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Ustyluh Tailor Hersz Mirocnik (b. ca. 1879, Wife R. Mirocnik, 1913 S.S. Kaiserin Auguste Victoria) & Non-Volhynian Elkis Passengers in FS-L1-424 (Husiatyn Golda/Doba/Moische, Kresowpol, Odessa, Szukiany, Tiktin)",
+      "locality": "Ustyluh, Volhynia & Husiatyn / Odessa / Szukiany / Tykocin -> New York",
+      "years": "1893-1921",
+      "distinct_from_person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "abrahamWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Hersz Mirocnik (b. ca. 1879, married tailor of Ustiluga [Ustyluh], wife R. Mirocnik, arr. NY July 26, 1913, FS-L2-185) represents a separate Volhynian Mirocnik family distinct from Husiatyn Podolia's Josef & Sosche (Sadie Wasserman) Mirocznik (FS-L2-183); FS-L1-424's Husiatyn/Odessa/Szukiany/Kresowpol/Tiktin Elkis arrivals are geographically distinct from Volhynian Ustyluh/Włodzimierz Elkis lines.",
+      "reason_excluded": "Prevents conflating Ustyluh's Mirocnik tailor with our Husiatyn/Podolia Wasserman-Morochnick FAN cluster (or with Ustyluh's Feivel Elkis), and keeps non-Volhynian Elkis passengers cleanly separated from Ustyluh/Włodzimierz research.",
+      "source_ids": [
+        "S1006",
+        "S1004",
+        "S1014"
+      ]
+    },
+    {
+      "id": "DIS-323",
+      "run_id": "wave22-patrilineal-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Thomas Burch, Carpenter of Newport Forest, Charles County, MD (1716 Liber H#2 pp. 21–22 'The Gift')",
+      "locality": "Newport Forest, Charles County, Maryland, USA",
+      "years": "1706-1717",
+      "distinct_from_person_ids": [
+        "thomasBirtch1622"
+      ],
+      "proven_identity": "Original Charles County Land Records Liber H#2 pp. 21–22 (MSA CE 82-23, full_read): 'Thomas Burch of Charles County ... Carpenter' purchasing 100-acre 'The Gift' in Newport Forest from Alexander Contee on 13 Nov. 1716 (enrolled 19 Dec. 1716), consistent with the Thomas Burch who co-witnessed Oliver Burch deeds in 1706 (FS-L1-153 #08) and 1713/14 (S829).",
+      "reason_excluded": "Chronologically belongs to the generation of Oliver Burch's sons (fl. 1706–1717 as a Charles County carpenter, purchasing land in 1716–1717), NOT Oliver Burch's purported English father Thomas Britch (b. ca. 1622, Bottleneck #3). Recites zero English origin or parentage.",
+      "source_ids": [
+        "S1020",
+        "S1023"
+      ]
+    },
+    {
+      "id": "DIS-324",
+      "run_id": "wave22-patrilineal-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Samuel Teneson, Planter of St. Mary's County, MD (1726 Liber L#2 pp. 287–288 'Westwood Mannor' & 'Lumber Shoot', Warranting Against Heirs of Elizabeth Eliot)",
+      "locality": "St. Mary's County & Charles County (Westwood Manor / Mattawoman Creek), Maryland, USA",
+      "years": "1726",
+      "distinct_from_person_ids": [
+        "justinianTennison1629"
+      ],
+      "proven_identity": "Original Charles County Land Records Liber L#2 pp. 287–288 (MSA CE 82-24, full_read): 'Samuel Teneson of Saint Maries County ... planter' selling 100 acres of Westwood Manor & 100 acres of Lumber Shoot near Mattawoman Creek to Samuel Love on 2 May 1726, warranting against heirs of Elizabeth Eliot.",
+      "reason_excluded": "Earliest Teneson/Tennison grantor in Charles County Cott General Index CE 263-8 (p. 10), but explicitly a resident of St. Mary's County in 1726 deriving title via Elizabeth Eliot rather than Charles County testator Justinian Tennison (d. 1699, Liber 6:251). Kept strictly unlinked pending probate proof.",
+      "source_ids": [
+        "S1021",
+        "S1024"
+      ]
+    },
+    {
+      "id": "DIS-325",
+      "run_id": "wave22-patrilineal-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Justinian Tennison Junr. Deceased by 12 June 1687 (MD Testamentary Proceedings p. 491, Appraised Alongside Clement Mansell Decd)",
+      "locality": "St. Mary's County / Maryland, USA",
+      "years": "1687",
+      "distinct_from_person_ids": [
+        "justinianTennison1629"
+      ],
+      "proven_identity": "FamilySearch Full-Text FS-L1-154 #08 (3:1:3Q9M-C914-L9NH-8, MD Probate Records 1678–1687 p. 491, index_only awaiting Round 2 FS-L2-206 full_read): 'June the 12th 1687 [OCR 1887] took the oaths of John Bullock & John Mansell ... appointed [appraisers] of the goods & Chattels of Clement Mansell Deced & of Justinian Tennison Junr deced'.",
+      "reason_excluded": "Ancestor Justinian Tennison (justinianTennison1629) lived until 1699 (will written 23 Jan., proved 8 July 1699, Liber 6:251), whereas this younger 'Justinian Tennison Junr.' was already deceased by 12 June 1687 (alongside Clement Mansell, matching the St. Mary's County John Tennison / Vincent Mansfield circle of DIS-265!). Awaiting Round 2 visual full_read of FS-L2-206.",
+      "source_ids": [
+        "S1026"
+      ]
+    },
+    {
+      "id": "DIS-326",
+      "run_id": "wave22-bottlenecks-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Ashton-under-Hill (1652 Thomas Roberts) & Bredon (1651 Anthony Roberts alias Boutons) Neighbouring Vale of Evesham Yeoman Roberts Families",
+      "locality": "Ashton-under-Hill, Gloucestershire & Bredon, Worcestershire, England, UK",
+      "years": "1650-1652",
+      "distinct_from_person_ids": [
+        "georgeRoberts1601",
+        "johnRoberts1559"
+      ],
+      "proven_identity": "Two visually full_read PCC registered wills: PROB 11/220/454 (Thomas Roberts of Ashton-under-Hill, wife Elizabeth, sons Nicholas/Richard/William, dau. Sarah, dated 4 Mar. 1650/1, proved 11 Feb. 1651/2) and PROB 11/217/728 (Anthony Roberts als Boutons of Bredon, wife Marie, Mathewes/Page grandchildren, dated 15 May 1651, admin. d.m.a. 29 July 1651).",
+      "reason_excluded": "Self-contained neighbouring-parish yeoman families (3.5-4 miles from Woolstone) with zero mention of Woolstone, Deerhurst, or London draper George Roberts of St. Andrew Holborn.",
+      "source_ids": [
+        "S1028",
+        "S1029"
+      ]
+    },
+    {
+      "id": "DIS-327",
+      "run_id": "wave22-bottlenecks-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "St. James Clerkenwell (1652 Anne Roberts, Widow) & St. Andrew Holborn (1684 Richard Roberts) London Parish Namesakes",
+      "locality": "St. James Clerkenwell & St. Andrew Holborn, Middlesex, England, UK",
+      "years": "1652-1684",
+      "distinct_from_person_ids": [
+        "georgeRoberts1601",
+        "anneReade1618"
+      ],
+      "proven_identity": "Two visually full_read PCC registered wills: PROB 11/222/508 (Anne Roberts, widow of St. James Clerkenwell, proved 21 June 1652 by kinsman Peerce Roberts of Staple Inn, Cook; sister Joane Wickham, brother-in-law Henry Roberts) and PROB 11/376/322 (Richard Roberts of St. Andrew Holborn, proved 13 June 1684 by wife Deborah; son Thomas, daus. Margaret & Deborah).",
+      "reason_excluded": "Anne Roberts died a widow in May-June 1652 while anneReade1618's husband George Roberts was still living (d. 1654, Anne remarried Robert Bickerton 1655); Richard Roberts (d. 1684) has wife Deborah & children Thomas/Margaret/Deborah with zero link to georgeRoberts1601.",
+      "source_ids": [
+        "S1030",
+        "S1031"
+      ]
+    },
+    {
+      "id": "DIS-328",
+      "run_id": "wave22-bottlenecks-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "St. Andrew Holborn Girdler Danyell Kemble (1671, Cricklade Wilts. Lands) & London Linen Draper Thomas Kemble (1694, Brother John Kemble)",
+      "locality": "St. Andrew Holborn, Middlesex & City of London, England, UK",
+      "years": "1671-1694",
+      "distinct_from_person_ids": [
+        "georgeRoberts1601"
+      ],
+      "proven_identity": "Two visually full_read PCC registered wills: PROB 11/337/582 (Danyell Kemble, Citizen & Girdler of St. Andrew Holborn, leaving Cricklade Wilts. lands & estate to wife Dorothy, 1671) and PROB 11/419/402 (Thomas Kemble, London Linen Draper, leaving estate to brother John Kemble & nephews John Loubbuck & John Robinson, 1690/1694).",
+      "reason_excluded": "Tested for potential FAN/guild ties to Draper master Richard Kemble and St. Andrew Holborn; neither will mentions any Roberts, Woolstone, or Drapers' Company kinship.",
+      "source_ids": [
+        "S1032",
+        "S1033"
+      ]
+    },
+    {
+      "id": "DIS-329",
+      "run_id": "wave22-bottlenecks-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "John Allanson, Gentleman of Norwood, Middlesex (PCC PROB 11/178/319, 1638) & 5th Son Thomas Allanson (Born Before 1634 per S167)",
+      "locality": "Norwood, Middlesex; St. Olave Southwark, Surrey; St. Bride's Fleet Street, London, England, UK",
+      "years": "1634-1638",
+      "distinct_from_person_ids": [
+        "thomasAllanson1638"
+      ],
+      "proven_identity": "Visually full_read original registered PCC will PROB 11/178/319 (dated 20 Sept., proved 10 Nov. 1638): John Allanson of Norwood, Middx., gent., wife Katherine, married daughters Mary Trussell & Elizabeth Humble, unmarried daughter Katherine, and six sons John, Edward, Henry, George, Thomas, & Richard (holding 'The Cleane' in St. Olave Southwark, Bishopps Court/Alley & a Fleet Street house leased from the Dean & Chapter of York, and Norwood lands).",
+      "reason_excluded": "Directly corroborates S167 (1633-35 Visitation of London p. 13) & S808 (1666 will of eldest/minister son John): 5th son Thomas Allanson of Norwood was ALREADY born before Jan. 1633/4 (age >=28 by Sept. 1662), chronologically incompatible with Charles Co., MD ancestor thomasAllanson1638 (b. ca. 1637-1638 across three primary ages).",
+      "source_ids": [
+        "S1034"
+      ]
+    },
+    {
+      "id": "DIS-330",
+      "run_id": "wave22-bottlenecks-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Allexander Read, Citizen & Lorimer of Saffron Hill, St. Andrew Holborn (1658, Wife Mary & Only Daughter Mary Read)",
+      "locality": "Saffron Hill, St. Andrew Holborn, Middlesex, England, UK",
+      "years": "1658",
+      "distinct_from_person_ids": [
+        "georgeReade1580",
+        "maryReade1585",
+        "anneReade1618"
+      ],
+      "proven_identity": "Visually full_read PCC registered will PROB 11/277/664 (dated 26 June, proved 27 July 1658): Allexander Read, Lorimer of Saffron Hill, St. Andrew Holborn, naming wife Mary, only daughter Mary Read, sister Phebe [?], and cousins Digwood, Lockwood, & Marshall.",
+      "reason_excluded": "Distinct St. Andrew Holborn Read household (Lorimer, only child Mary Read) from georgeReade1580 (Innholder of St. Andrew Holborn, d. 1645, S738, daughters Anne Roberts & Mary).",
+      "source_ids": [
+        "S1035"
+      ]
+    },
+    {
+      "id": "DIS-331",
+      "run_id": "wave22-bottlenecks-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Thomas Birch, Citizen & Clothworker of St. Mary Woolchurch, London & Manor of Cannock, Staffordshire (1661)",
+      "locality": "St. Mary Woolchurch, City of London & Cannock, Staffordshire, England, UK",
+      "years": "1660-1661",
+      "distinct_from_person_ids": [
+        "oliverBurch1647",
+        "thomasBirtch1622"
+      ],
+      "proven_identity": "Visually full_read PCC registered will PROB 11/304/4 (dated 6 Mar. 1660/1, proved 1 Apr. 1661): Thomas Birch of St. Mary Woolchurch London, Clothworker, devising Cannock/Huntington Staffordshire lands and estate to wife Sarah, son John Birch, and daughter Sarah Birch.",
+      "reason_excluded": "Staffordshire/London Clothworker family naming only children John & Sarah — zero son Oliver and zero Maryland connection to oliverBurch1647 or thomasBirtch1622 (#3).",
+      "source_ids": [
+        "S1036"
+      ]
+    },
+    {
+      "id": "DIS-332",
+      "run_id": "wave22-bottlenecks-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Joseph Stacy, Mariner of St. Paul Shadwell, Middlesex (d. Feb. 1698/9, Son of Simon & Joan Stacy, Wife Susannah)",
+      "locality": "St. Paul Shadwell, Middlesex, England, UK",
+      "years": "1698-1699",
+      "distinct_from_person_ids": [
+        "simonStacy1665",
+        "josephStacy1690",
+        "simonStacy1711"
+      ],
+      "proven_identity": "Visually full_read PCC registered will PROB 11/449/328 (dated 3 Feb., proved 22 Feb. 1698/9): Joseph Stacy, Mariner of St. Paul Shadwell, naming pregnant wife Susannah Stacy (sole executrix) and 'my honoured Father and Mother Simon Stacy and Joan his wife' (father Simon appointed overseer & trustee).",
+      "reason_excluded": "Decisive trans-Atlantic homonym disambiguation: shares the exact father-son given-name pair 'Simon Stacy -> Joseph Stacy' in the 1690s, but died in Middlesex in Feb. 1698/9 leaving parents Simon & Joan and wife Susannah in England — completely distinct from Charles Parish, York County, Virginia ancestors Simon Stacy (wife Elizabeth) & Joseph Stacy (b. ca. 1690, living in York Co. VA through 1728, widow Mary).",
+      "source_ids": [
+        "S1037"
+      ]
+    },
+    {
+      "id": "DIS-333",
+      "run_id": "wave22-bottlenecks-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "1623 Visitation Armigerous Roberts of Stanton Lacy/Bristol/Westerleigh (Harleian Vol. 21 pp. 137-138) & Fiddington Gentry John Roberts x Isabell Browne (p. 31 & BRS Vol. 12 p. 119)",
+      "locality": "Westerleigh, Bristol, & Fiddington (Ashchurch), Gloucestershire; Stanton Lacy, Shropshire, England, UK",
+      "years": "1550-1650",
+      "distinct_from_person_ids": [
+        "johnRoberts1559",
+        "johnRoberts1535",
+        "georgeRoberts1601"
+      ],
+      "proven_identity": "Visually full_read 1623 Visitation of Gloucestershire (Harleian Vol. 21): p. 31 records 'Issabell ux. John Roberts of Fidington in com. Gloc.' (d/o Henry Browne of Hasfield, ob. 1622 — matching S804 1650 will of John Roberts gent. of Fiddington & relict Isabell, alongside 1607 BRS Vol. 12 p. 119 John Roberts sen. of Fiddington); pp. 137-138 trace the sole armigerous Roberts pedigree in the 1623 Visitation from Stanton Lacy, Salop to Bristol & Westerleigh (Thomas Roberts x Susanna Grubb, son John aet. 2 in 1623).",
+      "reason_excluded": "Directly separates both the Fiddington gentry (John Roberts x Isabell Browne) and the Westerleigh/Salop armigerous Roberts lines from Woolstone yeoman johnRoberts1559 (d. 1615) & London draper georgeRoberts1601, and confirms visually that Woolstone Roberts do not appear in the 1623 Visitation.",
+      "source_ids": [
+        "S1040",
+        "S1038"
+      ]
+    },
+    {
+      "id": "DIS-334",
+      "run_id": "wave22-jewish-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Harry Wasserman (b. 1870 Russia) & Bella Wasserman (b. 1872 Galicia) — 1920 Manhattan Census Household (Son Abraham L. Wasserman, b. 1907 NY; FS-L1-096 #01)",
+      "locality": "Manhattan, New York City, New York, USA",
+      "years": "1870-1920",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "1920 U.S. Census Manhattan household (1:1:MJYY-XCL, image queued as FS-L2-212 3:1:33S7-9RF3-JK5) of Harry Wasserman (b. 1870 Russia) & Bella Wasserman (b. 1872 Galicia) with seven New York-born children: Joseph (1892), Louis (1897), Pauline (1899), Esther (1901), Nathan (1903), Hyman (1905), & Abraham L. (1907).",
+      "reason_excluded": "Husband is Harry (not Abraham), the couple had lived in New York since at least 1892 with seven U.S.-born children, and none is Yetta/Ita (b. 1893/96 Husiatyn) — incompatible with abrahamWasserman & bellaGlacerWasserman who still resided in Russia/Poland in Oct. 1920 (S229). Queued as FS-L2-212 for full-read archival verification.",
+      "source_ids": [
+        "S1049",
+        "S229"
+      ]
+    },
+    {
+      "id": "DIS-335",
+      "run_id": "wave22-jewish-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Odessa-Born Philadelphia & Atlantic City Naturalization Namesakes: Samuel Fishman (b. May 16, 1878 Odessa) & Samuel Fishman (b. Dec. 22, 1903 Odessa; FS-L1-093 #04-#07/#09)",
+      "locality": "Philadelphia, Pennsylvania & Atlantic County, New Jersey, USA (from Odessa, Ukraine)",
+      "years": "1878-1924",
+      "distinct_from_person_ids": [
+        "samuelFishmanSr",
+        "harryFishman1895",
+        "samuelFishman"
+      ],
+      "proven_identity": "Two Odessa-born U.S. immigrant namesakes in FS-L1-093 (index_only): (1) Samuel Fishman, b. May 16, 1878 Odessa, Russia, naturalized Philadelphia/Atlantic NJ 1904-1918 (6CBY-S9D5/DG/DR/DP); (2) Samuel Fishman, b. Dec. 22, 1903 Odessa, Russia, E.D. PA naturalization May 14, 1924 (X9J7-SP47).",
+      "reason_excluded": "Both immigrated from Odessa and naturalized in PA/NJ — incompatible with samuelFishmanSr (who died in Russia prior to Oct. 26, 1920 per son Harry's sworn Philadelphia marriage application S229) and with grandson samuelFishman (b. 1923/24 Philadelphia).",
+      "source_ids": [
+        "S1049",
+        "S229"
+      ]
+    },
+    {
+      "id": "DIS-336",
+      "run_id": "wave22-jewish-r1",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Galician Homonym Couples in Tarnopol & Stanislawow JRI-Poland (W22R1_01/03): Budzanow Abraham Glaser x Feiga Ruchla (d. 1924 age 64), Podhajce Abraham Glaser x Feige Rozdol (1902-1906), Czortkow Jacob Glaser x Sara Rebeka Horowitz (1904), & Bolechow/Stryj Awner Glaser x Feige Elke Mehr",
+      "locality": "Budzanow, Podhajce, Czortkow, Bolechow, & Stryj, Galicia (modern Ukraine)",
+      "years": "1860-1934",
+      "distinct_from_person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "yaakovGlazer",
+        "feigaUnknownGlazer"
+      ],
+      "proven_identity": "Four distinct Galician Glaser families surfaced in W22R1_01..03 (index_only): (a) Budzanow Abraham Glaser x Feiga Ruchla (d. 1924 D #21 age 64, d/o Mojzesz Aron & Sussel); (b) Podhajce Abraham Glaser x Feige Rozdol (d. 1905 D #2 age 26; children Sara Lea 1902, Israel Leib 1905, Isaak Mendel 1906); (c) Czortkow Jacob Glaser x Sara Rebeka Horowitz (dau. Feige 1904 B #51); (d) Bolechow/Stryj Awner Glaser x Feige Elke Mehr (1882-1934).",
+      "reason_excluded": "Wrong spouse names, towns, and death dates vs. Husiatyn/Kopyczynce Abraham Glaser x Beila Wasserman (alive together in Kopyczynce through Oct. 18, 1936, S557-S559) and Yaakov & Feiga Glazer (parents of Sima b. 1872 & Avraham b. ~1877 in Kopyczynce, S565/S568).",
+      "source_ids": [
+        "S1050",
+        "S557",
+        "S558",
+        "S559",
+        "S565",
+        "S568"
+      ]
+    },
+    {
+      "id": "DIS-337",
+      "run_id": "wave22-collaterals-r1",
+      "checked_date": "2027-01-02",
+      "namesake_name": "1910 Brooklyn Ward 26 'David Bernbum' (228 Powell St., Wife Toby R., Presser) vs. Exact 330 Sackman Street 'David Birenbaum' (Wife Ethel, Dry Goods Merchant)",
+      "locality": "Brooklyn Ward 26 (Brownsville), Kings County, New York, USA",
+      "years": "1910",
+      "distinct_from_person_ids": [
+        "yettaUnknownFishman1902"
+      ],
+      "proven_identity": "Original April 25, 1910 Census (ED 743 Sheet 15B, 228 Powell Street): David Bernbum (37, Russ-Yiddish, imm. 1907, Presser Clothing) & wife Toby R. (36, 6/4 children: Barnett 14, Nathan 11, Rachel 3 b. England, Moshe 3/12 NY).",
+      "reason_excluded": "Wrong street address (228 Powell St. vs. exact '330 Sackman Street' in adjacent ED 747 Sheet 4A housing David Birenbaum 30 & wife Ethel 30, dry goods merchant, matching Josef Miracznik's Feb. 3, 1911 manifest S480 'b-i-l: David Birnbaum, 330 Seckmanstr Brooklyn'). Also distinguishes 1910 330 Sackman St. David & Ethel Birenbaum (ages 30/30, imm. 1906/1907, Morris 6 & Jennie 4) from 1920 1072 Rogers Ave. David & Ethel Birnbaum (S520: ages 45/40, imm. 1908/1910, Grocer, Morris 16/Anna 14/Mary 7).",
+      "source_ids": [
+        "S1062",
+        "S1063",
+        "S480",
+        "S520"
+      ]
+    },
+    {
+      "id": "DIS-338",
+      "run_id": "wave22-collaterals-r1",
+      "checked_date": "2027-01-02",
+      "namesake_name": "HeritageQuest 1940 Census Index Misread 'Isadore Elkins' (1531 Richton, Detroit) — Visually Proven Verbatim 'Elkiss, Isadore'",
+      "locality": "Detroit, Wayne County, Michigan, USA",
+      "years": "1940",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "Original April 2, 1940 U.S. Federal Census (ED 84-285 Sheet 1B, Lines 62-67, 1531 Richton, Detroit): verbatim cursive 'Elkiss, Isadore' (48, Poland, Pa, Scrap metal Dealer at home) & wife Goldie (42) with sons Harry (22), Isadore/Edward (21, Musician), Milton (17), & Stanley (14).",
+      "reason_excluded": "Although Ancestry/HeritageQuest indexed the 1940 household under the exact spelling 'Isadore Elkins', 1:1 visual inspection proves the enumerator wrote 'Elkiss' (double-s), matching Isadore's 1923-1958 Polk directories and 1940-1944 naturalizations (S881-S882). Kept strictly unlinked to phillipElkins pending Machpelah Hebrew patronymic & 1914 manifest Page 2.",
+      "source_ids": [
+        "S1051",
+        "S1052",
+        "S1055",
+        "S881"
+      ]
+    },
+    {
+      "id": "DIS-339",
+      "run_id": "wave22-collaterals-r1",
+      "checked_date": "2027-01-02",
+      "namesake_name": "Ordway Ch. 35 Secondary Misprint 'Ada McIlwain B 1887 NC' vs. Primary 1930/1940 Obion Co., TN Censuses 'Ada J. Jenkins, b. abt 1900-1901 TN'",
+      "locality": "Obion County, Tennessee & Union County, North Carolina, USA",
+      "years": "1887-1940",
+      "distinct_from_person_ids": [
+        "charlesDavidMcilwain1886"
+      ],
+      "proven_identity": "Single daughter Ada J. (McIlwain) Jenkins of Jefferson Marlboro McIlwain, married ca. 1919-1920 to Ellis L. Jenkins, actually born ca. 1900-1901 in Tennessee (age 29 in April 1930; age 39 in April 1940), hosting widowed father Jefferson M. McIlwain in Obion Co., TN in both 1930 and 1940.",
+      "reason_excluded": "Prevents splitting Ada into two phantom daughters (an 1887 NC Ada vs. a 1900 TN Ada) and resolves the biological mother-age discrepancy against her 1939 son Bobby Jenkins; Ordway Ch. 35 p. 691 (S65) correctly recorded her marriage ('M 1919 Ellis Jenkins') but misprinted her birth year/state as '1887 NC'.",
+      "source_ids": [
+        "S65",
+        "S1069",
+        "S1070",
+        "S1071"
+      ]
+    },
+    {
+      "id": "DIS-340",
+      "run_id": "wave22-bottlenecks-r2",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Williamson & Maury Counties, TN Namesake Thomas Stacy (m. Patey/Martha Brown 1817; Allotted 'Dick and Wilson' 1838; Sold Boy 'Wilson' in Maury Co. 1842; Security William Stacy 1843)",
+      "locality": "Williamson & Maury Counties, Tennessee, USA",
+      "years": "1817-1843",
+      "distinct_from_person_ids": [
+        "thomasStacy1769",
+        "keziahBraswell1776"
+      ],
+      "proven_identity": "Five visually full_read primary Tennessee scans lock together as ONE distinct namesake: (1) 25 Nov. 1817 Williamson Co. Marriage Bond (Thomas Stacy & Patey Brown, surety Robert Lynch, autograph 'Thomas Stacy'); (2) 9 Nov. 1838 / Apr. Term 1840 Williamson Co. Chancery Minutes pp. 74-75 (Ruffin Brown estate allotting enslaved persons 'Dick and Wilson' valued at $692 to 'Thomas Stacy and wife Martha'); (3) 1 Dec. 1842 Maury Co. Deed Book p. 229 (Thomas Stacy of Maury Co. selling 'a certain Negro boy named Wilson aged about seven years' to John T. Holland for $200); (4) 23 Aug. 1842 Maury Co. Chancery Affidavit bearing autograph signature 'Thomas Stacy' matching the 1817 bond; and (5) 29 Sept. 1843 Maury Co. Chancery Minutes p. 271 (Thomas Stacy v. Patrick H. Braden, security William Stacy).",
+      "reason_excluded": "Married Patey/Martha Brown in Williamson Co., TN in Nov. 1817 while thomasStacy1769 was married to Keziah Braswell in Henry Co., VA (1820/1830 censuses S356/S214, 1827 Brunswick OB 32); owned enslaved boy 'Wilson' from Ruffin Brown's estate (whereas thomasStacy1769 owned 0 enslaved persons in 1820/1830) and had chancery security William Stacy (whereas thomasStacy1769's 8 children in Dec. 1827 included no son William, and S164 states he died ca. 1841). Prevents false post-1841 death inflation.",
+      "source_ids": [
+        "S1088",
+        "S1089"
+      ]
+    },
+    {
+      "id": "DIS-341",
+      "run_id": "wave22-bottlenecks-r2",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Patrick County, Virginia Given-Name 'Stacy' Residents (Stacy Fitzgerald, Stacy Buzzard, Stacy Terry, Stacy Corn)",
+      "locality": "Patrick County, Virginia, USA",
+      "years": "1791-1850",
+      "distinct_from_person_ids": [
+        "thomasStacy1769",
+        "sarahStacy1804"
+      ],
+      "proven_identity": "FamilySearch Patrick County, Virginia triage (FS-L1-116): all top 20 indexed hits in Patrick County carry 'Stacy' as a feminine given name (Fitzgerald, Buzzard, Terry, Corn), not the Stacy surname.",
+      "reason_excluded": "Given-name noise in adjacent Patrick County; thomasStacy1769 resided in Henry County (1812-1830) after moving from Brunswick (1807) via Pittsylvania (1809).",
+      "source_ids": [
+        "S1087"
+      ]
+    },
+    {
+      "id": "DIS-342",
+      "run_id": "wave22-patrilineal-r2",
+      "checked_date": "2027-01-01",
+      "namesake_name": "John McIlwain, Wife Mary, & Adult Eldest Son Charles McIlwain of Rickamore / Irishtown, Co. Antrim (1784 & 1788–1789)",
+      "locality": "Rickamore & Irishtown, Templepatrick/Donegore Parish, County Antrim, Ireland",
+      "years": "1784–1789",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782"
+      ],
+      "proven_identity": "Co. Antrim farming family (John McIlwain, wife Mary, and adult eldest son & heir-at-law Charles McIlwain) executing 24 Mar. 1784 & 1788–1789 mortgages with James Agnew of Templepatrick (FS-L1-340 #06–#07, index_only pending scan pull).",
+      "reason_excluded": "Son Charles McIlwain of Rickamore/Irishtown was already an adult executing deeds in 1784–1789, whereas our charlesMcilwain1782 (b. abt 1782) was age 2–6 and emigrated with father johnMcilwain1750 to York District, SC.",
+      "source_ids": [
+        "S1116"
+      ]
+    },
+    {
+      "id": "DIS-343",
+      "run_id": "wave22-patrilineal-r2",
+      "checked_date": "2027-01-01",
+      "namesake_name": "William McIlwain, Professional Surveyor of Stewartstown, Co. Tyrone (1778–1781)",
+      "locality": "Stewartstown, County Tyrone, Ireland",
+      "years": "1778–1781",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "Professional land surveyor who prepared the town survey of Stewartstown for James Caulfeild & John Staples of Lissan before 20 May 1778 (Ireland ROD Mem. 228227, pp. 490–491).",
+      "reason_excluded": "Geographically adjacent to Ulster Cluster A (Ballymulligan/Moneymore, 7 miles north, where Robert McElwain swore Mem. 229996 at Stewartstown in Nov. 1781), but strictly unlinked from York District immigrant johnMcilwain1750 pending primary transatlantic linkage.",
+      "source_ids": [
+        "S1104"
+      ]
+    },
+    {
+      "id": "DIS-344",
+      "run_id": "wave22-patrilineal-r2",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Robert McIlwain, Surveyor of Ballylone / Ballynahinch River, Co. Down (1816)",
+      "locality": "Ballylone, Barony of Kinelarty, County Down, Ireland",
+      "years": "1816",
+      "distinct_from_person_ids": [
+        "johnMcilwain1750"
+      ],
+      "proven_identity": "Mid-Down surveyor (Ulster Cluster B) who surveyed 6 acres 3 roods 24 perches in Ballylone bounded by Ballynahinch River prior to 4 June 1816 (Ireland ROD Mem. 482723, pp. 387–388).",
+      "reason_excluded": "Belongs to Mid-Down Cluster B (Ballynahinch/Dromara) rather than Londonderry/Tyrone Cluster A or South Carolina immigrant johnMcilwain1750.",
+      "source_ids": [
+        "S1105"
+      ]
+    },
+    {
+      "id": "DIS-345",
+      "run_id": "wave22-jewish-r2",
+      "checked_date": "2027-01-02",
+      "namesake_name": "Abraham Wasserman (b. Mar. 17, 1898 Wolyn, Russia; Boston MA 1921 Decl. #117066; FS-L2-213)",
+      "locality": "Boston, Suffolk County, Massachusetts, USA (b. Wolyn, Russia)",
+      "years": "1898-1921",
+      "distinct_from_person_ids": [
+        "abrahamWasserman"
+      ],
+      "proven_identity": "Single 22-year-old soft drinks manufacturer residing at 19 North Russell St., Boston, MA, born March 17, 1898 in Wolyn, Russia, arrived Boston Apr. 19, 1907 on Cymric.",
+      "reason_excluded": "Approximately 25 years too young (b. 1898) and still unmarried in 1921 — incompatible with direct ancestor abrahamWasserman (father of Yetta b. 1893/1896 & Morris b. 1897).",
+      "source_ids": [
+        "S1121"
+      ]
+    },
+    {
+      "id": "DIS-346",
+      "run_id": "wave22-jewish-r2",
+      "checked_date": "2027-01-02",
+      "namesake_name": "Jakob Altszüler (d. Mar. 1, 1900 Kopyczyńce House #441, age 82, b. ~1818, s/o Eisik & Jorca [or Jerca/Gorca?] Altszüler)",
+      "locality": "Kopychyntsi (Kopyczyńce), Ternopil Oblast, Ukraine (Austrian Galicia)",
+      "years": "1818-1900",
+      "distinct_from_person_ids": [
+        "jakobAltschuler"
+      ],
+      "proven_identity": "Religiously married male, age 82, son of Eisik & Jorca [or Jerca/Gorca?] Altszüler, died March 1, 1900 at Kopyczyńce House #441 (AGAD 300/2268 Blatt 84, 1900 D #14, full_read); wife's name not stated.",
+      "reason_excluded": "Unresolved / kept unlinked: jakobAltschuler & Judis/Jides Liba lived at House #239 in 1878 (1878 D #14 Moses) and b. ~1818 would make him ~49 at Lea's birth & ~58 at Moses's birth; cannot equate without a record naming Judis/Jides Liba or House #239/#441 continuity.",
+      "source_ids": [
+        "S1126",
+        "S1125"
+      ]
+    },
+    {
+      "id": "DIS-347",
+      "run_id": "wave22-jewish-r2",
+      "checked_date": "2027-01-02",
+      "namesake_name": "Szprynsa Fiszman (b. ~1903 Felsztyn, Poland; arr. July 10, 1921 S.S. Lapland w/ mother Klara & 4 siblings; FS-L2-209)",
+      "locality": "Felsztyn, Poland (Galician Felsztyn vs. Podolian Felshtin) -> New York, NY",
+      "years": "1903-1955",
+      "distinct_from_person_ids": [
+        "samuelFishmanSr"
+      ],
+      "proven_identity": "18-year-old Polish-citizen Hebrew female born ~1903 in Felsztyn, Poland, arriving NY July 10, 1921 on S.S. Lapland with mother Klara (40) & siblings Itla (14), Mechel (11), Dwojra (9), Mendel (8) (INS Form I-404-A A3 079 080).",
+      "reason_excluded": "Unresolved / kept unlinked: W22R2_07/08 returned 0 matching Klara/Szprynsa Fiszman rows in indexed Galician Felsztyn/Sambor, leaving open Galician vs. Podolian Felshtin origin pending the July 10, 1921 S.S. Lapland manifest.",
+      "source_ids": [
+        "S1117",
+        "S1131"
+      ]
+    },
+    {
+      "id": "DIS-348",
+      "run_id": "wave22-collaterals-r2",
+      "checked_date": "2027-01-01",
+      "namesake_name": "1912 Detroit 'Elkis Jno, mach, h 1114 Chene' & 1922–23 'Elesin Isadore' (Bank Manager) vs. Phillip Elkins & Isadore Elkiss",
+      "locality": "Detroit, Wayne County, Michigan, USA",
+      "years": "1912-1923",
+      "distinct_from_person_ids": [
+        "phillipElkins"
+      ],
+      "proven_identity": "1912 R. L. Polk's Detroit Directory p. 1089: 'Elkis Jno, mach, h 1114 Chene.' 1922–23 Polk's Detroit Directory p. 937 Col. 2: 'ELESIN ISADORE, Mgr Davison av and Riopelle Branch American State Bank, h536 Harmon av.'",
+      "reason_excluded": "'Elkis Jno' was a Detroit machinist already resident in 1912 prior to Phillip/Feivel Elkis's Dec. 21, 1912 arrival and Isadore/Itzik Elkis's 1914 arrival (kept unlinked pending vital/manifest proof); 'Isadore Elesin' was an unrelated American State Bank branch manager distinct from scrap-metal peddler Isadore Elkiss.",
+      "source_ids": [
+        "SRC_W22_C2_1912_DETROIT_DIR_JNO_ELKIS",
+        "SRC_W22_C2_1922_DETROIT_DIR_PHILIP_ELKINS"
+      ]
+    },
+    {
+      "id": "DIS-349",
+      "run_id": "wave22-bottlenecks-r3",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Caleb [X] Cox Senr. (NARA M804 S. 30,950 — b. 15 Jan. 1754 Currituck Co., NC; Capt. Thomas Larue & Col. Peter Dozier; Moved to Livingston Co., KY ca. 1821)",
+      "locality": "Currituck County, North Carolina & Livingston County, Kentucky, USA",
+      "years": "1754-1833",
+      "distinct_from_person_ids": [
+        "calebCox1760",
+        "calebCox1789"
+      ],
+      "proven_identity": "Original NARA M804 Pension File S. 30,950 (naId 54314457, 4 scans visually full_read): sworn 4 Feb. 1833 Livingston Co., KY declaration states 'I was born in Currituck County, state of North Carolina, on the 15th day of January 1754', lived in Currituck Co., NC many years after the Revolutionary War (Great Bridge & Great Swamp campaigns under Capt. Thomas Larue/Lurra, Capt. George Powers, & Col. Peter Dozier), and removed directly from Currituck Co., NC to Livingston Co., KY about 1821 (pension cert #13,652 issued 30 May 1833).",
+      "reason_excluded": "Resided in coastal Currituck Co., NC continuously from 1754 until ~1821 before relocating directly to western Kentucky (Livingston Co.) — incompatible with calebCox1789 (born 6 Aug. 1789 in South Carolina per 1880 Hickman Co., TN census S156, settled in Bedford Co., TN by 1830 S212) and with the candidate South Carolina / Rowan Co., NC Caleb Cox Sr. profiles.",
+      "source_ids": [
+        "S1139"
+      ]
+    },
+    {
+      "id": "DIS-350",
+      "run_id": "wave22-bottlenecks-r3",
+      "checked_date": "2027-01-01",
+      "namesake_name": "Pvt. Jonas / Jones Sutton (NARA M881, 3d New Jersey Regiment, Col. Elias Dayton, July 1778 – Discharged 1 March 1779, Elizabethtown, NJ) — Unassigned NJ Service",
+      "locality": "Elizabethtown, New Jersey, USA",
+      "years": "1778-1779",
+      "distinct_from_person_ids": [
+        "jonasSutton1721",
+        "jonasSutton1764"
+      ],
+      "proven_identity": "Original NARA M881 Compiled Military Service Record (naId 141003237, 3 card scans visually full_read): enlisted for 9 months in Capt. Thomas Paterson's / Lt. Col. Francis Barber's Co., 3d New Jersey Regiment (Col. Elias Dayton); mustered 'On Guard' in July 1778 (Elizb Town Aug 5, 1778) and 'Discharged 1st March' on Feb. 1779 roll (spelled 'Jones Sutton', Eliza Town Mch 23, 1779).",
+      "reason_excluded": "Withheld from attaching as proven military service to either jonasSutton1721 (age 57 in 1778) or jonasSutton1764 (age ~14-15 in 1778) because the muster cards state neither age nor county/township of enlistment, and HYP-044 notes an elder namesake Jonas Sutton Jr. (b. 1748, d. 1795) in Hunterdon Co., NJ; requires a NJ state enlistment roll, county bounty list, or pension file linking age/residence before assignment.",
+      "source_ids": [
+        "S1140"
+      ]
+    },
+    {
+      "id": "DIS-351",
+      "run_id": "wave22-elkis-r2",
+      "checked_date": "2027-01-02",
+      "namesake_name": "Dubienka 1887 D #38 'Abram Ressels' (16-Year-Old Youth, s/o Froim & Mindla née Epel) vs. Elder Father 'Abram Moisha Ressels' of Kryłów 1888 D #27 Leiba Ressels (S1010)",
+      "locality": "Dubienka & Kryłów, Hrubieszów uyezd, Poland",
+      "years": "1887-1888",
+      "distinct_from_person_ids": [
+        "chReisel",
+        "sarahUnknownElkins"
+      ],
+      "proven_identity": "Abram Ressels who died Nov. 25, 1887 in Dubienka (AP Lublin 35/1724/0/2/59 Akt 38) was a 16-year-old youth (b. ~1871), son of Froim & Mindla née Epel Ressels, brother of Moszko Ressels (1890 M #3) and Rywka-Chaja Ressels (Grabowiec 1892 M #6).",
+      "reason_excluded": "Prevents index-only conflation with elder father Abram Moisha Ressels (husband of Charna), father of 20-year-old tailor Leiba Ressels who died in Kryłów in 1888 (S1010): the 16-year-old youth died unmarried one year before 20-year-old Leiba Ressels.",
+      "source_ids": [
+        "S1143",
+        "S1146",
+        "S1147",
+        "S1010"
+      ]
+    },
+    {
+      "id": "DIS-352",
+      "run_id": "wave22-elkis-r2",
+      "checked_date": "2027-01-02",
+      "namesake_name": "Yad Vashem Database Index Errors on Item 11667931 (Pvt. Józef Ressels) & Item 952959 (Submitter Fela Golombko)",
+      "locality": "Włodzimierz Wołyński, Volhynia & Lublin, Poland",
+      "years": "1940-1957",
+      "distinct_from_person_ids": [
+        "chReisel",
+        "sarahUnknownElkins"
+      ],
+      "proven_identity": "Printed POW register p. 238 #2122 reads '2122. Ressels Józef, ur. 1914 Włodzimierz, szer.' (szeregowy = Private, NOT Sergeant); May 22, 1957 Page of Testimony #598714 (Item 952959) reads submitter 'פלה גולומבקו' signed 'גולומקה' (Fela Golombko/Golomka, identical to #598712 & #598713, NOT 'Fela Golosovker').",
+      "reason_excluded": "Documents primary-scan corrections to Yad Vashem database index mistranscriptions so future waves do not chase phantom 'Sergeant' ranks or phantom 'Golosovker' submitter surnames.",
+      "source_ids": [
+        "S1152",
+        "S1151"
+      ]
     }
   ]
 }

@@ -4811,7 +4811,7 @@
         "oscarKersh1914",
         "ednaBloomKersh1919",
         "robertaKershFaulk1942",
-        "living_84",
+        "living_119",
         "yettaUnknownFishman1902",
         "sadieElkins"
       ],
@@ -8438,7 +8438,7 @@
         "josephLieber1908",
         "louisLieber1906",
         "jennyLieber1912",
-        "living_105"
+        "living_145"
       ],
       "source_ids": []
     },
@@ -8477,7 +8477,7 @@
         "josephLieber1908",
         "jennyLieber1912",
         "nathanLieber1915",
-        "living_105",
+        "living_145",
         "yettaUnknownFishman1902"
       ],
       "source_ids": [
@@ -8517,7 +8517,7 @@
         "louisLieber1906",
         "jennyLieber1912",
         "nathanLieber1915",
-        "living_105",
+        "living_145",
         "ileneLieber1945"
       ],
       "source_ids": [
@@ -8551,7 +8551,7 @@
         "Marochnick",
         "Sadie Morochnick"
       ],
-      "scope": "PARTIAL BAND API sweep + FULL-READ visual transcription of 4 archived original sheets: (1) Bronx ED 3-282 Sheet 16 (1505 Shakespeare Ave., Apt 3A — Joe Lieber 42 NY, Rose 40 NY, Barbara 19 NY, Roy 12 NY: 4-point candidate for josephLieber1908); (2) Kings ED 24-211 Sheet 1 (1926 E. 21st St. — Sidney L. Lieber 28 NY & Phyllis E. 27 NY: post-Jan. 1920 candidate for living_105); (3) Bronx ED 3-1115 Sheet 16 (2000 Daly Ave., Apt 7B — Louis 41 [alt. 44] Poland & Adele 35 Poland, Herbert [Sample Line 23: Father/Mother Poland]/Fred/Paul: disambiguates Bronx 1937 #9616); (4) Kings ED 24-3475 Sheet 22 (1731 Sterling Pl., Apt 4 — Sadie Morochnick 56 Austria [125], Solomon 26, Martin 12: disambiguates EDNY 1953 #504148). Countywide OCR search across Manhattan/Bronx/Kings/Queens yielded zero 1950 households matching NY-born Louis Lieber with Jerry & Harvey, Nathan Lieber, or Jean/Jenny Hochman/Hockman with Sammy & Howie (OCR handwriting gaps remain possible; logged honestly as partial_band).",
+      "scope": "PARTIAL BAND API sweep + FULL-READ visual transcription of 4 archived original sheets: (1) Bronx ED 3-282 Sheet 16 (1505 Shakespeare Ave., Apt 3A — Joe Lieber 42 NY, Rose 40 NY, Barbara 19 NY, Roy 12 NY: 4-point candidate for josephLieber1908); (2) Kings ED 24-211 Sheet 1 (1926 E. 21st St. — Sidney L. Lieber 28 NY & Phyllis E. 27 NY: post-Jan. 1920 candidate for living_145); (3) Bronx ED 3-1115 Sheet 16 (2000 Daly Ave., Apt 7B — Louis 41 [alt. 44] Poland & Adele 35 Poland, Herbert [Sample Line 23: Father/Mother Poland]/Fred/Paul: disambiguates Bronx 1937 #9616); (4) Kings ED 24-3475 Sheet 22 (1731 Sterling Pl., Apt 4 — Sadie Morochnick 56 Austria [125], Solomon 26, Martin 12: disambiguates EDNY 1953 #504148). Countywide OCR search across Manhattan/Bronx/Kings/Queens yielded zero 1950 households matching NY-born Louis Lieber with Jerry & Harvey, Nathan Lieber, or Jean/Jenny Hochman/Hockman with Sammy & Howie (OCR handwriting gaps remain possible; logged honestly as partial_band).",
       "status": "partial_band",
       "evidence_level": "full_read",
       "person_ids": [
@@ -8559,7 +8559,7 @@
         "louisLieber1906",
         "jennyLieber1912",
         "nathanLieber1915",
-        "living_105",
+        "living_145",
         "yettaUnknownFishman1902"
       ],
       "source_ids": [
@@ -15957,6 +15957,1299 @@
         "S999",
         "S1000"
       ]
+    },
+    {
+      "id": "COV-557",
+      "run_id": "wave22-elkis-r1",
+      "checked_date": "2027-01-01",
+      "repository": "FamilySearch Historical Records & Catalog API (Local Read-Only Receipt Audit)",
+      "series": "10 Exclusive Wave 22 Lane 1 Receipts (FS-L1-086 Kryłów Catalog & FS-L1-424..432 Ellis Island Coll. 1368704)",
+      "locality": "Kryłów, Włodzimierz Wołyński, Ustyluh, Łachwa, Husiatyn, Przemyśl, & Sataniv -> New York / Detroit",
+      "years": "1880-1925",
+      "names_checked": [
+        "Krylow Catalog (FS-L1-086)",
+        "Elkis 1914 (FS-L1-424)",
+        "Golde Heifetz 1911 (FS-L1-425)",
+        "Mirocznik / Miracznik / Marotznik / Mirochnik 1913 (FS-L1-426..429)",
+        "Rachel Langstein 1920 (FS-L1-430)",
+        "Moische Grossmann / Grossman 1908 (FS-L1-431..432)"
+      ],
+      "scope": "10/10 receipts audited locally (outcome=ok, 0 rate limits, 0 UNVERIFIED_ZERO). Confirmed 4 net-new 3:1: Lane 2 targets (FS-L2-182..185) all pulled & visually full_read in Round 1; diagnosed Coll. 1368704 soft-date pagination on FS-L1-426..429 and given-name mismatch on FS-L1-431..432, queuing clean zero-wildcard follow-ups FS-L1-433..436 via integrator.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S1014"
+      ]
+    },
+    {
+      "id": "COV-558",
+      "run_id": "wave22-elkis-r1",
+      "checked_date": "2027-01-01",
+      "repository": "U.S. National Archives (NARA) & U.S. District Court E.D. Mich. via FamilySearch Lane 2",
+      "series": "6 Visually full_read Original Scans: FS-L2-181-i537 (1914 S.S. Amerika P2), FS-L2-139-i109 (Pet. #189184 P2), FS-L2-182 (1911 Golde Heifetz), FS-L2-183 (1911 Josef Miracznik), FS-L2-184 (1920 Rachel Langstein), & FS-L2-185 (1913 Hersz Mirocnik)",
+      "locality": "Włodzimierz Wołyński, Łachwa, Husiatyn, Przemyśl, & Ustyluh -> New York & Detroit, MI",
+      "years": "1911-1944",
+      "names_checked": [
+        "Itzyk Elkis / Isadore Elkiss / Alter Eis",
+        "Golde Heifetz (Goldie Elkiss)",
+        "Josef Miracznik / Sosche Mirocznik",
+        "Rachel Langstein (Ray Morochnik)",
+        "Hersz Mirocnik (Ustyluh)"
+      ],
+      "scope": "100% visual full_read at high resolution plus 1:1 native scratch crops across all 6 original scans (0 archive duplicates). Resolved Page 2 Col. 18 'uncle: Alter Eis / 77 Bridge str. New York. Cy.' & Col. 29 'Wladimir' on Itzyk Elkis's 1914 manifest, locked Pet. #189184 witnesses/oath Cert. #6191463, locked Golde Heifetz's 1911 Lachowe->Detroit arrival, locked Josef Miracznik's Feb. 3, 1911 Gusiatyn/Husiatyn Pod. arrival ('wife: Sosche Mirocznik'), locked Rachel Langstein's 1920 arrival (INS stamp 2-571144), and disambiguated Ustyluh Hersz Mirocnik.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "abrahamWasserman",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S1001",
+        "S1002",
+        "S1003",
+        "S1004",
+        "S1005",
+        "S1006"
+      ]
+    },
+    {
+      "id": "COV-559",
+      "run_id": "wave22-elkis-r1",
+      "checked_date": "2027-01-01",
+      "repository": "Szukaj w Archiwach (AP Zamość Fonds 88/772/0 Hrubieszów & 88/778/0 Kryłów — Post-502 Recovery)",
+      "series": "Surgical Full-Resolution (_max) Akt & Index Retrieval Across 5 Banked Units: Hrubieszów 10490781 (1897 M #6), 32696271 (1874 B #91), 10504475 (1884 B #117); Kryłów 10505578 (1888 D #27 + p. 90 Index) & 10505577 (Complete 36/36 1887 Births Index + B #23 & B #18)",
+      "locality": "Hrubieszów, Kryłów, & Dubienka, Lublin Voivodeship, Poland",
+      "years": "1874, 1884, 1887, 1888, 1897",
+      "names_checked": [
+        "Iosif Amper x Malka Gertel (1897 M #6)",
+        "Szyja Lajb Fajl / Chaim Lejzor Fajl x Toba Waks (1874 B #91)",
+        "Malia Gertel / Mordko Gertel x Ryfka Granit (1884 B #117)",
+        "Leiba Ressels of Dubienka (Kryłów 1888 D #27)",
+        "Sura-Ruchla Rajs (Kryłów 1887 B #23) & Abram-Iosif Raizen (1887 B #18)",
+        "All 36/36 1887 Kryłów Births (Elkis / Reisel / Sura bat R' Chaim = 0)"
+      ],
+      "scope": "Retrieved 9 full-res (_max) original archival JPEGs politely (>=9.5s pacing; occasional intermittent upstream HTTP 502 respected cleanly with immediate halt/backoff). 1887 Kryłów Births (36/36 across archived pp. 37-38) are 100% exhausted with zero Reisel/Elkis/Sura bat R' Chaim matches; Hrubieszów 1897 M #6, 1874 B #91, 1884 B #117, and Kryłów 1888 D #27 are visually full_read. Remaining unpulled targets from the 13-unit manifest (Hrubieszów 1883 M #37 Gardian x Fajl, 1910 Chaja Fajl, and Kryłów 1884/1886/1888 Births/1904/1906-1908 indexes) remain partial_band for Round 2.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins",
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S1007",
+        "S1008",
+        "S1009",
+        "S1010",
+        "S1011"
+      ]
+    },
+    {
+      "id": "COV-560",
+      "run_id": "wave22-elkis-r1",
+      "checked_date": "2027-01-01",
+      "repository": "Yad Vashem — Central Database of Shoah Victims' Names (Port 9223 No-Login Sweep)",
+      "series": "Wave 22 Round 1 Targeted Victim & Submitter Sweeps (14/14 HTTP 200 After Positive Control 32) — Wigel/Vigel, Fajl/Feil, Reis/Reisel/Rice, Eis, & Bourla Across Ustyluh, Włodzimierz Wołyński, & Global Wigel Submitters (89/89 Audited)",
+      "locality": "Ustyluh (Uściług), Włodzimierz Wołyński (Ludmir), Horodło, & Hrubieszów",
+      "years": "1880-1978",
+      "names_checked": [
+        "Wigel / Vigel (Volyn, Ustyluh, Włodzimierz, & Global Submitter 89/89)",
+        "Pinchas Vigel (83 Submitted PoTs)",
+        "Fajl / Feil (Włodzimierz & Ustyluh Victim + Submitter)",
+        "Reis / Reisel / Rice (Włodzimierz & Ustyluh Victim + Submitter)",
+        "Eis (Włodzimierz literal = 0)",
+        "Bourla (Włodzimierz)"
+      ],
+      "scope": "Mandatory positive control passed 100% (Glaser + Kopyczynce = 32); 14/14 queries + page-2 submitter pagination + 9 detail pages returned HTTP 200 at >=10.8s spacing with 0 blocks. Exhausted Wigel/Fajl/Reisel in Ustyluh (all verified 0) and Wigel submitters globally (89/89 audited); Włodzimierz Reis (70) and Rice submitters (214) remain partial_band (top 50 audited). Two pre-1990 PoT scans (687443 [1978] & 570080 [1957]) upgraded to full_read; Item 8793006 confirmed identical to archived S783; 2005-batch items 5641356 & 5641347 strictly withheld under post-1990 privacy gate.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S1015",
+        "S1012",
+        "S1013"
+      ]
+    },
+    {
+      "id": "COV-561",
+      "run_id": "wave22-patrilineal-r1",
+      "checked_date": "2027-01-01",
+      "repository": "Maryland State Archives — Signed-In MDLANDREC (Port 9226, Charles Co. CE 82, CE 83-1, & Original Cott Index CE 263)",
+      "series": "Charles Co. Land Records Liber B (CE 82-2 pp. 220–222), Liber C (CE 82-3 pp. 18–21), Liber Z (CE 82-19 pp. 57–60 & direct server jump test to p. 278), Liber C#2 (CE 82-20 p. 1), Liber H#2 (CE 82-23 pp. 21–22), Liber L#2 (CE 82-24 pp. 287–288); Complete 70-Volume CE 82 Inventory; CE 83-1 (pp. 1–6, 27–30, 435–438, 440–442); & Cott General Index CE 263-1 (A–B front, p. 32, p. 134, pp. 302–306) & CE 263-8 (T–Z front, pp. 10–13)",
+      "locality": "Charles County, Maryland, USA",
+      "years": "1658-1899",
+      "names_checked": [
+        "Christian Tennis",
+        "Justinian Tennison",
+        "Samuel Teneson",
+        "Matthew Tennison",
+        "Oliver Burch",
+        "Thomas Burch",
+        "Thomas Britch",
+        "Richard Birth",
+        "Thomas Allanson",
+        "Mary Allanson"
+      ],
+      "scope": "EXHAUSTED WITH HITS (8 visually full_read archived MSA PDFs + 22 additional index/inventory pages inspected; zero overlap with Wave 20 COV-499 & Wave 21 COV-508): (1) Direct CE 82-19 server probe returned 'Page number must be between 1 and 276' and complete 70-volume CE 82 inventory confirmed zero alternate/transcript Liber Z volumes; CE 263-8 (T–Z pp. 10–13) confirmed 0 Tennis entries & 0 pre-1726 Tennison deeds; CE 83-1 pp. 435–442 confirmed 0 Tennis/Tennison deeds in Liber C#2/D#2 — proving CE 83-1 p. 439 is the sole MDLANDREC index entry for 1707 Christian Tennis Liber Z pp. 278–279. (2) CE 263-1 p. 32 surfaced two unarchived 17th-century Allanson deeds: Liber B pp. 220–221a (9 Jan. 1663/4 Thomas & Mary Allonson -> Thomas Allcoks, upgrading thomasAllanson1638 x maryRoberts1645 to verified/original_record and correcting S68's 1664/5 year) & Liber C pp. 18–21 (30 Mar. 1665 Thomas Allonson -> William Boyden, Doages Neck). (3) Recovered complete Liber Z pp. 57–60 (19 Aug. 1703 John & Mary Bowling -> Oliver Burch, Bowlings Plains held of Calverton Manor), Liber H#2 pp. 21–22 (1716 Alexander Contee -> Thomas Burch, Carpenter), & Liber L#2 pp. 287–288 (1726 Samuel Teneson of St. Mary's Co. -> Samuel Love, Westwood Manor/Lumber Shoot). Confirmed 0 Birch/Britch headings & 0 pre-1716 Burch deeds in CE 263-1.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "thomasAllanson1638",
+        "maryRoberts1645",
+        "oliverBurch1647",
+        "thomasBirtch1622",
+        "barbaraTennison1660",
+        "justinianTennison1629",
+        "katherineGresham1640"
+      ],
+      "source_ids": [
+        "S1017",
+        "S1018",
+        "S1019",
+        "S1020",
+        "S1021",
+        "S1022",
+        "S1023",
+        "S1024"
+      ]
+    },
+    {
+      "id": "COV-562",
+      "run_id": "wave22-patrilineal-r1",
+      "checked_date": "2027-01-01",
+      "repository": "Registry of Deeds, Dublin, Ireland (FamilySearch ARK 3:1:3Q9M-CSN1-897Q-X, step -1 frame i=297)",
+      "series": "Ireland Registry of Deeds Transcript Book p. 553 (Mem. No. 155552, 22 May 1759 / Reg. 30 May 1765)",
+      "locality": "Ballymulligan, Artrea Parish, County Londonderry & Shevey, County Tyrone, Northern Ireland",
+      "years": "1759-1765",
+      "names_checked": [
+        "William McElwain",
+        "Robert Richardson",
+        "William Johnston",
+        "Thomas Hamilton"
+      ],
+      "scope": "EXHAUSTED WITH HITS (full_read + 1:1 scratch crop): Adjacent preceding frame i=297 (p. 553) before S865 (p. 554) proves directly on original ink that the 22 May 1759 Richardson-to-Johnston article was executed 'in the presence of Thomas Hamilton of Coit fad in the said County of Tyrone and Wm. McElwain of [p. 554: Ballymulligan in the County of Londonderry gent]'. Resolves Wave 21 open question and extends Cluster A Ballymulligan documentation back to 1759 (strictly unlinked from johnMcilwain1750).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "johnMcilwain1750"
+      ],
+      "source_ids": [
+        "S1016"
+      ]
+    },
+    {
+      "id": "COV-563",
+      "run_id": "wave22-patrilineal-r1",
+      "checked_date": "2027-01-01",
+      "repository": "FamilySearch Full-Text Search (Exclusive Wave 22 Receipts FS-L1-338, 339, 341, 342, 344, 345, 346)",
+      "series": "Ireland ROD 1708–1820 (+McIlwaine, +McElwaine, +\"William McIlwain\", +\"Robert McIlwain\", +Agnew +Ballymulligan) & York Co., SC Probate/Deeds (+\"John McIlwain\" 1780–1845, +\"Margaret McIlwain\" 1810–1870)",
+      "locality": "Ulster, Ireland & York County, South Carolina, USA",
+      "years": "1708-1890",
+      "names_checked": [
+        "McIlwaine",
+        "McElwaine",
+        "William McIlwain",
+        "Robert McIlwain",
+        "Agnew",
+        "John McIlwain",
+        "Margaret McIlwain",
+        "Jos. N. Ardery"
+      ],
+      "scope": "PARTIAL BAND / SHEET TRIAGE (2,165 total hits across 7 positive receipts; 112 Page-1 entries inspected; B- unread ceiling strictly enforced): Surfaced 13 net-new confirmed 3:1: ARKs enqueued as FS-L2-186..198 (headed by 1883 York Co. SC Jos. N. Ardery Estate final settlement/petition/decree naming full sister Margaret McIlwain & her children, 1854–1860+ Charles McIlwain estate accounts, 1862/1863/1872 Margaret McIlwain filings, 1781 Robert McElwain of Ballymulligan Tanner, 1778/1781 Stewartstown surveyor William McIlwain, & 1816 Ballynahinch River Robert McIlwain) plus 2 net-new Lane 1 York SC Ardrey/Ardery queries (FS-L1-442..443).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "johnMcilwain1750",
+        "charlesMcilwain1782",
+        "margaretArdrey1785",
+        "williamMauriceMcilwain1818",
+        "davidMcilwain1820"
+      ],
+      "source_ids": [
+        "S1025"
+      ]
+    },
+    {
+      "id": "COV-564",
+      "run_id": "wave22-patrilineal-r1",
+      "checked_date": "2027-01-01",
+      "repository": "FamilySearch Full-Text Search (Exclusive Wave 22 Receipt FS-L1-343)",
+      "series": "Ireland Full-Text Search (+Hutton +Ballymulligan, 1708–1820)",
+      "locality": "Ballymulligan, County Londonderry, Ireland",
+      "years": "1708-1820",
+      "names_checked": [
+        "Hutton",
+        "Ballymulligan"
+      ],
+      "scope": "POSITIVE-CONTROL-VERIFIED ZERO (outcome=ok, explicit 'No Results Found' banner, try_again=None/False, flanked immediately by positive FS-L1-342 [28 hits] & FS-L1-344 [4 hits]) strictly for exact co-occurrence '+Hutton +Ballymulligan' in FamilySearch OCR; does NOT exhaust phonetic/spaced spellings ('Bally Mulligan') or unindexed PRONI/parish records. Logged honestly as partial_band / sheet_triage.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "maryHutton1755",
+        "johnMcilwain1750"
+      ],
+      "source_ids": [
+        "S1025"
+      ]
+    },
+    {
+      "id": "COV-565",
+      "run_id": "wave22-patrilineal-r1",
+      "checked_date": "2027-01-01",
+      "repository": "FamilySearch Full-Text & Catalog Search (Exclusive Wave 22 Receipts FS-L1-138, 153–156, 221, 247–248)",
+      "series": "Mecklenburg NC (+Newell +Houston), Charles Co. MD (+\"Oliver Burch\", +\"Oliver Birch\", +\"Barbara Burch\", +\"Justinian Tennison\", +\"Thomas Allinson\", Catalog film_number:0013707 -> koha:422004 FHC-locked), & Northumberland VA (+\"John Gresham\")",
+      "locality": "Mecklenburg County, North Carolina; Charles County, Maryland; & Northumberland County, Virginia, USA",
+      "years": "1650-1855",
+      "names_checked": [
+        "Newell",
+        "Houston",
+        "Oliver Burch",
+        "Oliver Birch",
+        "Barbara Burch",
+        "Justinian Tennison",
+        "Thomas Allinson",
+        "John Gresham"
+      ],
+      "scope": "PARTIAL BAND / SHEET TRIAGE (455 hits across 7 positive full-text receipts + 1 FHC-restricted catalog hit FS-L1-221; B- unread ceiling strictly enforced): Surfaced 10 net-new confirmed 3:1: ARKs enqueued as FS-L2-199..208 (1730 MD Prerogative Account Liber 10:245–246 of Barbara Birch Extx of Oliver Birch, 1729 Test. Proc. bonds/commissions, 1733 Test. Proc. 29:290 Thomas Allinson Admin Bond by William Collier & Barbara his wife, 1733 Prerogative Inventory, 1706 Oliver/Justinian/Thomas Burch co-witnesses, 1687 Justinian Tennison Junr deced, 1674–1703 Probate Index, & 1656 Northumberland VA Order Book John Gresham estate) plus 5 net-new Lane 1 queries (FS-L1-437..441 for #2 Anson NC / Camden SC Crockett, #3 Thomas Burch, #5 Catherine Tennison & Northumberland VA Justinian Tennis).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "grizeldaNewell1739",
+        "jamesHouston1729",
+        "oliverBurch1647",
+        "barbaraTennison1660",
+        "justinianTennison1629",
+        "katherineGresham1640",
+        "johnGresham1613",
+        "thomasAllison1696",
+        "barbaraBurch1697"
+      ],
+      "source_ids": [
+        "S1026",
+        "S1027"
+      ]
+    },
+    {
+      "id": "COV-566",
+      "run_id": "wave22-bottlenecks-r1",
+      "checked_date": "2027-01-01",
+      "repository": "The National Archives, Kew (UK) — Signed-In Free (£0.00) Digital Downloads (Port 9225, Order C/379755078807413V) & TNA Discovery Open JSON API",
+      "series": "10 Net-New PCC Registered Wills (PROB 11/220/454, 11/217/728, 11/222/508, 11/376/322, 11/337/582, 11/419/402, 11/178/319, 11/277/664, 11/304/4, 11/449/328) + TNA Discovery API Catalogue Sweep (Gloucestershire Archives GDR/V1/278 Woolstone BTs, P377 Woolstone Parish, REQ 2/393/103, C 6/C 8/E 134)",
+      "locality": "Ashton-under-Hill & Woolstone, Gloucestershire; Bredon, Worcestershire; St. Andrew Holborn, St. James Clerkenwell, Norwood, & St. Paul Shadwell, Middlesex; St. Mary Woolchurch, London; Cannock, Staffordshire, UK",
+      "years": "1540-1709",
+      "names_checked": [
+        "Thomas Roberts",
+        "Anthony Roberts",
+        "Anne Roberts",
+        "Richard Roberts",
+        "Danyell Kemble",
+        "Thomas Kemble",
+        "Richard Kemble",
+        "John Allanson",
+        "Thomas Allanson",
+        "Allexander Read",
+        "Thomas Birch",
+        "Joseph Stacey",
+        "Simon Stacy"
+      ],
+      "scope": "EXHAUSTED WITH DECISIVE DISAMBIGUATIONS (full_read of all 10 net-new £0.00 PCC will PDFs, Order 3797550 / C/379755078807413V, 22 folio pages, 0 duplicates across 1,606 archive files, 0 overlap with 22 Wave 18-21 PCC wills): (1) Eliminated outer-ring neighbours Ashton-under-Hill (1652 Thomas Roberts) & Bredon (1651 Anthony Roberts als Boutons), Holborn/Clerkenwell namesakes (1652 Anne Roberts, 1684 Richard Roberts, 1671 Danyell Kemble, 1658 Allexander Read), and 1694 London Linen Draper Thomas Kemble; (2) Corroborated S167 & S808 from the original 1638 will of John Allanson of Norwood (6 sons incl. pre-1634 Thomas); (3) Eliminated 1661 St. Mary Woolchurch/Cannock Clothworker Thomas Birch from #3 Oliver Burch; (4) Eliminated 1698/9 St. Paul Shadwell mariner Joseph Stacy (son of Simon & Joan Stacy) from #4 York Co. VA Joseph/Simon Stacy; (5) TNA Discovery API confirmed Gloucestershire Archives GDR/V1/278 Woolstone Bishop's Transcripts cover 1570, 1575, 1602, 1612, 1618... (lacking 1600/01!) and P377 parish registers begin 1814, highlighting the need to verify the exact primary source behind Saunders's 15 Jan. 1600/1 Woolstone baptism citation.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "georgeRoberts1601",
+        "johnRoberts1559",
+        "anneReade1618",
+        "georgeReade1580",
+        "thomasAllanson1638",
+        "oliverBurch1647",
+        "josephStacy1690",
+        "simonStacy1665"
+      ],
+      "source_ids": [
+        "S1028",
+        "S1029",
+        "S1030",
+        "S1031",
+        "S1032",
+        "S1033",
+        "S1034",
+        "S1035",
+        "S1036",
+        "S1037"
+      ]
+    },
+    {
+      "id": "COV-567",
+      "run_id": "wave22-bottlenecks-r1",
+      "checked_date": "2027-01-01",
+      "repository": "Internet Archive (archive.org) — British Record Society Vol. 12 & Harleian Society Vol. 21",
+      "series": "A Calendar of Wills Proved in the Consistory Court of the Bishop of Gloucester, 1541-1650 (calendarofwillsp12chur, net-new pp. 62, 119, 160, 199 & complete indexes pp. 223, 264-265, 314-315) & The Visitation of the County of Gloucester, 1623 (visitationofcoun00inchit, pp. 31, 137-138)",
+      "locality": "Woolstone, Deerhurst, Fiddington, Bishop's Cleeve, & Westerleigh, Gloucestershire, England, UK",
+      "years": "1541-1650",
+      "names_checked": [
+        "Edward Smythe",
+        "John Roberts",
+        "Ann Robertes",
+        "Thomas Robertes",
+        "William Robertes",
+        "George Roberts",
+        "Nicholas Clevely",
+        "Cleveley",
+        "Issabell Browne"
+      ],
+      "scope": "EXHAUSTED WITH HITS (full_read of 12 net-new high-res JPEG page scans, 0 overlap with S122 pp. 13/18/26/38/56/72, 0 archive duplicates): Exhaustively verified the entire 1541-1650 Gloucester Consistory Court calendar indexes for Cleveley/Clevely (p. 223), Roberts/Robertes (pp. 264-265), and Wolston vs. Woolaston (pp. 314-315), visually confirming 1576 Edward Smythe of Deerhurst (p. 62, omitted from ancient calendar — LEAD-038), 1607 John Roberts sen. of Fiddington (p. 119), 1628 Ann Robertes of Wolston [missing] (p. 160), 1566 John Roberts of Cleeve (p. 199), and confirming ZERO 1615 Woolstone will for johnRoberts1559 (explaining why his estate appears in Probate Act Book FHL 0091373). Visually verified 1623 Visitation of Gloucestershire pp. 31 & 137-138, proving Issabell Browne ux. John Roberts of Fiddington matches S804 and confirming Woolstone yeoman Roberts are completely absent from the 1623 Visitation.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "georgeRoberts1601",
+        "johnRoberts1559",
+        "johnRoberts1535",
+        "elizabethClevely1539",
+        "nicholasClevely1515",
+        "catherineSmythe1490"
+      ],
+      "source_ids": [
+        "S1038",
+        "S1039",
+        "S1040"
+      ]
+    },
+    {
+      "id": "COV-568",
+      "run_id": "wave22-bottlenecks-r1",
+      "checked_date": "2027-01-01",
+      "repository": "FamilySearch Trickle Receipts (14 Exclusive Wave 22 Receipts: FS-L1-106/109/110/206-208 & FS-L1-113-118/209-210) + Open-Archive #8 Cox & #4 Stacy Triage (NARA Catalog v3, DigitalNC Open-ONI, Internet Archive)",
+      "series": "14 FamilySearch Lane 1 Search/Catalog Receipts (triage -> 22 net-new 3:1: Lane 2 pulls FS-L2-214..235 & 6 net-new Lane 1 queries FS-L1-449..454); NARA Catalog v3 (Macon/Ancel/Ansel Cox, Thomas/Simon Stacy); DigitalNC Open-ONI (Ancel/Ansel/Macon Cox, Elizabeth Reavis); IA yellcountyarkans00pres (1850 Yell Co. AR)",
+      "locality": "Gloucestershire & London, England; York, Brunswick, Henry, & Patrick Counties, Virginia; Maury & Williamson Counties, Tennessee; Surry/Yadkin Counties, North Carolina; Yell County, Arkansas, USA",
+      "years": "1530-1965",
+      "names_checked": [
+        "Thomas Allison",
+        "John Roberts",
+        "Clevely",
+        "Mary Reade",
+        "Joseph Stacy",
+        "Simon Stacy",
+        "John Stacy",
+        "Thomas Stacy",
+        "Keziah Braswell",
+        "Jesse Braswell",
+        "Ancel Cox",
+        "Ansel Cox",
+        "Macon Sobieskie Cox",
+        "Elizabeth Reavis"
+      ],
+      "scope": "PARTIAL BAND TRIAGE (index_only — zero promotions from unread snippets; all 22 top 3:1: Virginia/Tennessee Stacy & Braswell manuscript ARKs enqueued as FS-L2-214..235 for Round 2 full_read): (1) 6 Gloucestershire/London receipts: FS-L1-109 returned 7 Woolstone catalog subjects (drilled down via FS-L1-450); FS-L1-110 resolved FHL 0374430 = koha:1045164 St. Bartholomew the Great London registers 1616-1969 (FHC/Affiliate-locked); FS-L1-106/206/207/208 surfaced broad non-exact hits (FS-L1-207 top 20 all Charlton Kings Clevelys, 1544-1617). (2) 8 VA/TN Stacy receipts: FS-L1-209 surfaced 1716-1729 York Co. VA Orders/Wills 15-16 for Joseph Stacy & Simon Stacy (enqueued FS-L2-214..220); FS-L1-113/114 surfaced 1827-1828 Brunswick Order Book 32 Jesse Braswell estate naming Thomas Stacy & Kizzy's 8 children + 1807 PPT John & Thomas Stacy + May 1807 Thomas Stacy removal (enqueued FS-L2-221..226); FS-L1-115 surfaced original Henry Co. Marriage Register & 1809-1813 deeds (enqueued FS-L2-227..230); FS-L1-116 Patrick Co. VA top 20 confirmed 100% given-name Stacy (Fitzgerald/Buzzard/Terry/Corn); FS-L1-117 surfaced 1842-1843 Maury Co. TN Thomas Stacy records (enqueued FS-L2-231..233); FS-L1-210 & 118 surfaced Williamson Co. TN Thomas Stacy x Martha/Patsy Brown namesake (enqueued FS-L2-234..235). (3) #8 Cox open sweeps: NARA v3 returned 0 Macon Sobieskie Cox / NC Ancel Cox hits (only KY War of 1812 Pvt. Ancil Cox naId 110485148); DigitalNC 'Ancel Cox' 9/9 hits were 1956-1959 Yadkin Ripple tax-list namesake or non-adjacent words; IA yellcountyarkans00pres (1850 Yell AR) confirmed zero Cox/Reavis hits (family still in NC in 1850 — queued FS-L1-454).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "georgeRoberts1601",
+        "johnRoberts1559",
+        "elizabethClevely1539",
+        "josephStacy1690",
+        "simonStacy1711",
+        "johnStacy1740",
+        "thomasStacy1769",
+        "keziahBraswell1776",
+        "sarahStacy1804",
+        "maconSobieskieCox1837",
+        "ancelCox1802",
+        "elizabethReavis1804"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-569",
+      "run_id": "wave22-bottlenecks-r1",
+      "checked_date": "2027-01-01",
+      "repository": "ROLLCO London Livery Companies Online (londonroll.org, LEAD-204), HathiTrust Digital Library (catalog.hathitrust.org), & Internet Archive Borrow-Restricted Lending (charlesparishyor0000land)",
+      "series": "ROLLCO Drapers' Company search form (POST /search gated by Cloudflare Turnstile CAPTCHA data-sitekey=0x4AAAAAAEbgnpH0stlDSoh9 + robots.txt Disallow: /search?, Crawl-delay: 300); HathiTrust catalog API/web (Cloudflare HTTP 403); IA charlesparishyor0000land (Landon C. Bell 1932 Charles Parish Register, CDL borrow-restricted)",
+      "locality": "London (Drapers' Company), England, UK; Charles Parish, York County, Virginia, USA",
+      "years": "1600-1789",
+      "names_checked": [
+        "George Roberts",
+        "John Roberts",
+        "Simon Stacy",
+        "Joseph Stacy"
+      ],
+      "scope": "ACCESS BLOCKED / UNREAD (NEVER logged as negative evidence; strictly zero CAPTCHA solving or bypass): Single live verification on exclusive Port 9225 confirmed ROLLCO (londonroll.org) search form now embeds an active Cloudflare Turnstile CAPTCHA (sitekey 0x4AAAAAAEbgnpH0stlDSoh9, returning 'Search Errors: Security token is missing.') in addition to robots.txt Disallow: /search? (Crawl-delay: 300) — halted immediately and retained for Tier-1 human interactive browser lookup (LEAD-204). HathiTrust catalog endpoints returned Cloudflare HTTP 403 Forbidden; IA charlesparishyor0000land (Landon C. Bell 1932) remains CDL borrow-restricted (Catalog check queued via FS-L1-451).",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "georgeRoberts1601",
+        "johnRoberts1559",
+        "simonStacy1665",
+        "josephStacy1690",
+        "simonStacy1711"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-570",
+      "run_id": "wave22-jewish-r1",
+      "checked_date": "2027-01-01",
+      "repository": "FamilySearch Historical Records & Catalog — Wave 22 Exclusive Receipts (FS-L1-085, 089-091, 093-098; FS-L2-004, 008)",
+      "series": "Eastern European Catalog Searches (Husiatyn, Proskurov, Sataniv, Kuzmin, Horodok, Felshtin) & Record Searches (Samuel Fishman, Fiszman, Shmul Fish, Abraham Wasserman, Bella Glacer)",
+      "locality": "Husiatyn, Proskurov (Khmelnytskyi), Sataniv, Kuzmyn, Horodok, & Felshtin (Hvardiiske), Ukraine; Galicia; NY/PA/NJ/MA/IL/MO",
+      "years": "1850-1920",
+      "names_checked": [
+        "Husiatyn Catalog (9 hits: Jewish records 533503877 & 538589494)",
+        "Proskurov Catalog (44 hits)",
+        "Sataniv Catalog (1 book only — 0 microfilmed vital registers)",
+        "Kuzmin / Horodok / Felshtin Catalogs (place-resolution misses -> re-queued FS-L1-444..446)",
+        "Samuel Fishman (Ukraine 1850-1915, 20/77)",
+        "Fiszman (Ukraine 1850-1920, 20/1708 — Felsztyn & Teofipol queued FS-L2-209..211)",
+        "Shmul Fish (Podolia 1850-1915, 20/22)",
+        "Abraham Wasserman (Galicia 12/12; Ukraine 20/55 — FS-L2-212/213 & FS-L1-447 queued)",
+        "Bella Glacer (Galicia 6/6 — Spain collision -> re-queued FS-L1-448 Austria)"
+      ],
+      "scope": "PARTIAL BAND (12/12 receipts mined cleanly under B- ceiling; 5 place-resolution misses diagnosed and NOT logged as negative: FS-L1-089 Kuzmin->Kosovo, FS-L1-090 Horodok->Zhytomyr, FS-L1-091 Felshtin->None, FS-L1-096/098 Galicia->Galicia Spain; FS-L2-008 confirms 0 microfilmed Sataniv vital registers in FS Catalog; 5 confirmed 3:1: targets queued as FS-L2-209..213 and 5 corrected queries queued as FS-L1-444..448 via @integrator).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "samuelFishmanSr",
+        "harryFishman1895",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S1049"
+      ]
+    },
+    {
+      "id": "COV-571",
+      "run_id": "wave22-jewish-r1",
+      "checked_date": "2027-01-01",
+      "repository": "JRI-Poland Legacy (legacy.jri-poland.org, Exclusive Chrome CDP Port 9224)",
+      "series": "Wave 22 Round 1 Net-New Cross-Portal Sweep (18/18 HTTP 200 at >= 12.5s, W22R1_01-W22R1_18, 0 Blocks, 0 Overlap with COV-355..COV-540)",
+      "locality": "Tarnopol Voivodeship (Skala-Podilska, Kopyczynce, Husiatyn, Czortkow, Budzanow, Jagielnica, Borszczow, Podhajce, Tarnopol, Zbaraz, Trembowla); Stanislawow Voivodeship; Lwow Voivodeship (Kanczuga, Jaroslaw/Munina, Lwow); Krakow Voivodeship (Tarnow)",
+      "years": "1833-1939",
+      "names_checked": [
+        "Glaser + Feige (TA DM; ST DM)",
+        "Glaser + Jakob (TA DM)",
+        "Glaser / Wasserman / Birnbaum + Skala (TA Exact)",
+        "Birnbaum + Kopyczynce (TA Exact)",
+        "Usotin (TA AnyField DM)",
+        "Satanow (LW AnyField Exact)",
+        "Altschuler + Lea (TA DM)",
+        "Sperber + Mojzesz (TA DM)",
+        "Langstein (KR DM; TA DM)",
+        "Gerringer (TA Exact; LW Exact)",
+        "Pilenberg + Kanczuga (LW DM)",
+        "Wigel (LW Exact)",
+        "Fajl (LW Exact)"
+      ],
+      "scope": "PARTIAL BAND (18/18 HTTP 200 at >= 12.5s spacing, 0 blocks, 0 overlap with COV-355..COV-540, 0 living queries, 0 Lieber/Ames queries). Established Tarnopol/Stanislawow archival-gap proof for #6/#7 Yaakov & Feiga Glazer; mapped Skala-Podilska Wasserman/Birnbaum/Glaser & Kopyczynce Birnbaum; confirmed 0 Tarnopol Usotin, 0 Tarnopol Langstein, 0 Tarnopol/Lwow Gerringer, 0 Lwow Wigel/Fajl; unlocked Kopyczynce 10-child Mojzesz Wolf Sperber x Lea Altschuler family (8 upgraded to full_read) and Kanczuga->Jaroslaw Joseph Pellenberg 2-wife reconstruction.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "abrahamWasserman",
+        "yaakovGlazer",
+        "feigaUnknownGlazer",
+        "dobaAltschulerWasserman1904",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S1050"
+      ]
+    },
+    {
+      "id": "COV-572",
+      "run_id": "wave22-jewish-r1",
+      "checked_date": "2027-01-01",
+      "repository": "Archiwum Glowne Akt Dawnych (AGAD), Warsaw — Fond 300 Open Digital Archive (agadd2.home.net.pl/metrykalia/300_new/album/)",
+      "series": "Kopyczynce Jewish Births (Sygn. 1786 [1890-1896], Sygn. 2858 [1907-1910]) & Deaths (Sygn. 3165 [1903-1914]) — Complete Sperber-Altschuler Nuclear Family Pulls",
+      "locality": "Kopychyntsi (Kopyczynce), Ternopil Oblast, Ukraine (Austrian Galicia)",
+      "years": "1891-1910",
+      "names_checked": [
+        "Ester Feige Sperber/Altschuler (1891 B #36)",
+        "Israel Sperber/Altschuler (1893 B #117)",
+        "Hersch Sperber/Altschuler (1895 B #93)",
+        "Josef Leib Sperber/Altschuler (1907 B #37 & 1909 D #30)",
+        "Chancie Sperber/Altschuler (1908 D #7)",
+        "Jochewed Sperber/Altschuler (1909 D #27)",
+        "Jente/Jenta Sperber/Altschuler (1910 B #65 & 1910 D #48)",
+        "Jakob & Jides Liba Altschuler (maternal grandparents verified across 5 births)"
+      ],
+      "scope": "PARTIAL BAND + FULL_READ (8/8 HTTP 200 original 3500px AGAD Fond 300 JPEGs archived in tracked private storage, all < 1.98 MB, JPEG ffd8ffe0, 0 duplicates across 1,566 existing files, every entry visually transcribed via 1:1 native-pixel scratch crops). Reconstructed Mojzesz Wolf Sperber & Lea Altschuler's Kopyczynce House #56 -> #547 family (1891-1910) and proved maternal grandparents Jakob & Jides Liba Altschuler across 5 independent primary originals.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "dobaAltschulerWasserman1904",
+        "mojzeszWolfSperber1867",
+        "leaAltschulerSperber1866",
+        "jakobAltschuler",
+        "jidesLibaAltschuler",
+        "esterFeigeAltschuler1891"
+      ],
+      "source_ids": [
+        "S1041",
+        "S1042",
+        "S1043",
+        "S1044",
+        "S1045",
+        "S1046",
+        "S1047",
+        "S1048"
+      ]
+    },
+    {
+      "id": "COV-573",
+      "run_id": "wave22-collaterals-r1",
+      "checked_date": "2027-01-02",
+      "repository": "HeritageQuest Online (via Brooklyn Public Library, Port 9228) — U.S. Federal Censuses (1920/1930/1940) & U.S. City Directories (dbid=2469)",
+      "series": "Elkis / Elkiss / Elkins / Chana Rice Detroit & Mount Clemens Bridge Sweep (10 deceased-only searches + 5 full_read archival scans)",
+      "locality": "Detroit (Wayne Co.) & Mount Clemens (Macomb Co.), Michigan, USA",
+      "years": "1920-1958",
+      "names_checked": [
+        "Isadore Elkiss",
+        "Isadore Elkins",
+        "Goldie Elkiss",
+        "Chana Rice",
+        "Hannah Rice",
+        "Phillip Elkins"
+      ],
+      "scope": "PARTIAL BAND WITH MAJOR HITS (5 scans visually full_read + 1:1 cropped; 0 CAPTCHAs): Located Isadore & Goldie Elkiss in BOTH 1930 (ED 82-228 Sheet 11A, 15836 Linwood, Salesman Ice) and 1940 (ED 84-285 Sheet 1B, 1531 Richton — indexed 'Isadore Elkins' while 1:1 ink proves 'Elkiss', Scrap metal Dealer at home, son 'Isadore'/Edward Musician), bridged 1921 622 Benton -> 1923-24/1930 15836 Linwood -> 1958 17215 Prairie via Polk directories (proving 'Elkiss Edw mus' = 1940 'Isadore' Musician and confirming zero Poland-born sons Abraham/Louie/Max/Morris in Detroit). Chana/Hannah Rice Detroit 1930/1940 & Phillip Elkins Mount Clemens 2469 queries yielded broad namesake lists without an immediate exact hit (held partial_band).",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins"
+      ],
+      "source_ids": [
+        "S1051",
+        "S1052",
+        "S1053",
+        "S1054",
+        "S1055",
+        "S1077"
+      ]
+    },
+    {
+      "id": "COV-574",
+      "run_id": "wave22-collaterals-r1",
+      "checked_date": "2027-01-02",
+      "repository": "HeritageQuest Online (via Brooklyn Public Library, Port 9228) — U.S. Federal Censuses (1910/1920/1930/1940)",
+      "series": "Maternal NYC Collaterals: Lieber (Strictly Downward/Sideways), Morochnick, & 330 Sackman St. David Birnbaum (13 deceased-only searches + 8 net-new full_read scans)",
+      "locality": "Manhattan, Bronx, & Brooklyn (Kings Co.), New York, USA",
+      "years": "1910-1940",
+      "names_checked": [
+        "Israel Lieber",
+        "Jonas Lieber",
+        "Hyman Lieber",
+        "Sadie Lieber",
+        "Joseph Morochnick",
+        "Charles Morochnick",
+        "Ray Morochnik",
+        "David Birnbaum"
+      ],
+      "scope": "PARTIAL BAND WITH MAJOR HITS (8 net-new scans visually full_read + 1:1 cropped; 0 CAPTCHAs): Closed missing 1930 (191 Rivington, indexed 'Luber') & 1940 (108 E. 4th St., Anna Owner Employment Agency) censuses for Israel & Anna Lieber plus 1940 (592 Greene Ave.) for Jonas & Sally Lieber (strictly downward/sideways); completed 1930 (707 W. 180th St., revealing 6th child Elsie) & 1940 (1657 Nelson Ave., Bronx) for Joseph & Sadie Morochnick + 1930 (711 Southern Blvd.) for Charles & Ray Morochnik; and SOLVED the exact 1910 330 Sackman Street household of Josef Miracznik's 1911 b-i-l David Birenbaum (30, Russ-Yiddish, Dry Goods) & wife Ethel (30) while disambiguating 228 Powell St. David Bernbum. Two already-archived 1920 overlaps (S515 & S520) detected and excluded before staging. 1930 Jonas/Sadie Lieber not yet isolated under Hyman/Sadie variants (partial_band).",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "israelLieber1878",
+        "annaLieber1883",
+        "jonasHymanLieber1904",
+        "bernardLieber1920",
+        "yettaUnknownFishman1902"
+      ],
+      "source_ids": [
+        "S1056",
+        "S1057",
+        "S1058",
+        "S1059",
+        "S1060",
+        "S1061",
+        "S1062",
+        "S1063"
+      ]
+    },
+    {
+      "id": "COV-575",
+      "run_id": "wave22-collaterals-r1",
+      "checked_date": "2027-01-02",
+      "repository": "HeritageQuest Online (via Brooklyn Public Library, Port 9228) — U.S. Federal Censuses (1930/1940/1950)",
+      "series": "Paternal Gen 3-5 Collaterals: McIlwain (Creek OK & Obion TN), Murdock (Gibson TN), & McGlamery (Woodward & Beaver OK) (18 deceased-only searches + 13 full_read scans)",
+      "locality": "Creek, Woodward, & Beaver Counties, Oklahoma; Obion & Gibson Counties, Tennessee, USA",
+      "years": "1930-1950",
+      "names_checked": [
+        "Charles McIlwain",
+        "Lutie McIlwain",
+        "William McIlwain",
+        "Jefferson McIlwain",
+        "William Murdock",
+        "Bertha Murdock",
+        "Walter McGlamery",
+        "Thomas McGlamery",
+        "Macon McGlamery"
+      ],
+      "scope": "PARTIAL BAND WITH MAJOR HITS (13 scans visually full_read; 0 CAPTCHAs): Recovered 1930 Tiger Twp. OK Charley & Lutie McIlwain (Sheets 4A-4B, indexed 'Mc Werain'), 1930 Mannford OK William Clyde McIlwain + wife Edith S. & daughter Dorothy M., 1940 Tiger Twp. OK William J. & Eunice McIlwain (Sheets 5B-6A), 1930 & 1940 Obion Co. TN Ellis & Ada J. Jenkins + father-in-law Jefferson M. McIlwain (correcting Ordway S65 Ada birth 1887 NC -> abt 1900 TN!), 1940 Rutherford TN Will R. & Bertha Murdock + 1950 Bertha E. Murdock, 1930 Woodward OK Thomas Asbury McGlamery + newly discovered 3rd wife Sarah E., 1940 Mooreland OK Walter & Bernice McGlamery + 5 children & widowed father Thomas (Sample Line 29), and 1930 Beaver OK WWI veteran Macon McGlamery. Remaining missing sheets (1940 Charles David & Lutie McIlwain, 1930 William Root Murdock, & remaining OK McGlamery brothers) logged partial_band for Round 2.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "charlesDavidMcilwain1886",
+        "williamClydeMcilwain1882",
+        "jeffersonMarlboroMcilwain1853",
+        "adaMcilwain1887",
+        "williamRootMurdock1860",
+        "berthaMurdock1899",
+        "thomasAsburyMcglamery1857",
+        "walterGafordMcglamery1899",
+        "maconMcglamery1896"
+      ],
+      "source_ids": [
+        "S1064",
+        "S1065",
+        "S1066",
+        "S1067",
+        "S1068",
+        "S1069",
+        "S1070",
+        "S1071",
+        "S1072",
+        "S1073",
+        "S1074",
+        "S1075",
+        "S1076"
+      ]
+    },
+    {
+      "id": "COV-576",
+      "run_id": "wave22-collaterals-r1",
+      "checked_date": "2027-01-02",
+      "repository": "New York Public Library (NYPL) — ProQuest Historical Newspapers: Global (hnpglobal, Port 9227)",
+      "series": "Wave 22 Round 1 Deceased-Only Regional Obituaries & Elkiss/Morochnick Notices (18/18 HTTP 200 searches; PDF Download Halted Cleanly on Clarivate Captcha Request)",
+      "locality": "Detroit, MI; Memphis, Jackson, & Nashville, TN; New York City, NY, USA",
+      "years": "1910-1999",
+      "names_checked": [
+        "Milton Elkiss",
+        "Phillip Elkins",
+        "Sarah Elkins",
+        "Chana Rice",
+        "Joseph Hardy Sutton",
+        "Jennette Nettie Sutton",
+        "Jefferson Marlboro McIlwain",
+        "William Root Murdock",
+        "Lutie Murdock",
+        "Israel Lieber",
+        "Anna Lieber",
+        "Jonas Hyman Lieber",
+        "Morochnick",
+        "Marotznik"
+      ],
+      "scope": "ACCESS_BLOCKED ON PDF DOWNLOAD (18/18 searches HTTP 200 at >=23.5s spacing, strictly index_only/sheet_triage; NEVER negative evidence): Surfaced 6 queued exact bullseye PDFs (Mrs. Milton Elkiss DFP Dec. 8, 1949 docview/1817607329; Joseph Hardy Sutton Commercial Appeal June 13-14, 1940 docview/2653375255 & 2653539642; Jennette 'Nettie' Sutton Nashville Tennessean Apr. 12, 1961 docview/1900346965; William Root Murdock Jackson Sun Aug. 24, 1941 docview/2333251658; Louis Marotznik NY Daily News Aug. 25, 1931 docview/2277509465). Navigating to the first PDF docview triggered a Clarivate 'Captcha Request' — halted immediately with zero bypasses and notified coordinator for user solve before Round 2 downloads.",
+      "status": "access_blocked",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "josephHardySutton1873",
+        "jennetteNettieSutton1872",
+        "williamRootMurdock1860",
+        "jeffersonMarlboroMcilwain1853"
+      ],
+      "source_ids": [
+        "S1077"
+      ]
+    },
+    {
+      "id": "COV-577",
+      "run_id": "wave22-bottlenecks-r2",
+      "checked_date": "2027-01-01",
+      "repository": "Library of Virginia / FamilySearch DGS 004027495 & 004027496 (York County, Virginia Orders & Wills Books 15–16)",
+      "series": "York County Orders & Wills Book 15 (1716-1720, pp. 292-293, 456-457, 658-659) & Book 16 (1720-1729, pp. 566-567, 570-571, 573, 578) — 7 primary manuscript scans (FS-L2-214..220)",
+      "locality": "Charles Parish, York County, Virginia, USA",
+      "years": "1718-1729",
+      "names_checked": [
+        "Joseph Stacy",
+        "Simon Stacy",
+        "Mary Stacy",
+        "John Gibbons",
+        "John Davis",
+        "Jno. Bond"
+      ],
+      "scope": "EXHAUSTED WITH HITS (full_read of all 7 York Co. manuscript scans, 0 duplicates): Directly corrected josephStacy1690 death date from compiled 5 Jan. 1726 (S164) to bef. 20 Jan. 1728/9 (Old Style Janry 20th 1728, OW 16 pp. 566-578, intestate admin to relict Mary Stacy, £100 bond with John Davis & Jno. Bond, £28.18.- inventory 17 Feb. 1728/9); confirmed Joseph Stacy Constable in Upper Precincts of Charles Parish (OW 15 p. 457) & 18 July 1720 guardian bond (p. 658); and recovered the first primary original York County record of elder Simon Stacy (Stacy v. Welch) adjacent to Joseph Stacy (Stacy v. Ross) directly beneath John Gibbons on p. 293 (1718). Intestate administration did not name children; Charles Parish Register catalog query queued as FS-L1-451.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "simonStacy1665",
+        "josephStacy1690",
+        "maryUnknownStacy1695",
+        "simonStacy1711"
+      ],
+      "source_ids": [
+        "S1078",
+        "S1079",
+        "S1080",
+        "S1081"
+      ]
+    },
+    {
+      "id": "COV-578",
+      "run_id": "wave22-bottlenecks-r2",
+      "checked_date": "2027-01-01",
+      "repository": "Library of Virginia / FamilySearch DGS 007644030, 007849096, 007644026, 007893744, 007578991, & 008151923 (Brunswick & Henry Counties, Virginia)",
+      "series": "Brunswick Co. OB 32 (pp. 140-141, 154-155, 254-255), 1807 PPT (pp. 16-17), OB 22 (pp. 144-145), DB 10 (pp. 214-215); Henry Co. VSL Marriage Register (p. 77) & DB 7 (pp. 208-209, 386, 430) — 10 primary scans (FS-L2-221..230)",
+      "locality": "Brunswick, Pittsylvania, & Henry Counties, Virginia, USA",
+      "years": "1771-1828",
+      "names_checked": [
+        "Jesse Braswell",
+        "Thomas Stacy",
+        "Kizzy Braswell",
+        "Keziah Braswell",
+        "John Stacy",
+        "John Stacy Jr",
+        "Sarah B. Stacy",
+        "Salley Stacy",
+        "William Stephens",
+        "William A. Stephens",
+        "Hinchea G. Stacy",
+        "Nancy L. Stacy",
+        "Martha Stacy",
+        "Lucy M. Stacy",
+        "John B. Stacy",
+        "Louisa Stacy",
+        "Jesse B. Stacy",
+        "Lewis B. Taylor",
+        "Henry Wesson"
+      ],
+      "scope": "EXHAUSTED WITH MAJOR HITS (full_read of all 10 Brunswick & Henry Co. scans, 0 duplicates): (1) Proved new Gen 8 ancestor Jesse Braswell (d. bef. Dec. 1827, Brunswick OB 32 pp. 140-141/154-155/254-255), naming all 8 children of Thomas Stacy & Kizzy late Braswell (including William Stephens & Sarah B./Polly his wife late Stacy) and upgrading 6 Stacy/Stephens relationships to verified/documented; (2) Proved Thomas Stacy's carpenter trade & complete Brunswick (bef. 25 May 1807 OB 22 p. 145) -> Pittsylvania (28 Aug. 1809 Henry DB 7 pp. 208-209) -> Henry Co. (7 Jan. 1812 DB 7 p. 386) migration; (3) Proved John Stacy in Meherrin Parish adjoining Henry Wesson on 5 Aug. 1771 (DB 10 pp. 214-215) & John Stacy Jr. beside Thomas Stacy on 1807 PPT p. 16; (4) Confirmed VSL Henry Co. Marriage Register p. 77 adds surety Thomas J. Stephens.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "jesseBraswell1750",
+        "johnStacy1740",
+        "thomasStacy1769",
+        "keziahBraswell1776",
+        "sarahStacy1804",
+        "williamAndersonStephens1802",
+        "jesseBraswellStacy1822",
+        "hincheaGStacy1806",
+        "nancyLStacy1809",
+        "marthaStacy1811",
+        "lucyMStacy1813",
+        "johnBStacy1815",
+        "louisaStacy1820"
+      ],
+      "source_ids": [
+        "S1082",
+        "S1083",
+        "S1084",
+        "S1085",
+        "S1086",
+        "S1087"
+      ]
+    },
+    {
+      "id": "COV-579",
+      "run_id": "wave22-bottlenecks-r2",
+      "checked_date": "2027-01-01",
+      "repository": "Tennessee State Library & Archives / FamilySearch DGS 005728777, 008140558, 007896647, 007642674, & 008264447 + FamilySearch Catalog FS-L1-449 (FHL 0091373 / koha:262266)",
+      "series": "Williamson Co. TN 1817 Marriage Bond & 1838-1840 Chancery Minutes (pp. 74-75); Maury Co. TN 1842 Deed Book (p. 229), 1842 Chancery Affidavit, & 1843 Chancery Minutes (p. 271) — 5 primary scans (FS-L2-231..235); plus FS-L1-449 Catalog check on FHL 0091373 (Gloucester Consistory Court Probate Records 1541-1858)",
+      "locality": "Williamson & Maury Counties, Tennessee, USA; Gloucestershire, England, UK",
+      "years": "1541-1858",
+      "names_checked": [
+        "Thomas Stacy",
+        "Patey Brown",
+        "Martha Stacy",
+        "Ruffin Brown",
+        "William Stacy",
+        "John Roberts"
+      ],
+      "scope": "EXHAUSTED WITH DECISIVE DISAMBIGUATION (full_read of all 5 TN scans, 0 duplicates): Proved Williamson Co., TN Thomas Stacy (m. Patey/Martha Brown 25 Nov. 1817, allotted enslaved persons 'Dick and Wilson' from Ruffin Brown's estate 9 Nov. 1838) is the SAME man as the 1842-1843 Maury Co., TN Thomas Stacy (sold enslaved boy 'Wilson' aged ~7 to John T. Holland 1 Dec. 1842; signed 23 Aug. 1842 chancery affidavit matching his 25 Nov. 1817 autograph; security William Stacy on 29 Sept. 1843) — completely distinct from thomasStacy1769 (d. ca. 1841, 0 enslaved, no son William). Also resolved FS-L1-449 (FHL 0091373 = koha:262266, 'Probate records, 1541-1858, for Gloucester Co., England'): confirmed 'Online at FamilySearch Center' / 'Online at Affiliate Library' only (NOT home-viewable; logged for Affiliate Library / Gloucestershire Archives lookup).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "thomasStacy1769",
+        "keziahBraswell1776",
+        "johnRoberts1559",
+        "georgeRoberts1601"
+      ],
+      "source_ids": [
+        "S1088",
+        "S1089"
+      ]
+    },
+    {
+      "id": "COV-580",
+      "run_id": "wave22-patrilineal-r2",
+      "checked_date": "2027-01-01",
+      "repository": "FamilySearch Lane 2 Direct ARK Originals (FS-L2-186..204, 206..208 + 4 Step +1 Frames)",
+      "series": "York Co. SC Probate (1837–1883); Ireland Registry of Deeds (1778–1816); MD Prerogative Court & Charles Co. Land Records (1687–1733); Northumberland Co. VA Order Book (1656/7)",
+      "locality": "York County, SC; Londonderry/Tyrone/Down, Ireland; Charles & St. Mary's Counties, MD; Northumberland County, VA",
+      "years": "1656–1883",
+      "names_checked": [
+        "Margaret McIlwain",
+        "Jos. N. Ardery",
+        "Charles McIlwain",
+        "John McIlwain",
+        "Robert McElwain",
+        "William McIlwain",
+        "Oliver Birch",
+        "Barbara Birch",
+        "Thomas Allinson",
+        "William Collier",
+        "Justinian Burch",
+        "Justinian Tennison",
+        "John Gresham"
+      ],
+      "scope": "EXHAUSTED WITH HITS (26 visually full_read archived JPEGs, 32.10 MB, 0 archive dupes; FS-L2-205 skipped as partial mirror of complete 4-page MDLANDREC Liber Z pp. 57–60 PDF archived in Round 1): Upgraded 6 direct-ancestor weakest-link edges to verified/original_record (Charles x Margaret, Margaret -> William/David, Charles -> William/David, Thomas Allison x Barbara Burch), tightened Margaret's death to bef 1862-12-08, Thomas Allison's to bef 1733-05-30, and upgraded John Gresham's death (bef 1657-01-23) to documented/original_record.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "margaretArdrey1785",
+        "charlesMcilwain1782",
+        "williamMauriceMcilwain1818",
+        "davidMcilwain1820",
+        "johnMcilwain1750",
+        "thomasAllison1696",
+        "barbaraBurch1697",
+        "oliverBurch1647",
+        "barbaraTennison1660",
+        "justinianTennison1629",
+        "johnGresham1613"
+      ],
+      "source_ids": [
+        "S1090",
+        "S1091",
+        "S1099",
+        "S1103",
+        "S1110",
+        "S1115"
+      ]
+    },
+    {
+      "id": "COV-581",
+      "run_id": "wave22-patrilineal-r2",
+      "checked_date": "2027-01-01",
+      "repository": "FamilySearch Full-Text Search (Exclusive Wave 22 Receipt FS-L1-340)",
+      "series": "Ireland Registry of Deeds — +\"John McIlwain\" (105 hits, 20 Page-1 entries audited under B- ceiling)",
+      "locality": "Ireland (Antrim, Down, Londonderry, Tyrone)",
+      "years": "1767–1904",
+      "names_checked": [
+        "John McIlwain",
+        "Mary McIlwain",
+        "Charles McIlwain"
+      ],
+      "scope": "PARTIAL BAND / SHEET TRIAGE (outcome=ok, 105 hits, 20 P1 entries audited): Surfaced critical 1784 & 1788/89 Co. Antrim namesake family (John McIlwain & wife Mary & adult eldest son Charles McIlwain of Rickamore/Irishtown, Templepatrick) logged as disambiguation against johnMcilwain1750 x maryHutton1755.",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "johnMcilwain1750",
+        "maryHutton1755",
+        "charlesMcilwain1782"
+      ],
+      "source_ids": [
+        "S1116"
+      ]
+    },
+    {
+      "id": "COV-582",
+      "run_id": "wave22-jewish-r2",
+      "checked_date": "2027-01-02",
+      "repository": "Legacy JRI-Poland (legacy.jri-poland.org, Chrome CDP Port 9224) & AGAD Warsaw Fond 300 Open Scan Gallery",
+      "series": "Wave 22 Round 2 Cross-Portal Feedback Sweep (14/14 HTTP 200 at >= 13.0s, W22R2_01-W22R2_14) + 9 AGAD Fond 300 Kopyczyńce Full-Read Scans",
+      "locality": "Dubienka, Grabowiec, Hrubieszów, Kańczuga, Warsaw (Poland); Kopychyntsi (Kopyczyńce), Sambor, Felsztyn, Teofipol/Kremenets (Ukraine)",
+      "years": "1834-1938",
+      "names_checked": [
+        "Resels/Ressels/Reisel/Rajs (Dubienka DM; LU exact)",
+        "Elkis (Dubienka DM)",
+        "Sura & Chaim (Dubienka)",
+        "Fiszman (LW Felsztyn/Sambor; VO Teofipol; WA Meyer)",
+        "Altschuler + Jakob (Kopyczyńce)",
+        "Sperber (Kopyczyńce exact)",
+        "Birnbaum (Kopyczyńce DM)",
+        "Charytan (Kańczuga exact)"
+      ],
+      "scope": "PARTIAL BAND + FULL_READ (14/14 HTTP 200 on Port 9224 at >= 13.0s, 0 blocks, 0 overlap with COV-355..540 & W22R1_01..18; W22R2_12 internal positive control passed at 47 Kopyczyńce Sperber rows; 0 living queries; 0 Lieber/Ames queries). Cracked Bug-River Dubienka/Grabowiec/Hrubieszów RESSELS/RESELS cluster (35 Dubienka rows 1834-1898, 0 Dubienka Elkis; Szukaj zespol/4461, 84060, 84134); proved 0 true Fiszman in indexed Galician Felsztyn (19 Weissman/Fachmann DM hits); located Kremenets-registered Teofipol Fishman cluster (1885-1904); archived & visually full_read 9 AGAD Fond 300 Kopyczyńce scans completing all 11 Mojżesz Wolf Sperber x Lea Altschüler children + Lea's brother Moses Altschüler + 1880-1896 House #547 Israel Sperber x Chaje Sime/Sara Katz dossier.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "dobaAltschulerWasserman1904",
+        "mojzeszWolfSperber1867",
+        "leaAltschulerSperber1866",
+        "sarahUnknownElkins",
+        "chReisel",
+        "samuelFishmanSr"
+      ],
+      "source_ids": [
+        "S1131",
+        "S1122",
+        "S1123",
+        "S1124",
+        "S1125",
+        "S1126",
+        "S1127",
+        "S1128",
+        "S1129",
+        "S1130"
+      ]
+    },
+    {
+      "id": "COV-583",
+      "run_id": "wave22-jewish-r2",
+      "checked_date": "2027-01-02",
+      "repository": "FamilySearch Lane 2 Trickle Pulls (FS-L2-209..213)",
+      "series": "Wave 22 Round 2 Full-Read Resolution of 5 Eastern European Fishman & Wasserman U.S. Naturalization / Immigration / Census Originals",
+      "locality": "New York, NY; St. Louis, MO; Chicago, IL; Boston, MA (referencing Felsztyn, Teofipol, Galicia, & Wolyn)",
+      "years": "1920-1955",
+      "names_checked": [
+        "Szprynsa Fiszman (1903 Felsztyn)",
+        "Meyer Fiszman (1871 Teofipol)",
+        "Herschel William Fischmann / Hersel Fiszman (1916 Teofipol)",
+        "Harry & Bella Wasserman (1920 Manhattan)",
+        "Abraham Wasserman (1898 Wolyn, Boston MA)"
+      ],
+      "scope": "EXHAUSTED 5/5 (100% visually full_read with 1:1 native vips crops, valid JPEG ffd8ffe0, 0 archive duplicates). Linked FS-L2-210 & FS-L2-211 as a Nov. 3, 1923 S.S. Belgenland Teofipol father-son pair; documented FS-L2-209 Szprynsa/Klara Fiszman (1921 S.S. Lapland, Felsztyn, Poland); upgraded DIS-334 (1920 Manhattan Harry & Bella Wasserman) to full_read and conclusively disambiguated FS-L2-213 (1921 MA Abraham Wasserman b. 1898 Wolyn).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "abrahamWasserman",
+        "bellaGlacerWasserman",
+        "samuelFishmanSr"
+      ],
+      "source_ids": [
+        "S1117",
+        "S1118",
+        "S1119",
+        "S1120",
+        "S1121"
+      ]
+    },
+    {
+      "id": "COV-584",
+      "run_id": "wave22-jewish-r2",
+      "checked_date": "2027-01-02",
+      "repository": "State Archive of Khmelnytskyi Oblast (DAKhmO, dahmo.gov.ua & Wikimedia Commons)",
+      "series": "DAKhmO Official Metrical Catalog Vol. 8 Book 2 (Fond 227/277) + 1879 & 1880 Felshtyn Jewish Marriage Books (DAKhmO 277/1/122 & 277/1/123)",
+      "locality": "Felshtyn (Hvardiiske), Sataniv, Kuzmyn, Horodok, Russian Husiatyn, Proskuriv, & Starokostiantyniv, Khmelnytskyi Oblast, Ukraine",
+      "years": "1838-1907",
+      "names_checked": [
+        "Fishman",
+        "Fish",
+        "Wasserman",
+        "Glazer",
+        "Grossman"
+      ],
+      "scope": "EXHAUSTED 100% FOR DAKhmO VOL. 8 BOOK 2 JEWISH SHELF LIST & FELSHTYN 1879-1880 MARRIAGES (18/18 PDF pages visually read: 4 civil marriages in 1879, 3 in 1880; 0 Fishman/Fish/Wasserman/Glazer). Logged PARTIAL_BAND / UNFINISHED for remaining open Commons Felshtyn marriage years 1881-1888 (277/1/124-131): upload.wikimedia.org returned HTTP 429 on 1881 (277/1/124) and downloads halted immediately with zero retry bursts (NOT negative evidence for 1881-1888!).",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "samuelFishmanSr",
+        "abrahamWasserman"
+      ],
+      "source_ids": [
+        "S1132"
+      ]
+    },
+    {
+      "id": "COV-585",
+      "run_id": "wave22-collaterals-r2",
+      "checked_date": "2027-01-01",
+      "repository": "HeritageQuest Online (via Brooklyn Public Library, Port 9228) — U.S. Federal Censuses (1930/1940/1950)",
+      "series": "Pillar 2 Paternal (McIlwain/Murdock/Sutton-Anderson/McGlamery/Jenkins) & Downward Lieber Sweep (28 queries + 16 full_read census scans)",
+      "locality": "OK, TX, KS, NM, KY, TN, MI, & Bronx NY, USA",
+      "years": "1930-1950",
+      "names_checked": [
+        "Charles David McIlwain",
+        "Joseph Lieber",
+        "Arthur McGlamery",
+        "Benjamin McGlamery",
+        "Thomas Claude McGlamery",
+        "Irby McGlamery",
+        "Harry Edmond McGlamery",
+        "Floy E. McGlamery",
+        "John Bailey Potts McIlwain",
+        "Jennette Nettie Sutton Anderson",
+        "Louiza Caroline Stephens Sutton",
+        "Ellis L. Jenkins",
+        "William Clyde McIlwain",
+        "Macon McGlamery"
+      ],
+      "scope": "28 paced deceased-only queries (28/28 HTTP 200, 0 CAPTCHAs) yielding 16 visually full_read + 1:1 cropped primary census sheets closing 1940 Drumright OK McIlwain ('McSlwain'), recovering direct ancestor Louiza Caroline Stephens age 87 in 1930 Williamson Co., TN, bridging 1930–1940 Bronx Joseph & Rose Lieber (strictly unlinked under HYP-148), and mapping 5 McGlamery uncle households, John B. McIlwain (1930 OK -> 1940 KY), Nettie Anderson (1930/1940 Sh. 4B–5A/1950 TN), and Ellis & Ada Jenkins (1950 Wayne Co., MI). 1950 Creek OK William Clyde McIlwain & 1940 Boone MO Macon McGlamery remain unfound under birth-year filters (held partial_band).",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "charlesDavidMcilwain1886",
+        "louizaCarolineStephens1850",
+        "jennetteNettieSutton1872",
+        "johnBaileyPottsMcilwain1891",
+        "adaMcilwain1887",
+        "josephLieber1908",
+        "irbyMcglamery1888",
+        "harryEdmondMcglamery1890",
+        "thomasClaudeMcglamery1891",
+        "arthurMcglamery1895",
+        "benjaminMcglamery1904",
+        "floyEMcglamery1905"
+      ],
+      "source_ids": [
+        "SRC_W22_C2_1940_CREEK_OK_MCILWAIN",
+        "SRC_W22_C2_1930_BRONX_LIEBER",
+        "SRC_W22_C2_1940_BRONX_LIEBER",
+        "SRC_W22_C2_1930_ALBUQUERQUE_MCGLAMERY",
+        "SRC_W22_C2_1930_WICHITA_BEN_MCGLAMERY",
+        "SRC_W22_C2_1940_WICHITA_BEN_MCGLAMERY",
+        "SRC_W22_C2_1930_LIPSCOMB_TX_MCGLAMERY",
+        "SRC_W22_C2_1940_PAYNE_OK_IRBY_MCGLAMERY",
+        "SRC_W22_C2_1930_WOODWARD_OK_HARRY_MCGLAMERY",
+        "SRC_W22_C2_1930_GARFIELD_OK_JOHN_MCILWAIN",
+        "SRC_W22_C2_1940_FULTON_KY_JOHN_MCILWAIN",
+        "SRC_W22_C2_1930_WILLIAMSON_TN_ANDERSON_SUTTON",
+        "SRC_W22_C2_1940_WILLIAMSON_TN_CAWTHON_P4B",
+        "SRC_W22_C2_1940_WILLIAMSON_TN_ANDERSON_P5A",
+        "SRC_W22_C2_1950_WILLIAMSON_TN_ANDERSON_GIBBS",
+        "SRC_W22_C2_1950_WAYNE_MI_JENKINS",
+        "SRC_W22_C2_HQ_SEARCH_INDEX"
+      ]
+    },
+    {
+      "id": "COV-586",
+      "run_id": "wave22-collaterals-r2",
+      "checked_date": "2027-01-01",
+      "repository": "HeritageQuest Online (via Brooklyn Public Library, Port 9228) — U.S. City Directories, 1822–1995 (coll. 2469)",
+      "series": "Detroit, MI R. L. Polk City & Street Directories (1912, 1921–22, 1922–23; LEAD-238 Targets)",
+      "locality": "Detroit, Wayne County, Michigan, USA",
+      "years": "1912-1923",
+      "names_checked": [
+        "Philip Elkins",
+        "Jno Elkis",
+        "Isadore Elkiss",
+        "David Rice"
+      ],
+      "scope": "Retrieved and visually full_read all three queued LEAD-238 Detroit Polk directory scans: 1921–22 Street Guide p. 2283 (7406063, 999 Hendrie Ave. co-residents Louis Pusich, David Rice, Philip Elkins), 1922–23 Alphabetical p. 937 (7306496, Elkins Philip pdlr h999 Hendrie av), and 1912 Alphabetical p. 1089 (7387374, Elkis Jno, mach, h 1114 Chene). Partially resolves LEAD-238 (Detroit directory portion complete; BPL FIMO NY Sanborn maps deferred to Round 3; Brooklyn Newsstand stays owner-only per Rule 14).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "phillipElkins"
+      ],
+      "source_ids": [
+        "SRC_W22_C2_1921_DETROIT_DIR_HENDRIE_999",
+        "SRC_W22_C2_1922_DETROIT_DIR_PHILIP_ELKINS",
+        "SRC_W22_C2_1912_DETROIT_DIR_JNO_ELKIS"
+      ]
+    },
+    {
+      "id": "COV-587",
+      "run_id": "wave22-bottlenecks-r3",
+      "checked_date": "2027-01-01",
+      "repository": "U.S. National Archives Microfilm & Published Virginia Indexes via Internet Archive (archive.org)",
+      "series": "NARA M432 Roll 217 (1850 Rockcastle Co., KY p. 160A); NARA M33 Roll 134 (1820 Brunswick Co., VA pp. 642-645 & 672-673); NARA M252 Roll 5 (1810 Adair Co., KY pp. 26-27); Knorr (1953) Brunswick Marriage Bonds pp. 10, 32, 65, 94, 106; VMHB Brunswick Wills Index pp. 75 & 77 (12 full_read scans) + robots.txt/CDL & Lost-Volume Compliance Log",
+      "locality": "Rockcastle & Adair Counties, Kentucky; Brunswick & Henry Counties, Virginia, USA",
+      "years": "1750-1850",
+      "names_checked": [
+        "Sarah Sutton",
+        "Sarah Wilson",
+        "U. Sutton",
+        "Jesse Braswell",
+        "John Braswell",
+        "Joel Braswell",
+        "Peterson Braswell",
+        "Betsey Braswell",
+        "Sally Braswell",
+        "Nancy Braswell",
+        "Lewis B. Taylor",
+        "John B. Thrower",
+        "Richard R. Brown",
+        "William Stephens",
+        "Stephen Stephens",
+        "John Stepens"
+      ],
+      "scope": "EXHAUSTED WITH MAJOR HITS (12 visually full_read & 1:1-crop-verified open-archive scans, 0 duplicates): (1) Recovered 1850 Rockcastle Co., KY Census p. 160A (Dw. 36, U. Sutton household: 'Sarah, 86, F, Va'), upgrading sarahWilson1764 birth to documented/original_record; (2) Recovered 1820 Meherrin Parish, Brunswick Co., VA Census (Jesse Braswell Senr 45+ & wife 45+ + Meherrin Parish Braswell households John, [likely Jeße], Peterson, & Joel [or Loel/Loet?] + Lewis B. Taylor + commissioners Richard R. Brown & John B. Thrower), 5 net-new Knorr Brunswick marriage-bond pages (1788-1810), and exact VMHB citation Brunswick Co. Will Book 10, p. 465 (1827); (3) Recovered 1810 Adair Co., KY Census p. 26 ('Wm Stephens' 45+ beside Stephen, John, & Wm Jr. 26-45); (4) Missing-volume & access-blocked notes: 1810 Henry Co., VA Federal Census is destroyed (War of 1812 loss); virginiachronicle.com (robots.txt Disallow: /), oldbaileyonline.org (Disallow: /search/*), and IA CDL book marriagesofrowan0000unse (access-restricted-item) honored strictly as access_blocked with zero bypasses.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "sarahWilson1764",
+        "jesseBraswell1750",
+        "williamStephens1745"
+      ],
+      "source_ids": [
+        "S1133",
+        "S1134",
+        "S1135",
+        "S1136",
+        "S1137",
+        "S1138"
+      ]
+    },
+    {
+      "id": "COV-588",
+      "run_id": "wave22-bottlenecks-r3",
+      "checked_date": "2027-01-01",
+      "repository": "U.S. National Archives Catalog v3 Open Digitized Originals (catalog.archives.gov)",
+      "series": "NARA M804 Pension File S. 30,950 (naId 54314457, Caleb Cox, N.C. — 4 scans) & NARA M881 Compiled Military Service Record (naId 141003237, 3d NJ Regt, Jonas/Jones Sutton — 3 scans); noted W. 6748 Thomas Curtis already archived in S540 (not duplicated)",
+      "locality": "Currituck County, North Carolina; Livingston County, Kentucky; Elizabethtown, New Jersey, USA",
+      "years": "1775-1833",
+      "names_checked": [
+        "Caleb Cox",
+        "Caleb Cox Senr",
+        "Jonas Sutton",
+        "Jones Sutton"
+      ],
+      "scope": "EXHAUSTED WITH DECISIVE DISAMBIGUATIONS (7 visually full_read original NARA scans, 0 duplicates): (1) S. 30,950 (naId 54314457) proves Livingston Co., KY pensioner Caleb [X] Cox Senr. was born 15 Jan. 1754 in Currituck Co., NC (Capt. Thomas Larue/Lurra, Col. Peter Dozier) and moved to KY ~1821 — completely distinct from calebCox1760 & calebCox1789; (2) M881 3d NJ Regt (naId 141003237) documents Pvt. Jonas/Jones Sutton serving 9 months in Capt. Thomas Paterson's / Lt. Col. Francis Barber's Co., Col. Elias Dayton's Regt (July 1778 On Guard; discharged 1 Mar. 1779 at Elizabethtown) — preserved honestly as unassigned NJ service pending age/township identification.",
+      "status": "exhausted_with_hits",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "calebCox1760",
+        "calebCox1789",
+        "jonasSutton1721",
+        "jonasSutton1764"
+      ],
+      "source_ids": [
+        "S1139",
+        "S1140"
+      ]
+    },
+    {
+      "id": "COV-589",
+      "run_id": "wave22-bottlenecks-r3",
+      "checked_date": "2027-01-01",
+      "repository": "FamilySearch Catalog (FS-L1-450) & Internet Archive 1790 North Carolina Census (headsoffamiliesa00innort — Unfinished Under Quota Guard)",
+      "series": "FS-L1-450 Woolstone, Gloucestershire Church Records Catalog (5 entries, 1500-1800) + 1790 NC Census Index Text Triage (Rowan Whitaker p. 170, Randolph Curtis p. 101, Bryant pp. 53/58/67/84/147/186-187, Moffitt pp. 160/177, Reavis p. 184)",
+      "locality": "Woolstone, Gloucestershire, England, UK; Rowan, Randolph, & Surry Counties, North Carolina, USA",
+      "years": "1500-1800",
+      "names_checked": [
+        "Roberts (Woolstone)",
+        "William Whitaker",
+        "Thomas Curtis",
+        "John Bryant",
+        "William Moffitt",
+        "John Reavis"
+      ],
+      "scope": "UNFINISHED / PARTIAL TRIAGE (honestly stopped before downloading full-res 1790 NC page scans under #72 Quota Guard): (1) FS-L1-450 catalog receipt confirms 5 Woolstone, Gloucestershire Church Records entries (1500-1800: 1 Church records + 4 Indexes; 1 home-viewable Online item + 3 Affiliate-Library-locked items; koha IDs not yet extracted from rendered DOM); (2) 1790 NC Census (headsoffamiliesa00innort) text index located exact candidate printed pages — Rowan Co. William Whitaker Sr. & Jr. (p. 170), Randolph Co. Thomas Curtis Sr. & Jr. (p. 101), John Bryant (pp. 53/58/67/84/147/186-187), William Moffitt (pp. 160/177), and John/James/Jesse/Joseph Reavis (p. 184) — queued for Wave 23 full-res page downloads and visual full_read (B- unread ceiling strictly honored; zero claims promoted from text index).",
+      "status": "partial_band",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "georgeRoberts1601",
+        "johnRoberts1559",
+        "williamWhitaker1740",
+        "thomasCurtis1740",
+        "eleanorMarieBryant1740"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "COV-590",
+      "run_id": "wave22-elkis-r2",
+      "checked_date": "2027-01-02",
+      "repository": "Szukaj w Archiwach (AP Zamość Fond 88/778/0 Kryłów Jewish Vital Registers)",
+      "series": "Kryłów 1886 & 1888 Births Indexes (103/103 1886-1888 w/ S1011) + ALL 4 Surviving 1904/1906/1907/1908 Marriages Indexes (38/38; 1905 Missing Volume Gap) + 1908 Births Index (59/59)",
+      "locality": "Kryłów, Hrubieszów uyezd, Lublin gubernia, Poland",
+      "years": "1886-1888, 1904-1908",
+      "names_checked": [
+        "Elkis",
+        "Reisel",
+        "Ressels",
+        "Resels",
+        "Sura bat R' Chaim"
+      ],
+      "scope": "100% visual full-read of Kryłów 1886 Births Index (31/31, Unit 10505576), 1888 Births Index (36/36, Unit 10505578 — completing 103/103 1886-1888 with S1011 1887), ALL 4 surviving 1904/1906/1907/1908 Marriages Indexes (38/38: 10+10+4+14), and 1908 Births Index (59/59, Unit 10436878). Explicitly documents 1905 Kryłów Marriages as a MISSING ARCHIVAL VOLUME GAP in 88/778/0 (88/778/0/-/25 holds 1905 Births only). Zero Elkis, zero Reisel/Ressels, zero Sura daughter of Chaim across all 200 civil entries audited.",
+      "status": "exhausted_negative",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "sarahUnknownElkins",
+        "phillipElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S1148",
+        "S1149",
+        "S1150"
+      ]
+    },
+    {
+      "id": "COV-591",
+      "run_id": "wave22-elkis-r2",
+      "checked_date": "2027-01-02",
+      "repository": "Szukaj w Archiwach (AP Lublin Fond 35/1724/0 Dubienka & AP Zamość Fond 88/770/0 Grabowiec)",
+      "series": "Dubienka (zespol/4461, 116 units) & Grabowiec (zespol/84060, 45 units) Targeted Ressels Originals (1886 B #45, 1887 D #38 + 43/43 D idx + 64/64 B idx, 1888 B #6, 1890 M #3, Grabowiec 1892 M #6)",
+      "locality": "Dubienka & Grabowiec, Hrubieszów uyezd, Lublin gubernia, Poland",
+      "years": "1886-1892",
+      "names_checked": [
+        "Ressels",
+        "Resels",
+        "Reisel",
+        "Elkis",
+        "Sura bat R' Chaim"
+      ],
+      "scope": "Unlocked all 116 Dubienka units & 45 Grabowiec units via Port 9223; pulled and visually full-read 6 Dubienka _max originals + Grabowiec 1892 M #6. Proved intermarrying Dubienka tailor/merchant Ressels clan (Shmul/Aron-Shmul Ressels x Mania-Liba/Malka née Ressels; Froim & Mindla [Epel] Ressels -> Moszko, Abram, Rywka-Chaja linking Dubienka <-> Grabowiec) and exhausted 100% of Dubienka 1887 Births (64/64, 0 Ressels/Elkis/Sura bat R' Chaim) & Deaths (43/43). Remaining 1886 t.2 & 1889-1898 Dubienka + Grabowiec 1893 M #5 open for Wave 23.",
+      "status": "partial_band",
+      "evidence_level": "full_read",
+      "person_ids": [
+        "sarahUnknownElkins",
+        "chReisel"
+      ],
+      "source_ids": [
+        "S1142",
+        "S1143",
+        "S1144",
+        "S1145",
+        "S1146",
+        "S1147"
+      ]
+    },
+    {
+      "id": "COV-592",
+      "run_id": "wave22-elkis-r2",
+      "checked_date": "2027-01-02",
+      "repository": "Yad Vashem — Central Database of Shoah Victims' Names (Port 9223 No-Login Sweep)",
+      "series": "Wave 22 Round 2 Cross-Portal Feedback Sweep (8/8 HTTP 200 After Positive Control 4/4) — Ressels/Resels Global & Bug-River + Lakhva Aschmann/Heifetz",
+      "locality": "Włodzimierz Wołyński, Ustyluh, Dubienka, Hrubieszów, & Lakhva (Polesie)",
+      "years": "1890-1957",
+      "names_checked": [
+        "Elkis (positive control Wlodzimierz = 4/4)",
+        "Ressels (Dubienka & global)",
+        "Resels (global)",
+        "Reisel (Dubienka & Hrubieszów)",
+        "Aschmann (Lakhva)",
+        "Heifetz (Lakhva)"
+      ],
+      "scope": "8/8 queries HTTP 200 at >=10.5s spacing (0 blocks, positive control PASS). Archived & visually full-read 4 original scans (590605, 954081, 952959 [1957 PoTs], 11667931 [1940 POW register]) proving rare Resels/Ressels surname in Włodzimierz Wołyński; surfaced 15-member Ustyluh Resels Yizkor cluster (5082200-5082214) & Lakhva Ashman (115) / Heifetz (385) clusters (kept index_only pending page pulls).",
+      "status": "exhausted_with_hits",
+      "evidence_level": "sheet_triage",
+      "person_ids": [
+        "sarahUnknownElkins",
+        "chReisel",
+        "phillipElkins",
+        "goldieHeifitzElkiss1895"
+      ],
+      "source_ids": [
+        "S1151",
+        "S1152",
+        "S1153"
+      ]
+    },
+    {
+      "id": "COV-593",
+      "run_id": "wave22-elkis-r2",
+      "checked_date": "2027-01-02",
+      "repository": "Chronicles of Terror (chroniclesofterror.pl)",
+      "series": "Open WWII Witness Testimony Portal Probe",
+      "locality": "Kryłów, Ustyluh, Włodzimierz Wołyński",
+      "years": "1939-1945",
+      "names_checked": [
+        "Elkis",
+        "Kryłów"
+      ],
+      "scope": "NOT SEARCHED (access_blocked — NEVER negative evidence): Direct HTTP probe of chroniclesofterror.pl returned a crypto-js proof-of-work gate ('High Load - Verifying Browser'). Immediately halted per anti-bot / zero-PoW-bypass rules without solving or retrying.",
+      "status": "access_blocked",
+      "evidence_level": "unread",
+      "person_ids": [
+        "phillipElkins",
+        "leibElkins",
+        "sarahUnknownElkins"
+      ],
+      "source_ids": []
     }
   ]
 }

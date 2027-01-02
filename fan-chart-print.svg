@@ -3,9 +3,9 @@
 <title>The McIlwain–Fishman Ledger — Circular Fan Chart (Redacted)</title>
 <defs>
 <path id="warc-s3" d="M 995.92 128.23 A 878.00 878.00 0 0 1 1452.68 1743.33" fill="none"/>
-<path id="warc-s70" d="M 391.41 350.91 A 878.00 878.00 0 0 0 1429.28 1757.94" fill="none"/>
-<path id="warc-s144" d="M 421.73 325.07 A 878.00 878.00 0 0 1 724.92 164.67" fill="none"/>
-<path id="warc-s153" d="M 718.44 166.63 A 878.00 878.00 0 0 1 990.43 128.12" fill="none"/>
+<path id="warc-s71" d="M 391.41 350.91 A 878.00 878.00 0 0 0 1429.28 1757.94" fill="none"/>
+<path id="warc-s145" d="M 421.73 325.07 A 878.00 878.00 0 0 1 724.92 164.67" fill="none"/>
+<path id="warc-s154" d="M 718.44 166.63 A 878.00 878.00 0 0 1 990.43 128.12" fill="none"/>
 </defs>
 <style>
 .bg{fill:#fcfbf7;}
@@ -22,12 +22,12 @@
 <rect x="16" y="16" width="1920" height="1965" fill="none" stroke="#c9c3b6" stroke-width="1"/>
 <text class="hdr-title" x="976.0" y="58" text-anchor="middle">The McIlwain–Fishman Ledger — Fan Chart</text>
 <text class="hdr-sub" x="976.0" y="80" text-anchor="middle">McIlwain, McGlamery, Fishman &amp; Elkins Family Archive — Redacted Shareable Edition</text>
-<text class="hdr-meta" x="976.0" y="99" text-anchor="middle">Gen 0–17 · 154 unique ancestors · 4 shared (collapse) · Built 2026-12-31</text>
+<text class="hdr-meta" x="976.0" y="99" text-anchor="middle">Gen 0–17 · 155 unique ancestors · 4 shared (collapse) · Built 2027-01-01</text>
 <circle cx="976.0" cy="1006.0" r="862.0" fill="none" stroke="#c9c3b6" stroke-width="0.9"/>
 <text class="w-lbl" fill="#3875a9"><textPath href="#warc-s3" startOffset="50%" text-anchor="middle">MCILWAIN LINE</textPath></text>
-<text class="w-lbl" fill="#24908b"><textPath href="#warc-s70" startOffset="50%" text-anchor="middle">MCGLAMERY LINE</textPath></text>
-<text class="w-lbl" fill="#a77628"><textPath href="#warc-s144" startOffset="50%" text-anchor="middle">FISHMAN LINE</textPath></text>
-<text class="w-lbl" fill="#8857ae"><textPath href="#warc-s153" startOffset="50%" text-anchor="middle">ELKINS LINE</textPath></text>
+<text class="w-lbl" fill="#24908b"><textPath href="#warc-s71" startOffset="50%" text-anchor="middle">MCGLAMERY LINE</textPath></text>
+<text class="w-lbl" fill="#a77628"><textPath href="#warc-s145" startOffset="50%" text-anchor="middle">FISHMAN LINE</textPath></text>
+<text class="w-lbl" fill="#8857ae"><textPath href="#warc-s154" startOffset="50%" text-anchor="middle">ELKINS LINE</textPath></text>
 <g id="fan-s2">
 <title>David McIlwain (b. 1948) — Gen 1 — Unrated</title>
 <path d="M 979.04 872.03 A 134.00 134.00 0 1 1 886.78 906.02 L 930.72 955.26 A 68.00 68.00 0 1 0 977.54 938.02 Z" fill="#eaf2fa" stroke="#4d789e" stroke-width="1.0"/>
@@ -81,7 +81,7 @@
 <polygon points="1051.1,563.9 1055.1,567.9 1051.1,571.9 1047.1,567.9" fill="#9a630b" stroke="#fff" stroke-width="0.8"/>
 </g>
 <g id="fan-s10">
-<title>Margaret Ardrey (abt 1788–bef 1863-01-17) — Gen 6 — Documented</title>
+<title>Margaret Ardrey (abt 1788–bef 1862-12-08) — Gen 6 — Documented</title>
 <path d="M 1051.12 607.01 A 406.00 406.00 0 0 1 1083.43 614.47 L 1070.73 660.76 A 358.00 358.00 0 0 0 1042.24 654.18 Z" fill="#b1d6f6" stroke="#9a630b" stroke-width="2.1"/>
 <text x="1062.0" y="630.2" text-anchor="middle" dominant-baseline="central" transform="rotate(-77.00 1062.0 633.8)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">M. Ardrey</text>
 <text x="1062.0" y="638.6" text-anchor="middle" dominant-baseline="central" transform="rotate(-77.00 1062.0 633.8)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1788–bef.…</text>
@@ -218,7 +218,7 @@
 <polygon points="1365.6,788.0 1369.6,792.0 1365.6,796.0 1361.6,792.0" fill="#9a630b" stroke="#fff" stroke-width="0.8"/>
 </g>
 <g id="fan-s32">
-<title>Margaret Ardrey (abt 1788–bef 1863-01-17) — Gen 6 — Documented</title>
+<title>Margaret Ardrey (abt 1788–bef 1862-12-08) — Gen 6 — Documented</title>
 <path d="M 1334.99 816.37 A 406.00 406.00 0 0 1 1349.27 846.30 L 1305.14 865.18 A 358.00 358.00 0 0 0 1292.55 838.79 Z" fill="#b1d6f6" stroke="#9a630b" stroke-width="2.1"/>
 <text x="1320.8" y="837.9" text-anchor="middle" dominant-baseline="central" transform="rotate(-25.50 1320.8 841.5)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">M. Ardrey</text>
 <text x="1320.8" y="846.3" text-anchor="middle" dominant-baseline="central" transform="rotate(-25.50 1320.8 841.5)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1788–bef.…</text>
@@ -334,10 +334,10 @@
 <text x="1480.5" y="1124.0" text-anchor="middle" dominant-baseline="central" transform="rotate(12.65 1480.5 1119.2)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1731–af…</text>
 </g>
 <g id="fan-s51">
-<title>Sarah Wilson (1764–1853-01) — Gen 8 — Candidate</title>
-<path d="M 1455.13 1134.26 A 496.00 496.00 0 0 1 1443.06 1172.94 L 1401.63 1158.13 A 452.00 452.00 0 0 0 1412.63 1122.89 Z" fill="#ebf4fc" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
+<title>Sarah Wilson (abt 1764–1853-01) — Gen 8 — Documented</title>
+<path d="M 1455.13 1134.26 A 496.00 496.00 0 0 1 1443.06 1172.94 L 1401.63 1158.13 A 452.00 452.00 0 0 0 1412.63 1122.89 Z" fill="#b1d6f6" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="1428.5" y="1143.6" text-anchor="middle" dominant-baseline="central" transform="rotate(17.33 1428.5 1147.2)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">S. Wilson</text>
-<text x="1428.5" y="1152.0" text-anchor="middle" dominant-baseline="central" transform="rotate(17.33 1428.5 1147.2)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1764–1853</text>
+<text x="1428.5" y="1152.0" text-anchor="middle" dominant-baseline="central" transform="rotate(17.33 1428.5 1147.2)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1764–1853</text>
 </g>
 <g id="fan-s52">
 <title>Mary Ratikin (1789-08-07–1830-05-27) — Gen 7 — Likely</title>
@@ -430,10 +430,10 @@
 <text x="1307.7" y="1407.4" text-anchor="middle" dominant-baseline="central" transform="rotate(50.10 1307.7 1402.6)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1711–bef.…</text>
 </g>
 <g id="fan-s67">
-<title>Joseph Stacy (abt 1690–1726-01-05) — Gen 10 — Candidate</title>
-<path d="M 1365.93 1435.36 A 580.00 580.00 0 0 1 1329.59 1465.75 L 1303.99 1432.46 A 538.00 538.00 0 0 0 1337.70 1404.27 Z" fill="#ebf4fc" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
+<title>Joseph Stacy (abt 1690–bef 1729-01-20) — Gen 10 — Documented</title>
+<path d="M 1365.93 1435.36 A 580.00 580.00 0 0 1 1329.59 1465.75 L 1303.99 1432.46 A 538.00 538.00 0 0 0 1337.70 1404.27 Z" fill="#b1d6f6" stroke="#3875a9" stroke-width="1.0"/>
 <text x="1334.6" y="1431.2" text-anchor="middle" dominant-baseline="central" transform="rotate(50.10 1334.6 1434.8)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">J. Stacy</text>
-<text x="1334.6" y="1439.6" text-anchor="middle" dominant-baseline="central" transform="rotate(50.10 1334.6 1434.8)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1690–17…</text>
+<text x="1334.6" y="1439.6" text-anchor="middle" dominant-baseline="central" transform="rotate(50.10 1334.6 1434.8)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1690–be…</text>
 </g>
 <g id="fan-s68">
 <title>Simon Stacy (b. abt 1665) — Gen 11 — Candidate</title>
@@ -448,524 +448,530 @@
 <text x="1223.4" y="1361.3" text-anchor="middle" dominant-baseline="central" transform="rotate(54.78 1223.4 1356.5)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1776–1867</text>
 </g>
 <g id="fan-s70">
+<title>Jesse Braswell (bef 1756–bef 1827-12-31) — Gen 8 — Documented</title>
+<path d="M 1278.38 1399.17 A 496.00 496.00 0 0 1 1245.28 1422.54 L 1221.40 1385.58 A 452.00 452.00 0 0 0 1251.56 1364.29 Z" fill="#b1d6f6" stroke="#3875a9" stroke-width="1.0"/>
+<text x="1249.4" y="1389.6" text-anchor="middle" dominant-baseline="central" transform="rotate(54.78 1249.4 1393.2)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">J. Braswe…</text>
+<text x="1249.4" y="1398.0" text-anchor="middle" dominant-baseline="central" transform="rotate(54.78 1249.4 1393.2)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">bef. 1756–b…</text>
+</g>
+<g id="fan-s71">
 <title>Lois Eleanor McGlamery (1923-06-17–2011-02-20) — Gen 2 — Verified</title>
 <path d="M 1077.19 1173.86 A 196.00 196.00 0 0 1 845.50 859.76 L 886.78 906.02 A 134.00 134.00 0 0 0 1045.18 1120.76 Z" fill="#9ce5e1" stroke="#24908b" stroke-width="1.0"/>
 <text x="843.2" y="1101.9" text-anchor="middle" dominant-baseline="central" transform="rotate(413.59 843.2 1103.9)" font-family="Georgia,serif" font-weight="700" font-size="11.0" fill="#1a1d24">Lois Eleanor McGlamery</text>
 <text x="843.2" y="1115.9" text-anchor="middle" dominant-baseline="central" transform="rotate(413.59 843.2 1103.9)" font-family="-apple-system,sans-serif" font-size="9.1" fill="#525a66">1923–2011</text>
 </g>
-<g id="fan-s71">
+<g id="fan-s72">
 <title>Walter Gaford McGlamery (1899-12-16–1981-11-04) — Gen 3 — Verified</title>
 <path d="M 1107.13 1223.53 A 254.00 254.00 0 0 1 764.20 865.80 L 812.56 897.82 A 196.00 196.00 0 0 0 1077.19 1173.86 Z" fill="#9ce5e1" stroke="#24908b" stroke-width="1.0"/>
 <text x="813.6" y="1159.7" text-anchor="middle" dominant-baseline="central" transform="rotate(406.21 813.6 1161.7)" font-family="Georgia,serif" font-weight="700" font-size="9.6" fill="#1a1d24">Walter Gaford McGlamery</text>
 <text x="813.6" y="1172.3" text-anchor="middle" dominant-baseline="central" transform="rotate(406.21 813.6 1161.7)" font-family="-apple-system,sans-serif" font-size="7.7" fill="#525a66">1899–1981</text>
 </g>
-<g id="fan-s72">
+<g id="fan-s73">
 <title>Thomas Asbury McGlamery (1857-12-11–1943-11-26) — Gen 4 — Strongly Supported</title>
 <path d="M 1135.01 1269.78 A 308.00 308.00 0 0 1 668.02 1002.18 L 722.02 1002.85 A 254.00 254.00 0 0 0 1107.13 1223.53 Z" fill="#b7ece9" stroke="#24908b" stroke-width="1.0"/>
 <text x="836.3" y="1247.8" text-anchor="middle" dominant-baseline="central" transform="rotate(389.81 836.3 1249.8)" font-family="Georgia,serif" font-weight="700" font-size="9.6" fill="#1a1d24">Thomas Asbury McGlamery</text>
 <text x="836.3" y="1260.4" text-anchor="middle" dominant-baseline="central" transform="rotate(389.81 836.3 1249.8)" font-family="-apple-system,sans-serif" font-size="7.7" fill="#525a66">1857–1943</text>
 </g>
-<g id="fan-s73">
+<g id="fan-s74">
 <title>Miles Asbury McGlamery (1836-04-18–1863-11-16) — Gen 5 — Likely</title>
 <path d="M 1160.82 1312.60 A 358.00 358.00 0 0 1 1135.17 1326.67 L 1112.94 1281.88 A 308.00 308.00 0 0 0 1135.01 1269.78 Z" fill="#cbf1ef" stroke="#24908b" stroke-width="1.0"/>
 <text x="1136.1" y="1294.4" text-anchor="middle" dominant-baseline="central" transform="rotate(61.26 1136.1 1298.0)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">M. McGlam…</text>
 <text x="1136.1" y="1302.8" text-anchor="middle" dominant-baseline="central" transform="rotate(61.26 1136.1 1298.0)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1836–1863</text>
 </g>
-<g id="fan-s74">
+<g id="fan-s75">
 <title>Barbara Alice Eleanor Curtis (1833-10-25–1875-07-05) — Gen 5 — Likely</title>
 <path d="M 1135.17 1326.67 A 358.00 358.00 0 0 1 618.03 1001.56 L 668.02 1002.18 A 308.00 308.00 0 0 0 1112.94 1281.88 Z" fill="#cbf1ef" stroke="#24908b" stroke-width="1.0"/>
 <text x="798.8" y="1285.9" text-anchor="middle" dominant-baseline="central" transform="rotate(392.16 798.8 1287.9)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Barbara Alice Eleanor Curtis</text>
 <text x="798.8" y="1297.3" text-anchor="middle" dominant-baseline="central" transform="rotate(392.16 798.8 1287.9)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">1833–1875</text>
 </g>
-<g id="fan-s75">
+<g id="fan-s76">
 <title>Thomas Moses Curtis (1802–1885-04-11) — Gen 6 — Likely</title>
 <path d="M 1156.51 1369.67 A 406.00 406.00 0 0 1 589.93 1131.64 L 635.57 1116.78 A 358.00 358.00 0 0 0 1135.17 1326.67 Z" fill="#cbf1ef" stroke="#24908b" stroke-width="1.0"/>
 <text x="828.0" y="1356.2" text-anchor="middle" dominant-baseline="central" transform="rotate(382.79 828.0 1358.2)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Thomas Moses Curtis</text>
 <text x="828.0" y="1367.6" text-anchor="middle" dominant-baseline="central" transform="rotate(382.79 828.0 1358.2)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">1802–1885</text>
 </g>
-<g id="fan-s76">
+<g id="fan-s77">
 <title>Moses Curtis (1777-10-03–1853-09) — Gen 7 — Verified</title>
 <path d="M 1176.96 1410.87 A 452.00 452.00 0 0 1 1108.37 1438.18 L 1094.90 1394.20 A 406.00 406.00 0 0 0 1156.51 1369.67 Z" fill="#9ce5e1" stroke="#24908b" stroke-width="1.0"/>
 <text x="1134.7" y="1402.6" text-anchor="middle" dominant-baseline="central" transform="rotate(338.29 1134.7 1404.6)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Moses Curtis</text>
 <text x="1134.7" y="1414.0" text-anchor="middle" dominant-baseline="central" transform="rotate(338.29 1134.7 1404.6)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">1777–1853</text>
 </g>
-<g id="fan-s77">
+<g id="fan-s78">
 <title>Thomas Curtis (abt 1740–abt 1810) — Gen 8 — Candidate</title>
 <path d="M 1196.52 1450.28 A 496.00 496.00 0 0 1 1159.50 1466.81 L 1143.22 1425.93 A 452.00 452.00 0 0 0 1176.96 1410.87 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="1169.2" y="1435.2" text-anchor="middle" dominant-baseline="central" transform="rotate(65.94 1169.2 1438.8)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">T. Curtis</text>
 <text x="1169.2" y="1443.6" text-anchor="middle" dominant-baseline="central" transform="rotate(65.94 1169.2 1438.8)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1740–c.…</text>
 </g>
-<g id="fan-s78">
+<g id="fan-s79">
 <title>Eleanor Marie Bryant (abt 1740–abt 1810) — Gen 8 — Candidate</title>
 <path d="M 1159.50 1466.81 A 496.00 496.00 0 0 1 1121.26 1480.25 L 1108.37 1438.18 A 452.00 452.00 0 0 0 1143.22 1425.93 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="1133.2" y="1449.6" text-anchor="middle" dominant-baseline="central" transform="rotate(70.63 1133.2 1453.2)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">E. Bryant</text>
 <text x="1133.2" y="1458.0" text-anchor="middle" dominant-baseline="central" transform="rotate(70.63 1133.2 1453.2)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1740–c.…</text>
 </g>
-<g id="fan-s79">
+<g id="fan-s80">
 <title>Mary Allison (1782-12-11–1864-07) — Gen 7 — Likely</title>
 <path d="M 1108.37 1438.18 A 452.00 452.00 0 0 1 546.19 1145.87 L 589.93 1131.64 A 406.00 406.00 0 0 0 1094.90 1394.20 Z" fill="#cbf1ef" stroke="#24908b" stroke-width="1.0"/>
 <text x="778.1" y="1384.6" text-anchor="middle" dominant-baseline="central" transform="rotate(387.47 778.1 1386.6)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Mary Allison</text>
 <text x="778.1" y="1396.0" text-anchor="middle" dominant-baseline="central" transform="rotate(387.47 778.1 1386.6)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">1782–1864</text>
 </g>
-<g id="fan-s80">
+<g id="fan-s81">
 <title>Thomas Allison (abt 1755–1848-02-06) — Gen 8 — Documented</title>
 <path d="M 1121.26 1480.25 A 496.00 496.00 0 0 1 535.62 1234.22 L 574.69 1213.98 A 452.00 452.00 0 0 0 1108.37 1438.18 Z" fill="#a4e7e4" stroke="#24908b" stroke-width="1.0"/>
 <text x="792.4" y="1441.0" text-anchor="middle" dominant-baseline="central" transform="rotate(382.79 792.4 1443.0)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Thomas Allison</text>
 <text x="792.4" y="1452.4" text-anchor="middle" dominant-baseline="central" transform="rotate(382.79 792.4 1443.0)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">c. 1755–1848</text>
 </g>
-<g id="fan-s81">
+<g id="fan-s82">
 <title>Benjamin Allison Sr. (abt 1726–bef 1810-07-24) — Gen 9 — Documented</title>
 <path d="M 1133.56 1520.41 A 538.00 538.00 0 0 1 520.15 1291.73 L 555.73 1269.42 A 496.00 496.00 0 0 0 1121.26 1480.25 Z" fill="#a4e7e4" stroke="#24908b" stroke-width="1.0"/>
 <text x="795.4" y="1488.4" text-anchor="middle" dominant-baseline="central" transform="rotate(380.45 795.4 1490.4)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Benjamin Allison Sr.</text>
 <text x="795.4" y="1499.8" text-anchor="middle" dominant-baseline="central" transform="rotate(380.45 795.4 1490.4)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">c. 1726–bef. 1810</text>
 </g>
-<g id="fan-s82">
-<title>Thomas Allison (abt 1696–bef 1733-06-13) — Gen 10 — Documented</title>
+<g id="fan-s83">
+<title>Thomas Allison (abt 1696–bef 1733-05-30) — Gen 10 — Documented</title>
 <path d="M 1145.86 1560.57 A 580.00 580.00 0 0 1 647.49 1484.00 L 671.28 1449.39 A 538.00 538.00 0 0 0 1133.56 1520.41 Z" fill="#a4e7e4" stroke="#24908b" stroke-width="1.0"/>
 <text x="891.1" y="1556.5" text-anchor="middle" dominant-baseline="central" transform="rotate(368.73 891.1 1558.5)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Thomas Allison</text>
 <text x="891.1" y="1567.9" text-anchor="middle" dominant-baseline="central" transform="rotate(368.73 891.1 1558.5)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">c. 1696–bef. 1733</text>
 </g>
-<g id="fan-s83">
+<g id="fan-s84">
 <title>Charles Allison (abt 1666–1698) — Gen 11 — Strongly Supported</title>
 <path d="M 1158.16 1600.73 A 622.00 622.00 0 0 1 758.72 1588.82 L 773.39 1549.46 A 580.00 580.00 0 0 0 1145.86 1560.57 Z" fill="#b7ece9" stroke="#24908b" stroke-width="1.0"/>
 <text x="958.1" y="1604.7" text-anchor="middle" dominant-baseline="central" transform="rotate(361.71 958.1 1606.7)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Charles Allison</text>
 <text x="958.1" y="1616.1" text-anchor="middle" dominant-baseline="central" transform="rotate(361.71 958.1 1606.7)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">c. 1666–1698</text>
 </g>
-<g id="fan-s84">
+<g id="fan-s85">
 <title>Thomas Allanson (abt 1638–bet 1684-08-13 and 1684-11-11) — Gen 12 — Strongly Supported</title>
 <path d="M 1170.46 1640.89 A 664.00 664.00 0 0 1 1117.96 1654.65 L 1108.98 1613.62 A 622.00 622.00 0 0 0 1158.16 1600.73 Z" fill="#b7ece9" stroke="#24908b" stroke-width="1.0"/>
 <text x="1139.0" y="1624.4" text-anchor="middle" dominant-baseline="central" transform="rotate(75.31 1139.0 1628.0)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">T. Allan…</text>
 <text x="1139.0" y="1632.8" text-anchor="middle" dominant-baseline="central" transform="rotate(75.31 1139.0 1628.0)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1638–16…</text>
 </g>
-<g id="fan-s85">
+<g id="fan-s86">
 <title>Mary Roberts (b. abt 1645) — Gen 12 — Strongly Supported</title>
 <path d="M 1117.96 1654.65 A 664.00 664.00 0 0 1 744.05 1628.17 L 758.72 1588.82 A 622.00 622.00 0 0 0 1108.98 1613.62 Z" fill="#b7ece9" stroke="#24908b" stroke-width="1.0"/>
 <text x="930.6" y="1645.4" text-anchor="middle" dominant-baseline="central" transform="rotate(364.05 930.6 1647.4)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Mary Roberts</text>
 <text x="930.6" y="1656.8" text-anchor="middle" dominant-baseline="central" transform="rotate(364.05 930.6 1647.4)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">b. c. 1645</text>
 </g>
-<g id="fan-s86">
+<g id="fan-s87">
 <title>George Roberts (b. 1601-01-15) — Gen 13 — Likely</title>
 <path d="M 1126.51 1693.72 A 704.00 704.00 0 0 1 840.74 1696.88 L 848.43 1657.63 A 664.00 664.00 0 0 0 1117.96 1654.65 Z" fill="#cbf1ef" stroke="#24908b" stroke-width="1.0"/>
 <text x="983.6" y="1690.0" text-anchor="middle" dominant-baseline="central" transform="rotate(359.37 983.6 1690.0)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">George Roberts</text>
 </g>
-<g id="fan-s87">
+<g id="fan-s88">
 <title>John Roberts (abt 1559–bef 1615-11-29) — Gen 14 — Candidate</title>
 <path d="M 1134.63 1730.84 A 742.00 742.00 0 0 1 893.38 1743.39 L 897.62 1705.62 A 704.00 704.00 0 0 0 1126.51 1693.72 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="1013.5" y="1728.0" text-anchor="middle" dominant-baseline="central" transform="rotate(357.02 1013.5 1728.0)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">John Roberts</text>
 </g>
-<g id="fan-s88">
+<g id="fan-s89">
 <title>John Roberts (abt 1535–1581) — Gen 15 — Likely</title>
 <path d="M 1142.76 1767.97 A 780.00 780.00 0 0 1 1016.50 1784.95 L 1014.52 1747.00 A 742.00 742.00 0 0 0 1134.63 1730.84 Z" fill="#cbf1ef" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="1077.4" y="1760.2" text-anchor="middle" dominant-baseline="central" transform="rotate(352.34 1077.4 1760.2)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">John Roberts</text>
 </g>
-<g id="fan-s89">
+<g id="fan-s90">
 <title>Thomas Roberts (abt 1500–1557) — Gen 16 — Likely</title>
 <path d="M 1150.88 1805.09 A 818.00 818.00 0 0 1 1085.04 1816.70 L 1079.97 1779.04 A 780.00 780.00 0 0 0 1142.76 1767.97 Z" fill="#cbf1ef" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="1114.8" y="1789.3" text-anchor="middle" dominant-baseline="central" transform="rotate(80.00 1114.8 1792.9)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">T. Robe…</text>
 <text x="1114.8" y="1797.7" text-anchor="middle" dominant-baseline="central" transform="rotate(80.00 1114.8 1792.9)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1500–1…</text>
 </g>
-<g id="fan-s90">
+<g id="fan-s91">
 <title>Elizabeth Roberts (d. aft 1580) — Gen 16 — Candidate</title>
 <path d="M 1085.04 1816.70 A 818.00 818.00 0 0 1 1018.47 1822.90 L 1016.50 1784.95 A 780.00 780.00 0 0 0 1079.97 1779.04 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="1050.1" y="1798.0" text-anchor="middle" dominant-baseline="central" transform="rotate(84.68 1050.1 1801.6)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">E. Robe…</text>
 <text x="1050.1" y="1806.4" text-anchor="middle" dominant-baseline="central" transform="rotate(84.68 1050.1 1801.6)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">d. aft. 1…</text>
 </g>
-<g id="fan-s91">
+<g id="fan-s92">
 <title>Elizabeth Clevely (abt 1539–aft 1580) — Gen 15 — Candidate</title>
 <path d="M 1016.50 1784.95 A 780.00 780.00 0 0 1 889.15 1781.15 L 893.38 1743.39 A 742.00 742.00 0 0 0 1014.52 1747.00 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="953.3" y="1766.7" text-anchor="middle" dominant-baseline="central" transform="rotate(361.71 953.3 1766.7)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Elizabeth Clevely</text>
 </g>
-<g id="fan-s92">
+<g id="fan-s93">
 <title>Nicholas Clevely (abt 1515–1550) — Gen 16 — Likely</title>
 <path d="M 1018.47 1822.90 A 818.00 818.00 0 0 1 951.61 1823.64 L 952.75 1785.65 A 780.00 780.00 0 0 0 1016.50 1784.95 Z" fill="#cbf1ef" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="984.8" y="1801.4" text-anchor="middle" dominant-baseline="central" transform="rotate(89.37 984.8 1805.0)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">N. Clev…</text>
 <text x="984.8" y="1809.8" text-anchor="middle" dominant-baseline="central" transform="rotate(89.37 984.8 1805.0)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1515–1…</text>
 </g>
-<g id="fan-s93">
+<g id="fan-s94">
 <title>(Unknown Smythe) Clevely (abt 1518–aft 1550) — Gen 16 — Candidate</title>
 <path d="M 951.61 1823.64 A 818.00 818.00 0 0 1 884.92 1818.91 L 889.15 1781.15 A 780.00 780.00 0 0 0 952.75 1785.65 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="919.6" y="1799.4" text-anchor="middle" dominant-baseline="central" transform="rotate(274.05 919.6 1803.0)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">(. Clev…</text>
 <text x="919.6" y="1807.8" text-anchor="middle" dominant-baseline="central" transform="rotate(274.05 919.6 1803.0)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1518–a…</text>
 </g>
-<g id="fan-s94">
+<g id="fan-s95">
 <title>Catherine Smythe (abt 1490–1554) — Gen 17 — Likely</title>
 <path d="M 950.48 1861.62 A 856.00 856.00 0 0 1 880.69 1856.68 L 884.92 1818.91 A 818.00 818.00 0 0 0 951.61 1823.64 Z" fill="#cbf1ef" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="916.9" y="1840.9" text-anchor="middle" dominant-baseline="central" transform="rotate(364.05 916.9 1840.9)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Catherine S…</text>
 </g>
-<g id="fan-s95">
+<g id="fan-s96">
 <title>Margaret Roberts (b. abt 1565) — Gen 14 — Candidate</title>
 <path d="M 893.38 1743.39 A 742.00 742.00 0 0 1 833.44 1734.18 L 840.74 1696.88 A 704.00 704.00 0 0 0 897.62 1705.62 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="866.2" y="1717.0" text-anchor="middle" dominant-baseline="central" transform="rotate(278.73 866.2 1720.6)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">M. Robe…</text>
 <text x="866.2" y="1725.4" text-anchor="middle" dominant-baseline="central" transform="rotate(278.73 866.2 1720.6)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. c. 1565</text>
 </g>
-<g id="fan-s96">
+<g id="fan-s97">
 <title>Anne Reade (b. 1618-01-11) — Gen 13 — Candidate</title>
 <path d="M 840.74 1696.88 A 704.00 704.00 0 0 1 730.08 1665.65 L 744.05 1628.17 A 664.00 664.00 0 0 0 848.43 1657.63 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="790.2" y="1664.3" text-anchor="middle" dominant-baseline="central" transform="rotate(375.76 790.2 1664.3)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Anne Reade</text>
 </g>
-<g id="fan-s97">
+<g id="fan-s98">
 <title>George Reade (abt 1580–1645-09-28) — Gen 14 — Candidate</title>
 <path d="M 833.44 1734.18 A 742.00 742.00 0 0 1 774.45 1720.10 L 784.77 1683.53 A 704.00 704.00 0 0 0 840.74 1696.88 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="808.2" y="1705.7" text-anchor="middle" dominant-baseline="central" transform="rotate(283.42 808.2 1709.3)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">G. Reade</text>
 <text x="808.2" y="1714.1" text-anchor="middle" dominant-baseline="central" transform="rotate(283.42 808.2 1709.3)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1580–1…</text>
 </g>
-<g id="fan-s98">
+<g id="fan-s99">
 <title>Mary Reade (d. aft 1645-10-03) — Gen 14 — Documented</title>
 <path d="M 774.45 1720.10 A 742.00 742.00 0 0 1 716.80 1701.26 L 730.08 1665.65 A 704.00 704.00 0 0 0 784.77 1683.53 Z" fill="#a4e7e4" stroke="#24908b" stroke-width="1.0"/>
 <text x="751.3" y="1689.6" text-anchor="middle" dominant-baseline="central" transform="rotate(288.10 751.3 1693.2)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">M. Reade</text>
 <text x="751.3" y="1698.0" text-anchor="middle" dominant-baseline="central" transform="rotate(288.10 751.3 1693.2)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">d. aft. 1…</text>
 </g>
-<g id="fan-s99">
+<g id="fan-s100">
 <title>Elizabeth Posey (b. abt 1675) — Gen 11 — Candidate</title>
 <path d="M 758.72 1588.82 A 622.00 622.00 0 0 1 623.71 1518.61 L 647.49 1484.00 A 580.00 580.00 0 0 0 773.39 1549.46 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="698.7" y="1537.2" text-anchor="middle" dominant-baseline="central" transform="rotate(387.47 698.7 1539.2)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Elizabeth Posey</text>
 <text x="698.7" y="1548.6" text-anchor="middle" dominant-baseline="central" transform="rotate(387.47 698.7 1539.2)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">b. c. 1675</text>
 </g>
-<g id="fan-s100">
+<g id="fan-s101">
 <title>John Posey Sr. (abt 1649–bef 1689-07-04) — Gen 12 — Verified</title>
 <path d="M 744.05 1628.17 A 664.00 664.00 0 0 1 645.86 1582.11 L 666.75 1545.67 A 622.00 622.00 0 0 0 758.72 1588.82 Z" fill="#9ce5e1" stroke="#24908b" stroke-width="1.0"/>
 <text x="702.9" y="1586.1" text-anchor="middle" dominant-baseline="central" transform="rotate(385.13 702.9 1588.1)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">John Posey Sr.</text>
 <text x="702.9" y="1597.5" text-anchor="middle" dominant-baseline="central" transform="rotate(385.13 702.9 1588.1)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">c. 1649–bef. 1689</text>
 </g>
-<g id="fan-s101">
+<g id="fan-s102">
 <title>Francis Posey (abt 1619–1654) — Gen 13 — Strongly Supported</title>
 <path d="M 730.08 1665.65 A 704.00 704.00 0 0 1 677.03 1643.36 L 694.02 1607.15 A 664.00 664.00 0 0 0 744.05 1628.17 Z" fill="#b7ece9" stroke="#24908b" stroke-width="1.0"/>
 <text x="711.1" y="1633.0" text-anchor="middle" dominant-baseline="central" transform="rotate(292.79 711.1 1636.6)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">F. Posey</text>
 <text x="711.1" y="1641.4" text-anchor="middle" dominant-baseline="central" transform="rotate(292.79 711.1 1636.6)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1619–16…</text>
 </g>
-<g id="fan-s102">
+<g id="fan-s103">
 <title>Elizabeth Posey (abt 1625–bef 1669) — Gen 13 — Candidate</title>
 <path d="M 677.03 1643.36 A 704.00 704.00 0 0 1 625.98 1616.82 L 645.86 1582.11 A 664.00 664.00 0 0 0 694.02 1607.15 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="660.5" y="1609.3" text-anchor="middle" dominant-baseline="central" transform="rotate(297.47 660.5 1612.9)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">E. Posey</text>
 <text x="660.5" y="1617.7" text-anchor="middle" dominant-baseline="central" transform="rotate(297.47 660.5 1612.9)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1625–be…</text>
 </g>
-<g id="fan-s103">
+<g id="fan-s104">
 <title>Susanna Posey (abt 1650–bef 1716-10-13) — Gen 12 — Candidate</title>
 <path d="M 645.86 1582.11 A 664.00 664.00 0 0 1 599.92 1553.23 L 623.71 1518.61 A 622.00 622.00 0 0 0 666.75 1545.67 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="633.8" y="1546.8" text-anchor="middle" dominant-baseline="central" transform="rotate(302.16 633.8 1550.4)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">S. Posey</text>
 <text x="633.8" y="1555.2" text-anchor="middle" dominant-baseline="central" transform="rotate(302.16 633.8 1550.4)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1650–be…</text>
 </g>
-<g id="fan-s104">
+<g id="fan-s105">
 <title>Barbara Burch (abt 1697–1750-06-21) — Gen 10 — Candidate</title>
 <path d="M 647.49 1484.00 A 580.00 580.00 0 0 1 484.56 1314.03 L 520.15 1291.73 A 538.00 538.00 0 0 0 671.28 1449.39 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="572.5" y="1390.8" text-anchor="middle" dominant-baseline="central" transform="rotate(406.21 572.5 1392.8)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Barbara Burch</text>
 <text x="572.5" y="1402.2" text-anchor="middle" dominant-baseline="central" transform="rotate(406.21 572.5 1392.8)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">c. 1697–1750</text>
 </g>
-<g id="fan-s105">
+<g id="fan-s106">
 <title>Oliver Burch (abt 1647–bef 1729-05-27) — Gen 11 — Verified</title>
 <path d="M 623.71 1518.61 A 622.00 622.00 0 0 1 509.78 1417.73 L 541.26 1389.93 A 580.00 580.00 0 0 0 647.49 1484.00 Z" fill="#9ce5e1" stroke="#24908b" stroke-width="1.0"/>
 <text x="577.6" y="1453.9" text-anchor="middle" dominant-baseline="central" transform="rotate(401.53 577.6 1455.9)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Oliver Burch</text>
 <text x="577.6" y="1465.3" text-anchor="middle" dominant-baseline="central" transform="rotate(401.53 577.6 1455.9)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">c. 1647–bef. 1729</text>
 </g>
-<g id="fan-s106">
+<g id="fan-s107">
 <title>Thomas Britch (b. 1622-06-18) — Gen 12 — Candidate</title>
 <path d="M 599.92 1553.23 A 664.00 664.00 0 0 1 515.85 1484.71 L 544.96 1454.43 A 622.00 622.00 0 0 0 623.71 1518.61 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="569.8" y="1502.4" text-anchor="middle" dominant-baseline="central" transform="rotate(399.18 569.8 1504.4)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Thomas Britch</text>
 <text x="569.8" y="1513.8" text-anchor="middle" dominant-baseline="central" transform="rotate(399.18 569.8 1504.4)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">b. 1622</text>
 </g>
-<g id="fan-s107">
+<g id="fan-s108">
 <title>Oliver Britch (Dates unknown) — Gen 13 — Candidate</title>
 <path d="M 577.26 1586.19 A 704.00 704.00 0 0 1 531.21 1551.69 L 556.48 1520.69 A 664.00 664.00 0 0 0 599.92 1553.23 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="565.9" y="1549.8" text-anchor="middle" dominant-baseline="central" transform="rotate(306.84 565.9 1553.4)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">O. Britch</text>
 <text x="565.9" y="1558.2" text-anchor="middle" dominant-baseline="central" transform="rotate(306.84 565.9 1553.4)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">Dates unkn…</text>
 </g>
-<g id="fan-s108">
+<g id="fan-s109">
 <title>Ales Readhead (Dates unknown) — Gen 13 — Candidate</title>
 <path d="M 531.21 1551.69 A 704.00 704.00 0 0 1 488.13 1513.54 L 515.85 1484.71 A 664.00 664.00 0 0 0 556.48 1520.69 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="522.5" y="1514.5" text-anchor="middle" dominant-baseline="central" transform="rotate(311.53 522.5 1518.1)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">A. Readh…</text>
 <text x="522.5" y="1522.9" text-anchor="middle" dominant-baseline="central" transform="rotate(311.53 522.5 1518.1)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">Dates unkn…</text>
 </g>
-<g id="fan-s109">
+<g id="fan-s110">
 <title>Annas Britch (Dates unknown) — Gen 12 — Candidate</title>
 <path d="M 515.85 1484.71 A 664.00 664.00 0 0 1 478.30 1445.53 L 509.78 1417.73 A 622.00 622.00 0 0 0 544.96 1454.43 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="511.8" y="1447.4" text-anchor="middle" dominant-baseline="central" transform="rotate(316.21 511.8 1451.0)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">A. Britch</text>
 <text x="511.8" y="1455.8" text-anchor="middle" dominant-baseline="central" transform="rotate(316.21 511.8 1451.0)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">Dates unkn…</text>
 </g>
-<g id="fan-s110">
+<g id="fan-s111">
 <title>Barbara Tennison (abt 1660–bef 1743-06-14) — Gen 11 — Verified</title>
 <path d="M 509.78 1417.73 A 622.00 622.00 0 0 1 448.97 1336.34 L 484.56 1314.03 A 580.00 580.00 0 0 0 541.26 1389.93 Z" fill="#9ce5e1" stroke="#24908b" stroke-width="1.0"/>
 <text x="494.5" y="1363.7" text-anchor="middle" dominant-baseline="central" transform="rotate(413.24 494.5 1365.7)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Barbara Tennison</text>
 <text x="494.5" y="1375.1" text-anchor="middle" dominant-baseline="central" transform="rotate(413.24 494.5 1365.7)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">c. 1660–bef. 1743</text>
 </g>
-<g id="fan-s111">
+<g id="fan-s112">
 <title>Justinian Tennison (abt 1629–1699) — Gen 12 — Strongly Supported</title>
 <path d="M 478.30 1445.53 A 664.00 664.00 0 0 1 444.06 1403.42 L 477.71 1378.28 A 622.00 622.00 0 0 0 509.78 1417.73 Z" fill="#b7ece9" stroke="#24908b" stroke-width="1.0"/>
 <text x="477.0" y="1408.0" text-anchor="middle" dominant-baseline="central" transform="rotate(320.89 477.0 1411.6)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">J. Tenni…</text>
 <text x="477.0" y="1416.4" text-anchor="middle" dominant-baseline="central" transform="rotate(320.89 477.0 1411.6)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1629–16…</text>
 </g>
-<g id="fan-s112">
+<g id="fan-s113">
 <title>Katherine Gresham (abt 1640–aft 1711) — Gen 12 — Candidate</title>
 <path d="M 444.06 1403.42 A 664.00 664.00 0 0 1 413.38 1358.65 L 448.97 1336.34 A 622.00 622.00 0 0 0 477.71 1378.28 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="445.6" y="1365.9" text-anchor="middle" dominant-baseline="central" transform="rotate(325.58 445.6 1369.5)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">K. Gresh…</text>
 <text x="445.6" y="1374.3" text-anchor="middle" dominant-baseline="central" transform="rotate(325.58 445.6 1369.5)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1640–af…</text>
 </g>
-<g id="fan-s113">
-<title>John Gresham (abt 1613–1656-02) — Gen 13 — Candidate</title>
-<path d="M 412.02 1427.36 A 704.00 704.00 0 0 1 379.49 1379.89 L 413.38 1358.65 A 664.00 664.00 0 0 0 444.06 1403.42 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
-<text x="411.8" y="1389.0" text-anchor="middle" dominant-baseline="central" transform="rotate(325.58 411.8 1392.6)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">J. Gresh…</text>
-<text x="411.8" y="1397.4" text-anchor="middle" dominant-baseline="central" transform="rotate(325.58 411.8 1392.6)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1613–16…</text>
-</g>
 <g id="fan-s114">
+<title>John Gresham (abt 1613–bef 1657-01-23) — Gen 13 — Documented</title>
+<path d="M 412.02 1427.36 A 704.00 704.00 0 0 1 379.49 1379.89 L 413.38 1358.65 A 664.00 664.00 0 0 0 444.06 1403.42 Z" fill="#a4e7e4" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
+<text x="411.8" y="1389.0" text-anchor="middle" dominant-baseline="central" transform="rotate(325.58 411.8 1392.6)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">J. Gresh…</text>
+<text x="411.8" y="1397.4" text-anchor="middle" dominant-baseline="central" transform="rotate(325.58 411.8 1392.6)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1613–be…</text>
+</g>
+<g id="fan-s115">
 <title>Mary Bird (abt 1734–bef 1829-01-27) — Gen 9 — Strongly Supported</title>
 <path d="M 520.15 1291.73 A 538.00 538.00 0 0 1 498.33 1253.55 L 535.62 1234.22 A 496.00 496.00 0 0 0 555.73 1269.42 Z" fill="#b7ece9" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="527.1" y="1258.8" text-anchor="middle" dominant-baseline="central" transform="rotate(330.26 527.1 1262.4)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">Mary Bird</text>
 <text x="527.1" y="1267.2" text-anchor="middle" dominant-baseline="central" transform="rotate(330.26 527.1 1262.4)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1734–be…</text>
 </g>
-<g id="fan-s115">
+<g id="fan-s116">
 <title>Cassandra Bird (1760-04-25–1854) — Gen 8 — Likely</title>
 <path d="M 535.62 1234.22 A 496.00 496.00 0 0 1 504.35 1159.49 L 546.19 1145.87 A 452.00 452.00 0 0 0 574.69 1213.98 Z" fill="#cbf1ef" stroke="#24908b" stroke-width="1.0"/>
 <text x="538.8" y="1187.0" text-anchor="middle" dominant-baseline="central" transform="rotate(427.29 538.8 1189.0)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Cassandra Bird</text>
 <text x="538.8" y="1198.4" text-anchor="middle" dominant-baseline="central" transform="rotate(427.29 538.8 1189.0)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">1760–1854</text>
 </g>
-<g id="fan-s116">
+<g id="fan-s117">
 <title>Benjamin Bird (1725-06-13–1824) — Gen 9 — Candidate</title>
 <path d="M 498.33 1253.55 A 538.00 538.00 0 0 1 479.71 1213.71 L 518.46 1197.49 A 496.00 496.00 0 0 0 535.62 1234.22 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="507.6" y="1221.3" text-anchor="middle" dominant-baseline="central" transform="rotate(334.95 507.6 1224.9)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">B. Bird</text>
 <text x="507.6" y="1229.7" text-anchor="middle" dominant-baseline="central" transform="rotate(334.95 507.6 1224.9)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1725–1824</text>
 </g>
-<g id="fan-s117">
+<g id="fan-s118">
 <title>Elizabeth Allison (abt 1743–1823) — Gen 9 — Candidate</title>
 <path d="M 479.71 1213.71 A 538.00 538.00 0 0 1 464.41 1172.49 L 504.35 1159.49 A 496.00 496.00 0 0 0 518.46 1197.49 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="491.3" y="1182.3" text-anchor="middle" dominant-baseline="central" transform="rotate(339.63 491.3 1185.9)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">E. Allis…</text>
 <text x="491.3" y="1190.7" text-anchor="middle" dominant-baseline="central" transform="rotate(339.63 491.3 1185.9)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1743–18…</text>
 </g>
-<g id="fan-s118">
+<g id="fan-s119">
 <title>Mary Moffitt (abt 1797–abt 1885) — Gen 6 — Likely</title>
 <path d="M 589.93 1131.64 A 406.00 406.00 0 0 1 570.03 1000.96 L 618.03 1001.56 A 358.00 358.00 0 0 0 635.57 1116.78 Z" fill="#cbf1ef" stroke="#24908b" stroke-width="1.0"/>
 <text x="598.4" y="1061.5" text-anchor="middle" dominant-baseline="central" transform="rotate(261.34 598.4 1063.5)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Mary Moffitt</text>
 <text x="598.4" y="1072.9" text-anchor="middle" dominant-baseline="central" transform="rotate(261.34 598.4 1063.5)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">c. 1797–c. 1885</text>
 </g>
-<g id="fan-s119">
+<g id="fan-s120">
 <title>John Moffitt (1767-12-16–1854-04-24) — Gen 7 — Likely</title>
 <path d="M 546.19 1145.87 A 452.00 452.00 0 0 1 529.15 1074.04 L 574.63 1067.11 A 406.00 406.00 0 0 0 589.93 1131.64 Z" fill="#cbf1ef" stroke="#24908b" stroke-width="1.0"/>
 <text x="558.6" y="1103.0" text-anchor="middle" dominant-baseline="central" transform="rotate(436.66 558.6 1105.0)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">John Moffitt</text>
 <text x="558.6" y="1114.4" text-anchor="middle" dominant-baseline="central" transform="rotate(436.66 558.6 1105.0)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">1767–1854</text>
 </g>
-<g id="fan-s120">
+<g id="fan-s121">
 <title>John Moffitt Sr. (b. abt 1740) — Gen 8 — Candidate</title>
 <path d="M 504.35 1159.49 A 496.00 496.00 0 0 1 493.39 1120.46 L 536.20 1110.30 A 452.00 452.00 0 0 0 546.19 1145.87 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="519.6" y="1130.5" text-anchor="middle" dominant-baseline="central" transform="rotate(344.32 519.6 1134.1)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">J. Sr.</text>
 <text x="519.6" y="1138.9" text-anchor="middle" dominant-baseline="central" transform="rotate(344.32 519.6 1134.1)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. c. 1740</text>
 </g>
-<g id="fan-s121">
+<g id="fan-s122">
 <title>Sarah Margaret Donahoe (b. abt 1745) — Gen 8 — Candidate</title>
 <path d="M 493.39 1120.46 A 496.00 496.00 0 0 1 485.65 1080.66 L 529.15 1074.04 A 452.00 452.00 0 0 0 536.20 1110.30 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="510.7" y="1092.8" text-anchor="middle" dominant-baseline="central" transform="rotate(349.00 510.7 1096.4)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">S. Donahoe</text>
 <text x="510.7" y="1101.2" text-anchor="middle" dominant-baseline="central" transform="rotate(349.00 510.7 1096.4)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. c. 1745</text>
 </g>
-<g id="fan-s122">
+<g id="fan-s123">
 <title>Sarah Whitaker (1767-11-29–aft 1840) — Gen 7 — Likely</title>
 <path d="M 529.15 1074.04 A 452.00 452.00 0 0 1 524.03 1000.39 L 570.03 1000.96 A 406.00 406.00 0 0 0 574.63 1067.11 Z" fill="#cbf1ef" stroke="#24908b" stroke-width="1.0"/>
 <text x="548.0" y="1033.7" text-anchor="middle" dominant-baseline="central" transform="rotate(266.03 548.0 1035.7)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Sarah Whita…</text>
 <text x="548.0" y="1045.1" text-anchor="middle" dominant-baseline="central" transform="rotate(266.03 548.0 1035.7)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">1767–aft. 1…</text>
 </g>
-<g id="fan-s123">
+<g id="fan-s124">
 <title>William Whitaker Jr. (b. abt 1740) — Gen 8 — Candidate</title>
 <path d="M 485.65 1080.66 A 496.00 496.00 0 0 1 481.19 1040.37 L 525.09 1037.32 A 452.00 452.00 0 0 0 529.15 1074.04 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="504.9" y="1054.5" text-anchor="middle" dominant-baseline="central" transform="rotate(353.68 504.9 1058.1)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">W. Jr.</text>
 <text x="504.9" y="1062.9" text-anchor="middle" dominant-baseline="central" transform="rotate(353.68 504.9 1058.1)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. c. 1740</text>
 </g>
-<g id="fan-s124">
+<g id="fan-s125">
 <title>Abigail Donahue (b. abt 1745) — Gen 8 — Candidate</title>
 <path d="M 481.19 1040.37 A 496.00 496.00 0 0 1 480.04 999.84 L 524.03 1000.39 A 452.00 452.00 0 0 0 525.09 1037.32 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="502.2" y="1015.9" text-anchor="middle" dominant-baseline="central" transform="rotate(358.37 502.2 1019.5)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">A. Donahue</text>
 <text x="502.2" y="1024.3" text-anchor="middle" dominant-baseline="central" transform="rotate(358.37 502.2 1019.5)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. c. 1745</text>
 </g>
-<g id="fan-s125">
+<g id="fan-s126">
 <title>Martha Elizabeth Cox (1869-11–1920-03) — Gen 4 — Documented</title>
 <path d="M 668.02 1002.18 A 308.00 308.00 0 0 1 719.17 836.00 L 764.20 865.80 A 254.00 254.00 0 0 0 722.02 1002.85 Z" fill="#a4e7e4" stroke="#24908b" stroke-width="1.0"/>
 <text x="707.4" y="921.3" text-anchor="middle" dominant-baseline="central" transform="rotate(287.11 707.4 923.3)" font-family="Georgia,serif" font-weight="700" font-size="9.6" fill="#1a1d24">Martha Elizabeth Cox</text>
 <text x="707.4" y="933.9" text-anchor="middle" dominant-baseline="central" transform="rotate(287.11 707.4 923.3)" font-family="-apple-system,sans-serif" font-size="7.7" fill="#525a66">1869–1920</text>
 </g>
-<g id="fan-s126">
+<g id="fan-s127">
 <title>Macon Sobieskie Cox (1837-06-21–1886-08-06) — Gen 5 — Likely</title>
 <path d="M 618.03 1001.56 A 358.00 358.00 0 0 1 623.53 943.34 L 672.75 952.09 A 308.00 308.00 0 0 0 668.02 1002.18 Z" fill="#cbf1ef" stroke="#24908b" stroke-width="1.0"/>
 <text x="644.5" y="971.1" text-anchor="middle" dominant-baseline="central" transform="rotate(365.40 644.5 974.7)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">M. Cox</text>
 <text x="644.5" y="979.5" text-anchor="middle" dominant-baseline="central" transform="rotate(365.40 644.5 974.7)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1837–1886</text>
 </g>
-<g id="fan-s127">
+<g id="fan-s128">
 <title>Ancel Cox (b. abt 1802) — Gen 6 — Candidate</title>
 <path d="M 570.03 1000.96 A 406.00 406.00 0 0 1 571.80 967.82 L 619.59 972.34 A 358.00 358.00 0 0 0 618.03 1001.56 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="594.5" y="982.1" text-anchor="middle" dominant-baseline="central" transform="rotate(363.05 594.5 985.7)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">Ancel Cox</text>
 <text x="594.5" y="990.5" text-anchor="middle" dominant-baseline="central" transform="rotate(363.05 594.5 985.7)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. c. 1802</text>
 </g>
-<g id="fan-s128">
+<g id="fan-s129">
 <title>Elizabeth Reavis (b. abt 1804) — Gen 6 — Candidate</title>
 <path d="M 571.80 967.82 A 406.00 406.00 0 0 1 576.27 934.94 L 623.53 943.34 A 358.00 358.00 0 0 0 619.59 972.34 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="597.5" y="951.0" text-anchor="middle" dominant-baseline="central" transform="rotate(367.74 597.5 954.6)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">E. Reavis</text>
 <text x="597.5" y="959.4" text-anchor="middle" dominant-baseline="central" transform="rotate(367.74 597.5 954.6)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. c. 1804</text>
 </g>
-<g id="fan-s129">
+<g id="fan-s130">
 <title>Mahala Jane Gatley (1845-02-04–1917) — Gen 5 — Candidate</title>
 <path d="M 623.53 943.34 A 358.00 358.00 0 0 1 677.47 808.40 L 719.17 836.00 A 308.00 308.00 0 0 0 672.75 952.09 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="666.8" y="880.4" text-anchor="middle" dominant-baseline="central" transform="rotate(291.79 666.8 882.4)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Mahala Jane Gatley</text>
 <text x="666.8" y="891.8" text-anchor="middle" dominant-baseline="central" transform="rotate(291.79 666.8 882.4)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">1845–1917</text>
 </g>
-<g id="fan-s130">
+<g id="fan-s131">
 <title>Henry Chambers Gately (1816-05-29–1883) — Gen 6 — Candidate</title>
 <path d="M 576.27 934.94 A 406.00 406.00 0 0 1 593.17 870.82 L 638.43 886.80 A 358.00 358.00 0 0 0 623.53 943.34 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="606.6" y="905.1" text-anchor="middle" dominant-baseline="central" transform="rotate(374.76 606.6 908.7)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">H. Gately</text>
 <text x="606.6" y="913.5" text-anchor="middle" dominant-baseline="central" transform="rotate(374.76 606.6 908.7)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1816–1883</text>
 </g>
-<g id="fan-s131">
+<g id="fan-s132">
 <title>William Kader Gately (abt 1786–abt 1823) — Gen 7 — Candidate</title>
 <path d="M 530.98 926.89 A 452.00 452.00 0 0 1 538.92 890.81 L 583.40 902.53 A 406.00 406.00 0 0 0 576.27 934.94 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="557.0" y="910.1" text-anchor="middle" dominant-baseline="central" transform="rotate(372.42 557.0 913.7)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">W. Gately</text>
 <text x="557.0" y="918.5" text-anchor="middle" dominant-baseline="central" transform="rotate(372.42 557.0 913.7)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1786–c.…</text>
 </g>
-<g id="fan-s132">
+<g id="fan-s133">
 <title>Mary Chambers (1789–1880) — Gen 7 — Candidate</title>
 <path d="M 538.92 890.81 A 452.00 452.00 0 0 1 549.79 855.50 L 593.17 870.82 A 406.00 406.00 0 0 0 583.40 902.53 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="566.0" y="876.2" text-anchor="middle" dominant-baseline="central" transform="rotate(377.11 566.0 879.8)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">M. Chambe…</text>
 <text x="566.0" y="884.6" text-anchor="middle" dominant-baseline="central" transform="rotate(377.11 566.0 879.8)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1789–1880</text>
 </g>
-<g id="fan-s133">
+<g id="fan-s134">
 <title>Martha B. Wallingsford (abt 1820–bef 1850-08) — Gen 6 — Candidate</title>
 <path d="M 593.17 870.82 A 406.00 406.00 0 0 1 637.45 781.90 L 677.47 808.40 A 358.00 358.00 0 0 0 638.43 886.80 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="634.1" y="833.7" text-anchor="middle" dominant-baseline="central" transform="rotate(296.48 634.1 835.7)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Martha B. Wallin…</text>
 <text x="634.1" y="845.1" text-anchor="middle" dominant-baseline="central" transform="rotate(296.48 634.1 835.7)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">c. 1820–bef. 1850</text>
 </g>
-<g id="fan-s134">
+<g id="fan-s135">
 <title>Isaac Levi Joseph Wallingsford (abt 1790–bet 1850-08-28 and 1851) — Gen 7 — Documented</title>
 <path d="M 549.79 855.50 A 452.00 452.00 0 0 1 563.50 821.20 L 605.48 840.01 A 406.00 406.00 0 0 0 593.17 870.82 Z" fill="#a4e7e4" stroke="#24908b" stroke-width="1.0"/>
 <text x="577.7" y="843.1" text-anchor="middle" dominant-baseline="central" transform="rotate(381.79 577.7 846.7)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">I. Wallin…</text>
 <text x="577.7" y="851.5" text-anchor="middle" dominant-baseline="central" transform="rotate(381.79 577.7 846.7)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1790–1850</text>
 </g>
-<g id="fan-s135">
+<g id="fan-s136">
 <title>Nancy Ann Ball (abt 1796–1861-01-04) — Gen 7 — Candidate</title>
 <path d="M 563.50 821.20 A 452.00 452.00 0 0 1 599.09 756.51 L 637.45 781.90 A 406.00 406.00 0 0 0 605.48 840.01 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="600.1" y="797.2" text-anchor="middle" dominant-baseline="central" transform="rotate(298.82 600.1 799.2)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Nancy Ann B…</text>
 <text x="600.1" y="808.6" text-anchor="middle" dominant-baseline="central" transform="rotate(298.82 600.1 799.2)" font-family="-apple-system,sans-serif" font-size="7.2" fill="#525a66">c. 1796–1861</text>
 </g>
-<g id="fan-s136">
+<g id="fan-s137">
 <title>Moses Ball Jr. (abt 1748–bet 1831-12-15 and 1835-08-03) — Gen 8 — Strongly Supported</title>
 <path d="M 523.35 803.21 A 496.00 496.00 0 0 1 541.42 766.92 L 579.97 788.13 A 452.00 452.00 0 0 0 563.50 821.20 Z" fill="#b7ece9" stroke="#24908b" stroke-width="1.0"/>
 <text x="551.7" y="791.1" text-anchor="middle" dominant-baseline="central" transform="rotate(386.48 551.7 794.7)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">M. Jr.</text>
 <text x="551.7" y="799.5" text-anchor="middle" dominant-baseline="central" transform="rotate(386.48 551.7 794.7)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1748–1831</text>
 </g>
-<g id="fan-s137">
+<g id="fan-s138">
 <title>Mary Ann Hardin (abt 1754–abt 1814) — Gen 8 — Candidate</title>
 <path d="M 541.42 766.92 A 496.00 496.00 0 0 1 562.40 732.23 L 599.09 756.51 A 452.00 452.00 0 0 0 579.97 788.13 Z" fill="#e8f9f8" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="570.4" y="757.1" text-anchor="middle" dominant-baseline="central" transform="rotate(391.16 570.4 760.7)" font-family="Georgia,serif" font-weight="700" font-size="7.3" fill="#1a1d24">M. Hardin</text>
 <text x="570.4" y="765.5" text-anchor="middle" dominant-baseline="central" transform="rotate(391.16 570.4 760.7)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">c. 1754–c.…</text>
 </g>
-<g id="fan-s138">
+<g id="fan-s139">
 <title>Bernice Mary Gardner (1898-10-13–1953-12-11) — Gen 3 — Verified</title>
 <path d="M 765.93 863.22 A 254.00 254.00 0 0 1 806.88 816.49 L 845.50 859.76 A 196.00 196.00 0 0 0 813.90 895.83 Z" fill="#9ce5e1" stroke="#24908b" stroke-width="1.0"/>
 <text x="806.8" y="854.1" text-anchor="middle" dominant-baseline="central" transform="rotate(401.23 806.8 857.7)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">B. Gardner</text>
 <text x="806.8" y="862.5" text-anchor="middle" dominant-baseline="central" transform="rotate(401.23 806.8 857.7)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1898–1953</text>
 </g>
-<g id="fan-s139">
+<g id="fan-s140">
 <title>George M. Gardner (1862-12–1940-07-11) — Gen 4 — Documented</title>
 <path d="M 721.26 832.87 A 308.00 308.00 0 0 1 752.85 793.71 L 791.97 830.93 A 254.00 254.00 0 0 0 765.93 863.22 Z" fill="#a4e7e4" stroke="#24908b" stroke-width="1.0"/>
 <text x="757.3" y="826.0" text-anchor="middle" dominant-baseline="central" transform="rotate(398.89 757.3 829.6)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">G. Gardner</text>
 <text x="757.3" y="834.4" text-anchor="middle" dominant-baseline="central" transform="rotate(398.89 757.3 829.6)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1862–1940</text>
 </g>
-<g id="fan-s140">
+<g id="fan-s141">
 <title>Milton T. Gardner (b. 1836-07) — Gen 5 — Documented</title>
 <path d="M 679.91 804.77 A 358.00 358.00 0 0 1 697.33 781.26 L 736.25 812.65 A 308.00 308.00 0 0 0 721.26 832.87 Z" fill="#a4e7e4" stroke="#24908b" stroke-width="1.0"/>
 <text x="708.5" y="804.1" text-anchor="middle" dominant-baseline="central" transform="rotate(396.54 708.5 807.7)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">M. Gardner</text>
 <text x="708.5" y="812.5" text-anchor="middle" dominant-baseline="central" transform="rotate(396.54 708.5 807.7)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. 1836</text>
 </g>
-<g id="fan-s141">
+<g id="fan-s142">
 <title>Louisa J. Kays (b. 1842-03) — Gen 5 — Documented</title>
 <path d="M 697.33 781.26 A 358.00 358.00 0 0 1 716.62 759.25 L 752.85 793.71 A 308.00 308.00 0 0 0 736.25 812.65 Z" fill="#a4e7e4" stroke="#24908b" stroke-width="1.0"/>
 <text x="725.6" y="782.9" text-anchor="middle" dominant-baseline="central" transform="rotate(401.23 725.6 786.5)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">L. Kays</text>
 <text x="725.6" y="791.3" text-anchor="middle" dominant-baseline="central" transform="rotate(401.23 725.6 786.5)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. 1842</text>
 </g>
-<g id="fan-s142">
+<g id="fan-s143">
 <title>Minnie L. Chambers (1871-03–1950-11-19) — Gen 4 — Documented</title>
 <path d="M 752.85 793.71 A 308.00 308.00 0 0 1 770.93 776.20 L 806.88 816.49 A 254.00 254.00 0 0 0 791.97 830.93 Z" fill="#a4e7e4" stroke="#24908b" stroke-width="1.0"/>
 <text x="780.5" y="804.2" text-anchor="middle" dominant-baseline="central" transform="rotate(405.91 780.5 804.2)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">M. Chambers</text>
 </g>
-<g id="fan-s143">
+<g id="fan-s144">
 <title>Ann Fishman (b. 1948) — Gen 1 — Unrated</title>
 <path d="M 891.41 902.08 A 134.00 134.00 0 0 1 972.96 872.03 L 974.46 938.02 A 68.00 68.00 0 0 0 933.07 953.26 Z" fill="#f8f3e9" stroke="#987d49" stroke-width="1.0"/>
 <text x="941.1" y="909.2" text-anchor="middle" dominant-baseline="central" transform="rotate(339.78 941.1 911.2)" font-family="Georgia,serif" font-weight="700" font-size="11.0" fill="#1a1d24">Ann Fish…</text>
 <text x="941.1" y="923.2" text-anchor="middle" dominant-baseline="central" transform="rotate(339.78 941.1 911.2)" font-family="-apple-system,sans-serif" font-size="9.1" fill="#525a66">b. 1948</text>
 </g>
-<g id="fan-s144">
+<g id="fan-s145">
 <title>Samuel Fishman (1924-01-24–1986-11-27) — Gen 2 — Strongly Supported</title>
 <path d="M 852.27 853.99 A 196.00 196.00 0 0 1 919.95 818.19 L 937.68 877.60 A 134.00 134.00 0 0 0 891.41 902.08 Z" fill="#f6dfb9" stroke="#a77628" stroke-width="1.0"/>
 <text x="898.8" y="856.6" text-anchor="middle" dominant-baseline="central" transform="rotate(422.12 898.8 860.2)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">S. Fishman</text>
 <text x="898.8" y="865.0" text-anchor="middle" dominant-baseline="central" transform="rotate(422.12 898.8 860.2)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1924–1986</text>
 <circle cx="864.8" cy="853.8" r="3.4" fill="#b56908" stroke="#fff" stroke-width="0.8"/>
 </g>
-<g id="fan-s145">
+<g id="fan-s146">
 <title>Harry Fishman (1892-09-02–1966-01-22) — Gen 3 — Verified</title>
 <path d="M 815.65 809.01 A 254.00 254.00 0 0 1 847.41 786.95 L 876.78 836.97 A 196.00 196.00 0 0 0 852.27 853.99 Z" fill="#f3d39f" stroke="#a77628" stroke-width="1.0"/>
 <text x="847.7" y="817.6" text-anchor="middle" dominant-baseline="central" transform="rotate(415.22 847.7 821.2)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">H. Fishman</text>
 <text x="847.7" y="826.0" text-anchor="middle" dominant-baseline="central" transform="rotate(415.22 847.7 821.2)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1892–1966</text>
 <circle cx="826.3" cy="810.2" r="3.4" fill="#b56908" stroke="#fff" stroke-width="0.8"/>
 </g>
-<g id="fan-s146">
+<g id="fan-s147">
 <title>Samuel Fishman (bef 1875–bef 1920-10-26) — Gen 4 — Documented</title>
 <path d="M 781.56 767.13 A 308.00 308.00 0 0 1 800.31 753.02 L 831.11 797.38 A 254.00 254.00 0 0 0 815.65 809.01 Z" fill="#f4d7a7" stroke="#a77628" stroke-width="1.0"/>
 <text x="807.0" y="781.5" text-anchor="middle" dominant-baseline="central" transform="rotate(413.04 807.0 781.5)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">S. Fishman</text>
 </g>
-<g id="fan-s147">
+<g id="fan-s148">
 <title>Diana [Unknown] Fishman (bef 1877–bef 1920-10-26) — Gen 4 — Documented</title>
 <path d="M 800.31 753.02 A 308.00 308.00 0 0 1 820.08 740.38 L 847.41 786.95 A 254.00 254.00 0 0 0 831.11 797.38 Z" fill="#f4d7a7" stroke="#a77628" stroke-width="1.0"/>
 <text x="824.6" y="769.3" text-anchor="middle" dominant-baseline="central" transform="rotate(417.40 824.6 769.3)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">D. Fishman</text>
 </g>
-<g id="fan-s148">
+<g id="fan-s149">
 <title>Yetta Wasserman (1893-06-25–1965-07-05) — Gen 3 — Documented</title>
 <path d="M 850.10 785.40 A 254.00 254.00 0 0 1 903.36 762.61 L 919.95 818.19 A 196.00 196.00 0 0 0 878.85 835.77 Z" fill="#f4d7a7" stroke="#a77628" stroke-width="1.0"/>
 <text x="887.5" y="795.5" text-anchor="middle" dominant-baseline="central" transform="rotate(426.83 887.5 799.1)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Y. Wasserman</text>
 <text x="887.5" y="803.9" text-anchor="middle" dominant-baseline="central" transform="rotate(426.83 887.5 799.1)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1893–1965</text>
 </g>
-<g id="fan-s149">
+<g id="fan-s150">
 <title>Abraham Wasserman (bef 1880–1941) — Gen 4 — Likely — Candidate Shoah Victim</title>
 <path d="M 823.33 738.50 A 308.00 308.00 0 0 1 865.71 718.42 L 885.05 768.84 A 254.00 254.00 0 0 0 850.10 785.40 Z" fill="#ecc4c6" stroke="#b81d24" stroke-width="1.6" stroke-dasharray="4,2.5"/>
 <text x="855.7" y="748.5" text-anchor="middle" dominant-baseline="central" transform="rotate(424.65 855.7 752.1)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">A. Wasserm…</text>
 <text x="855.7" y="756.9" text-anchor="middle" dominant-baseline="central" transform="rotate(424.65 855.7 752.1)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">bef. 1880–19…</text>
 <circle cx="835.1" cy="740.6" r="3.4" fill="#b81d24" stroke="#fff" stroke-width="0.8"/>
 </g>
-<g id="fan-s150">
+<g id="fan-s151">
 <title>Yaakov Glazer (b. bef 1854) — Gen 5 — Likely</title>
 <path d="M 798.55 695.07 A 358.00 358.00 0 0 1 822.73 682.47 L 844.14 727.65 A 308.00 308.00 0 0 0 823.33 738.50 Z" fill="#f9e8cd" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="822.1" y="707.1" text-anchor="middle" dominant-baseline="central" transform="rotate(422.47 822.1 710.7)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Y. Glazer</text>
 <text x="822.1" y="715.5" text-anchor="middle" dominant-baseline="central" transform="rotate(422.47 822.1 710.7)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. bef. 1854</text>
 </g>
-<g id="fan-s151">
+<g id="fan-s152">
 <title>Feiga (___) Glazer (b. bef 1856) — Gen 5 — Likely</title>
 <path d="M 822.73 682.47 A 358.00 358.00 0 0 1 847.81 671.74 L 865.71 718.42 A 308.00 308.00 0 0 0 844.14 727.65 Z" fill="#f9e8cd" stroke="#5a55b8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
 <text x="845.0" y="696.2" text-anchor="middle" dominant-baseline="central" transform="rotate(426.83 845.0 699.8)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">F. Glazer</text>
 <text x="845.0" y="704.6" text-anchor="middle" dominant-baseline="central" transform="rotate(426.83 845.0 699.8)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">b. bef. 1856</text>
 </g>
-<g id="fan-s152">
+<g id="fan-s153">
 <title>Bella Glacer (bef 1882–bet 1936 and 1941) — Gen 4 — Likely</title>
 <path d="M 865.71 718.42 A 308.00 308.00 0 0 1 887.92 710.86 L 903.36 762.61 A 254.00 254.00 0 0 0 885.05 768.84 Z" fill="#f9e8cd" stroke="#a77628" stroke-width="1.0"/>
 <text x="885.4" y="740.0" text-anchor="middle" dominant-baseline="central" transform="rotate(431.20 885.4 740.0)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">B. Glacer</text>
 </g>
-<g id="fan-s153">
+<g id="fan-s154">
 <title>Doris Elkins (1923-11-19–2012-03) — Gen 2 — Strongly Supported</title>
 <path d="M 925.88 816.52 A 196.00 196.00 0 0 1 971.55 810.05 L 972.96 872.03 A 134.00 134.00 0 0 0 941.73 876.46 Z" fill="#e8d0fa" stroke="#8857ae" stroke-width="1.0"/>
 <text x="952.9" y="839.0" text-anchor="middle" dominant-baseline="central" transform="rotate(441.94 952.9 842.6)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Doris Elkins</text>
 <text x="952.9" y="847.4" text-anchor="middle" dominant-baseline="central" transform="rotate(441.94 952.9 842.6)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1923–2012</text>
 </g>
-<g id="fan-s154">
+<g id="fan-s155">
 <title>Phillip Elkins (1886-04-15–1952-08-29) — Gen 3 — Documented</title>
 <path d="M 911.04 760.45 A 254.00 254.00 0 0 1 948.25 753.52 L 954.59 811.17 A 196.00 196.00 0 0 0 925.88 816.52 Z" fill="#e2c4f9" stroke="#8857ae" stroke-width="1.0"/>
 <text x="934.8" y="781.2" text-anchor="middle" dominant-baseline="central" transform="rotate(439.46 934.8 784.8)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">P. Elkins</text>
 <text x="934.8" y="789.6" text-anchor="middle" dominant-baseline="central" transform="rotate(439.46 934.8 784.8)" font-family="-apple-system,sans-serif" font-size="6.4" fill="#525a66">1886–1952</text>
 </g>
-<g id="fan-s155">
+<g id="fan-s156">
 <title>Leib Elkins (Dates unknown) — Gen 4 — Strongly Supported</title>
 <path d="M 897.23 708.24 A 308.00 308.00 0 0 1 919.64 703.20 L 929.52 756.29 A 254.00 254.00 0 0 0 911.04 760.45 Z" fill="#e8d0fa" stroke="#8857ae" stroke-width="1.0"/>
 <text x="914.3" y="731.9" text-anchor="middle" dominant-baseline="central" transform="rotate(437.32 914.3 731.9)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Leib Elkins</text>
 </g>
-<g id="fan-s156">
+<g id="fan-s157">
 <title>Bluma [Unknown] Elkins (Dates unknown) — Gen 4 — Strongly Supported</title>
 <path d="M 919.64 703.20 A 308.00 308.00 0 0 1 942.35 699.84 L 948.25 753.52 A 254.00 254.00 0 0 0 929.52 756.29 Z" fill="#e8d0fa" stroke="#8857ae" stroke-width="1.0"/>
 <text x="934.9" y="728.0" text-anchor="middle" dominant-baseline="central" transform="rotate(441.59 934.9 728.0)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">B. Elkins</text>
 </g>
-<g id="fan-s157">
+<g id="fan-s158">
 <title>Sarah Elkins (1887-06-15–1967-09-11) — Gen 3 — Documented</title>
 <path d="M 951.34 753.20 A 254.00 254.00 0 0 1 970.24 752.07 L 971.55 810.05 A 196.00 196.00 0 0 0 956.97 810.93 Z" fill="#e2c4f9" stroke="#8857ae" stroke-width="1.0"/>
 <text x="962.5" y="781.4" text-anchor="middle" dominant-baseline="central" transform="rotate(446.56 962.5 781.4)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Sarah Elkins</text>
 </g>
-<g id="fan-s158">
+<g id="fan-s159">
 <title>Ch. Reisel (d. aft. 1920-07) — Gen 4 — Documented</title>
 <path d="M 946.09 699.46 A 308.00 308.00 0 0 1 969.01 698.08 L 970.24 752.07 A 254.00 254.00 0 0 0 951.34 753.20 Z" fill="#e2c4f9" stroke="#8857ae" stroke-width="1.0"/>
 <text x="959.2" y="725.5" text-anchor="middle" dominant-baseline="central" transform="rotate(446.56 959.2 725.5)" font-family="Georgia,serif" font-weight="700" font-size="8.4" fill="#1a1d24">Ch. Reisel</text>
