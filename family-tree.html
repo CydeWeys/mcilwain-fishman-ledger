@@ -3225,22 +3225,146 @@ const ARCHIVE = {"meta":{"title":"The McIlwain–Fishman Ledger","subtitle":"McI
   });
   document.getElementById("dr-close").addEventListener("click", closeDrawer);
 
-  // Zoom / Pan
-  let dragging = false, startX = 0, startY = 0, startTx = 0, startTy = 0;
+  // Zoom / Pan (mouse drag + wheel + mobile 1-finger pan & 2-finger pinch-to-zoom)
+  const activePointers = new Map();
+  let dragging = false, dragPid = null, startX = 0, startY = 0, startTx = 0, startTy = 0;
+  let touchPanCandidate = false, touchMoved = false;
+  let pinch = null;
+  let suppressClickUntil = 0;
+
+  function beginPinch() {
+    const pts = Array.from(activePointers.values());
+    if (pts.length < 2) { pinch = null; return; }
+    const rect = viewport.getBoundingClientRect();
+    const p1 = pts[0], p2 = pts[1];
+    const dist = Math.max(1, Math.hypot(p2.x - p1.x, p2.y - p1.y));
+    const midX = (p1.x + p2.x) / 2 - rect.left;
+    const midY = (p1.y + p2.y) / 2 - rect.top;
+    pinch = {
+      startDist: dist,
+      startScale: state.scale,
+      worldX: (midX - state.tx) / state.scale,
+      worldY: (midY - state.ty) / state.scale
+    };
+    dragging = false;
+    touchPanCandidate = false;
+    viewport.classList.remove("dragging");
+  }
+
+  viewport.addEventListener("click", e => {
+    if (Date.now() < suppressClickUntil) {
+      e.stopPropagation();
+      e.preventDefault();
+    }
+  }, true);
+
+  viewport.addEventListener("gesturestart", e => e.preventDefault(), {passive:false});
+  viewport.addEventListener("gesturechange", e => e.preventDefault(), {passive:false});
+  viewport.addEventListener("touchmove", e => {
+    if (e.touches && e.touches.length >= 2) e.preventDefault();
+  }, {passive:false});
+
   viewport.addEventListener("pointerdown", e => {
-    if (e.target.closest(".node-g,.wedge-g")) return;
-    dragging = true; startX = e.clientX; startY = e.clientY;
-    startTx = state.tx; startTy = state.ty;
-    viewport.classList.add("dragging");
-    viewport.setPointerCapture(e.pointerId);
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    if (e.pointerType === "mouse") {
+      if (e.target.closest(".node-g,.wedge-g")) return;
+      dragging = true; dragPid = e.pointerId;
+      startX = e.clientX; startY = e.clientY;
+      startTx = state.tx; startTy = state.ty;
+      viewport.classList.add("dragging");
+      try { viewport.setPointerCapture(e.pointerId); } catch (_) {}
+      return;
+    }
+    activePointers.set(e.pointerId, {x: e.clientX, y: e.clientY});
+    if (activePointers.size === 1) {
+      touchPanCandidate = true;
+      touchMoved = false;
+      dragPid = e.pointerId;
+      startX = e.clientX; startY = e.clientY;
+      startTx = state.tx; startTy = state.ty;
+    } else if (activePointers.size === 2) {
+      touchMoved = true;
+      suppressClickUntil = Date.now() + 400;
+      for (const pid of activePointers.keys()) {
+        try { viewport.setPointerCapture(pid); } catch (_) {}
+      }
+      beginPinch();
+    }
   });
+
   viewport.addEventListener("pointermove", e => {
-    if (!dragging) return;
-    state.tx = startTx + (e.clientX - startX);
-    state.ty = startTy + (e.clientY - startY);
-    applyTransform();
+    if (e.pointerType === "mouse") {
+      if (!dragging || e.pointerId !== dragPid) return;
+      state.tx = startTx + (e.clientX - startX);
+      state.ty = startTy + (e.clientY - startY);
+      applyTransform();
+      return;
+    }
+    if (!activePointers.has(e.pointerId)) return;
+    activePointers.set(e.pointerId, {x: e.clientX, y: e.clientY});
+    if (activePointers.size >= 2) {
+      if (!pinch) beginPinch();
+      if (!pinch) return;
+      const pts = Array.from(activePointers.values());
+      const rect = viewport.getBoundingClientRect();
+      const p1 = pts[0], p2 = pts[1];
+      const dist = Math.max(1, Math.hypot(p2.x - p1.x, p2.y - p1.y));
+      const midX = (p1.x + p2.x) / 2 - rect.left;
+      const midY = (p1.y + p2.y) / 2 - rect.top;
+      const ns = Math.max(0.04, Math.min(3.5, pinch.startScale * (dist / pinch.startDist)));
+      state.scale = ns;
+      state.tx = midX - pinch.worldX * ns;
+      state.ty = midY - pinch.worldY * ns;
+      suppressClickUntil = Date.now() + 400;
+      applyTransform();
+      return;
+    }
+    if (touchPanCandidate && e.pointerId === dragPid) {
+      const dx = e.clientX - startX, dy = e.clientY - startY;
+      if (!touchMoved && Math.hypot(dx, dy) > 6) {
+        touchMoved = true;
+        dragging = true;
+        viewport.classList.add("dragging");
+        try { viewport.setPointerCapture(e.pointerId); } catch (_) {}
+      }
+      if (dragging) {
+        state.tx = startTx + dx;
+        state.ty = startTy + dy;
+        suppressClickUntil = Date.now() + 350;
+        applyTransform();
+      }
+    }
   });
-  viewport.addEventListener("pointerup", () => { dragging = false; viewport.classList.remove("dragging"); });
+
+  function endPointer(e) {
+    if (e.pointerType === "mouse") {
+      if (e.pointerId === dragPid) {
+        dragging = false; dragPid = null;
+        viewport.classList.remove("dragging");
+      }
+      return;
+    }
+    activePointers.delete(e.pointerId);
+    if (activePointers.size < 2) pinch = null;
+    if (activePointers.size === 1) {
+      const [remId, remPt] = activePointers.entries().next().value;
+      dragPid = remId;
+      touchPanCandidate = true;
+      touchMoved = true;
+      dragging = true;
+      startX = remPt.x; startY = remPt.y;
+      startTx = state.tx; startTy = state.ty;
+      suppressClickUntil = Date.now() + 350;
+    } else if (activePointers.size === 0) {
+      dragging = false;
+      dragPid = null;
+      touchPanCandidate = false;
+      touchMoved = false;
+      viewport.classList.remove("dragging");
+    }
+  }
+  viewport.addEventListener("pointerup", endPointer);
+  viewport.addEventListener("pointercancel", endPointer);
   viewport.addEventListener("wheel", e => {
     e.preventDefault();
     const rect = viewport.getBoundingClientRect();
